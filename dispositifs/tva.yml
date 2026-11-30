@@ -1,0 +1,52 @@
+# Dispositif « taxe sur la valeur ajoutée » du Mali — étapes datées et textes.
+# Validé par socle.dispositif ; alimente chronologie ET base législative de la page « impôts indirects ».
+# Dates = années d'application. statut : verifie | annonce | a_reconstituer.
+
+id: tva
+titre: Taxe sur la valeur ajoutée (TVA)
+etapes:
+  - periode: à partir de 1991
+    nature: >
+      Instauration de la taxe sur la valeur ajoutée au Mali, en remplacement des taxes sur le chiffre
+      d'affaires, dans le cadre des réformes fiscales engagées depuis le début des années 1990. Les
+      taux d'origine et leur évolution jusqu'à la codification de 2006 restent à reconstituer sur le
+      Journal officiel.
+    date_effet: "1991-01-01"
+    rupture: true
+    statut: annonce
+    textes:
+      - loi: Loi n°90-115/AN-RM du 12 décembre 1990 (instauration de la TVA)
+
+  - periode: à partir de 2006
+    nature: >
+      Recodification de la TVA dans le Code général des impôts : taux normal de 18 % (cas général) et
+      taux réduit de 5 % limité à une liste de positions tarifaires (article 229). Le champ, les
+      déductions et les régimes d'imposition (réel normal, réel simplifié, impôt synthétique en deçà
+      de 50 millions FCFA de chiffre d'affaires) y sont fixés.
+    date_effet: "2006-12-29"
+    statut: verifie
+    textes:
+      - titre: Loi n°06-067 du 29 décembre 2006 portant Code général des impôts
+        article: art. 229 (taux de la TVA) ; art. 192 (champ d'assujettissement)
+
+  - periode: à compter de 2022
+    nature: >
+      Extension du champ du taux réduit de 5 % par la loi de finances pour 2022 : outre le matériel
+      informatique (position tarifaire 84.71) et les équipements de production d'énergie solaire,
+      éolienne et de bioénergie, il couvre désormais le matériel agricole et les prestations des
+      hôtels, restaurants et voyagistes agréés (article 195 E du CGI).
+    date_effet: "2022-01-01"
+    statut: annonce
+    textes:
+      - titre: Loi de finances pour l'exercice 2022 (extension du taux réduit de TVA)
+        article: art. 195 E et art. 229 du CGI
+
+  - periode: à compter de 2025
+    nature: >
+      Création d'une contribution spéciale de solidarité de 0,5 % du chiffre d'affaires hors taxes,
+      distincte de la TVA mais déclarée et payée avec elle, dans les mêmes délais et selon les mêmes
+      procédures.
+    date_effet: "2025-02-07"
+    statut: annonce
+    textes:
+      - titre: Ordonnance n°2025-007/PT-RM du 7 février 2025 (contribution spéciale de solidarité)

@@ -1,0 +1,112 @@
+# Les impôts indirects {#sec-indirects}
+
+Les principaux impôts indirects du Mali sont la **taxe sur la valeur ajoutée** (TVA), impôt général
+sur la consommation, et les **droits de douane**, encadrés par le tarif extérieur commun de la
+CEDEAO. Les taux ci-dessous sont ceux fixés par la loi : Code général des impôts pour la TVA, tarif
+extérieur commun et Code des douanes pour les droits à l'importation.
+
+```{python}
+#| echo: false
+import sys; sys.path.insert(0, ".")
+from socle import dispositif
+from socle.quarto import racine
+from IPython.display import Markdown
+
+R = racine() / "dispositifs"
+
+# Taux en vigueur, fixés par la loi (valeurs tracées depuis les textes cités sur cette page).
+TVA_NORMAL = 0.18   # art. 229 du CGI (cas général)
+TVA_REDUIT = 0.05   # art. 229 du CGI (liste limitative de positions tarifaires)
+# Tarif extérieur commun de la CEDEAO : cinq bandes selon la catégorie de marchandises.
+TEC_BANDES = [
+    (0.00, "Biens sociaux essentiels (médicaments, produits de première nécessité)"),
+    (0.05, "Matières premières de base, biens d'équipement, intrants spécifiques"),
+    (0.10, "Intrants et produits intermédiaires"),
+    (0.20, "Biens de consommation finale"),
+    (0.35, "Biens spécifiques pour le développement économique"),
+]
+```
+
+## La taxe sur la valeur ajoutée
+
+La [TVA](#g-tva) frappe la consommation : elle est assise sur la valeur ajoutée à chaque stade et
+supportée in fine par le consommateur. Instaurée au Mali en 1991, elle est aujourd'hui codifiée au
+Code général des impôts, qui ne retient que **deux taux** (article 229).
+
+```{python}
+#| output: asis
+Markdown(f"""
+| Taux | Niveau | Champ |
+|---|---|---|
+| Taux normal | **{TVA_NORMAL:.0%}** | cas général |
+| [Taux réduit](#g-taux-reduit) | **{TVA_REDUIT:.0%}** | liste limitative : matériel informatique (position 84.71), équipements d'énergie solaire, éolienne et de bioénergie, matériel agricole, prestations d'hôtels, restaurants et voyagistes agréés |
+""")
+```
+
+Sont assujettis de plein droit, au-delà de **50 millions de FCFA** de chiffre d'affaires hors taxes,
+les revendeurs, producteurs, entrepreneurs de travaux, fournisseurs d'eau, d'électricité, de gaz et
+de télécommunications, et les prestataires de services ; les importateurs le sont quel que soit leur
+chiffre d'affaires (article 192 du CGI). En deçà du seuil, le contribuable relève de l'impôt
+synthétique et ne peut facturer de TVA.
+
+Depuis 2025 s'y ajoute une **contribution spéciale de solidarité** de 0,5 % du chiffre d'affaires
+hors taxes, distincte de la TVA mais déclarée et payée avec elle.
+
+### Continuités et ruptures
+
+```{python}
+#| output: asis
+Markdown(dispositif.chronologie_md(dispositif.charger(R / "tva.yml")))
+```
+
+::: {.callout-note title="À reconstituer"}
+Les taux de TVA en vigueur **entre 1991 et la codification de 2006** (taux d'origine, passage
+éventuel à un taux unique) n'ont pas été retrouvés sur source primaire : ils restent **à reconstituer**
+sur le Journal officiel. Le périmètre exact de la liste du taux réduit évolue avec les lois de
+finances successives.
+:::
+
+## Les droits de douane
+
+Les importations hors zone communautaire supportent un droit de douane selon le
+[tarif extérieur commun](#g-tarif-exterieur-commun) de la CEDEAO, en vigueur depuis 2015 et réparti
+en **cinq bandes**, auquel s'ajoutent des [prélèvements communautaires](#g-prelevements-communautaires).
+
+```{python}
+#| output: asis
+lignes = ["| Taux | Catégorie de marchandises |", "|---|---|"]
+for taux, libelle in TEC_BANDES:
+    lignes.append(f"| **{taux:.0%}** | {libelle} |")
+Markdown("\n".join(lignes))
+```
+
+S'y ajoutent la **redevance statistique** (1 %) et les prélèvements communautaires (prélèvement
+communautaire de solidarité de l'UEMOA, prélèvement communautaire de la CEDEAO). Depuis 2025, le
+Mali, le Niger et le Burkina Faso appliquent un **prélèvement confédéral de solidarité de l'AES**
+(PC-AES) de 0,5 % sur les importations de pays tiers, présenté comme remplaçant le prélèvement
+communautaire de la CEDEAO au même taux.
+
+### Continuités et ruptures
+
+```{python}
+#| output: asis
+Markdown(dispositif.chronologie_md(dispositif.charger(R / "droits-douane.yml")))
+```
+
+::: {.callout-note title="À confirmer"}
+Les quotités précises des prélèvements communautaires (redevance statistique, prélèvement
+communautaire de solidarité de l'UEMOA, prélèvement communautaire de la CEDEAO) et leur articulation
+avec le prélèvement confédéral de l'AES restent **à confirmer** sur les textes douaniers et les lois
+de finances maliennes.
+:::
+
+## Base législative {.unnumbered}
+
+Les textes qui régissent ces impôts, du plus ancien au plus récent :
+
+```{python}
+#| output: asis
+tva = dispositif.charger(R / "tva.yml")
+douane = dispositif.charger(R / "droits-douane.yml")
+Markdown(dispositif.base_legislative_md(tva) + "\n" + dispositif.base_legislative_md(douane))
+```

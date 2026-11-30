@@ -8,6 +8,7 @@ book:
   chapters:
     - index.qmd
     - impot-revenu.qmd
+    - impots-indirects.qmd
   appendices:
     - comment-constitue.qmd
     - _glossaire.qmd

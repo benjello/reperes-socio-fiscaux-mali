@@ -65,6 +65,58 @@ entries:
         du cadre de l'Afrique occidentale française (capitation, impôts cédulaires).
       synonymes: []
 
+  - id: tva
+    acronyme: TVA
+    statut: valide
+    references: [mali2006cgi]
+    voir_aussi: [taux-reduit]
+    fr:
+      terme: Taxe sur la valeur ajoutée
+      definition: >
+        Impôt général sur la consommation, assis sur la valeur ajoutée à chaque stade et supporté in
+        fine par le consommateur. Au Mali : taux normal de 18 %, taux réduit de 5 % sur une liste
+        limitative de biens et services (article 229 du Code général des impôts).
+      synonymes: []
+
+  - id: taux-reduit
+    acronyme: null
+    statut: valide
+    references: [mali2006cgi]
+    voir_aussi: [tva]
+    fr:
+      terme: Taux réduit (TVA)
+      definition: >
+        Taux de TVA inférieur au taux normal, appliqué à certains biens ou services. Au Mali, 5 % sur
+        une liste limitative : matériel informatique, équipements d'énergie solaire, éolienne et de
+        bioénergie, matériel agricole, prestations d'hôtels, restaurants et voyagistes agréés.
+      synonymes: []
+
+  - id: tarif-exterieur-commun
+    acronyme: TEC
+    statut: valide
+    references: []
+    voir_aussi: [prelevements-communautaires]
+    fr:
+      terme: Tarif extérieur commun
+      definition: >
+        Droit de douane uniforme appliqué par les États d'une union douanière aux importations hors
+        zone. Le TEC de la CEDEAO, en vigueur au Mali depuis 2015, comporte cinq bandes : 0 %, 5 %,
+        10 %, 20 %, 35 %.
+      synonymes: [TEC CEDEAO]
+
+  - id: prelevements-communautaires
+    acronyme: null
+    statut: valide
+    references: []
+    voir_aussi: [tarif-exterieur-commun]
+    fr:
+      terme: Prélèvements communautaires
+      definition: >
+        Prélèvements additionnels aux droits de douane finançant les institutions régionales :
+        redevance statistique, prélèvement communautaire de solidarité (UEMOA), prélèvement
+        communautaire (CEDEAO), et depuis 2025 prélèvement confédéral de solidarité de l'AES.
+      synonymes: []
+
   - id: quotient-familial
     acronyme: null
     statut: valide

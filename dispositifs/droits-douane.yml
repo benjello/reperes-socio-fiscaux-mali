@@ -1,0 +1,48 @@
+# Dispositif « droits de douane » du Mali (tarif extérieur commun) — étapes datées et textes.
+# Validé par socle.dispositif ; alimente chronologie ET base législative de la page « impôts indirects ».
+# Dates = années d'application. statut : verifie | annonce | a_reconstituer.
+
+id: droits-douane
+titre: Droits de douane (tarif extérieur commun)
+etapes:
+  - periode: à partir de 2000
+    nature: >
+      Tarif extérieur commun de l'UEMOA (union douanière des huit États membres) : droit de douane
+      sur les importations hors zone, auquel s'ajoutent la redevance statistique et le prélèvement
+      communautaire de solidarité. Les quotités exactes de cette première période restent à
+      reconstituer sur source primaire.
+    date_effet: "2000-01-01"
+    rupture: true
+    statut: a_reconstituer
+    textes:
+      - titre: Tarif extérieur commun de l'UEMOA
+        url: https://www.uemoa.int/
+
+  - periode: à partir de 2015
+    nature: >
+      Entrée en vigueur du tarif extérieur commun de la CEDEAO : cinq bandes de droit de douane
+      (0 %, 5 %, 10 %, 20 %, 35 %) selon la catégorie des marchandises, auxquelles s'ajoutent les
+      prélèvements communautaires (redevance statistique, prélèvement communautaire de solidarité de
+      l'UEMOA, prélèvement communautaire de la CEDEAO).
+    date_effet: "2015-01-01"
+    rupture: true
+    statut: verifie
+    textes:
+      - titre: Tarif extérieur commun de la CEDEAO (cinq bandes 0/5/10/20/35 %)
+        url: https://www.uemoa.int/
+      - titre: Loi n°2022-013 du 23 juin 2022 portant Code des douanes de la République du Mali
+        article: tarif extérieur commun de la CEDEAO (art. 7)
+        jo: J.O. de la République du Mali, spécial n°09 du 7 juillet 2022
+        url: https://sgg-mali.ml/JO/2022/mali-jo-2022-09-sp.pdf
+
+  - periode: à compter de 2025
+    nature: >
+      Après l'annonce de leur retrait de la CEDEAO, le Mali, le Niger et le Burkina Faso instituent au
+      sein de la confédération de l'Alliance des États du Sahel (AES) un prélèvement confédéral de
+      solidarité (PC-AES) de 0,5 % de la valeur en douane des importations de pays tiers, présenté
+      comme remplaçant le prélèvement communautaire de la CEDEAO au même taux et sur la même base. Les
+      bandes de droit de douane restent celles du tarif extérieur commun.
+    date_effet: "2025-03-28"
+    statut: annonce
+    textes:
+      - titre: Prélèvement confédéral de solidarité de l'AES (PC-AES, 0,5 %)

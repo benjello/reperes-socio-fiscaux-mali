@@ -14,12 +14,14 @@ stabilité (continuités) et les changements (ruptures), datés et rattachés à
 
 - **[L'impôt sur le revenu](impot-revenu.html)** — l'impôt sur les traitements et salaires : son
   barème progressif et la réduction pour charge de famille, son héritage colonial et sa lignée.
+- **[Les impôts indirects](impots-indirects.html)** — la taxe sur la valeur ajoutée (taux normal et
+  taux réduit) et les droits de douane encadrés par le tarif extérieur commun de la CEDEAO.
 
 ## Périmètre {.unnumbered}
 
-Ce premier volume ouvre la fiscalité directe des revenus du travail. Les impôts indirects (taxe sur
-la valeur ajoutée), la fiscalité des entreprises et les grandes grandeurs économiques feront l'objet
-de volumes ultérieurs.
+Ce volume ouvre la fiscalité directe des revenus du travail et les principaux impôts indirects (taxe
+sur la valeur ajoutée, droits de douane). La fiscalité des entreprises et les grandes grandeurs
+économiques feront l'objet de volumes ultérieurs.
 
 ## En savoir plus {.unnumbered}
 
