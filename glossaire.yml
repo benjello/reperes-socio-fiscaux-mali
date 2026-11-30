@@ -65,6 +65,44 @@ entries:
         du cadre de l'Afrique occidentale française (capitation, impôts cédulaires).
       synonymes: []
 
+  - id: annee-de-base
+    acronyme: null
+    statut: valide
+    references: [instat2015compnat]
+    voir_aussi: [rebasing, scn]
+    fr:
+      terme: Année de base
+      definition: >
+        Année de référence des comptes nationaux : les prix de cette année servent à mesurer le PIB
+        en volume et la structure de l'économie y est figée. Au Mali, elle est passée de 1987 à
+        1997, puis à 2015. Elle est périodiquement actualisée.
+      synonymes: []
+
+  - id: rebasing
+    acronyme: null
+    statut: valide
+    references: [instat2021rebasing]
+    voir_aussi: [annee-de-base, scn]
+    fr:
+      terme: Changement de base
+      definition: >
+        Rénovation des comptes nationaux qui actualise l'année de base (et parfois le système
+        comptable). Au Mali, le passage à la base 2015 (SCN 2008) a relevé le PIB de +18,9 %. Un
+        changement de base crée une rupture dans les séries.
+      synonymes: [rebasing]
+
+  - id: scn
+    acronyme: SCN
+    statut: valide
+    references: [instat2015compnat, instat2021rebasing]
+    voir_aussi: [annee-de-base]
+    fr:
+      terme: Système de comptabilité nationale
+      definition: >
+        Cadre international normalisant la mesure du PIB et des agrégats. Le Mali est passé du
+        SCN 1968 (base 1987) au SCN 1993 (base 1997), puis au SCN 2008 (base 2015).
+      synonymes: []
+
   - id: tva
     acronyme: TVA
     statut: valide

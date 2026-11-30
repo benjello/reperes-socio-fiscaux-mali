@@ -1,0 +1,44 @@
+# Dispositif « PIB et ses bases » — série statistique traitée comme un dispositif daté.
+# Chaque changement de base (rebasing) est une RUPTURE. Validé par socle.dispositif.
+
+id: pib
+titre: Produit intérieur brut et ses bases
+etapes:
+  - periode: base 1987 (SCN 1968)
+    nature: >
+      Ancienne série dite « PIB comparable », à année de base fixe 1987, produite selon le Système
+      de comptabilité nationale 1968 des Nations unies. En vigueur jusqu'à la rénovation suivant le
+      SCN 1993 ; conservée comme série de comparaison dans les travaux ultérieurs de l'INSTAT.
+    statut: verifie
+    textes:
+      - titre: INSTAT — Comptes nationaux définitifs du Mali 1999-2013 (base 1997), p. 20 (SCN 1968, base fixe 1987)
+        url: https://www.instat-mali.org/laravel-filemanager/files/shares/pub/compnat99-13_pub.pdf
+
+  - periode: base 1997 (SCN 1993)
+    nature: >
+      Rénovation des comptes nationaux suivant le SCN 1993 à l'aide du module ERETES, avec pour
+      année de base l'exercice 1997. Série définitive publiée sur 1999-2013 ; PIB 2015 estimé à
+      7 747,6 Md FCFA dans cette base. En vigueur jusqu'à la migration vers le SCN 2008.
+    date_effet: "2015-08"
+    rupture: true
+    statut: verifie
+    textes:
+      - titre: INSTAT — Comptes nationaux définitifs du Mali 1999-2013 (base 1997, SCN 1993, ERETES), août 2015
+        url: https://www.instat-mali.org/laravel-filemanager/files/shares/pub/compnat99-13_pub.pdf
+      - titre: FMI — Rapport pays n°16/149 Mali (nouvelle série de comptes nationaux 1999-2013)
+        url: https://www.imf.org/external/french/pubs/ft/scr/2016/cr16149f.pdf
+
+  - periode: base 2015 (SCN 2008)
+    nature: >
+      Migration des comptes nationaux annuels vers le SCN 2008, avec pour nouvelle année de base
+      l'exercice 2015. La réévaluation relève le PIB de base de +18,9 % (soit +1 465,3 Md FCFA) :
+      PIB 2015 = 9 212,9 Md FCFA (SCN 2008) contre 7 747,6 Md FCFA (SCN 1993), avec rétropolation
+      des années antérieures. Série diffusée via la base EDEN de la BCEAO.
+    date_effet: "2021-01"
+    rupture: true
+    statut: verifie
+    textes:
+      - titre: INSTAT — Révision des comptes nationaux suivant le SCN 2008, année de base 2015 (janvier 2021)
+        url: https://www.instat-mali.org/laravel-filemanager/files/shares/pub/note-analyse-comptnat2015-2016_pub.pdf
+      - titre: INSTAT — Comptes nationaux (SCN 2008, base 2015)
+        url: https://www.instat-mali.org/fr/publications/comptes-nationaux
