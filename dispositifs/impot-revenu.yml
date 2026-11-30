@@ -1,0 +1,58 @@
+# Dispositif « impôt sur le revenu » du Mali — étapes datées et textes.
+# Validé par socle.dispositif ; alimente la chronologie ET la base législative de la page IR.
+# Dates = années de revenu. statut : verifie | annonce | a_reconstituer.
+
+id: impot-revenu
+titre: Impôt sur les traitements et salaires (ITS)
+etapes:
+  - periode: 1900-1960 (époque coloniale, Soudan français / AOF)
+    nature: >
+      Fiscalité directe coloniale du Soudan français, territoire de l'Afrique occidentale française :
+      impôt de capitation (forfait par tête), puis apparition d'impôts cédulaires sur les revenus.
+      Barèmes et textes précis à reconstituer dans les Journaux officiels de l'AOF et du Soudan
+      français ; le Journal officiel de la République du Mali en ligne ne remonte pas à cette période.
+    statut: a_reconstituer
+    textes:
+      - loi: Fiscalité directe de l'AOF (capitation, cédules) — références à reconstituer
+
+  - periode: revenus 1960-2006
+    nature: >
+      Après l'indépendance (1960), le Mali hérite puis refond son dispositif d'imposition des
+      salaires. L'impôt sur les traitements et salaires (ITS) devient un impôt cédulaire progressif
+      retenu à la source par l'employeur. Les barèmes et la codification antérieurs au Code général
+      des impôts de 2006 restent à reconstituer sur le Journal officiel.
+    statut: a_reconstituer
+    textes:
+      - loi: Textes antérieurs au Code général des impôts de 2006 — références à reconstituer
+
+  - periode: revenus 2006-2015
+    nature: >
+      Le Code général des impôts de 2006 codifie l'ITS (articles 1 à 13) : barème progressif par
+      tranches de revenu annuel imposable, retenue à la source par l'employeur, réductions pour
+      charge de famille. Une réduction de deux points de pourcentage de l'impôt est accordée à
+      l'employé à compter du 1er janvier 2008 (article 12-A). Le barème appliqué avant 2015
+      comportait sept tranches, de 0 % à 40 % au-delà de 3 500 000 FCFA ; sa source précise reste à
+      reconstituer sur le Journal officiel.
+    date_effet: "2006-12-29"
+    statut: annonce
+    textes:
+      - titre: Loi n°06-067 du 29 décembre 2006 portant Code général des impôts
+        article: art. 1 à 13 (ITS) ; art. 12-A (réduction de 2 points, à compter du 1er janvier 2008)
+      - titre: Loi n°2008-002 (réduction d'impôt de deux points au profit de l'employé)
+        article: art. 12-A du CGI
+
+  - periode: revenus à compter du 1er juillet 2015
+    nature: >
+      Refonte du barème de l'ITS (article 10 nouveau) : sept tranches de revenu annuel imposable,
+      de 0 % (jusqu'à 330 000 FCFA) à 37 % (au-delà de 3 494 130 FCFA). La réduction pour charge de
+      famille (article 11) s'applique ensuite à l'impôt brut : 10 % pour le contribuable marié,
+      2,5 % par enfant à charge jusqu'au dixième. Le salaire minimum interprofessionnel garanti
+      (SMIG) est exonéré.
+    date_effet: "2015-07-01"
+    rupture: true
+    statut: verifie
+    textes:
+      - loi: Loi n°2016-010 du 19 avril 2016 portant modification de la loi n°06-067 du 29 décembre 2006
+        article: art. 9 et 10 (nouveaux) du CGI
+        jo: J.O. de la République du Mali n°19 du 6 mai 2016, p. 723
+        url: https://sgg-mali.ml/JO/2016/mali-jo-2016-19.pdf

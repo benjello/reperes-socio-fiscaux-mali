@@ -1,0 +1,27 @@
+# Repères socio-fiscaux du Mali {.unnumbered}
+
+::: {.callout-tip appearance="simple"}
+Ces repères documentent, dispositif par dispositif, la fiscalité du Mali : son **histoire**, les
+**textes** qui la régissent — chacun rattaché à sa source au *Journal officiel* —, et les **chiffres**
+quand des barèmes ou des séries existent.
+:::
+
+Chaque affirmation renvoie au texte ou à la source qui la fonde, pour que le lecteur puisse la
+vérifier. Les dispositifs sont présentés dans leur durée, depuis leurs origines : les périodes de
+stabilité (continuités) et les changements (ruptures), datés et rattachés à leur texte.
+
+## Ce que couvrent ces repères
+
+- **[L'impôt sur le revenu](impot-revenu.html)** — l'impôt sur les traitements et salaires : son
+  barème progressif et la réduction pour charge de famille, son héritage colonial et sa lignée.
+
+## Périmètre {.unnumbered}
+
+Ce premier volume ouvre la fiscalité directe des revenus du travail. Les impôts indirects (taxe sur
+la valeur ajoutée), la fiscalité des entreprises et les grandes grandeurs économiques feront l'objet
+de volumes ultérieurs.
+
+## En savoir plus {.unnumbered}
+
+- [Comment ces repères sont constitués](comment-constitue.html)
+- [Glossaire](_glossaire.html)

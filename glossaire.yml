@@ -1,0 +1,79 @@
+# Glossaire du dépôt (français). Validé et rendu par socle.glossaire.
+# Chaque entrée : id (slug -> ancre #g-<id>), acronyme, statut, voir_aussi, fr{terme, definition, synonymes}.
+
+entries:
+  - id: impot-traitements-salaires
+    acronyme: ITS
+    statut: valide
+    references: [mali2006cgi, mali2016loi010]
+    voir_aussi: [impot-cedulaire, quotient-familial]
+    fr:
+      terme: Impôt sur les traitements et salaires
+      definition: >
+        Impôt malien sur les revenus du travail salarié (traitements, indemnités, primes, pensions),
+        retenu à la source par l'employeur et liquidé selon un barème progressif par tranches de
+        revenu annuel imposable, après déductions et réduction pour charge de famille.
+      synonymes: [ITS]
+
+  - id: impot-capitation
+    acronyme: null
+    statut: valide
+    references: []
+    voir_aussi: [impot-cedulaire, aof]
+    fr:
+      terme: Impôt de capitation
+      definition: >
+        Impôt direct forfaitaire par tête, pilier de la fiscalité coloniale française en Afrique
+        occidentale. Longtemps régressif, il a précédé la généralisation des impôts assis sur le
+        revenu et n'a reculé qu'avec eux.
+      synonymes: [impôt personnel]
+
+  - id: impot-cedulaire
+    acronyme: null
+    statut: valide
+    references: []
+    voir_aussi: [impot-traitements-salaires]
+    fr:
+      terme: Impôt cédulaire
+      definition: >
+        Impôt frappant séparément chaque catégorie (cédule) de revenu — traitements et salaires,
+        revenus fonciers, revenus de valeurs mobilières, bénéfices. L'imposition malienne des
+        revenus garde cette structure par cédules, dont l'impôt sur les traitements et salaires.
+      synonymes: []
+
+  - id: aof
+    acronyme: AOF
+    statut: valide
+    references: []
+    voir_aussi: [soudan-francais, impot-capitation]
+    fr:
+      terme: Afrique occidentale française
+      definition: >
+        Fédération de colonies françaises (1895-1958) dont le Soudan français — futur Mali — faisait
+        partie. Le cadre fiscal du Mali avant 1960 s'y rattache.
+      synonymes: []
+
+  - id: soudan-francais
+    acronyme: null
+    statut: valide
+    references: []
+    voir_aussi: [aof]
+    fr:
+      terme: Soudan français
+      definition: >
+        Nom colonial du territoire devenu la République du Mali en 1960. Sa fiscalité directe relevait
+        du cadre de l'Afrique occidentale française (capitation, impôts cédulaires).
+      synonymes: []
+
+  - id: quotient-familial
+    acronyme: null
+    statut: valide
+    references: [mali2006cgi]
+    voir_aussi: [impot-traitements-salaires]
+    fr:
+      terme: Réduction pour charge de famille
+      definition: >
+        Mécanisme qui module l'impôt sur les traitements et salaires selon la composition du foyer :
+        au Mali, une réduction de 10 % pour le contribuable marié et de 2,5 % par enfant à charge
+        (jusqu'au dixième), appliquée à l'impôt brut issu du barème.
+      synonymes: [parts]

@@ -1,0 +1,28 @@
+# Registre des sources maliennes — source de vérité du dépôt. Validé par socle.registre.
+# statut : verifie (ouvert, avec verifie_le) | annonce | a_verifier | bloque.
+
+Mali:
+  - nom: Direction générale des impôts (DGI) — Code général des impôts
+    pilier: finances
+    url: https://www.dgi.gouv.ml/CGI/
+    statut: verifie
+    verifie_le: 2025-11-30
+    note: >
+      Texte intégral du Code général des impôts en ligne, dont la section « Impôt sur les traitements
+      et salaires » (articles 1 à 13) et le barème de l'article 10 (loi n°2016-010).
+
+  - nom: DGI — fiche « Impôts sur le traitement de salaires (ITS) »
+    pilier: finances
+    url: https://www.dgi.gouv.ml/impots-sur-le-traitement-de-salaires-its/
+    statut: verifie
+    verifie_le: 2025-11-30
+    note: Présentation administrative de l'ITS (champ, exemptions, réductions).
+
+  - nom: Secrétariat général du gouvernement — Journal officiel de la République du Mali
+    pilier: jo
+    url: https://sgg-mali.ml/
+    statut: verifie
+    verifie_le: 2025-11-30
+    note: >
+      Archive des Journaux officiels (ex. JO n°19 du 6 mai 2016 contenant la loi n°2016-010 portant
+      modification du CGI, p. 723). Base de la datation des textes fiscaux.

@@ -1,0 +1,21 @@
+corpus/
+*.pdf
+*.xls
+*.xlsx
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+dist/
+build/
+*.egg-info/
+.DS_Store
+
+# Quarto
+site/_site/
+.quarto/
+**/.quarto/
+
+# figures générées au rendu
+site/figures/

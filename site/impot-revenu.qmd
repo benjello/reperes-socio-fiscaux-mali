@@ -1,0 +1,142 @@
+# L'impôt sur le revenu {#sec-ir}
+
+Au Mali, l'imposition des revenus du travail repose sur l'**impôt sur les traitements et salaires**
+(ITS) : il frappe l'ensemble des rémunérations versées par un employeur public ou privé — salaires,
+indemnités, primes, gratifications, pensions —, selon un **barème progressif par tranches** de revenu
+annuel imposable, corrigé d'une **réduction pour charge de famille**. L'impôt est retenu à la source
+par l'employeur et reversé à l'administration.
+
+```{python}
+#| echo: false
+import sys; sys.path.insert(0, ".")
+from socle import bareme as bar
+
+# Barème de l'ITS en vigueur, article 10 (nouveau) du Code général des impôts.
+# Convention : [(seuil, taux)], le taux s'applique à la fraction du revenu au-dessus du seuil.
+BAREME_ITS = [
+    (0, 0.00),
+    (330_000, 0.05),
+    (578_400, 0.12),
+    (1_176_400, 0.18),
+    (1_789_734, 0.26),
+    (2_384_196, 0.31),
+    (3_494_130, 0.37),
+]
+```
+
+## Avant l'indépendance : l'héritage colonial (Soudan français)
+
+Avant 1960, le Mali — alors [Soudan français](#g-soudan-francais) — relève du cadre fiscal de
+l'[Afrique occidentale française](#g-aof). Son pilier est l'[impôt de capitation](#g-impot-capitation),
+forfait par tête longtemps régressif, auquel s'ajoutent progressivement des
+[impôts cédulaires](#g-impot-cedulaire) sur les revenus. À l'indépendance, le pays hérite de cette
+architecture, puis la refond.
+
+::: {.callout-note title="À reconstituer via les Journaux officiels"}
+Les textes et barèmes précis de la fiscalité directe coloniale du Soudan français, puis des premiers
+impôts sur les salaires de la République du Mali (1960-2006), n'ont pas été retrouvés en ligne : ils
+restent **à reconstituer** dans les Journaux officiels de l'AOF, du Soudan français et de la
+République du Mali. Le Journal officiel malien mis en ligne par le Secrétariat général du
+gouvernement ne couvre pas les premières décennies.
+:::
+
+## Le barème progressif en vigueur
+
+Le revenu imposable est déterminé après déductions (retenues de retraite dans la limite de 4 % du
+salaire brut, indemnités couvrant des frais professionnels), le salaire minimum interprofessionnel
+garanti (SMIG) étant exonéré. Le barème ci-dessous, à **sept tranches**, s'applique au revenu annuel
+imposable. Le bloc présente, en onglets, le **graphique** des taux, les **données** du barème, les
+**sources** et la **base législative**.
+
+```{python}
+#| output: asis
+from socle import quarto
+from IPython.display import Markdown
+
+fig = bar.figure({"barème en vigueur": BAREME_ITS}, assiette_max=6_000_000, unite="FCFA")
+table_md = bar.tranches_markdown(BAREME_ITS, unite="FCFA")
+sources_md = (
+    "- Barème : Code général des impôts du Mali, article 10 (nouveau).\n"
+    "- Taux issus de la loi n°2016-010 du 19 avril 2016, à effet du 1er juillet 2015."
+)
+base_md = (
+    "- **Article 10 (nouveau) du Code général des impôts** (loi n°06-067 du 29 décembre 2006), tel "
+    "que modifié par la **loi n°2016-010 du 19 avril 2016** "
+    "([J.O. n°19 du 6 mai 2016, p. 723](https://sgg-mali.ml/JO/2016/mali-jo-2016-19.pdf)).\n"
+    "- Le barème s'applique au **revenu annuel imposable** ; la réduction pour charge de famille "
+    "(article 11) intervient ensuite sur l'impôt brut."
+)
+Markdown(quarto.figure_tabs(
+    fig, table_md, slug="ir-bareme",
+    caption="Taux marginal et taux moyen de l'impôt sur les traitements et salaires, Mali",
+    sources_md=sources_md, base_md=base_md,
+    note_lecture="Taux marginal en escalier, taux moyen en courbe, jusqu'à 6 M FCFA de revenu annuel.",
+))
+```
+
+### Quelques montants
+
+Le @tbl-ir-exemples applique le barème à des revenus annuels imposables donnés, avant réduction pour
+charge de famille.
+
+```{python}
+#| label: tbl-ir-exemples
+#| tbl-cap: "Impôt sur les traitements et salaires selon le revenu annuel imposable (barème en vigueur)"
+#| output: asis
+revenus = [330_000, 600_000, 1_200_000, 2_400_000, 3_500_000, 6_000_000]
+lignes = ["| Revenu annuel imposable (FCFA) | Impôt brut (FCFA) | Taux moyen |", "|---|---|---|"]
+for r in revenus:
+    m = bar.montant_du(BAREME_ITS, r)
+    tm = bar.taux_moyen(BAREME_ITS, r)
+    lignes.append(f"| {r:,.0f} | {m:,.0f} | {tm:.1%} |".replace(",", " "))
+Markdown("\n".join(lignes))
+```
+
+### Continuités et ruptures du barème
+
+On remonte aussi loin que les textes le permettent. Les périodes sont des **années de revenu**, et
+non les dates de publication des lois. La lignée du dispositif, rattachée à chaque texte :
+
+```{python}
+#| output: asis
+from socle import dispositif
+from socle.quarto import racine
+disp = dispositif.charger(racine() / "dispositifs" / "impot-revenu.yml")
+Markdown(dispositif.chronologie_md(disp))
+```
+
+Avant le 1er juillet 2015, le barème comportait déjà sept tranches, mais d'un taux maximal de **40 %**
+au-delà de 3 500 000 FCFA. La loi n°2016-010 abaisse ce taux supérieur à **37 %** et redéfinit les
+bornes des tranches.
+
+::: {.callout-important title="Ce qui reste à reconstituer"}
+Le barème **antérieur à 2015** (sept tranches, de 0 % à 40 %) n'a été retrouvé que par des sources
+secondaires : il reste **à confirmer sur le Journal officiel**. Les barèmes de la période
+**1960-2006** et la fiscalité coloniale directe sont **à reconstituer** de même.
+:::
+
+## Réduction pour charge de famille
+
+L'impôt brut issu du barème est ensuite réduit selon la situation familiale (article 11 du Code
+général des impôts) :
+
+- **célibataire, divorcé(e) ou veuf(ve) sans enfant à charge** : aucune réduction ;
+- **contribuable marié sans enfant à charge** : réduction de **10 %** ;
+- **par enfant à charge**, jusqu'au dixième inclus : **2,5 %** supplémentaires ;
+- un **enfant majeur infirme** ouvre droit à une réduction de **10 %**.
+
+Un enfant est à charge s'il n'a pas de revenus distincts ; les enfants majeurs de moins de 25 ans
+poursuivant leurs études, et les enfants infirmes, sont comptés. La situation retenue est celle du
+1er janvier de l'année d'imposition.
+
+## Base législative {.unnumbered}
+
+Les textes qui régissent le dispositif, du plus ancien au plus récent :
+
+```{python}
+#| output: asis
+Markdown(dispositif.base_legislative_md(disp))
+```
+
+L'assiette, les déductions, la retenue à la source et la réduction pour charge de famille relèvent du
+chapitre de l'impôt sur les traitements et salaires du Code général des impôts (articles 1 à 13).
