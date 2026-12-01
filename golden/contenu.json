@@ -1,68 +1,6 @@
 {
- "n_pages": 16,
+ "n_pages": 10,
  "pages": {
-  "_glossaire.html": {
-   "empreinte": "18f0deaff6d9e42bf946f723efdd0eac0c006469",
-   "figures": 0,
-   "n_cellules": 0,
-   "titres": [
-    "Table des matières",
-    "Glossaire",
-    "Afrique occidentale française (AOF)",
-    "Année de base",
-    "Changement de base",
-    "Impôt cédulaire",
-    "Impôt de capitation",
-    "Impôt sur les traitements et salaires (ITS)",
-    "Pression fiscale",
-    "Prélèvements communautaires",
-    "Prélèvements obligatoires",
-    "Réduction pour charge de famille",
-    "Soudan français",
-    "Système de comptabilité nationale (SCN)",
-    "Tableau des opérations financières de l’État (TOFE)",
-    "Tarif extérieur commun (TEC)",
-    "Taux réduit (TVA)",
-    "Taxe sur la valeur ajoutée (TVA)"
-   ]
-  },
-  "annexe-comptes-nation.html": {
-   "empreinte": "f2eed77e7ce65bb6ea8838c50970993a345e0f2a",
-   "figures": 1,
-   "n_cellules": 24,
-   "titres": [
-    "Table des matières",
-    "Annexe A — Annexe — Les comptes nationaux",
-    "A.1 Le PIB nominal",
-    "A.2 Les bases successives",
-    "Base documentaire"
-   ]
-  },
-  "comment-constitue.html": {
-   "empreinte": "9d54999a4f29b4b202fd736a9813ccd465f107f1",
-   "figures": 0,
-   "n_cellules": 0,
-   "titres": [
-    "Table des matières",
-    "Comment ces repères sont constitués",
-    "Les sources",
-    "La datation : continuités et ruptures",
-    "Les barèmes et les séries chiffrées"
-   ]
-  },
-  "comptes-nationaux-plan.html": {
-   "empreinte": "d0277391463a7ffc0be3598cd7338ca0e71d7893",
-   "figures": 2,
-   "n_cellules": 60,
-   "titres": [
-    "Table des matières",
-    "3 Par les comptes nationaux",
-    "3.1 Les dispositifs replacés par catégorie",
-    "3.2 Rendement des recettes fiscales rapporté au PIB",
-    "3.3 Recettes totales de l’État rapportées au PIB",
-    "Ce qui manque"
-   ]
-  },
   "fr/comment-constitue.html": {
    "empreinte": "6a0196d128253bbc6a6303382632a171dbb60312",
    "figures": 0,
@@ -182,35 +120,6 @@
     "Les parties",
     "I. Les prélèvements",
     "II. Les comptes nationaux"
-   ]
-  },
-  "impot-revenu.html": {
-   "empreinte": "e613b86a9ff10defa61e6104ee7db617d939d859",
-   "figures": 1,
-   "n_cellules": 64,
-   "titres": [
-    "Table des matières",
-    "1 L’impôt sur le revenu",
-    "1.1 Avant l’indépendance : l’héritage colonial (Soudan français)",
-    "1.2 Le barème progressif en vigueur",
-    "1.2.1 Quelques montants",
-    "1.2.2 Continuités et ruptures du barème",
-    "1.3 Réduction pour charge de famille",
-    "Base législative"
-   ]
-  },
-  "impots-indirects.html": {
-   "empreinte": "4fd33f9555667c1ba85191c17505facf6e2136fa",
-   "figures": 2,
-   "n_cellules": 62,
-   "titres": [
-    "Table des matières",
-    "2 Les impôts indirects",
-    "2.1 La taxe sur la valeur ajoutée",
-    "2.1.1 Continuités et ruptures",
-    "2.2 Les droits de douane",
-    "2.2.1 Continuités et ruptures",
-    "Base législative"
    ]
   },
   "index.html": {
