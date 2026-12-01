@@ -1,0 +1,83 @@
+# Annexe — Les comptes nationaux {#sec-comptes-nation}
+
+Le produit intérieur brut (PIB) du Mali est mesuré par l'Institut national de la statistique
+(INSTAT) et diffusé, pour les pays de l'UEMOA, par la BCEAO [@bceaoeden]. Comme toute grandeur de
+comptabilité nationale, il dépend d'une [année de base](../fiscalite/_glossaire.html#g-annee-de-base) et d'un [système de
+comptabilité nationale](../fiscalite/_glossaire.html#g-scn) : **un [changement de base](../fiscalite/_glossaire.html#g-rebasing) crée une rupture dans les
+séries**, et deux PIB exprimés dans des bases différentes ne sont pas comparables.
+
+## Le PIB nominal
+
+Le PIB nominal du Mali, tel que diffusé par la base EDEN de la BCEAO [@bceaoeden]. La série
+ci-dessous est lue dans un **instantané versionné** (le rendu ne dépend pas de la source vive).
+
+```{python}
+#| echo: false
+#| output: asis
+import sys; sys.path.insert(0, ".")
+from socle import cache, quarto
+from socle.quarto import racine
+from IPython.display import Markdown
+
+lignes = cache.lire("ml-pib-nominal", racine() / "data" / "seriescache")
+annees = [int(x["periode"]) for x in lignes]
+valeurs = [float(x["valeur"].replace(",", ".")) for x in lignes]
+
+fig = quarto.figure_serie(annees, valeurs, xlabel="Année",
+                          ylabel="PIB nominal (milliards FCFA)")
+
+table = "| Année | PIB nominal (Md FCFA) |\n|---|---|\n" + "\n".join(
+    f"| {a} | {v:,.0f} |".replace(",", " ") for a, v in zip(annees, valeurs))
+sources = ("- BCEAO EDEN, comptes nationaux (base 2015, SCN 2008).\n"
+           "- Changements de base : voir la chronologie ci-dessous.")
+Markdown(quarto.figure_tabs(
+    fig, table, slug="pib-nominal",
+    caption="PIB nominal du Mali (base 2015), en milliards de FCFA",
+    sources_md=sources,
+    note_lecture="Série EDEN capturée puis mise en cache ; exprimée en base 2015.",
+))
+```
+
+::: {.callout-note title="Série exprimée en base 2015"}
+Cette série est en **base 2015** (SCN 2008). Une série de PIB ne doit pas être raccordée à travers
+un [changement de base](../fiscalite/_glossaire.html#g-rebasing) : la base pertinente accompagne la série.
+:::
+
+## Les bases successives
+
+Le Mali a connu plusieurs changements de base, le dernier relevant nettement le niveau mesuré du
+PIB.
+
+```{python}
+#| echo: false
+#| output: asis
+from socle import dispositif
+disp = dispositif.charger(racine() / "dispositifs" / "pib.yml")
+Markdown(dispositif.chronologie_md(disp))
+```
+
+Avant la rénovation suivant le SCN 1993, les comptes étaient tenus en **base 1987 selon le SCN
+1968**, sous forme d'une série dite « PIB comparable » à année de base fixe [@instat2015compnat]. La
+rénovation à l'aide du module ERETES a porté l'année de base à **1997 (SCN 1993)**, avec une série
+définitive publiée sur 1999-2013 [@instat2015compnat ; @imf2016mali].
+
+Le dernier [rebasing](../fiscalite/_glossaire.html#g-rebasing) (base 2015, système SCN 2008) a relevé le PIB de **+18,9 %**
+(PIB 2015 = 9 212,9 Md FCFA, contre 7 747,6 Md FCFA en base 1997), avec rétropolation des années
+antérieures [@instat2021rebasing]. Un niveau de PIB ne vaut que **dans sa base**.
+
+::: {.callout-important title="Séries segmentées par base"}
+Une série de PIB qui traverse un changement de base n'est pas homogène : raccorder deux bases sans
+le dire fabrique une fausse continuité. Les extractions de la base EDEN (PIB nominal) doivent donc
+être lues **à l'intérieur d'une base** ; la base pertinente est indiquée avec la série.
+:::
+
+## Base documentaire {.unnumbered}
+
+```{python}
+#| echo: false
+#| output: asis
+Markdown(dispositif.base_legislative_md(disp))
+```
+
+Les séries proviennent de l'INSTAT (comptes nationaux annuels) et sont rediffusées par la BCEAO
+via la base EDEN [@bceaoeden].

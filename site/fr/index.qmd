@@ -1,0 +1,30 @@
+---
+title: Repères socio-fiscaux — Mali
+subtitle: Sources et fiscalité
+---
+
+::: {.objet-precis}
+Ces repères documentent, dispositif par dispositif, la fiscalité du Mali : son histoire, les textes qui la régissent — chacun rattaché à sa source au *Journal officiel* —, et les chiffres quand des barèmes ou des séries existent. Chaque affirmation renvoie au texte ou à la source qui la fonde, pour que le lecteur puisse la vérifier.
+:::
+
+## Les parties
+
+::: {.sommaire-parties}
+
+### I. Les prélèvements
+
+Ce que l'État prélève : l'impôt sur le revenu des personnes physiques (impôt sur les traitements et salaires) et les impôts indirects (taxe sur la valeur ajoutée, droits de douane), leur héritage colonial et leurs réformes.
+
+- [Fiscalité](./fiscalite/)
+
+  L'impôt sur les traitements et salaires — barème progressif et réduction pour charge de famille, de l'héritage colonial à aujourd'hui — et les impôts indirects — taxe sur la valeur ajoutée et droits de douane sous le tarif extérieur commun de la CEDEAO.
+
+### II. Les comptes nationaux
+
+Le cadre macro-économique : les dispositifs replacés dans les comptes nationaux et le TOFE, les recettes rapportées au produit intérieur brut, et les bases successives du PIB.
+
+- [Les comptes nationaux](./comptes-nationaux/)
+
+  Les dispositifs replacés dans le cadre macro-économique — catégorie de recette, ligne du TOFE, part dans le PIB — et, en annexe, les comptes nationaux et le produit intérieur brut du Mali avec leurs bases successives.
+
+:::

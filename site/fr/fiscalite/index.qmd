@@ -1,0 +1,13 @@
+# Présentation {.unnumbered}
+
+Ce volume présente les principaux prélèvements du Mali : l'impôt sur le revenu des personnes
+physiques — l'impôt sur les traitements et salaires —, puis les impôts indirects — la taxe sur la
+valeur ajoutée et les droits de douane. Chaque dispositif est présenté dans sa durée, de ses
+origines à son état actuel, avec les textes qui le régissent et les chiffres quand des barèmes ou
+des séries existent.
+
+L'[impôt sur le revenu](_impot_revenu.html) ouvre le volume : son barème progressif, sa réduction
+pour charge de famille et sa lignée, de l'héritage colonial à aujourd'hui. Les
+[impôts indirects](_impots_indirects.html) suivent, avec la taxe sur la valeur ajoutée et les droits
+de douane encadrés par le tarif extérieur commun de la CEDEAO. Un [glossaire](_glossaire.html)
+réunit les notions employées.

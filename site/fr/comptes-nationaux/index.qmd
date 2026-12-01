@@ -1,0 +1,11 @@
+# Présentation {.unnumbered}
+
+Ce volume replace les dispositifs documentés dans ces repères au sein du cadre macro-économique : à
+quelle catégorie de recette ils appartiennent, sur quelle ligne du Tableau des opérations
+financières de l'État ils s'imputent, et ce qu'ils pèsent rapportés au produit intérieur brut. Les
+chiffres ne sont lus que dans des instantanés versionnés, et aucun ratio n'est calculé pour une
+année où une série manque.
+
+La page [Par les comptes nationaux](_plan.html) expose cette perspective macro. Une annexe la
+complète : les [comptes nationaux](_annexe_comptes_nation.html) du Mali et leurs bases successives,
+avec le produit intérieur brut nominal.

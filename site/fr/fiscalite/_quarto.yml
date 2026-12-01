@@ -1,0 +1,40 @@
+# Généré par socle-structurer (socle.structure) — ne pas éditer à la main.
+project:
+  type: book
+  output-dir: _site
+lang: fr
+book:
+  title: Fiscalité
+  author: Mahdi Ben Jelloul
+  page-footer:
+    center: '[Accueil](../index.html) · [Comment ces repères sont constitués](../comment-constitue.html)
+      · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.fr)'
+  chapters:
+  - index.qmd
+  - _impot_revenu.qmd
+  - _impots_indirects.qmd
+  appendices:
+  - _glossaire.qmd
+bibliography:
+- references.json
+csl: precis.csl
+format:
+  html:
+    theme:
+    - cosmo
+    - legendes.scss
+    include-after-body:
+    - _glossaire.infobulles.html
+    fig-cap-location: top
+    tbl-cap-location: top
+    number-depth: 4
+    toc: true
+    toc-depth: 4
+crossref:
+  fig-title: Figure
+  tbl-title: Tableau
+  fig-prefix: figure
+  tbl-prefix: tableau
+  title-delim:  —
+execute:
+  freeze: auto

@@ -38,8 +38,8 @@ jobs:
       - name: Synchroniser l'environnement
         run: uv sync --extra site
 
-      - name: Rendre le site (site)
-        run: uv run socle-rendre --racine . --site site
+      - name: Assembler le multi-book
+        run: uv run socle-assembler --manifeste structure-fr.yml --racine site --sortie site/_site
 
       - name: Assembler le site public
         run: |
