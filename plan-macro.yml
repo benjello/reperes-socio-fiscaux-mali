@@ -1,0 +1,28 @@
+# Plan « comptabilité nationale » du Mali — seconde perspective (macro), générique.
+# Validé et exploité par socle.plan (modèle Plan/Rattachement + vues macro sur snapshots cache).
+# Chaque rattachement relie un dispositif (même id que dispositifs/<id>.yml) au cadre macro.
+# serie_rendement : laissée vide tant qu'aucune série de rendement par impôt n'est en cache.
+
+titre: Plan comptes nationaux — Mali
+pays: ML
+serie_pib: ml-pib-nominal
+serie_tofe: ml-tofe-recettes
+
+rattachements:
+  - ref: impot-revenu
+    categorie: recette_fiscale
+    libelle: Impôt sur les traitements et salaires
+    ligne_tofe: Impôts directs
+    serie_rendement:
+
+  - ref: tva
+    categorie: recette_fiscale
+    libelle: Taxe sur la valeur ajoutée
+    ligne_tofe: Recettes fiscales
+    serie_rendement:
+
+  - ref: droits-douane
+    categorie: recette_fiscale
+    libelle: Droits de douane (tarif extérieur commun)
+    ligne_tofe: Impôts sur le commerce extérieur
+    serie_rendement:

@@ -155,6 +155,45 @@ entries:
         communautaire (CEDEAO), et depuis 2025 prélèvement confédéral de solidarité de l'AES.
       synonymes: []
 
+  - id: tofe
+    acronyme: TOFE
+    statut: valide
+    references: [bceaoeden]
+    voir_aussi: [prelevements-obligatoires, pression-fiscale]
+    fr:
+      terme: Tableau des opérations financières de l'État
+      definition: >
+        Présentation synthétique des recettes, des dépenses et du financement de l'État selon les
+        normes des finances publiques. Au Mali, il est diffusé par la BCEAO (base EDEN) et sert
+        de cadre comptable pour situer chaque impôt dans les recettes publiques.
+      synonymes: []
+
+  - id: prelevements-obligatoires
+    acronyme: null
+    statut: valide
+    references: []
+    voir_aussi: [pression-fiscale, tofe]
+    fr:
+      terme: Prélèvements obligatoires
+      definition: >
+        Ensemble des impôts, taxes et cotisations sociales effectivement versés aux administrations
+        publiques, sans contrepartie directe. Dans le plan comptes nationaux, ils réunissent les
+        catégories « recette fiscale » et « cotisation ».
+      synonymes: []
+
+  - id: pression-fiscale
+    acronyme: null
+    statut: valide
+    references: []
+    voir_aussi: [prelevements-obligatoires, tofe]
+    fr:
+      terme: Pression fiscale
+      definition: >
+        Rapport entre les recettes fiscales (ou les prélèvements obligatoires) et le produit
+        intérieur brut, exprimé en pourcentage. Il mesure le poids du prélèvement public dans
+        l'économie ; un ratio incluant les dons en constitue un majorant.
+      synonymes: [taux de pression fiscale]
+
   - id: quotient-familial
     acronyme: null
     statut: valide

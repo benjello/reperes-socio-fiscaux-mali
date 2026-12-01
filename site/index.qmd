@@ -10,6 +10,15 @@ Chaque affirmation renvoie au texte ou à la source qui la fonde, pour que le le
 vérifier. Les dispositifs sont présentés dans leur durée, depuis leurs origines : les périodes de
 stabilité (continuités) et les changements (ruptures), datés et rattachés à leur texte.
 
+## Deux façons de lire ces repères
+
+Les mêmes instruments sont présentés selon **deux perspectives complémentaires** :
+
+- **[Par thème](#ce-que-couvrent-ces-reperes)** — dispositif par dispositif (un impôt, une
+  grandeur), avec son histoire, ses textes et ses chiffres.
+- **[Par les comptes nationaux](comptes-nationaux-plan.html)** — chaque dispositif **replacé dans
+  le cadre macro** : catégorie de recette, ligne du TOFE, et recettes rapportées au PIB.
+
 ## Ce que couvrent ces repères
 
 - **[L'impôt sur le revenu](impot-revenu.html)** — l'impôt sur les traitements et salaires : son

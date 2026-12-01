@@ -9,6 +9,7 @@ book:
     - index.qmd
     - impot-revenu.qmd
     - impots-indirects.qmd
+    - comptes-nationaux-plan.qmd
   appendices:
     - comment-constitue.qmd
     - annexe-comptes-nation.qmd
