@@ -19,3 +19,5 @@ site/_site/
 
 # figures générées au rendu
 site/figures/
+site/_fig/
+site/.figcache/

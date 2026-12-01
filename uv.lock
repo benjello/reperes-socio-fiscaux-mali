@@ -929,6 +929,15 @@ wheels = [
 ]
 
 [[package]]
+name = "itables"
+version = "2.9.2"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/54/55/246f94d8d6d3d7acf44d416a02fbd911c556715c42ea0a3e17885f3b3dd7/itables-2.9.2.tar.gz", hash = "sha256:17c0c0e36bbea04cf3927e7930b20dfc882072d6372e96df5fa20b6e0f95bba3", size = 1543367, upload-time = "2026-11-29T23:03:02.561Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/e8/17/eb3915d85a648acb32cb8ca3795922edc2a1031a9b76120c17ed98fd4423/itables-2.9.2-py3-none-any.whl", hash = "sha256:8685552ed9f7b5a3bc1210c698ed4d8174786b6c9fa6e788156267e64d658fb9", size = 1569095, upload-time = "2026-11-29T23:03:00.98Z" },
+]
+
+[[package]]
 name = "jedi"
 version = "0.20.1"
 source = { registry = "https://pypi.org/simple" }
@@ -2560,6 +2569,7 @@ dev = [
     { name = "ruff" },
 ]
 site = [
+    { name = "itables" },
     { name = "jupyter" },
     { name = "matplotlib" },
     { name = "pandas" },
@@ -2568,6 +2578,7 @@ site = [
 
 [package.metadata]
 requires-dist = [
+    { name = "itables", marker = "extra == 'site'", specifier = ">=2.9.2" },
     { name = "jupyter", marker = "extra == 'site'", specifier = ">=1.0" },
     { name = "matplotlib", marker = "extra == 'site'", specifier = ">=3.7" },
     { name = "pandas", marker = "extra == 'site'", specifier = ">=2.0" },
@@ -2807,7 +2818,7 @@ wheels = [
 [[package]]
 name = "socle-socio-fiscal"
 version = "0.1.0"
-source = { git = "ssh://git@github.com/benjello/socle-socio-fiscal.git?branch=main#6df043ce18486cd34842ba8d4c843c7a9d3c535b" }
+source = { git = "ssh://git@github.com/benjello/socle-socio-fiscal.git?branch=main#fc7e1744aa13046c071ce6060d1e00a0f871483d" }
 dependencies = [
     { name = "httpx" },
     { name = "pydantic" },

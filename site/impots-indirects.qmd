@@ -8,10 +8,14 @@ extérieur commun et Code des douanes pour les droits à l'importation.
 ```{python}
 #| echo: false
 import sys; sys.path.insert(0, ".")
+import pandas as pd
+import matplotlib.pyplot as plt
 from socle import dispositif
+from socle import figtools_riche as fr
 from socle.quarto import racine
 from IPython.display import Markdown
 
+fr.set_cache_dir(".figcache")  # cache local des vues riches (figdata, liens de base législative)
 R = racine() / "dispositifs"
 
 # Taux en vigueur, fixés par la loi (valeurs tracées depuis les textes cités sur cette page).
@@ -33,14 +37,41 @@ La [TVA](#g-tva) frappe la consommation : elle est assise sur la valeur ajoutée
 supportée in fine par le consommateur. Instaurée au Mali en 1991, elle est aujourd'hui codifiée au
 Code général des impôts, qui ne retient que **deux taux** (article 229).
 
+Le bloc ci-dessous présente, en onglets, le **graphique** des deux taux, les **données** (table
+interactive, triable et filtrable, avec le champ d'application de chaque taux) et les **sources**.
+
 ```{python}
+#| label: fig-tva-taux
+#| echo: false
 #| output: asis
-Markdown(f"""
-| Taux | Niveau | Champ |
-|---|---|---|
-| Taux normal | **{TVA_NORMAL:.0%}** | cas général |
-| [Taux réduit](#g-taux-reduit) | **{TVA_REDUIT:.0%}** | liste limitative : matériel informatique (position 84.71), équipements d'énergie solaire, éolienne et de bioénergie, matériel agricole, prestations d'hôtels, restaurants et voyagistes agréés |
-""")
+df_tva = pd.DataFrame([
+    {"Taux": "Taux normal", "Niveau (%)": round(TVA_NORMAL * 100, 1), "Champ": "cas général"},
+    {"Taux": "Taux réduit", "Niveau (%)": round(TVA_REDUIT * 100, 1),
+     "Champ": ("liste limitative : matériel informatique (position 84.71), équipements "
+               "d'énergie solaire, éolienne et de bioénergie, matériel agricole, prestations "
+               "d'hôtels, restaurants et voyagistes agréés")},
+])
+
+fig_tva, ax = plt.subplots(figsize=(7, 2.6))
+ax.barh(df_tva["Taux"], df_tva["Niveau (%)"], color=["#1f77b4", "#8cb4d8"])
+for y, v in enumerate(df_tva["Niveau (%)"]):
+    ax.annotate(f"{v:g} %".replace(".", ","), (v, y), xytext=(4, 0),
+                textcoords="offset points", va="center", fontsize=9)
+ax.set_xlabel("Taux de TVA (%)"); ax.set_xlim(0, 20); ax.invert_yaxis()
+ax.spines[["top", "right"]].set_visible(False)
+
+fr.register_provenance(
+    "tva-taux",
+    titre="Taux de la taxe sur la valeur ajoutée (art. 229 du CGI)",
+    source_ligne=("Taux de TVA : Code général des impôts du Mali, art. 229 "
+                  "(taux normal et taux réduit)."),
+    perimetre="Taux légaux de la TVA en vigueur.")
+fr.figure_tabs(
+    fig_tva, df_tva, "tva-taux", slug="tva-taux", nominal=False,
+    caption="Taux de la taxe sur la valeur ajoutée, Mali",
+    note_lecture=("Deux taux (art. 229 du CGI) : taux normal de 18 % (cas général) et "
+                  "[taux réduit](#g-taux-reduit) de 5 % (liste limitative de positions tarifaires)."),
+    generated="{{< meta date >}}")
 ```
 
 Sont assujettis de plein droit, au-delà de **50 millions de FCFA** de chiffre d'affaires hors taxes,
@@ -73,11 +104,37 @@ Les importations hors zone communautaire supportent un droit de douane selon le
 en **cinq bandes**, auquel s'ajoutent des [prélèvements communautaires](#g-prelevements-communautaires).
 
 ```{python}
+#| label: fig-tec-bandes
+#| echo: false
 #| output: asis
-lignes = ["| Taux | Catégorie de marchandises |", "|---|---|"]
-for taux, libelle in TEC_BANDES:
-    lignes.append(f"| **{taux:.0%}** | {libelle} |")
-Markdown("\n".join(lignes))
+df_tec = pd.DataFrame([
+    {"Bande": f"{taux:.0%}", "Taux (%)": round(taux * 100, 1),
+     "Catégorie de marchandises": libelle}
+    for taux, libelle in TEC_BANDES
+])
+
+fig_tec, ax = plt.subplots(figsize=(7.5, 3.2))
+ax.bar(range(len(TEC_BANDES)), [t * 100 for t, _ in TEC_BANDES], color="#1f77b4")
+ax.set_xticks(range(len(TEC_BANDES)))
+ax.set_xticklabels([f"Bande {i + 1}\n{taux:.0%}" for i, (taux, _) in enumerate(TEC_BANDES)])
+for i, (taux, _) in enumerate(TEC_BANDES):
+    ax.annotate(f"{taux:.0%}", (i, taux * 100), xytext=(0, 3),
+                textcoords="offset points", ha="center", fontsize=9)
+ax.set_ylabel("Taux du droit de douane (%)"); ax.set_ylim(0, 40)
+ax.spines[["top", "right"]].set_visible(False)
+
+fr.register_provenance(
+    "tec-bandes",
+    titre="Bandes tarifaires du tarif extérieur commun de la CEDEAO",
+    source_ligne=("Tarif extérieur commun de la CEDEAO (cinq bandes), en vigueur depuis 2015 — "
+                  "tarif des douanes du Mali."),
+    perimetre="Droits de douane à l'importation hors zone communautaire.")
+fr.figure_tabs(
+    fig_tec, df_tec, "tec-bandes", slug="tec-bandes", nominal=False,
+    caption="Les cinq bandes du tarif extérieur commun de la CEDEAO, Mali",
+    note_lecture=("Cinq bandes, de 0 % (biens sociaux essentiels) à 35 % (biens spécifiques "
+                  "pour le développement économique)."),
+    generated="{{< meta date >}}")
 ```
 
 S'y ajoutent la **redevance statistique** (1 %) et les prélèvements communautaires (prélèvement

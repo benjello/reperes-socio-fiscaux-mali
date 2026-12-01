@@ -15,7 +15,7 @@ dev = ["pytest>=8.0", "ruff>=0.5"]
 # Le modèle OpenFisca du Mali n'existe pas encore comme dépôt voisin : la page IR est tracée
 # directement à partir du barème légal (Code général des impôts). Ajouter ici
 # `openfisca-mali` (path = "../openfisca-mali", editable = true) le jour où il existe.
-site = ["jupyter>=1.0", "pandas>=2.0", "tabulate>=0.9", "matplotlib>=3.7"]
+site = ["jupyter>=1.0", "pandas>=2.0", "tabulate>=0.9", "matplotlib>=3.7", "itables>=2.9.2"]
 
 # Pas de package Python propre au Mali pour l'instant : le dépôt n'héberge que des données et un
 # site. On empêche uv de construire la racine comme un paquet.

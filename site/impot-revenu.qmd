@@ -9,7 +9,11 @@ par l'employeur et reversé à l'administration.
 ```{python}
 #| echo: false
 import sys; sys.path.insert(0, ".")
+import pandas as pd
 from socle import bareme as bar
+from socle import figtools_riche as fr
+
+fr.set_cache_dir(".figcache")  # cache local des vues riches (figdata, liens de base législative)
 
 # Barème de l'ITS en vigueur, article 10 (nouveau) du Code général des impôts.
 # Convention : [(seuil, taux)], le taux s'applique à la fraction du revenu au-dessus du seuil.
@@ -49,30 +53,50 @@ imposable. Le bloc présente, en onglets, le **graphique** des taux, les **donn�
 **sources** et la **base législative**.
 
 ```{python}
+#| label: fig-ir-bareme
+#| echo: false
 #| output: asis
-from socle import quarto
 from IPython.display import Markdown
 
 fig = bar.figure({"barème en vigueur": BAREME_ITS}, assiette_max=6_000_000, unite="FCFA")
-table_md = bar.tranches_markdown(BAREME_ITS, unite="FCFA")
-sources_md = (
-    "- Barème : Code général des impôts du Mali, article 10 (nouveau).\n"
-    "- Taux issus de la loi n°2016-010 du 19 avril 2016, à effet du 1er juillet 2015."
-)
-base_md = (
-    "- **Article 10 (nouveau) du Code général des impôts** (loi n°06-067 du 29 décembre 2006), tel "
-    "que modifié par la **loi n°2016-010 du 19 avril 2016** "
-    "([J.O. n°19 du 6 mai 2016, p. 723](https://sgg-mali.ml/JO/2016/mali-jo-2016-19.pdf)).\n"
-    "- Le barème s'applique au **revenu annuel imposable** ; la réduction pour charge de famille "
-    "(article 11) intervient ensuite sur l'impôt brut."
-)
-Markdown(quarto.figure_tabs(
-    fig, table_md, slug="ir-bareme",
+
+# Tranches du barème pour l'onglet « Données » (table interactive, triable/filtrable).
+lignes_df = []
+for i, (seuil, taux) in enumerate(BAREME_ITS):
+    fin = BAREME_ITS[i + 1][0] if i + 1 < len(BAREME_ITS) else None
+    borne = (f"au-delà de {seuil:,.0f}".replace(",", " ") if fin is None
+             else f"de {seuil:,.0f} à {fin:,.0f}".replace(",", " "))
+    lignes_df.append({
+        "Tranche (FCFA)": f"{borne} FCFA",
+        "Seuil (FCFA)": seuil,
+        "Taux marginal (%)": round(taux * 100, 1),
+    })
+df_bareme = pd.DataFrame(lignes_df)
+
+fr.register_provenance(
+    "ir-bareme",
+    titre="Barème de l'impôt sur les traitements et salaires (art. 10 nouveau du CGI)",
+    source_ligne=("Barème : Code général des impôts du Mali, art. 10 (nouveau) — "
+                  "loi n°2016-010 du 19 avril 2016 (J.O. n°19 du 6 mai 2016, p. 723), "
+                  "à effet du 1er juillet 2015."),
+    unite="FCFA",
+    perimetre="Barème progressif par tranches, sur le revenu annuel imposable.")
+
+fr.figure_tabs(
+    fig, df_bareme, "ir-bareme", slug="ir-bareme", nominal=False,
     caption="Taux marginal et taux moyen de l'impôt sur les traitements et salaires, Mali",
-    sources_md=sources_md, base_md=base_md,
-    note_lecture="Taux marginal en escalier, taux moyen en courbe, jusqu'à 6 M FCFA de revenu annuel.",
-))
+    note_lecture=("Taux marginal en escalier, taux moyen en courbe, jusqu'à 6 M FCFA "
+                  "de revenu annuel imposable."),
+    generated="{{< meta date >}}")
 ```
+
+::: {.callout-note appearance="simple" title="Base législative du barème"}
+- **Article 10 (nouveau) du Code général des impôts** (loi n°06-067 du 29 décembre 2006), tel que
+  modifié par la **loi n°2016-010 du 19 avril 2016**
+  ([J.O. n°19 du 6 mai 2016, p. 723](https://sgg-mali.ml/JO/2016/mali-jo-2016-19.pdf)).
+- Le barème s'applique au **revenu annuel imposable** ; la réduction pour charge de famille
+  (article 11) intervient ensuite sur l'impôt brut.
+:::
 
 ### Quelques montants
 
