@@ -38,14 +38,56 @@ dispositifs de **recette fiscale** (impôt sur les traitements et salaires, TVA,
 sont rattachés ; les cotisations sociales et les prestations seront ajoutées à mesure que leurs
 dispositifs et leurs séries de rendement entreront au catalogue.
 
+## Rendement des recettes fiscales rapporté au PIB
+
+Le [TOFE](#g-tofe) détaillé de la BCEAO (base EDEN) isole, pour le Mali, la seule ligne agrégée
+**« Recettes fiscales »** (`ml-recettes-fiscales`) : les sous-lignes *Impôts directs* et *Impôts sur
+le commerce extérieur* y figurent sans valeur (tirets ou zéros). On présente donc le **rendement
+fiscal agrégé** et son rapport au [PIB](annexe-comptes-nation.html) nominal — c'est la
+[pression fiscale](#g-pression-fiscale) *stricto sensu* (recettes fiscales seules, **hors dons**),
+calculée par `socle.plan` à partir des instantanés versionnés, pour les seules années où les deux
+séries existent.
+
+```{python}
+#| echo: false
+#| output: asis
+from socle import plan as _p
+from socle import quarto
+
+base = racine() / "data" / "seriescache"
+lignes_rf, _ = _p.ratios_prelevements_pib(p, dossier=base)
+annees_rf = [int(l["periode"]) for l in lignes_rf]
+ratios_rf = [l["ratio_pct"] for l in lignes_rf]
+
+corps = ["| Année | Recettes fiscales (Md FCFA) | PIB nominal (Md FCFA) | En % du PIB |",
+         "|---|---:|---:|---:|"]
+for l in lignes_rf:
+    corps.append(f"| {l['periode']} | {l['prelevements']:,.1f} | {l['pib']:,.1f} "
+                 f"| {l['ratio_pct']:.1f} % |".replace(",", " "))
+table_rf = "\n".join(corps) + "\n\n: Recettes fiscales de l'État en % du PIB {#tbl-recettes-fiscales-pib}\n"
+
+fig_rf = quarto.figure_serie(annees_rf, ratios_rf, xlabel="Année",
+                             ylabel="Recettes fiscales (% du PIB)") if annees_rf else None
+sources_rf = ("- Recettes fiscales : BCEAO EDEN, TOFE du Mali, ligne « Recettes fiscales » [@bceaoeden].\n"
+              "- PIB nominal : BCEAO EDEN / INSTAT, comptes nationaux base 2015 (SCN 2008) "
+              "[@bceaoeden ; @instat2021rebasing].")
+Markdown(quarto.figure_tabs(
+    fig_rf, table_rf, slug="recettes-fiscales-pib",
+    caption="Recettes fiscales de l'État en % du PIB (base PIB 2015)",
+    sources_md=sources_rf,
+    note_lecture=("Pression fiscale stricto sensu : recettes fiscales seules, hors dons et hors "
+                  "recettes non fiscales. Calculée via `socle.plan` pour les années présentes dans "
+                  "les deux instantanés (2018-2022)."),
+))
+```
+
 ## Recettes totales de l'État rapportées au PIB
 
-La [pression fiscale](#g-pression-fiscale) rapporte les recettes de l'État au PIB. Faute, à ce
-stade, de séries de **rendement par impôt** dans le cache, on présente l'agrégat disponible : la
-ligne **« Recettes totales et dons »** du TOFE (`ml-tofe-recettes`) rapportée au **PIB nominal**
-(`ml-pib-nominal`), pour les seules années où **les deux séries existent**. Ce ratio inclut les
-dons et constitue donc un **majorant** du taux de pression fiscale stricto sensu (recettes
-fiscales seules).
+Pour situer le ratio précédent, on rappelle l'agrégat le plus large : la ligne **« Recettes
+totales et dons »** du TOFE (`ml-tofe-recettes`) rapportée au **PIB nominal** (`ml-pib-nominal`),
+pour les seules années où **les deux séries existent**. Ce ratio inclut les dons et les recettes
+non fiscales : il constitue un **majorant** du taux de pression fiscale stricto sensu (recettes
+fiscales seules), présenté ci-dessus.
 
 ```{python}
 #| echo: false
@@ -100,11 +142,14 @@ l'[annexe comptes nationaux](annexe-comptes-nation.html).
 
 ## Ce qui manque {.unnumbered}
 
-Deux briques complèteront cette vue macro, et sont portées au backlog du dépôt :
+La ligne agrégée **« Recettes fiscales »** est désormais en cache (`ml-recettes-fiscales`) et
+alimente le ratio de pression fiscale ci-dessus. Restent à compléter, et sont portées au backlog
+du dépôt (`docs/notes/backlog-2025-11-30.md`) :
 
-- **Séries de rendement par impôt** (`serie_rendement` des rattachements) : le rendement de l'impôt
-  sur les traitements et salaires, de la TVA et des droits de douane. Elles permettront les vues
-  `ratios_prelevements_md` (prélèvements obligatoires stricto sensu en % du PIB) et
-  `structure_recettes_md` (structure des recettes par catégorie) de `socle.plan`.
-- **Ligne du TOFE par dispositif** confirmée source à l'appui, et extraction des lignes fines du
-  TOFE (impôts directs, impôts sur le commerce extérieur) aujourd'hui vides dans l'instantané.
+- **Rendement par impôt** (`serie_rendement` des rattachements `impot-revenu` et `droits-douane`) :
+  dans le TOFE EDEN du Mali, les sous-lignes *Impôts directs* (tirets) et *Impôts sur le commerce
+  extérieur* (zéros) ne sont pas isolables — statut **a_reconstituer**, à reprendre d'une source
+  budgétaire plus fine (lois de règlement, DGI/DGD). Ces séries affineraient `structure_recettes_md`
+  (structure des recettes par catégorie) de `socle.plan`.
+- **Cotisations sociales et prestations**, pour passer des recettes fiscales aux
+  [prélèvements obligatoires](#g-prelevements-obligatoires) complets.

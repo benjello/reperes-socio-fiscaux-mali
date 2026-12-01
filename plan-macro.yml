@@ -1,7 +1,10 @@
 # Plan « comptabilité nationale » du Mali — seconde perspective (macro), générique.
 # Validé et exploité par socle.plan (modèle Plan/Rattachement + vues macro sur snapshots cache).
 # Chaque rattachement relie un dispositif (même id que dispositifs/<id>.yml) au cadre macro.
-# serie_rendement : laissée vide tant qu'aucune série de rendement par impôt n'est en cache.
+# serie_rendement : id d'une série de rendement en cache (data/seriescache/<id>.csv). Seule la ligne
+# agrégée « Recettes fiscales » du TOFE détaillé (BCEAO EDEN) est isolable ; les sous-lignes « Impôts
+# directs » (tirets) et « Impôts sur le commerce extérieur » (zéros) ne le sont pas dans EDEN pour le
+# Mali — laissées vides, a_reconstituer (cf. docs/notes/backlog-2025-11-30.md).
 
 titre: Plan comptes nationaux — Mali
 pays: ML
@@ -13,16 +16,18 @@ rattachements:
     categorie: recette_fiscale
     libelle: Impôt sur les traitements et salaires
     ligne_tofe: Impôts directs
-    serie_rendement:
+    serie_rendement:          # a_reconstituer : ligne « Impôts directs » = tirets dans EDEN (Mali)
 
   - ref: tva
     categorie: recette_fiscale
     libelle: Taxe sur la valeur ajoutée
     ligne_tofe: Recettes fiscales
-    serie_rendement:
+    # Rendement de la ligne agrégée « Recettes fiscales » du TOFE (seule isolable ; la TVA en est la
+    # composante dominante mais la ligne n'est pas TVA-seule). Sert de rendement du poste fiscal.
+    serie_rendement: ml-recettes-fiscales
 
   - ref: droits-douane
     categorie: recette_fiscale
     libelle: Droits de douane (tarif extérieur commun)
     ligne_tofe: Impôts sur le commerce extérieur
-    serie_rendement:
+    serie_rendement:          # a_reconstituer : ligne « commerce extérieur » = zéros dans EDEN (Mali)
