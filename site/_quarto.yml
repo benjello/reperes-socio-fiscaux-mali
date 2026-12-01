@@ -37,4 +37,4 @@ crossref:
 execute:
   echo: false
   warning: false
-  freeze: false
+  freeze: auto
