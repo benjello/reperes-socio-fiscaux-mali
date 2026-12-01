@@ -40,6 +40,11 @@ jobs:
 
       - name: Assembler le multi-book
         run: uv run socle-assembler --manifeste structure-fr.yml --racine site --sortie site/_site
+      - name: Garde-fou golden (non-régression du contenu)
+        run: |
+          if [ -f golden/contenu.json ]; then
+            uv run socle-golden verifier --site site/_site --golden golden/contenu.json
+          else echo 'pas de golden — garde-fou ignoré'; fi
 
       - name: Assembler le site public
         run: |
