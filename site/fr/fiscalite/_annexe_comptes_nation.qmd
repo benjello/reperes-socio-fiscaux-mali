@@ -100,7 +100,7 @@ mesure que leurs dispositifs et leurs séries de rendement entreront au catalogu
 ## Recettes totales de l'État rapportées au PIB
 
 Pour situer le ratio précédent, on rappelle l'agrégat le plus large : la ligne **« Recettes
-totales et dons »** du TOFE (`ml-tofe-recettes`) rapportée au **PIB nominal** (`ml-pib-nominal`),
+totales et dons »** du TOFE rapportée au **PIB nominal**,
 pour les seules années où **les deux séries existent**. Ce ratio inclut les dons et les recettes
 non fiscales : il constitue un **majorant** du taux de pression fiscale stricto sensu (recettes
 fiscales seules), présenté ci-dessus.
@@ -187,9 +187,9 @@ La ligne agrégée **« Recettes fiscales »** est en cache (`ml-recettes-fiscal
 ratio de pression fiscale ci-dessus. Restent à compléter, et sont portées au backlog du dépôt
 (`docs/notes/backlog-2025-11-30.md`) :
 
-- **Rendement par impôt** (`serie_rendement` des rattachements `impot-revenu` et `droits-douane`) :
+- **Rendement par impôt** (séries de rendement propres à l'impôt sur le revenu et aux droits de douane) :
   dans le TOFE EDEN du Mali, les sous-lignes *Impôts directs* (tirets) et *Impôts sur le commerce
-  extérieur* (zéros) ne sont pas isolables — statut **a_reconstituer**, à reprendre d'une source
+  extérieur* (zéros) ne sont pas isolables — **à reconstituer**, à reprendre d'une source
   budgétaire plus fine (lois de règlement, DGI/DGD). Ces séries affineraient `structure_recettes_md`
   (structure des recettes par catégorie) de `socle.plan`.
 - **Cotisations sociales et prestations**, pour passer des recettes fiscales aux

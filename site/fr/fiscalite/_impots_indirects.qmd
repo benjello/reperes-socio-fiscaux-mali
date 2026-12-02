@@ -192,7 +192,7 @@ Markdown(quarto.figure_tabs(
 
 ::: {.callout-note title="Séries de rendement à reconstituer"}
 La sous-ligne *Impôts sur le commerce extérieur* figure à zéro dans EDEN pour le Mali : le
-rendement propre des droits de douane n'y est **pas isolable** — statut **a_reconstituer**, à
+rendement propre des droits de douane n'y est **pas isolable** — **à reconstituer**, à
 reprendre d'une source budgétaire plus fine (lois de règlement, DGD). Le rapport des recettes
 fiscales au PIB — la [pression fiscale](#g-pression-fiscale) — est présenté dans
 l'[annexe comptes nationaux](_annexe_comptes_nation.html).

@@ -162,7 +162,7 @@ fiscale**, imputée sur la ligne **« Impôts directs »** du
 ::: {.callout-note title="Série de rendement à reconstituer"}
 Dans le TOFE détaillé de la BCEAO (base EDEN) pour le Mali, la sous-ligne *Impôts directs* figure
 sans valeur (tirets) : le rendement propre de l'impôt n'est **pas isolable** dans EDEN
-[@bceaoeden] — statut **a_reconstituer**, à reprendre d'une source budgétaire plus fine (lois de
+[@bceaoeden] — **à reconstituer**, à reprendre d'une source budgétaire plus fine (lois de
 règlement, DGI). Seule la ligne agrégée « Recettes fiscales » est en cache : son niveau et son
 rapport au PIB — la [pression fiscale](#g-pression-fiscale) — sont présentés dans
 l'[annexe comptes nationaux](_annexe_comptes_nation.html).
