@@ -134,9 +134,13 @@ au-delà de 3 500 000 FCFA. La loi n°2016-010 abaisse ce taux supérieur à **3
 bornes des tranches.
 
 ::: {.callout-important title="Ce qui reste à reconstituer"}
-Le barème **antérieur à 2015** (sept tranches, de 0 % à 40 %) n'a été retrouvé que par des sources
-secondaires : il reste **à confirmer sur le Journal officiel**. Les barèmes de la période
-**1960-2006** et la fiscalité coloniale directe sont **à reconstituer** de même.
+Le dépouillement du Journal officiel (1997-2021) a daté la lignée ci-dessus, mais trois trous
+demeurent. Le **barème initial de 2006** : le J.O. n°05 du 20 février 2007 ne publie le Code
+général des impôts que **par extrait**, sans l'article 10 — le barème antérieur à 2015 (sept
+tranches, 0 % à 40 %) n'est donc connu que de sources secondaires, **à confirmer** sur le texte
+intégral. Le **texte supprimant l'IGR sur les salaires** (entre 1997 et 2002) : les fascicules
+1998-2001 sont des scans sans couche texte, en cours d'océrisation. Enfin les périodes
+**1960-1970** et **coloniale** restent hors du corpus en ligne.
 :::
 
 ## Réduction pour charge de famille
