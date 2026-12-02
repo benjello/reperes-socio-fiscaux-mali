@@ -60,6 +60,32 @@ etapes:
     textes:
       - loi: Texte supprimant l'IGR / réformant l'ITS (vraisemblablement 1998-2001) — à reconstituer sur les scans 1998-2001 ou en bibliothèque
 
+  - periode: revenus 1999-2006
+    nature: >
+      La loi n°99-011 du 1er avril 1999 modifie le Code général des impôts et réécrit le chapitre de
+      l'impôt sur les traitements et salaires (articles 5 à 13 « nouveaux ») : assiette nette,
+      évaluation des avantages en nature, déductions (cotisations de retraite dans la limite de 4 %
+      des salaires bruts), retenue à la source par l'employeur. L'article 10 nouveau fixe un
+      **barème à sept tranches de revenu annuel imposable** : 0 % jusqu'à 175 000 FCFA, 5 %
+      (175 001-600 000), 13 % (600 001-1 200 000), 20 % (1 200 001-1 800 000), 28 %
+      (1 800 001-2 400 000), 34 % (2 400 001-3 500 000), 40 % au-delà de 3 500 000. L'article 11
+      nouveau fixe la réduction pour charge de famille (marié sans enfant 10 %, 2,5 % par enfant
+      jusqu'au dixième, enfant majeur infirme 10 %). C'est le barème « à sept tranches, de 0 % à
+      40 % » que la réforme de 2015 remplacera.
+    date_effet: "1999-04-01"
+    rupture: true
+    statut: verifie
+    textes:
+      - titre: Loi n°99-011 du 1er avril 1999 portant modification du Code général des impôts
+        article: art. 5 à 13 (nouveaux) du CGI — barème art. 10, réductions art. 11
+        jo: J.O. de la République du Mali n°10 du 10 mai 1999, p. 363-364 (barème p. 364)
+        fascicule: mali-1999-10
+        url: https://sgg-mali.ml/JO/1999/mali-jo-1999-10.pdf
+        note: >
+          Fascicule lu par OCR (texte non décodable) ; chaque taux du barème vérifié visuellement
+          sur l'image de la page (une lecture OCR à 600 dpi donnait à tort 38 % pour la tranche à
+          34 %).
+
   - periode: revenus 2006-2015
     nature: >
       Le Code général des impôts de 2006 (loi n°06-067) institue « au profit du budget de l'État
@@ -82,9 +108,12 @@ etapes:
         jo: J.O. de la République du Mali n°09 du 29 février 2008, p. 324
         fascicule: mali-2008-09
         url: https://sgg-mali.ml/JO/2008/mali-jo-2008-09.pdf
-      - titre: Barème initial de l'article 10 du CGI 2006 (7 tranches, 0 % à 40 % annoncés)
+      - titre: Barème de l'article 10 du CGI 2006
         statut: a_reconstituer
-        note: Non publié dans le fascicule mali-2007-05 ; numéro spécial ou document DGI à retrouver.
+        note: >
+          Non publié dans le fascicule mali-2007-05. Vraisemblablement le barème à sept tranches
+          (0 % à 40 %) de la loi n°99-011 reconduit par la recodification de 2006, mais le corpus ne
+          le prouve pas : texte intégral du CGI 2006 à retrouver.
 
   - periode: revenus à compter du 1er juillet 2015
     nature: >

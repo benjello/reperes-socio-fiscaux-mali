@@ -31,252 +31,279 @@ citations:
   note: Aucun exemplaire local trouvé.
   page_constatee: 1
   verifie_le: '2026-12-02'
-
-# --- Ajouts du dépouillement ITS (2026-02, hors ligne, corpus ~/projets/jo-mali) ---
-
 - jo: Journal officiel de la République du Mali, n°2 du 31 janvier 1997
   page_citee: 45
-  texte_cite: Loi n°96-051 du 16 octobre 1996 déterminant les ressources fiscales des communes (art. 5, mention de l'impôt sur les traitements et salaires)
+  texte_cite: Loi n°96-051 du 16 octobre 1996 déterminant les ressources fiscales des communes (art. 5,
+    mention de l'impôt sur les traitements et salaires)
   fichiers:
   - dispositifs/impot-revenu.yml
   fichier_local: /home/benjello/projets/jo-mali/1997/mali-jo-1997-02.pdf
-  statut: verifie
+  statut: a_telecharger
   verifie_le: '2026-02-05'
-
 - jo: Journal officiel de la République du Mali, n°15 du 15 août 1997
   page_citee: 634
-  texte_cite: Arrêté de régime fiscal et douanier (projet PAIB) exonérant « à l'exception de l'IGR dû au titre des traitements et salaires (IGR/salaires) »
+  texte_cite: Arrêté de régime fiscal et douanier (projet PAIB) exonérant « à l'exception de l'IGR dû
+    au titre des traitements et salaires (IGR/salaires) »
   fichiers:
   - dispositifs/impot-revenu.yml
   fichier_local: /home/benjello/projets/jo-mali/1997/mali-jo-1997-15.pdf
-  statut: verifie
+  statut: a_telecharger
   verifie_le: '2026-02-05'
-
 - jo: Journal officiel de la République du Mali, n°05 du 20 février 2007
   page_citee: 179-180
-  texte_cite: Loi n°06-067 du 29 décembre 2006 portant Code général des impôts (art. 1-2 — institution de l'ITS ; art. 446 — abrogation de l'ordonnance n°6/CMLN du 27 février 1970). Publication par extrait, barème de l'art. 10 non reproduit.
+  texte_cite: Loi n°06-067 du 29 décembre 2006 portant Code général des impôts (art. 1-2 — institution
+    de l'ITS ; art. 446 — abrogation de l'ordonnance n°6/CMLN du 27 février 1970). Publication par extrait,
+    barème de l'art. 10 non reproduit.
   url: https://sgg-mali.ml/JO/2007/mali-jo-2007-05.pdf
   fichiers:
   - dispositifs/impot-revenu.yml
   fichier_local: /home/benjello/projets/jo-mali/2007/mali-jo-2007-05.pdf
   statut: verifie
-  verifie_le: '2026-02-05'
-
+  verifie_le: '2026-12-02'
+  page_constatee: 1
 - jo: Journal officiel de la République du Mali, n°09 du 29 février 2008
   page_citee: 324
-  texte_cite: Loi n°08-002 du 8 février 2008 portant modification de la loi n°06-067 (art. 12 A et 12 B du CGI, réduction de deux points au profit de l'employé à compter du 1er janvier 2008)
+  texte_cite: Loi n°08-002 du 8 février 2008 portant modification de la loi n°06-067 (art. 12 A et 12
+    B du CGI, réduction de deux points au profit de l'employé à compter du 1er janvier 2008)
   url: https://sgg-mali.ml/JO/2008/mali-jo-2008-09.pdf
   fichiers:
   - dispositifs/impot-revenu.yml
   fichier_local: /home/benjello/projets/jo-mali/2008/mali-jo-2008-09.pdf
   statut: verifie
-  verifie_le: '2026-02-05'
+  verifie_le: '2026-12-02'
   note: Corrige la référence antérieure « loi n°2008-002 » — le numéro exact est 08-002.
-
+  page_constatee: 1
 - jo: Journal officiel de la République du Mali, n°07 du 16 février 2018
   page_citee: 275
-  texte_cite: Loi n°2018-009 du 12 février 2018 portant modification de la loi n°06-067 (art. 253 C — ne touche pas l'ITS ; citée comme preuve d'absence de modification du barème)
+  texte_cite: Loi n°2018-009 du 12 février 2018 portant modification de la loi n°06-067 (art. 253 C —
+    ne touche pas l'ITS ; citée comme preuve d'absence de modification du barème)
   fichiers:
   - dispositifs/impot-revenu.yml (étape veille 2016-2026)
   fichier_local: /home/benjello/projets/jo-mali/2018/mali-jo-2018-07.pdf
-  statut: verifie
+  statut: a_telecharger
   verifie_le: '2026-02-05'
-
-# --- Ajouts du dépouillement TVA (2026-12-02, hors ligne, corpus ~/projets/jo-mali) ---
-
 - jo: Journal officiel de la République du Mali, n°13 du 15 juillet 1997
   page_citee: 560
-  texte_cite: "Décret n°97-178/P-RM du 26 mai 1997 (acompte sur divers impôts et taxes) : assujettissement « à la Taxe sur la Valeur Ajoutée et/ou à la Taxe sur les prestations de Services » ; coexistence TVA/TPS"
+  texte_cite: 'Décret n°97-178/P-RM du 26 mai 1997 (acompte sur divers impôts et taxes) : assujettissement
+    « à la Taxe sur la Valeur Ajoutée et/ou à la Taxe sur les prestations de Services » ; coexistence
+    TVA/TPS'
   url: https://sgg-mali.ml/JO/1997/mali-jo-1997-13.pdf
   fichiers:
   - dispositifs/tva.yml
   fichier_local: /home/benjello/projets/jo-mali/1997/mali-jo-1997-13.pdf
   statut: verifie
   verifie_le: '2026-12-02'
-
+  page_constatee: 2
 - jo: Journal officiel de la République du Mali, n°01 du 10 janvier 2002
   page_citee: 22
-  texte_cite: "Arrêté n°01-0659/MEF-SG du 6 avril 2001 (valeurs mercuriales des hydrocarbures), annexe : « Transit et HAD (1F/L+18%TVA) » — TVA à 18 % appliquée dès avril 2001"
+  texte_cite: 'Arrêté n°01-0659/MEF-SG du 6 avril 2001 (valeurs mercuriales des hydrocarbures), annexe
+    : « Transit et HAD (1F/L+18%TVA) » — TVA à 18 % appliquée dès avril 2001'
   url: https://sgg-mali.ml/JO/2002/mali-jo-2002-01.pdf
   fichiers:
   - dispositifs/tva.yml
   fichier_local: /home/benjello/projets/jo-mali/2002/mali-jo-2002-01.pdf
   statut: verifie
   verifie_le: '2026-12-02'
-
+  page_constatee: 2
 - jo: Journal officiel de la République du Mali, n°34 du 10 décembre 2002
-  page_citee: "1330-1331"
-  texte_cite: "Arrêté interministériel n°01-1474/MMEE-MICT-MEF du 28 juin 2001 (tarifs d'électricité) : « la TVA au taux de 18 % est à facturer en sus sauf sur les 100 premiers kwh des compteurs 2 fils 5 ampères »"
+  page_citee: 1330-1331
+  texte_cite: 'Arrêté interministériel n°01-1474/MMEE-MICT-MEF du 28 juin 2001 (tarifs d''électricité)
+    : « la TVA au taux de 18 % est à facturer en sus sauf sur les 100 premiers kwh des compteurs 2 fils
+    5 ampères »'
   url: https://sgg-mali.ml/JO/2002/mali-jo-2002-34.pdf
   fichiers:
   - dispositifs/tva.yml
   fichier_local: /home/benjello/projets/jo-mali/2002/mali-jo-2002-34.pdf
   statut: verifie
   verifie_le: '2026-12-02'
-
+  page_constatee: 2
 - jo: Journal officiel de la République du Mali, n°04 du 10 février 2002
   page_citee: 147
-  texte_cite: "Décret n°02-026/P-RM du 30 janvier 2002 : suspension pour cinq ans de la perception de la TVA sur les équipements solaires et d'énergies renouvelables à l'importation"
+  texte_cite: 'Décret n°02-026/P-RM du 30 janvier 2002 : suspension pour cinq ans de la perception de
+    la TVA sur les équipements solaires et d''énergies renouvelables à l''importation'
   url: https://sgg-mali.ml/JO/2002/mali-jo-2002-04.pdf
   fichiers:
   - dispositifs/tva.yml
   fichier_local: /home/benjello/projets/jo-mali/2002/mali-jo-2002-04.pdf
   statut: verifie
   verifie_le: '2026-12-02'
-
+  page_constatee: 3
 - jo: Journal officiel de la République du Mali, n°28 du 10 octobre 2002
   page_citee: 1094
-  texte_cite: "Décret n°02-483/P-RM du 7 octobre 2002 : suspension de la perception de la TVA sur le riz (contingent de 40 000 t) et sur le sel (jusqu'au 31 décembre 2002)"
+  texte_cite: 'Décret n°02-483/P-RM du 7 octobre 2002 : suspension de la perception de la TVA sur le riz
+    (contingent de 40 000 t) et sur le sel (jusqu''au 31 décembre 2002)'
   url: https://sgg-mali.ml/JO/2002/mali-jo-2002-28.pdf
   fichiers:
   - dispositifs/tva.yml
   fichier_local: /home/benjello/projets/jo-mali/2002/mali-jo-2002-28.pdf
   statut: verifie
   verifie_le: '2026-12-02'
-
+  page_constatee: 2
 - jo: Journal officiel de la République du Mali, n°05 du 20 février 2004
-  page_citee: "168-169"
-  texte_cite: "Loi n°04-009 du 14 janvier 2004 portant modification du CGI : art. 497, 505 à 507 et 512 (déduction et prorata de TVA)"
+  page_citee: 168-169
+  texte_cite: 'Loi n°04-009 du 14 janvier 2004 portant modification du CGI : art. 497, 505 à 507 et 512
+    (déduction et prorata de TVA)'
   url: https://sgg-mali.ml/JO/2004/mali-jo-2004-05.pdf
   fichiers:
   - dispositifs/tva.yml
   fichier_local: /home/benjello/projets/jo-mali/2004/mali-jo-2004-05.pdf
   statut: verifie
   verifie_le: '2026-12-02'
-
+  page_constatee: 2
 - jo: Journal officiel de la République du Mali, n°30 du 31 octobre 2005
   page_citee: 1164
-  texte_cite: "Loi n°05-046 du 18 août 2005 portant modification du CGI : liste des produits exonérés de TVA (art. 485, point IV)"
+  texte_cite: 'Loi n°05-046 du 18 août 2005 portant modification du CGI : liste des produits exonérés
+    de TVA (art. 485, point IV)'
   url: https://sgg-mali.ml/JO/2005/mali-jo-2005-30.pdf
   fichiers:
   - dispositifs/tva.yml
   fichier_local: /home/benjello/projets/jo-mali/2005/mali-jo-2005-30.pdf
   statut: verifie
   verifie_le: '2026-12-02'
-
+  page_constatee: 1
 - jo: Journal officiel de la République du Mali, n°30 du 31 octobre 2005
-  page_citee: "1171-1174"
-  texte_cite: "Loi n°05-048 du 18 août 2005 portant modification du CGI : mode du réel simplifié de taxation à la TVA (art. 559-1 à 559-8 ; coefficients 0,80 % et 3 %)"
+  page_citee: 1171-1174
+  texte_cite: 'Loi n°05-048 du 18 août 2005 portant modification du CGI : mode du réel simplifié de taxation
+    à la TVA (art. 559-1 à 559-8 ; coefficients 0,80 % et 3 %)'
   url: https://sgg-mali.ml/JO/2005/mali-jo-2005-30.pdf
   fichiers:
   - dispositifs/tva.yml
   fichier_local: /home/benjello/projets/jo-mali/2005/mali-jo-2005-30.pdf
   statut: verifie
   verifie_le: '2026-12-02'
-
+  page_constatee: 1
 - jo: Journal officiel de la République du Mali, n°43 du 23 octobre 2009
   page_citee: 1703
-  texte_cite: "Arrêté n°08-2288/MF-SG du 11 août 2008 : suspension de la perception de la TVA due sur les mises à la consommation du gasoil"
+  texte_cite: 'Arrêté n°08-2288/MF-SG du 11 août 2008 : suspension de la perception de la TVA due sur
+    les mises à la consommation du gasoil'
   url: https://sgg-mali.ml/JO/2009/mali-jo-2009-43.pdf
   fichiers:
   - dispositifs/tva.yml
   fichier_local: /home/benjello/projets/jo-mali/2009/mali-jo-2009-43.pdf
   statut: verifie
   verifie_le: '2026-12-02'
-
+  page_constatee: 2
 - jo: Journal officiel de la République du Mali, n°44 du 30 octobre 2009
   page_citee: 1733
-  texte_cite: "Décret n°09-503/P-RM du 23 septembre 2009 : suspension de la perception de la TVA, des droits et taxes sur les équipements d'énergies renouvelables à l'importation"
+  texte_cite: 'Décret n°09-503/P-RM du 23 septembre 2009 : suspension de la perception de la TVA, des
+    droits et taxes sur les équipements d''énergies renouvelables à l''importation'
   url: https://sgg-mali.ml/JO/2009/mali-jo-2009-44.pdf
   fichiers:
   - dispositifs/tva.yml
   fichier_local: /home/benjello/projets/jo-mali/2009/mali-jo-2009-44.pdf
   statut: verifie
   verifie_le: '2026-12-02'
-
+  page_constatee: 1
 - jo: Journal officiel de la République du Mali, n°23 du 5 juin 2009
-  page_citee: "923-924"
-  texte_cite: "Grille des tarifs d'électricité : « la TVA au taux de 18 % est facturée en sus sauf sur les 100 premiers kWh des compteurs 2 fils 5 ampères »"
+  page_citee: 923-924
+  texte_cite: 'Grille des tarifs d''électricité : « la TVA au taux de 18 % est facturée en sus sauf sur
+    les 100 premiers kWh des compteurs 2 fils 5 ampères »'
   url: https://sgg-mali.ml/JO/2009/mali-jo-2009-23.pdf
   fichiers:
   - dispositifs/tva.yml
   fichier_local: /home/benjello/projets/jo-mali/2009/mali-jo-2009-23.pdf
-  statut: verifie
+  statut: absent_corpus
   verifie_le: '2026-12-02'
-
 - jo: Journal officiel de la République du Mali, n°51 du 19 décembre 2014
-  page_citee: "2006-2007"
-  texte_cite: "Décret n°2014-0816/P-RM du 27 octobre 2014 : suspension pour cinq ans de la perception de la TVA, des droits et taxes sur les équipements d'énergies renouvelables à l'importation"
+  page_citee: 2006-2007
+  texte_cite: 'Décret n°2014-0816/P-RM du 27 octobre 2014 : suspension pour cinq ans de la perception
+    de la TVA, des droits et taxes sur les équipements d''énergies renouvelables à l''importation'
   url: https://sgg-mali.ml/JO/2014/mali-jo-2014-51.pdf
   fichiers:
   - dispositifs/tva.yml
   fichier_local: /home/benjello/projets/jo-mali/2014/mali-jo-2014-51.pdf
   statut: verifie
   verifie_le: '2026-12-02'
-
+  page_constatee: 2
 - jo: Journal officiel de la République du Mali, n°07 du 16 février 2018
-  page_citee: "275-276"
-  texte_cite: "Loi n°2018-010 du 12 février 2018 portant institution de taxes et prélèvements divers : contribution générale de solidarité de 0,5 % du chiffre d'affaires hors taxe, pour trois ans, déclarée et acquittée selon les procédures de la TVA"
+  page_citee: 275-276
+  texte_cite: 'Loi n°2018-010 du 12 février 2018 portant institution de taxes et prélèvements divers :
+    contribution générale de solidarité de 0,5 % du chiffre d''affaires hors taxe, pour trois ans, déclarée
+    et acquittée selon les procédures de la TVA'
   url: https://sgg-mali.ml/JO/2018/mali-jo-2018-07.pdf
   fichiers:
   - dispositifs/tva.yml
   fichier_local: /home/benjello/projets/jo-mali/2018/mali-jo-2018-07.pdf
   statut: verifie
   verifie_le: '2026-12-02'
-  note: "Précédent de la contribution spéciale de solidarité de 2025 (même taux)."
-
+  note: Précédent de la contribution spéciale de solidarité de 2025 (même taux).
+  page_constatee: 1
 - jo: Journal officiel de la République du Mali, n°02 du 31 janvier 2019
   page_citee: 43
-  texte_cite: "Décret n°2019-0032/P-RM du 28 janvier 2019 : suspension de la perception de la TVA sur les importations et achats locaux de graines de coton destinées aux huileries"
+  texte_cite: 'Décret n°2019-0032/P-RM du 28 janvier 2019 : suspension de la perception de la TVA sur
+    les importations et achats locaux de graines de coton destinées aux huileries'
   url: https://sgg-mali.ml/JO/2019/mali-jo-2019-02.pdf
   fichiers:
   - dispositifs/tva.yml
   fichier_local: /home/benjello/projets/jo-mali/2019/mali-jo-2019-02.pdf
   statut: verifie
   verifie_le: '2026-12-02'
-
+  page_constatee: 2
 - jo: Journal officiel de la République du Mali, n°37 du 5 novembre 2019
   page_citee: 1455
-  texte_cite: "Grille des tarifs d'électricité : « la TVA au taux de 18% est facturée en sus sauf sur les 100 premiers kWh des compteurs 2 fils 5 ampères »"
+  texte_cite: 'Grille des tarifs d''électricité : « la TVA au taux de 18% est facturée en sus sauf sur
+    les 100 premiers kWh des compteurs 2 fils 5 ampères »'
   url: https://sgg-mali.ml/JO/2019/mali-jo-2019-37.pdf
   fichiers:
   - dispositifs/tva.yml
   fichier_local: /home/benjello/projets/jo-mali/2019/mali-jo-2019-37.pdf
-  statut: verifie
+  statut: absent_corpus
   verifie_le: '2026-12-02'
-
 - jo: Journal officiel de la République du Mali, n°08 du 27 mars 2020
   page_citee: 285
-  texte_cite: "Ordonnance n°2020-012/P-RM du 23 mars 2020 portant exonération des équipements d'énergies renouvelables de la TVA, des droits et taxes à l'importation"
+  texte_cite: Ordonnance n°2020-012/P-RM du 23 mars 2020 portant exonération des équipements d'énergies
+    renouvelables de la TVA, des droits et taxes à l'importation
   url: https://sgg-mali.ml/JO/2020/mali-jo-2020-08.pdf
   fichiers:
   - dispositifs/tva.yml
   fichier_local: /home/benjello/projets/jo-mali/2020/mali-jo-2020-08.pdf
   statut: verifie
   verifie_le: '2026-12-02'
-
+  page_constatee: 1
 - jo: Journal officiel de la République du Mali, n°03 du 15 janvier 2021
-  page_citee: "93-94"
-  texte_cite: "Décret n°2021-0409/PT-RM du 31 décembre 2020 (numéro et date tels que publiés) : facture normalisée, mention obligatoire du taux et du montant de TVA"
+  page_citee: 93-94
+  texte_cite: 'Décret n°2021-0409/PT-RM du 31 décembre 2020 (numéro et date tels que publiés) : facture
+    normalisée, mention obligatoire du taux et du montant de TVA'
   url: https://sgg-mali.ml/JO/2021/mali-jo-2021-03.pdf
   fichiers:
   - dispositifs/tva.yml
   fichier_local: /home/benjello/projets/jo-mali/2021/mali-jo-2021-03.pdf
   statut: verifie
   verifie_le: '2026-12-02'
-
+  page_constatee: 2
 - jo: Journal officiel de la République du Mali, n°08 du 12 mars 2021
   page_citee: 311
-  texte_cite: "Arrêté n°2021-0563/MEF-SG : exonération de la TVA sur les importations et achats locaux de graines de coton des huileries"
+  texte_cite: 'Arrêté n°2021-0563/MEF-SG : exonération de la TVA sur les importations et achats locaux
+    de graines de coton des huileries'
   url: https://sgg-mali.ml/JO/2021/mali-jo-2021-08.pdf
   fichiers:
   - dispositifs/tva.yml
   fichier_local: /home/benjello/projets/jo-mali/2021/mali-jo-2021-08.pdf
   statut: verifie
   verifie_le: '2026-12-02'
-
+  page_constatee: 4
 - jo: Journal officiel de la République du Mali, n°2 du 31 janvier 1998
-  page_citee: "64, 66"
-  texte_cite: "Arrêtés de régime fiscal de projets (Mopti-Tombouctou ; Séno-Gondo) : exonération de la TVA et de la Taxe sur les Prestations de Services (TPS) — la TPS subsiste début 1998"
+  page_citee: 64, 66
+  texte_cite: 'Arrêtés de régime fiscal de projets (Mopti-Tombouctou ; Séno-Gondo) : exonération de la
+    TVA et de la Taxe sur les Prestations de Services (TPS) — la TPS subsiste début 1998'
   url: https://sgg-mali.ml/JO/1998/mali-jo-1998-02.pdf
   fichiers:
   - dispositifs/tva.yml
   fichier_local: /home/benjello/projets/jo-mali/1998/mali-jo-1998-02.pdf
-  statut: verifie
+  statut: scan_sans_texte
   verifie_le: '2026-12-02'
-  note: "Scan sans couche texte : lu sur l'OCR local ~/projets/jo-mali/ocr/mali-1998-02.txt (pages 22 et 24 du PDF). Qualité OCR moyenne ; relecture image conseillée."
+  note: 'Scan sans couche texte : lu sur l''OCR local ~/projets/jo-mali/ocr/mali-1998-02.txt (pages 22
+    et 24 du PDF). Qualité OCR moyenne ; relecture image conseillée.'
 
 # Mentions génériques sans numéro de fascicule (non téléchargeables en l'état) :
 # - loi n°90-115/AN-RM du 12 décembre 1990 (TVA) : citée sans référence de JO (hors corpus local, absente des visas indexés 1997-2022) ;
 # - ordonnance n°2025-007/PT-RM du 7 février 2025 (CSS) : citée sans référence de JO ;
 # - mentions « à reconstituer sur le Journal officiel » (impot-revenu.yml, tva.yml, qmd).
+- jo: Journal officiel de la République du Mali, n°10 du 10 mai 1999
+  texte: Loi n°99-011 du 1er avril 1999 portant modification du Code général des impôts (barème ITS, art. 10)
+  fascicule: mali-1999-10
+  page_constatee: 364
+  statut: verifie
+  note: lu par OCR (texte non décodable) ; taux du barème vérifiés visuellement sur l'image de la page
+  cite_par:
+  - dispositifs/impot-revenu.yml
