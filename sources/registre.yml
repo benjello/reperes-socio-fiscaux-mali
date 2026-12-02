@@ -26,3 +26,6 @@ Mali:
     note: >
       Archive des Journaux officiels (ex. JO n°19 du 6 mai 2016 contenant la loi n°2016-010 portant
       modification du CGI, p. 723). Base de la datation des textes fiscaux.
+      Corpus local des JO cités : voir sources/citations-jo.yml — au 2026-02-05, les 2 fascicules
+      cités (2016-19 et 2022-09-sp) sont a_telecharger (aucun exemplaire local, téléchargement
+      différé sur consigne).

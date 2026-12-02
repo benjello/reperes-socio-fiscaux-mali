@@ -1,0 +1,35 @@
+# Citations de Journaux officiels dans le dépôt (inventaire exhaustif, 2026-02-05).
+# Balayage : site/fr/**/*.qmd, site/fr/*/references.json, dispositifs/*.yml.
+# statut : verifie (texte cité retrouvé dans la couche texte, avec page) |
+#          scan_sans_texte | non_trouve (ALERTE) | a_telecharger (pas de fichier local).
+
+citations:
+  - jo: Journal officiel de la République du Mali, n°19 du 6 mai 2016
+    page_citee: 723
+    texte_cite: Loi n°2016-010 du 19 avril 2016 (barème ITS, modification du CGI)
+    url: https://sgg-mali.ml/JO/2016/mali-jo-2016-19.pdf
+    fichiers:
+      - dispositifs/impot-revenu.yml (l. 57-58)
+      - site/fr/fiscalite/_impot_revenu.qmd (l. 80, 96)
+      - site/fr/fiscalite/references.json (id mali2016loi010)
+    fichier_local: null
+    statut: a_telecharger
+    note: >
+      Aucun exemplaire local (cherché dans ~/projets, dont
+      sources-afrique-ouest/corpus/mali/ qui ne contient que 1997-01 et 2024-01).
+      Vérification de la couche texte impossible sans téléchargement.
+
+  - jo: Journal officiel de la République du Mali, spécial n°09 du 7 juillet 2022
+    texte_cite: Loi n°2022-013 du 23 juin 2022 portant Code des douanes (TEC CEDEAO, art. 7)
+    url: https://sgg-mali.ml/JO/2022/mali-jo-2022-09-sp.pdf
+    fichiers:
+      - dispositifs/droits-douane.yml (l. 33-36)
+      - site/fr/fiscalite/references.json (id mali2022douanes)
+    fichier_local: null
+    statut: a_telecharger
+    note: Aucun exemplaire local trouvé.
+
+# Mentions génériques sans numéro de fascicule (non téléchargeables en l'état) :
+# - loi n°90-115/AN-RM du 12 décembre 1990 (TVA) : citée sans référence de JO ;
+# - ordonnance n°2025-007/PT-RM du 7 février 2025 (CSS) : citée sans référence de JO ;
+# - mentions « à reconstituer sur le Journal officiel » (impot-revenu.yml, tva.yml, qmd).
