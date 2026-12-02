@@ -157,6 +157,47 @@ avec le prélèvement confédéral de l'AES restent **à confirmer** sur les tex
 de finances maliennes.
 :::
 
+## Le rendement {#sec-indirects-rendement}
+
+Dans le cadre macro-économique, la TVA et les droits de douane sont des **recettes fiscales** du
+[Tableau des opérations financières de l'État (TOFE)](#g-tofe) : la TVA s'impute sur la ligne
+agrégée **« Recettes fiscales »**, les droits de douane sur la ligne **« Impôts sur le commerce
+extérieur »**. Le TOFE détaillé de la BCEAO (base EDEN) n'isole, pour le Mali, que la ligne
+agrégée « Recettes fiscales » (`ml-recettes-fiscales`), dont la TVA est la composante dominante
+mais qui n'est pas TVA-seule ; elle est lue dans un **instantané versionné** du cache.
+
+```{python}
+#| echo: false
+#| output: asis
+from socle import cache, quarto
+
+lignes_rf = cache.lire("ml-recettes-fiscales", racine() / "data" / "seriescache")
+annees_rf = [int(x["periode"]) for x in lignes_rf]
+valeurs_rf = [float(str(x["valeur"]).replace(" ", "").replace(",", ".")) for x in lignes_rf]
+
+fig_rf = quarto.figure_serie(annees_rf, valeurs_rf, xlabel="Année",
+                             ylabel="Recettes fiscales (Md FCFA)")
+table_rf = "| Année | Recettes fiscales (Md FCFA) |\n|---|---:|\n" + "\n".join(
+    f"| {a} | {v:,.1f} |".replace(",", " ") for a, v in zip(annees_rf, valeurs_rf))
+sources_rf = ("- BCEAO EDEN, TOFE du Mali, ligne « Recettes fiscales » [@bceaoeden].")
+Markdown(quarto.figure_tabs(
+    fig_rf, table_rf, slug="recettes-fiscales",
+    caption="Recettes fiscales de l'État (ligne agrégée du TOFE), en milliards de FCFA",
+    sources_md=sources_rf,
+    note_lecture=("Ligne agrégée « Recettes fiscales » du TOFE (hors dons, hors recettes non "
+                  "fiscales) : rendement du poste fiscal, dont la TVA est la composante dominante. "
+                  "Série EDEN capturée puis mise en cache."),
+))
+```
+
+::: {.callout-note title="Séries de rendement à reconstituer"}
+La sous-ligne *Impôts sur le commerce extérieur* figure à zéro dans EDEN pour le Mali : le
+rendement propre des droits de douane n'y est **pas isolable** — statut **a_reconstituer**, à
+reprendre d'une source budgétaire plus fine (lois de règlement, DGD). Le rapport des recettes
+fiscales au PIB — la [pression fiscale](#g-pression-fiscale) — est présenté dans
+l'[annexe comptes nationaux](_annexe_comptes_nation.html).
+:::
+
 ## Base législative {.unnumbered}
 
 Les textes qui régissent ces impôts, du plus ancien au plus récent :

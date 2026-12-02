@@ -1,0 +1,207 @@
+# Annexe — Les comptes nationaux {#sec-comptes-nation}
+
+Le produit intérieur brut (PIB) du Mali est mesuré par l'Institut national de la statistique
+(INSTAT) et diffusé, pour les pays de l'UEMOA, par la BCEAO [@bceaoeden]. Comme toute grandeur de
+comptabilité nationale, il dépend d'une [année de base](#g-annee-de-base) et d'un [système de
+comptabilité nationale](#g-scn) : **un [changement de base](#g-rebasing) crée une rupture dans les
+séries**, et deux PIB exprimés dans des bases différentes ne sont pas comparables.
+
+Cette annexe rapporte aussi les recettes de l'État au PIB — la
+[pression fiscale](#g-pression-fiscale) —, en complément des encarts « Le rendement » des chapitres.
+Les chiffres ne sont lus que dans les **instantanés versionnés** du cache (le rendu ne dépend pas
+d'une source vive), et aucun ratio n'est calculé pour une année où l'une des deux séries manque.
+
+## Le PIB nominal
+
+Le PIB nominal du Mali, tel que diffusé par la base EDEN de la BCEAO [@bceaoeden]. La série
+ci-dessous est lue dans un **instantané versionné** (le rendu ne dépend pas de la source vive).
+
+```{python}
+#| echo: false
+#| output: asis
+import sys; sys.path.insert(0, ".")
+from socle import cache, quarto
+from socle.quarto import racine
+from IPython.display import Markdown
+
+lignes = cache.lire("ml-pib-nominal", racine() / "data" / "seriescache")
+annees = [int(x["periode"]) for x in lignes]
+valeurs = [float(x["valeur"].replace(",", ".")) for x in lignes]
+
+fig = quarto.figure_serie(annees, valeurs, xlabel="Année",
+                          ylabel="PIB nominal (milliards FCFA)")
+
+table = "| Année | PIB nominal (Md FCFA) |\n|---|---|\n" + "\n".join(
+    f"| {a} | {v:,.0f} |".replace(",", " ") for a, v in zip(annees, valeurs))
+sources = ("- BCEAO EDEN, comptes nationaux (base 2015, SCN 2008).\n"
+           "- Changements de base : voir la chronologie ci-dessous.")
+Markdown(quarto.figure_tabs(
+    fig, table, slug="pib-nominal",
+    caption="PIB nominal du Mali (base 2015), en milliards de FCFA",
+    sources_md=sources,
+    note_lecture="Série EDEN capturée puis mise en cache ; exprimée en base 2015.",
+))
+```
+
+::: {.callout-note title="Série exprimée en base 2015"}
+Cette série est en **base 2015** (SCN 2008). Une série de PIB ne doit pas être raccordée à travers
+un [changement de base](#g-rebasing) : la base pertinente accompagne la série.
+:::
+
+## Rendement des recettes fiscales rapporté au PIB
+
+Le [TOFE](#g-tofe) détaillé de la BCEAO (base EDEN) isole, pour le Mali, la seule ligne agrégée
+**« Recettes fiscales »** (`ml-recettes-fiscales`) : les sous-lignes *Impôts directs* et *Impôts sur
+le commerce extérieur* y figurent sans valeur (tirets ou zéros). On présente donc le **rendement
+fiscal agrégé** et son rapport au PIB nominal — c'est la
+[pression fiscale](#g-pression-fiscale) *stricto sensu* (recettes fiscales seules, **hors dons**),
+calculée par `socle.plan` à partir des instantanés versionnés, pour les seules années où les deux
+séries existent.
+
+```{python}
+#| echo: false
+#| output: asis
+from socle import plan as _p
+
+p = _p.charger(racine() / "plan-macro.yml")
+base = racine() / "data" / "seriescache"
+lignes_rf, _ = _p.ratios_prelevements_pib(p, dossier=base)
+annees_rf = [int(l["periode"]) for l in lignes_rf]
+ratios_rf = [l["ratio_pct"] for l in lignes_rf]
+
+corps = ["| Année | Recettes fiscales (Md FCFA) | PIB nominal (Md FCFA) | En % du PIB |",
+         "|---|---:|---:|---:|"]
+for l in lignes_rf:
+    corps.append(f"| {l['periode']} | {l['prelevements']:,.1f} | {l['pib']:,.1f} "
+                 f"| {l['ratio_pct']:.1f} % |".replace(",", " "))
+table_rf = "\n".join(corps) + "\n\n: Recettes fiscales de l'État en % du PIB {#tbl-recettes-fiscales-pib}\n"
+
+fig_rf = quarto.figure_serie(annees_rf, ratios_rf, xlabel="Année",
+                             ylabel="Recettes fiscales (% du PIB)") if annees_rf else None
+sources_rf = ("- Recettes fiscales : BCEAO EDEN, TOFE du Mali, ligne « Recettes fiscales » [@bceaoeden].\n"
+              "- PIB nominal : BCEAO EDEN / INSTAT, comptes nationaux base 2015 (SCN 2008) "
+              "[@bceaoeden ; @instat2021rebasing].")
+Markdown(quarto.figure_tabs(
+    fig_rf, table_rf, slug="recettes-fiscales-pib",
+    caption="Recettes fiscales de l'État en % du PIB (base PIB 2015)",
+    sources_md=sources_rf,
+    note_lecture=("Pression fiscale stricto sensu : recettes fiscales seules, hors dons et hors "
+                  "recettes non fiscales. Calculée via `socle.plan` pour les années présentes dans "
+                  "les deux instantanés (2018-2022)."),
+))
+```
+
+Les deux catégories *recette fiscale* et *cotisation* forment les
+[**prélèvements obligatoires**](#g-prelevements-obligatoires). Pour l'instant, seuls des
+dispositifs de **recette fiscale** (impôt sur les traitements et salaires, TVA, droits de douane)
+sont rattachés au cadre macro ; les cotisations sociales et les prestations seront ajoutées à
+mesure que leurs dispositifs et leurs séries de rendement entreront au catalogue.
+
+## Recettes totales de l'État rapportées au PIB
+
+Pour situer le ratio précédent, on rappelle l'agrégat le plus large : la ligne **« Recettes
+totales et dons »** du TOFE (`ml-tofe-recettes`) rapportée au **PIB nominal** (`ml-pib-nominal`),
+pour les seules années où **les deux séries existent**. Ce ratio inclut les dons et les recettes
+non fiscales : il constitue un **majorant** du taux de pression fiscale stricto sensu (recettes
+fiscales seules), présenté ci-dessus.
+
+```{python}
+#| echo: false
+#| output: asis
+def _num(cell):
+    c = str(cell or "").strip().replace(" ", "").replace("\u202f", "").replace(",", ".")
+    if c in ("", "-"):
+        return None
+    try:
+        return float(c)
+    except ValueError:
+        return None
+
+pib = {l["periode"]: _num(l["valeur"]) for l in cache.lire("ml-pib-nominal", base)}
+tofe = {l["periode"]: _num(l["valeur"]) for l in cache.lire("ml-tofe-recettes", base)}
+
+annees_rt, ratios_rt = [], []
+corps = ["| Année | Recettes totales et dons (Md FCFA) | PIB nominal (Md FCFA) | En % du PIB |",
+         "|---|---:|---:|---:|"]
+for a in sorted(set(pib) & set(tofe)):
+    rp, pp = tofe[a], pib[a]
+    if rp is None or pp in (None, 0):
+        continue
+    r = 100.0 * rp / pp
+    annees_rt.append(int(a)); ratios_rt.append(r)
+    corps.append(f"| {a} | {rp:,.1f} | {pp:,.1f} | {r:.1f} % |".replace(",", " "))
+table = "\n".join(corps) + "\n\n: Recettes totales et dons de l'État en % du PIB {#tbl-recettes-pib}\n"
+
+fig = quarto.figure_serie(annees_rt, ratios_rt, xlabel="Année",
+                          ylabel="Recettes totales et dons (% du PIB)") if annees_rt else None
+sources = ("- Recettes : BCEAO EDEN, TOFE du Mali, ligne « Recettes totales et dons » [@bceaoeden].\n"
+           "- PIB nominal : BCEAO EDEN / INSTAT, comptes nationaux base 2015 (SCN 2008) "
+           "[@bceaoeden ; @instat2021rebasing].")
+Markdown(quarto.figure_tabs(
+    fig, table, slug="recettes-pib",
+    caption="Recettes totales et dons de l'État en % du PIB (base PIB 2015)",
+    sources_md=sources,
+    note_lecture=("Ratio calculé uniquement pour les années présentes dans les deux instantanés "
+                  "(PIB 2018-2022). Inclut les dons : majorant du taux de pression fiscale."),
+))
+```
+
+::: {.callout-important title="Deux séries, une seule base de PIB"}
+Le PIB utilisé ici est en [base 2015](#g-annee-de-base) (SCN 2008). Un ratio ne vaut qu'**à
+l'intérieur d'une base** : un [changement de base](#g-rebasing) déplace le dénominateur et donc le
+niveau du ratio — le passage à la base 2015 avait relevé le PIB malien de +18,9 %. Voir
+la chronologie des bases ci-dessous.
+:::
+
+## Les bases successives
+
+Le Mali a connu plusieurs changements de base, le dernier relevant nettement le niveau mesuré du
+PIB.
+
+```{python}
+#| echo: false
+#| output: asis
+from socle import dispositif
+disp = dispositif.charger(racine() / "dispositifs" / "pib.yml")
+Markdown(dispositif.chronologie_md(disp))
+```
+
+Avant la rénovation suivant le SCN 1993, les comptes étaient tenus en **base 1987 selon le SCN
+1968**, sous forme d'une série dite « PIB comparable » à année de base fixe [@instat2015compnat]. La
+rénovation à l'aide du module ERETES a porté l'année de base à **1997 (SCN 1993)**, avec une série
+définitive publiée sur 1999-2013 [@instat2015compnat ; @imf2016mali].
+
+Le dernier [rebasing](#g-rebasing) (base 2015, système SCN 2008) a relevé le PIB de **+18,9 %**
+(PIB 2015 = 9 212,9 Md FCFA, contre 7 747,6 Md FCFA en base 1997), avec rétropolation des années
+antérieures [@instat2021rebasing]. Un niveau de PIB ne vaut que **dans sa base**.
+
+::: {.callout-important title="Séries segmentées par base"}
+Une série de PIB qui traverse un changement de base n'est pas homogène : raccorder deux bases sans
+le dire fabrique une fausse continuité. Les extractions de la base EDEN (PIB nominal) doivent donc
+être lues **à l'intérieur d'une base** ; la base pertinente est indiquée avec la série.
+:::
+
+## Ce qui manque {.unnumbered}
+
+La ligne agrégée **« Recettes fiscales »** est en cache (`ml-recettes-fiscales`) et alimente le
+ratio de pression fiscale ci-dessus. Restent à compléter, et sont portées au backlog du dépôt
+(`docs/notes/backlog-2025-11-30.md`) :
+
+- **Rendement par impôt** (`serie_rendement` des rattachements `impot-revenu` et `droits-douane`) :
+  dans le TOFE EDEN du Mali, les sous-lignes *Impôts directs* (tirets) et *Impôts sur le commerce
+  extérieur* (zéros) ne sont pas isolables — statut **a_reconstituer**, à reprendre d'une source
+  budgétaire plus fine (lois de règlement, DGI/DGD). Ces séries affineraient `structure_recettes_md`
+  (structure des recettes par catégorie) de `socle.plan`.
+- **Cotisations sociales et prestations**, pour passer des recettes fiscales aux
+  [prélèvements obligatoires](#g-prelevements-obligatoires) complets.
+
+## Base documentaire {.unnumbered}
+
+```{python}
+#| echo: false
+#| output: asis
+Markdown(dispositif.base_legislative_md(disp))
+```
+
+Les séries proviennent de l'INSTAT (comptes nationaux annuels) et sont rediffusées par la BCEAO
+via la base EDEN [@bceaoeden].

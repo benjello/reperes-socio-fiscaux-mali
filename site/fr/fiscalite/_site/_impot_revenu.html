@@ -54,7 +54,26 @@ div.sourceCode
 @media screen {
 pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
 }
-</style>
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
 
 
 <script src="site_libs/quarto-nav/quarto-nav.js"></script>
@@ -169,6 +188,12 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
       <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
+  <a href="./_annexe_comptes_nation.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">A</span>&nbsp; <span class="chapter-title">Annexe — Les comptes nationaux</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
   <a href="./_glossaire.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Glossaire</span></a>
   </div>
@@ -192,6 +217,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   <li><a href="#continuités-et-ruptures-du-barème" id="toc-continuités-et-ruptures-du-barème" class="nav-link" data-scroll-target="#continuités-et-ruptures-du-barème"><span class="header-section-number">1.2.2</span> Continuités et ruptures du barème</a></li>
   </ul></li>
   <li><a href="#réduction-pour-charge-de-famille" id="toc-réduction-pour-charge-de-famille" class="nav-link" data-scroll-target="#réduction-pour-charge-de-famille"><span class="header-section-number">1.3</span> Réduction pour charge de famille</a></li>
+  <li><a href="#sec-ir-rendement" id="toc-sec-ir-rendement" class="nav-link" data-scroll-target="#sec-ir-rendement"><span class="header-section-number">1.4</span> Le rendement</a></li>
   <li><a href="#base-législative" id="toc-base-législative" class="nav-link" data-scroll-target="#base-législative">Base législative</a></li>
   </ul>
 </nav>
@@ -270,7 +296,7 @@ Comment lire cette figure
 <div id="tabset-1-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-2-tab">
 <p><a href="figdata/ir-bareme.csv" download="">⬇️ Télécharger les données (sourcées)</a></p>
 <!--| quarto-html-table-processing: none -->
-<table id="itables_2e941790_d7c4_4f63_b7a1_33b055be93d0" hidden="hidden">
+<table id="itables_ea3d9eff_ddfb_4e60_84f6_c752d4647524" hidden="hidden">
 <tbody>
 <tr>
 <td style="vertical-align:middle; text-align:left">
@@ -302,7 +328,7 @@ Comment lire cette figure
 </tr>
 </tbody>
 </table>
-<div id="itables_2e941790_d7c4_4f63_b7a1_33b055be93d0_fallback">
+<div id="itables_ea3d9eff_ddfb_4e60_84f6_c752d4647524_fallback">
 <table style="border-collapse:collapse">
 <thead>
 <tr style="text-align: right;">
@@ -398,12 +424,12 @@ au-delà de 3 494 130 FCFA
 </tbody>
 </table>
 </div>
-<script>document.getElementById("itables_2e941790_d7c4_4f63_b7a1_33b055be93d0")?.removeAttribute("hidden");document.getElementById("itables_2e941790_d7c4_4f63_b7a1_33b055be93d0_fallback")?.setAttribute("hidden", "hidden");</script>
+<script>document.getElementById("itables_ea3d9eff_ddfb_4e60_84f6_c752d4647524")?.removeAttribute("hidden");document.getElementById("itables_ea3d9eff_ddfb_4e60_84f6_c752d4647524_fallback")?.setAttribute("hidden", "hidden");</script>
 <link href="https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.css" rel="stylesheet">
 <script type="module">
     import { ITable, jQuery as $ } from 'https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.js';
 
-    document.querySelectorAll("#itables_2e941790_d7c4_4f63_b7a1_33b055be93d0:not(.dataTable)").forEach(table => {
+    document.querySelectorAll("#itables_ea3d9eff_ddfb_4e60_84f6_c752d4647524:not(.dataTable)").forEach(table => {
         if (!(table instanceof HTMLTableElement))
             return;
 
@@ -602,6 +628,23 @@ Ce qui reste à reconstituer
 </ul>
 <p>Un enfant est à charge s’il n’a pas de revenus distincts ; les enfants majeurs de moins de 25 ans poursuivant leurs études, et les enfants infirmes, sont comptés. La situation retenue est celle du 1er janvier de l’année d’imposition.</p>
 </section>
+<section id="sec-ir-rendement" class="level2" data-number="1.4">
+<h2 data-number="1.4" class="anchored" data-anchor-id="sec-ir-rendement"><span class="header-section-number">1.4</span> Le rendement</h2>
+<p>Dans le cadre macro-économique, l’impôt sur les traitements et salaires est une <strong>recette fiscale</strong>, imputée sur la ligne <strong>« Impôts directs »</strong> du <a href="_glossaire.html#g-tofe">Tableau des opérations financières de l’État (TOFE)</a>.</p>
+<div class="callout callout-style-default callout-note callout-titled" title="Série de rendement à reconstituer">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Série de rendement à reconstituer
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Dans le TOFE détaillé de la BCEAO (base EDEN) pour le Mali, la sous-ligne <em>Impôts directs</em> figure sans valeur (tirets) : le rendement propre de l’impôt n’est <strong>pas isolable</strong> dans EDEN <span class="citation" data-cites="bceaoeden">(<a href="#ref-bceaoeden" role="doc-biblioref">BCEAO</a>)</span> — statut <strong>a_reconstituer</strong>, à reprendre d’une source budgétaire plus fine (lois de règlement, DGI). Seule la ligne agrégée « Recettes fiscales » est en cache : son niveau et son rapport au PIB — la <a href="_glossaire.html#g-pression-fiscale">pression fiscale</a> — sont présentés dans l’<a href="_annexe_comptes_nation.html">annexe comptes nationaux</a>.</p>
+</div>
+</div>
+</section>
 <section id="base-législative" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="base-législative">Base législative</h2>
 <p>Les textes qui régissent le dispositif, du plus ancien au plus récent :</p>
@@ -616,6 +659,11 @@ Ce qui reste à reconstituer
 <p>L’assiette, les déductions, la retenue à la source et la réduction pour charge de famille relèvent du chapitre de l’impôt sur les traitements et salaires du Code général des impôts (articles 1 à 13).</p>
 
 
+<div id="refs" class="references csl-bib-body" role="list">
+<div id="ref-bceaoeden" class="csl-entry" role="listitem">
+BCEAO, Base de données économiques et financières (EDEN) — Comptes nationaux <a href="https://edenpub.bceao.int/">https://edenpub.bceao.int/</a>.
+</div>
+</div>
 </section>
 
 </main> <!-- /main -->

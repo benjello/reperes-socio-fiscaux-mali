@@ -153,6 +153,21 @@ Un enfant est à charge s'il n'a pas de revenus distincts ; les enfants majeurs 
 poursuivant leurs études, et les enfants infirmes, sont comptés. La situation retenue est celle du
 1er janvier de l'année d'imposition.
 
+## Le rendement {#sec-ir-rendement}
+
+Dans le cadre macro-économique, l'impôt sur les traitements et salaires est une **recette
+fiscale**, imputée sur la ligne **« Impôts directs »** du
+[Tableau des opérations financières de l'État (TOFE)](#g-tofe).
+
+::: {.callout-note title="Série de rendement à reconstituer"}
+Dans le TOFE détaillé de la BCEAO (base EDEN) pour le Mali, la sous-ligne *Impôts directs* figure
+sans valeur (tirets) : le rendement propre de l'impôt n'est **pas isolable** dans EDEN
+[@bceaoeden] — statut **a_reconstituer**, à reprendre d'une source budgétaire plus fine (lois de
+règlement, DGI). Seule la ligne agrégée « Recettes fiscales » est en cache : son niveau et son
+rapport au PIB — la [pression fiscale](#g-pression-fiscale) — sont présentés dans
+l'[annexe comptes nationaux](_annexe_comptes_nation.html).
+:::
+
 ## Base législative {.unnumbered}
 
 Les textes qui régissent le dispositif, du plus ancien au plus récent :

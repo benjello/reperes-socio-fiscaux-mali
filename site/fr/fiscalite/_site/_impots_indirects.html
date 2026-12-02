@@ -54,7 +54,26 @@ div.sourceCode
 @media screen {
 pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
 }
-</style>
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
 
 
 <script src="site_libs/quarto-nav/quarto-nav.js"></script>
@@ -64,7 +83,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <script src="site_libs/quarto-search/fuse.min.js"></script>
 <script src="site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="./">
-<link href="./_glossaire.html" rel="next">
+<link href="./_annexe_comptes_nation.html" rel="next">
 <link href="./_impot_revenu.html" rel="prev">
 <script src="site_libs/quarto-html/quarto.js"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
@@ -169,6 +188,12 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
       <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
+  <a href="./_annexe_comptes_nation.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">A</span>&nbsp; <span class="chapter-title">Annexe — Les comptes nationaux</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
   <a href="./_glossaire.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Glossaire</span></a>
   </div>
@@ -193,6 +218,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   <ul>
   <li><a href="#continuités-et-ruptures-1" id="toc-continuités-et-ruptures-1" class="nav-link" data-scroll-target="#continuités-et-ruptures-1"><span class="header-section-number">2.2.1</span> Continuités et ruptures</a></li>
   </ul></li>
+  <li><a href="#sec-indirects-rendement" id="toc-sec-indirects-rendement" class="nav-link" data-scroll-target="#sec-indirects-rendement"><span class="header-section-number">2.3</span> Le rendement</a></li>
   <li><a href="#base-législative" id="toc-base-législative" class="nav-link" data-scroll-target="#base-législative">Base législative</a></li>
   </ul>
 </nav>
@@ -255,7 +281,7 @@ Comment lire cette figure
 <div id="tabset-1-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-2-tab">
 <p><a href="figdata/tva-taux.csv" download="">⬇️ Télécharger les données (sourcées)</a></p>
 <!--| quarto-html-table-processing: none -->
-<table id="itables_73dcca0d_74f8_4a41_ac02_3ba2e570bf6e" hidden="hidden">
+<table id="itables_1bcba21b_6ef9_4b94_9c2c_3fb18ebef83a" hidden="hidden">
 <tbody>
 <tr>
 <td style="vertical-align:middle; text-align:left">
@@ -287,7 +313,7 @@ Comment lire cette figure
 </tr>
 </tbody>
 </table>
-<div id="itables_73dcca0d_74f8_4a41_ac02_3ba2e570bf6e_fallback">
+<div id="itables_1bcba21b_6ef9_4b94_9c2c_3fb18ebef83a_fallback">
 <table style="border-collapse:collapse">
 <thead>
 <tr style="text-align: right;">
@@ -328,12 +354,12 @@ liste limitative : matériel informatique (position 84.71), équipements d’én
 </tbody>
 </table>
 </div>
-<script>document.getElementById("itables_73dcca0d_74f8_4a41_ac02_3ba2e570bf6e")?.removeAttribute("hidden");document.getElementById("itables_73dcca0d_74f8_4a41_ac02_3ba2e570bf6e_fallback")?.setAttribute("hidden", "hidden");</script>
+<script>document.getElementById("itables_1bcba21b_6ef9_4b94_9c2c_3fb18ebef83a")?.removeAttribute("hidden");document.getElementById("itables_1bcba21b_6ef9_4b94_9c2c_3fb18ebef83a_fallback")?.setAttribute("hidden", "hidden");</script>
 <link href="https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.css" rel="stylesheet">
 <script type="module">
     import { ITable, jQuery as $ } from 'https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.js';
 
-    document.querySelectorAll("#itables_73dcca0d_74f8_4a41_ac02_3ba2e570bf6e:not(.dataTable)").forEach(table => {
+    document.querySelectorAll("#itables_1bcba21b_6ef9_4b94_9c2c_3fb18ebef83a:not(.dataTable)").forEach(table => {
         if (!(table instanceof HTMLTableElement))
             return;
 
@@ -480,7 +506,7 @@ Comment lire cette figure
 <div id="tabset-2-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-2-2-tab">
 <p><a href="figdata/tec-bandes.csv" download="">⬇️ Télécharger les données (sourcées)</a></p>
 <!--| quarto-html-table-processing: none -->
-<table id="itables_eb1f6290_f048_4d22_a49f_73c13e2496fe" hidden="hidden">
+<table id="itables_9a903b60_c391_433d_b93e_ee73b5bf14fd" hidden="hidden">
 <tbody>
 <tr>
 <td style="vertical-align:middle; text-align:left">
@@ -512,7 +538,7 @@ Comment lire cette figure
 </tr>
 </tbody>
 </table>
-<div id="itables_eb1f6290_f048_4d22_a49f_73c13e2496fe_fallback">
+<div id="itables_9a903b60_c391_433d_b93e_ee73b5bf14fd_fallback">
 <table style="border-collapse:collapse">
 <thead>
 <tr style="text-align: right;">
@@ -586,12 +612,12 @@ Biens spécifiques pour le développement économique
 </tbody>
 </table>
 </div>
-<script>document.getElementById("itables_eb1f6290_f048_4d22_a49f_73c13e2496fe")?.removeAttribute("hidden");document.getElementById("itables_eb1f6290_f048_4d22_a49f_73c13e2496fe_fallback")?.setAttribute("hidden", "hidden");</script>
+<script>document.getElementById("itables_9a903b60_c391_433d_b93e_ee73b5bf14fd")?.removeAttribute("hidden");document.getElementById("itables_9a903b60_c391_433d_b93e_ee73b5bf14fd_fallback")?.setAttribute("hidden", "hidden");</script>
 <link href="https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.css" rel="stylesheet">
 <script type="module">
     import { ITable, jQuery as $ } from 'https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.js';
 
-    document.querySelectorAll("#itables_eb1f6290_f048_4d22_a49f_73c13e2496fe:not(.dataTable)").forEach(table => {
+    document.querySelectorAll("#itables_9a903b60_c391_433d_b93e_ee73b5bf14fd:not(.dataTable)").forEach(table => {
         if (!(table instanceof HTMLTableElement))
             return;
 
@@ -688,6 +714,78 @@ Biens spécifiques pour le développement économique
 </div>
 </section>
 </section>
+<section id="sec-indirects-rendement" class="level2" data-number="2.3">
+<h2 data-number="2.3" class="anchored" data-anchor-id="sec-indirects-rendement"><span class="header-section-number">2.3</span> Le rendement</h2>
+<p>Dans le cadre macro-économique, la TVA et les droits de douane sont des <strong>recettes fiscales</strong> du <a href="_glossaire.html#g-tofe">Tableau des opérations financières de l’État (TOFE)</a> : la TVA s’impute sur la ligne agrégée <strong>« Recettes fiscales »</strong>, les droits de douane sur la ligne <strong>« Impôts sur le commerce extérieur »</strong>. Le TOFE détaillé de la BCEAO (base EDEN) n’isole, pour le Mali, que la ligne agrégée « Recettes fiscales » (<code>ml-recettes-fiscales</code>), dont la TVA est la composante dominante mais qui n’est pas TVA-seule ; elle est lue dans un <strong>instantané versionné</strong> du cache.</p>
+<div class="tabset-margin-container"></div><div class="panel-tabset">
+<ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-3-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-3-1" role="tab" aria-controls="tabset-3-1" aria-selected="true">📈 Graphique</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-3-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-3-2" role="tab" aria-controls="tabset-3-2" aria-selected="false">📊 Données</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-3-3-tab" data-bs-toggle="tab" data-bs-target="#tabset-3-3" role="tab" aria-controls="tabset-3-3" aria-selected="false">🔗 Sources</a></li></ul>
+<div class="tab-content">
+<div id="tabset-3-1" class="tab-pane active" role="tabpanel" aria-labelledby="tabset-3-1-tab">
+<div id="fig-recettes-fiscales" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-fig" id="fig-recettes-fiscales-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;2.3&nbsp;— Recettes fiscales de l’État (ligne agrégée du TOFE), en milliards de FCFA
+</figcaption>
+<div aria-describedby="fig-recettes-fiscales-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="figures/recettes-fiscales.png" class="img-fluid figure-img">
+</div>
+</figure>
+</div>
+<p><em>Note de lecture.</em> Ligne agrégée « Recettes fiscales » du TOFE (hors dons, hors recettes non fiscales) : rendement du poste fiscal, dont la TVA est la composante dominante. Série EDEN capturée puis mise en cache.</p>
+</div>
+<div id="tabset-3-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-3-2-tab">
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Année</th>
+<th style="text-align: right;">Recettes fiscales (Md FCFA)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>2018</td>
+<td style="text-align: right;">1 125.8</td>
+</tr>
+<tr class="even">
+<td>2019</td>
+<td style="text-align: right;">1 495.5</td>
+</tr>
+<tr class="odd">
+<td>2020</td>
+<td style="text-align: right;">1 442.4</td>
+</tr>
+<tr class="even">
+<td>2021</td>
+<td style="text-align: right;">1 641.2</td>
+</tr>
+<tr class="odd">
+<td>2022</td>
+<td style="text-align: right;">1 590.7</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div id="tabset-3-3" class="tab-pane" role="tabpanel" aria-labelledby="tabset-3-3-tab">
+<ul>
+<li>BCEAO EDEN, TOFE du Mali, ligne « Recettes fiscales » <span class="citation" data-cites="bceaoeden">(<a href="#ref-bceaoeden" role="doc-biblioref">BCEAO</a>)</span>.</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="callout callout-style-default callout-note callout-titled" title="Séries de rendement à reconstituer">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Séries de rendement à reconstituer
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>La sous-ligne <em>Impôts sur le commerce extérieur</em> figure à zéro dans EDEN pour le Mali : le rendement propre des droits de douane n’y est <strong>pas isolable</strong> — statut <strong>a_reconstituer</strong>, à reprendre d’une source budgétaire plus fine (lois de règlement, DGD). Le rapport des recettes fiscales au PIB — la <a href="_glossaire.html#g-pression-fiscale">pression fiscale</a> — est présenté dans l’<a href="_annexe_comptes_nation.html">annexe comptes nationaux</a>.</p>
+</div>
+</div>
+</section>
 <section id="base-législative" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="base-législative">Base législative</h2>
 <p>Les textes qui régissent ces impôts, du plus ancien au plus récent :</p>
@@ -706,6 +804,11 @@ Biens spécifiques pour le développement économique
 </ul>
 
 
+<div id="refs" class="references csl-bib-body" role="list">
+<div id="ref-bceaoeden" class="csl-entry" role="listitem">
+BCEAO, Base de données économiques et financières (EDEN) — Comptes nationaux <a href="https://edenpub.bceao.int/">https://edenpub.bceao.int/</a>.
+</div>
+</div>
 </section>
 
 </main> <!-- /main -->
@@ -1201,8 +1304,8 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
       </a>          
   </div>
   <div class="nav-page nav-page-next">
-      <a href="./_glossaire.html" class="pagination-link" aria-label="Glossaire">
-        <span class="nav-page-text">Glossaire</span> <i class="bi bi-arrow-right-short"></i>
+      <a href="./_annexe_comptes_nation.html" class="pagination-link" aria-label="Annexe — Les comptes nationaux">
+        <span class="nav-page-text"><span class="chapter-number">A</span>&nbsp; <span class="chapter-title">Annexe — Les comptes nationaux</span></span> <i class="bi bi-arrow-right-short"></i>
       </a>
   </div>
 </nav>

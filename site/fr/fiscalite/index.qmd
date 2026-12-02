@@ -9,5 +9,8 @@ des séries existent.
 L'[impôt sur le revenu](_impot_revenu.html) ouvre le volume : son barème progressif, sa réduction
 pour charge de famille et sa lignée, de l'héritage colonial à aujourd'hui. Les
 [impôts indirects](_impots_indirects.html) suivent, avec la taxe sur la valeur ajoutée et les droits
-de douane encadrés par le tarif extérieur commun de la CEDEAO. Un [glossaire](_glossaire.html)
-réunit les notions employées.
+de douane encadrés par le tarif extérieur commun de la CEDEAO. Chaque chapitre indique le
+**rendement** du dispositif dans le cadre macro-économique — catégorie de recette et ligne du
+Tableau des opérations financières de l'État. Une [annexe](_annexe_comptes_nation.html) présente
+les comptes nationaux du Mali — produit intérieur brut et bases successives — et la pression
+fiscale rapportée au PIB. Un [glossaire](_glossaire.html) réunit les notions employées.

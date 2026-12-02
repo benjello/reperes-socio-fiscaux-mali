@@ -13,18 +13,10 @@ Ces repères documentent, dispositif par dispositif, la fiscalité du Mali : son
 
 ### I. Les prélèvements
 
-Ce que l'État prélève : l'impôt sur le revenu des personnes physiques (impôt sur les traitements et salaires) et les impôts indirects (taxe sur la valeur ajoutée, droits de douane), leur héritage colonial et leurs réformes.
+Ce que l'État prélève : l'impôt sur le revenu des personnes physiques (impôt sur les traitements et salaires) et les impôts indirects (taxe sur la valeur ajoutée, droits de douane), leur héritage colonial et leurs réformes, avec leur rendement et, en annexe, les comptes nationaux du Mali.
 
 - [Fiscalité](./fiscalite/)
 
-  L'impôt sur les traitements et salaires — barème progressif et réduction pour charge de famille, de l'héritage colonial à aujourd'hui — et les impôts indirects — taxe sur la valeur ajoutée et droits de douane sous le tarif extérieur commun de la CEDEAO.
-
-### II. Les comptes nationaux
-
-Le cadre macro-économique : les dispositifs replacés dans les comptes nationaux et le TOFE, les recettes rapportées au produit intérieur brut, et les bases successives du PIB.
-
-- [Les comptes nationaux](./comptes-nationaux/)
-
-  Les dispositifs replacés dans le cadre macro-économique — catégorie de recette, ligne du TOFE, part dans le PIB — et, en annexe, les comptes nationaux et le produit intérieur brut du Mali avec leurs bases successives.
+  L'impôt sur les traitements et salaires — barème progressif et réduction pour charge de famille, de l'héritage colonial à aujourd'hui — et les impôts indirects — taxe sur la valeur ajoutée et droits de douane sous le tarif extérieur commun de la CEDEAO —, avec leur rendement dans le TOFE et, en annexe, les comptes nationaux et la pression fiscale rapportée au PIB.
 
 :::

@@ -1,5 +1,5 @@
 {
- "n_pages": 10,
+ "n_pages": 8,
  "pages": {
   "fr/comment-constitue.html": {
    "empreinte": "6a0196d128253bbc6a6303382632a171dbb60312",
@@ -12,39 +12,19 @@
     "Les barèmes et les séries chiffrées"
    ]
   },
-  "fr/comptes-nationaux/_annexe_comptes_nation.html": {
-   "empreinte": "f2eed77e7ce65bb6ea8838c50970993a345e0f2a",
-   "figures": 1,
-   "n_cellules": 24,
+  "fr/fiscalite/_annexe_comptes_nation.html": {
+   "empreinte": "fecdb666a30ce75b9637c1d7a17e8d4dbf40c777",
+   "figures": 3,
+   "n_cellules": 72,
    "titres": [
     "Table des matières",
     "Annexe A — Annexe — Les comptes nationaux",
     "A.1 Le PIB nominal",
-    "A.2 Les bases successives",
+    "A.2 Rendement des recettes fiscales rapporté au PIB",
+    "A.3 Recettes totales de l’État rapportées au PIB",
+    "A.4 Les bases successives",
+    "Ce qui manque",
     "Base documentaire"
-   ]
-  },
-  "fr/comptes-nationaux/_plan.html": {
-   "empreinte": "273f9cb7706dbaed57952d8919ec854355c1f7cd",
-   "figures": 2,
-   "n_cellules": 60,
-   "titres": [
-    "Table des matières",
-    "1 Par les comptes nationaux",
-    "1.1 Les dispositifs replacés par catégorie",
-    "1.2 Rendement des recettes fiscales rapporté au PIB",
-    "1.3 Recettes totales de l’État rapportées au PIB",
-    "Ce qui manque"
-   ]
-  },
-  "fr/comptes-nationaux/index.html": {
-   "empreinte": "11fa190b2c249d569b5969ef59edb4afafcbd7e3",
-   "figures": 0,
-   "n_cellules": 0,
-   "titres": [
-    "Table des matières",
-    "Les comptes nationaux",
-    "Présentation"
    ]
   },
   "fr/fiscalite/_glossaire.html": {
@@ -73,7 +53,7 @@
    ]
   },
   "fr/fiscalite/_impot_revenu.html": {
-   "empreinte": "ca0f412828528132c822e8cf3718c385ff3d7dd4",
+   "empreinte": "cdd46f25dab57718d47f309856f3cb052fc77cbf",
    "figures": 1,
    "n_cellules": 61,
    "titres": [
@@ -84,13 +64,14 @@
     "1.2.1 Quelques montants",
     "1.2.2 Continuités et ruptures du barème",
     "1.3 Réduction pour charge de famille",
+    "1.4 Le rendement",
     "Base législative"
    ]
   },
   "fr/fiscalite/_impots_indirects.html": {
-   "empreinte": "bf91c175f4a2ee72f28eb321e05af29556d9cf16",
-   "figures": 2,
-   "n_cellules": 56,
+   "empreinte": "9dc1c7cb9224b3a8b8124fbb1a49767c4313a38a",
+   "figures": 3,
+   "n_cellules": 68,
    "titres": [
     "Table des matières",
     "2 Les impôts indirects",
@@ -98,6 +79,7 @@
     "2.1.1 Continuités et ruptures",
     "2.2 Les droits de douane",
     "2.2.1 Continuités et ruptures",
+    "2.3 Le rendement",
     "Base législative"
    ]
   },
@@ -112,14 +94,13 @@
    ]
   },
   "fr/index.html": {
-   "empreinte": "a63b21a348b8a9a26f69c11d6a741f033f498889",
+   "empreinte": "bf4625276db8f105ea92463f64b8fc033ea22a4d",
    "figures": 0,
    "n_cellules": 0,
    "titres": [
     "Repères socio-fiscaux — Mali",
     "Les parties",
-    "I. Les prélèvements",
-    "II. Les comptes nationaux"
+    "I. Les prélèvements"
    ]
   },
   "index.html": {
