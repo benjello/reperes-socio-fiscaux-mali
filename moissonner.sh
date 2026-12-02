@@ -23,5 +23,6 @@ log "=== moissonnage (reprise idempotente) ==="
 etape "sonder"      uv run socle-corpus sonder      --manifeste corpus.yml || exit 1
 etape "telecharger" uv run socle-corpus telecharger --manifeste corpus.yml || exit 1
 etape "indexer"     uv run socle-corpus indexer     --manifeste corpus.yml || exit 1
-etape "verifier"    uv run socle-corpus verifier    --manifeste corpus.yml --citations sources/citations-jo.yml
+# verifier = un CONSTAT (code != 0 si citations non vérifiables), pas une panne : joué une fois
+uv run socle-corpus verifier --manifeste corpus.yml --citations sources/citations-jo.yml >> "$LOG" 2>&1; log "verifier : constat écrit (code $?)"
 log "=== terminé ==="
