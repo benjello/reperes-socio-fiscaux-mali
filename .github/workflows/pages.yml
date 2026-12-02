@@ -39,7 +39,7 @@ jobs:
         run: uv sync --extra site
 
       - name: Assembler le multi-book
-        run: uv run socle-assembler --manifeste structure-fr.yml --racine site --sortie site/_site
+        run: uv run socle-assembler --manifeste structure-fr.yml --racine site --sortie site/_site --optimiser
       - name: Garde-fou golden (non-régression du contenu)
         run: |
           if [ -f golden/contenu.json ]; then

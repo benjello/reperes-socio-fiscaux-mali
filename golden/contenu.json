@@ -73,9 +73,9 @@
    ]
   },
   "fr/fiscalite/_impot_revenu.html": {
-   "empreinte": "e613b86a9ff10defa61e6104ee7db617d939d859",
+   "empreinte": "ca0f412828528132c822e8cf3718c385ff3d7dd4",
    "figures": 1,
-   "n_cellules": 64,
+   "n_cellules": 61,
    "titres": [
     "Table des matières",
     "1 L’impôt sur le revenu",
@@ -88,9 +88,9 @@
    ]
   },
   "fr/fiscalite/_impots_indirects.html": {
-   "empreinte": "4fd33f9555667c1ba85191c17505facf6e2136fa",
+   "empreinte": "bf91c175f4a2ee72f28eb321e05af29556d9cf16",
    "figures": 2,
-   "n_cellules": 62,
+   "n_cellules": 56,
    "titres": [
     "Table des matières",
     "2 Les impôts indirects",
