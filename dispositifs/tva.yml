@@ -1,6 +1,10 @@
 # Dispositif « taxe sur la valeur ajoutée » du Mali — étapes datées et textes.
 # Validé par socle.dispositif ; alimente chronologie ET base législative de la page « impôts indirects ».
 # Dates = années d'application. statut : verifie | annonce | a_reconstituer.
+# Lignée reconstituée sur le corpus JO local (2026-12-02, hors ligne) : voir
+# docs/notes/depouillement-tva.md pour la méthode, les requêtes et les fascicules lus.
+# Les clés `taux`, `fascicule`, `page` et la table `lignee_taux` (en fin de fichier) sont des
+# compléments de traçabilité, ignorés par le modèle socle.dispositif.
 
 id: tva
 titre: Taxe sur la valeur ajoutée (TVA)
@@ -14,8 +18,114 @@ etapes:
     date_effet: "1991-01-01"
     rupture: true
     statut: annonce
+    taux: a_reconstituer
     textes:
       - loi: Loi n°90-115/AN-RM du 12 décembre 1990 (instauration de la TVA)
+        note: >
+          Hors corpus local (couche texte à partir de 1997) ; aucun fascicule indexé 1997-2022 ne
+          cite « 90-115 » dans ses visas (requête FTS du 2026-12-02). Reste annoncé.
+
+  - periode: 1997 - début 1998 (sous le Code général des impôts de 1970 modifié)
+    nature: >
+      La TVA est en vigueur et coexiste avec une taxe sur les prestations de services (TPS) : un
+      décret de 1997 impute l'acompte sur divers impôts et taxes en priorité sur « la Taxe sur la
+      Valeur Ajoutée et la Taxe sur les Prestations de Services », et exige des titulaires de marchés
+      qu'ils soient « assujetti[s] à la Taxe sur la Valeur Ajoutée et/ou à la Taxe sur les prestations
+      de Services ». Les arrêtés d'exonération de 1997, et encore ceux publiés fin janvier 1998,
+      énumèrent de même TVA et TPS côte à côte. Le ou les taux de l'époque ne figurent dans aucun
+      fascicule 1997 indexé ni dans les fascicules 1998 déjà océrisés.
+    statut: verifie
+    taux: a_reconstituer
+    textes:
+      - titre: Décret n°97-178/P-RM du 26 mai 1997 fixant les modalités d'application de la loi n°97-013 du 7 mars 1997 (acompte sur divers impôts et taxes)
+        article: art. 3 et 6 (assujettissement « à la TVA et/ou à la TPS » ; ordre d'imputation)
+        jo: J.O. de la République du Mali n°13 du 15 juillet 1997, p. 560
+        fascicule: mali-1997-13
+        page: 560
+      - titre: Arrêtés de régime fiscal de projets (Mopti-Tombouctou ; Séno-Gondo) publiés en janvier 1998
+        article: exonération de la « Taxe sur la Valeur Ajoutée (TVA) » et de la « Taxe sur les Prestations de Services (TPS) »
+        jo: J.O. de la République du Mali n°2 du 31 janvier 1998, p. 64 et 66 (lu sur l'OCR local ocr/mali-1998-02.txt)
+        fascicule: mali-1998-02
+        page: 64, 66
+
+  - periode: 1998-2000 (fenêtre non lisible)
+    nature: >
+      Disparition de la TPS en tant que taxe distincte, éventuelle refonte des taux et alignement sur
+      la directive TVA de l'UEMOA : rien de prouvable sur le corpus local, les fascicules 1998-2001
+      étant des scans sans couche texte (OCR en cours ; les trois premiers fascicules 1998 océrisés
+      ne contiennent que des exonérations, la TPS y figurant encore fin janvier 1998). La loi n°01-064 du 9 juillet 2001 portant modification
+      du Code général des impôts, citée dans les visas d'arrêtés fixant la fiscalité pétrolière
+      (p. ex. J.O. n°09 de 2004), est publiée dans un fascicule 2001 non lisible.
+    statut: a_reconstituer
+    taux: a_reconstituer
+    textes:
+      - loi: Textes 1998-2001 sur la TVA (fusion TVA/TPS, taux) — à reconstituer sur les scans 1998-2001 après OCR
+      - loi: Loi n°01-064 du 9 juillet 2001 portant modification du Code général des impôts — fascicule 2001 non lisible
+
+  - periode: à partir de 2001 (taux de 18 % attesté)
+    nature: >
+      Le taux de 18 % est appliqué dès 2001 : la structure des prix des hydrocarbures d'avril 2001
+      calcule le poste « Transit et HAD (1F/L+18%TVA) », et la grille nationale des tarifs
+      d'électricité de juillet 2001 précise que « la TVA au taux de 18 % est à facturer en sus sauf
+      sur les 100 premiers kWh des compteurs 2 fils 5 ampères » (tarif social). Ce sont des textes
+      d'application : le texte législatif fixant le taux de 18 % n'est pas dans le corpus lisible.
+    date_effet: "2001-04-06"
+    statut: verifie
+    taux: 18 %
+    textes:
+      - titre: Arrêté n°01-0659/MEF-SG du 6 avril 2001 portant fixation des valeurs mercuriales à l'importation des hydrocarbures
+        article: annexe, ligne 17 « Transit et HAD (1F/L+18%TVA) »
+        jo: J.O. de la République du Mali n°01 du 10 janvier 2002, p. 22
+        fascicule: mali-2002-01
+        page: 22
+      - titre: Arrêté interministériel n°01-1474/MMEE-MICT-MEF du 28 juin 2001 portant fixation des tarifs de consommation d'électricité
+        article: grille basse tension, colonne « TVA en % » = 18 % ; NB sur les 100 premiers kWh du tarif social
+        jo: J.O. de la République du Mali n°34 du 10 décembre 2002, p. 1330-1331
+        fascicule: mali-2002-34
+        page: 1330-1331
+
+  - periode: 2002-2005 (aménagements sous le CGI de 1970)
+    nature: >
+      La TVA est codifiée dans le Code général des impôts de 1970 modifié, aux articles 484 et
+      suivants : liste des produits exonérés à l'article 485 (point IV), déductions aux articles 497
+      à 512. La loi n°04-009 du 14 janvier 2004 réécrit le droit à déduction (art. 497) et le prorata
+      (art. 505 à 507, 512) ; la loi n°05-046 du 18 août 2005 remplace la liste des produits exonérés
+      (semences, pain, gaz butane et propane, médicaments, engrais…) ; la loi n°05-048 du 18 août
+      2005 crée un mode du réel simplifié de taxation à la TVA pour les exploitants individuels
+      (art. 559-1 à 559-8 : déclaration annuelle de régularisation, avances mensuelles calculées par
+      un coefficient de 0,80 % du chiffre d'affaires pour les ventes et de 3 % pour les prestations
+      de services). Par voie réglementaire, la perception de la TVA est suspendue sur les équipements
+      solaires et d'énergies renouvelables pour cinq ans (2002) et sur le riz (contingent de
+      40 000 t) et le sel (2002).
+    date_effet: "2002-01-30"
+    statut: verifie
+    taux: 18 % (inchangé dans ces textes)
+    textes:
+      - titre: Décret n°02-026/P-RM du 30 janvier 2002 portant suspension de la perception de la TVA, des droits et taxes sur les équipements solaires et d'énergies renouvelables à l'importation
+        article: art. 1er (suspension pour cinq ans)
+        jo: J.O. de la République du Mali n°04 du 10 février 2002, p. 147
+        fascicule: mali-2002-04
+        page: 147
+      - titre: Décret n°02-483/P-RM du 7 octobre 2002 portant suspension de la perception de la TVA sur certains produits
+        article: art. 1 (riz, contingent de 40 000 t) et art. 2 (sel, jusqu'au 31 décembre 2002)
+        jo: J.O. de la République du Mali n°28 du 10 octobre 2002, p. 1094
+        fascicule: mali-2002-28
+        page: 1094
+      - titre: Loi n°04-009 du 14 janvier 2004 portant modification du Code général des impôts
+        article: art. 497, 505, 506, 507 et 512 (droit à déduction et prorata de TVA)
+        jo: J.O. de la République du Mali n°05 du 20 février 2004, p. 168-169
+        fascicule: mali-2004-05
+        page: 168-169
+      - titre: Loi n°05-046 du 18 août 2005 portant modification du Code général des impôts
+        article: art. 485, point IV (liste des produits exonérés de TVA)
+        jo: J.O. de la République du Mali n°30 du 31 octobre 2005, p. 1164
+        fascicule: mali-2005-30
+        page: 1164
+      - titre: Loi n°05-048 du 18 août 2005 portant modification du Code général des impôts
+        article: art. 559-1 à 559-8 (mode du réel simplifié de taxation à la TVA)
+        jo: J.O. de la République du Mali n°30 du 31 octobre 2005, p. 1171-1174
+        fascicule: mali-2005-30
+        page: 1171-1174
 
   - periode: à partir de 2006
     nature: >
@@ -24,10 +134,91 @@ etapes:
       déductions et les régimes d'imposition (réel normal, réel simplifié, impôt synthétique en deçà
       de 50 millions FCFA de chiffre d'affaires) y sont fixés.
     date_effet: "2006-12-29"
-    statut: verifie
+    statut: annonce  # JO 2007-05 (extrait) ne contient pas la TVA ; art. 229 et 5 % hors corpus — à vérifier sur le CGI intégral
+    taux: 18 % (normal) ; 5 % (réduit)
     textes:
       - titre: Loi n°06-067 du 29 décembre 2006 portant Code général des impôts
         article: art. 229 (taux de la TVA) ; art. 192 (champ d'assujettissement)
+        jo: J.O. de la République du Mali n°05 du 20 février 2007, p. 179-180 (publication par extrait)
+        fascicule: mali-2007-05
+        note: >
+          Le fascicule local ne publie le code que par extrait (art. 1, 2, 444 à 446) : aucune
+          disposition TVA, et notamment pas l'article 229, n'y figure. Le statut « verifie » de cette
+          étape repose sur une source hors corpus JO (non tracée ici) ; le taux réduit de 5 % n'est
+          attesté par aucun fascicule local.
+
+  - periode: 2008-2021 (maintien du taux de 18 %, mesures ciblées)
+    nature: >
+      Aucune loi modifiant le CGI de 2006 repérée dans les fascicules indexés jusqu'en 2021 ne touche
+      au taux de la TVA (lois n°08-001, 08-002, 08-020, 2011-034, 2015-012, 2015-013, 2016-010,
+      2018-009 ; ordonnances de 2015). Le taux de 18 % reste attesté par les grilles tarifaires
+      d'électricité publiées en 2009 et 2019, qui maintiennent l'exonération des 100 premiers kWh du
+      tarif social déjà prévue en 2001. La politique de TVA passe par des suspensions et exonérations
+      réglementaires ciblées : gasoil (2008), équipements d'énergies renouvelables (2009, 2014, puis
+      exonération par ordonnance en 2020), graines de coton destinées aux huileries (2019, 2021). En
+      2021, un système sécurisé de facture normalisée impose la mention du taux et du montant de TVA.
+    date_effet: "2008-08-11"
+    statut: verifie
+    taux: 18 %
+    textes:
+      - titre: Arrêté n°08-2288/MF-SG du 11 août 2008 portant suspension de la perception de la TVA due sur les mises à la consommation du gasoil
+        jo: J.O. de la République du Mali n°43 du 23 octobre 2009, p. 1703
+        fascicule: mali-2009-43
+        page: 1703
+      - titre: Décret n°09-503/P-RM du 23 septembre 2009 portant suspension de la perception de la TVA, des droits et taxes sur les équipements d'énergies renouvelables à l'importation
+        jo: J.O. de la République du Mali n°44 du 30 octobre 2009, p. 1733
+        fascicule: mali-2009-44
+        page: 1733
+      - titre: Grille des tarifs d'électricité publiée en 2009 (« la TVA au taux de 18 % est facturée en sus sauf sur les 100 premiers kWh des compteurs 2 fils 5 ampères »)
+        jo: J.O. de la République du Mali n°23 du 5 juin 2009, p. 923-924
+        fascicule: mali-2009-23
+        page: 923-924
+      - titre: Décret n°2014-0816/P-RM du 27 octobre 2014 portant suspension de la perception de la TVA, des droits et taxes sur les équipements d'énergies renouvelables à l'importation
+        article: art. 1er (suspension pour cinq ans)
+        jo: J.O. de la République du Mali n°51 du 19 décembre 2014, p. 2006-2007
+        fascicule: mali-2014-51
+        page: 2006-2007
+      - titre: Décret n°2019-0032/P-RM du 28 janvier 2019 portant suspension de la perception de la TVA applicable aux importations et aux achats locaux de graines de coton destinées aux unités industrielles de production d'huile alimentaire
+        jo: J.O. de la République du Mali n°02 du 31 janvier 2019, p. 43
+        fascicule: mali-2019-02
+        page: 43
+      - titre: Grille des tarifs d'électricité publiée en 2019 (« la TVA au taux de 18% est facturée en sus sauf sur les 100 premiers kWh des compteurs 2 fils 5 ampères »)
+        jo: J.O. de la République du Mali n°37 du 5 novembre 2019, p. 1455
+        fascicule: mali-2019-37
+        page: 1455
+      - titre: Ordonnance n°2020-012/P-RM du 23 mars 2020 portant exonération des équipements d'énergies renouvelables de la TVA, des droits et taxes à l'importation
+        article: art. 1er
+        jo: J.O. de la République du Mali n°08 du 27 mars 2020, p. 285
+        fascicule: mali-2020-08
+        page: 285
+      - titre: Décret n°2021-0409/PT-RM du 31 décembre 2020 [numéro et date tels que publiés] fixant les modalités d'institution d'un système sécurisé de facture normalisée
+        article: mentions obligatoires, dont « le taux et le montant de la Taxe sur la Valeur ajoutée due »
+        jo: J.O. de la République du Mali n°03 du 15 janvier 2021, p. 93-94
+        fascicule: mali-2021-03
+        page: 93-94
+      - titre: Arrêté n°2021-0563/MEF-SG portant exonération de la TVA applicable aux importations et aux achats locaux de graines de coton des unités industrielles de production d'huile alimentaire
+        article: art. 1er
+        jo: J.O. de la République du Mali n°08 du 12 mars 2021, p. 311
+        fascicule: mali-2021-08
+        page: 311
+
+  - periode: 2018-2021 (contribution générale de solidarité)
+    nature: >
+      Institution, pour trois ans, d'une contribution générale de solidarité de 0,5 % du chiffre
+      d'affaires hors taxe des entreprises relevant de l'impôt sur les BIC, de l'impôt sur les
+      sociétés et de l'impôt synthétique, affectée au Fonds pour le développement durable. Distincte
+      de la TVA, elle en suit le fait générateur et l'exigibilité et est déclarée et acquittée dans
+      les mêmes délais et selon les mêmes procédures que la TVA due sur les opérations intérieures.
+      Elle préfigure la contribution spéciale de solidarité de 2025, de même taux.
+    date_effet: "2018-02-12"
+    statut: verifie
+    taux: 0,5 % du chiffre d'affaires HT (hors TVA)
+    textes:
+      - titre: Loi n°2018-010 du 12 février 2018 portant institution de taxes et prélèvements divers
+        article: titre I, art. 1er à 9 (contribution générale de solidarité)
+        jo: J.O. de la République du Mali n°07 du 16 février 2018, p. 275-276
+        fascicule: mali-2018-07
+        page: 275-276
 
   - periode: à compter de 2022
     nature: >
@@ -37,9 +228,11 @@ etapes:
       hôtels, restaurants et voyagistes agréés (article 195 E du CGI).
     date_effet: "2022-01-01"
     statut: annonce
+    taux: 18 % (normal) ; 5 % (réduit, champ étendu)
     textes:
       - titre: Loi de finances pour l'exercice 2022 (extension du taux réduit de TVA)
         article: art. 195 E et art. 229 du CGI
+        note: "Corpus local 2022 limité à un fascicule (mali-2022-09-sp, Code des douanes) ; rien après 2022."
 
   - periode: à compter de 2025
     nature: >
@@ -48,5 +241,59 @@ etapes:
       procédures.
     date_effet: "2025-02-07"
     statut: annonce
+    taux: 0,5 % du chiffre d'affaires HT
     textes:
       - titre: Ordonnance n°2025-007/PT-RM du 7 février 2025 (contribution spéciale de solidarité)
+        note: "Hors corpus local (aucun PDF 2023-2026). Précédent vérifié : loi n°2018-010 (contribution générale de solidarité, 0,5 %)."
+
+# Lignée des taux (synthèse traçable ; une ligne = un état prouvé ou une lacune motivée).
+lignee_taux:
+  - periode: 1991-1996
+    taux: a_reconstituer
+    texte: Loi n°90-115/AN-RM du 12 décembre 1990 (annoncée)
+    fascicule: null
+    page: null
+    statut: a_reconstituer
+    motif: antérieur au corpus local (couche texte à partir de 1997)
+  - periode: 1997 - janvier 1998
+    taux: a_reconstituer (TVA et TPS coexistent)
+    texte: Décret n°97-178/P-RM du 26 mai 1997
+    fascicule: mali-1997-13 ; mali-1998-02 (OCR)
+    page: 560 ; 64, 66
+    statut: verifie
+    motif: existence de la TVA et de la TPS vérifiée ; aucun taux publié dans les fascicules 1997 indexés
+  - periode: 1998-2000
+    taux: a_reconstituer
+    texte: textes 1998-2001 (dont loi n°01-064 du 9 juillet 2001)
+    fascicule: null
+    page: null
+    statut: a_reconstituer
+    motif: scans sans couche texte, OCR en cours (mali-1998-01 à -03 océrisés au 2026-12-02, sans disposition de taux)
+  - periode: 2001-2006
+    taux: 18 %
+    texte: Arrêté n°01-0659/MEF-SG du 6 avril 2001 ; arrêté interministériel n°01-1474 du 28 juin 2001
+    fascicule: mali-2002-01 ; mali-2002-34
+    page: 22 ; 1330-1331
+    statut: verifie
+    motif: taux attesté par des textes d'application (texte législatif fixant le taux non lisible)
+  - periode: 2007-2021 (taux normal)
+    taux: 18 %
+    texte: Loi n°06-067 (art. 229, hors fascicule) ; tarifs publiés 2009 et 2019
+    fascicule: mali-2009-23 ; mali-2019-37
+    page: 923-924 ; 1455
+    statut: verifie
+    motif: aucune loi de modification du CGI indexée ne touche le taux ; art. 229 absent de mali-2007-05 (extrait)
+  - periode: 2007-2021 (taux réduit)
+    taux: 5 %
+    texte: Loi n°06-067, art. 229 (annoncé)
+    fascicule: null
+    page: null
+    statut: annonce
+    motif: art. 229 non publié dans mali-2007-05 ; aucune mention d'un taux réduit de TVA dans le corpus indexé
+  - periode: 2022-2026
+    taux: 18 % (normal) ; 5 % (réduit, champ étendu en 2022)
+    texte: Loi de finances 2022 (annoncée)
+    fascicule: null
+    page: null
+    statut: annonce
+    motif: corpus 2022 réduit à un fascicule, rien de 2023 à 2026
