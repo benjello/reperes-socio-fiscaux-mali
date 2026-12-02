@@ -1,0 +1,39 @@
+[2026-12-02 13:34:32] === moissonnage (reprise idempotente) ===
+Traceback (most recent call last):
+  File "/home/benjello/projets/reperes-socio-fiscaux-mali/.venv/bin/socle-corpus", line 10, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/home/benjello/projets/reperes-socio-fiscaux-mali/.venv/lib/python3.13/site-packages/socle/corpus.py", line 470, in main
+    sonder(manifeste, args.de, args.a, rafraichir=args.rafraichir)
+    ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/benjello/projets/reperes-socio-fiscaux-mali/.venv/lib/python3.13/site-packages/socle/corpus.py", line 186, in sonder
+    cnx.execute(
+    ~~~~~~~~~~~^
+        "INSERT INTO fascicules(pays, annee, numero, url, taille, statut) "
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+        (manifeste.pays, annee, numero, url, taille),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+sqlite3.OperationalError: database is locked
+[2026-12-02 13:34:38] sonder : échec (essai 1/12) — reprise dans 60s
+Traceback (most recent call last):
+  File "/home/benjello/projets/reperes-socio-fiscaux-mali/.venv/bin/socle-corpus", line 10, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/home/benjello/projets/reperes-socio-fiscaux-mali/.venv/lib/python3.13/site-packages/socle/corpus.py", line 470, in main
+    sonder(manifeste, args.de, args.a, rafraichir=args.rafraichir)
+    ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/benjello/projets/reperes-socio-fiscaux-mali/.venv/lib/python3.13/site-packages/socle/corpus.py", line 186, in sonder
+    cnx.execute(
+    ~~~~~~~~~~~^
+        "INSERT INTO fascicules(pays, annee, numero, url, taille, statut) "
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+        (manifeste.pays, annee, numero, url, taille),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+sqlite3.OperationalError: database is locked
+[2026-12-02 13:35:44] sonder : échec (essai 2/12) — reprise dans 120s
