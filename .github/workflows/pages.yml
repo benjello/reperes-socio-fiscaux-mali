@@ -45,6 +45,8 @@ jobs:
           if [ -f golden/contenu.json ]; then
             uv run socle-golden verifier --site site/_site --golden golden/contenu.json
           else echo 'pas de golden — garde-fou ignoré'; fi
+      - name: Recette de qualité (code visible, mentions, tiers, actifs, budget)
+        run: uv run socle-recette --site site/_site --max-page-ko 1800
 
       - name: Assembler le site public
         run: |
