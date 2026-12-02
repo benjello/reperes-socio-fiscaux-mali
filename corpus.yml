@@ -1,0 +1,15 @@
+# Manifeste du corpus JO Mali pour `socle-corpus` (socle.corpus).
+# Avant 1997 : fascicules scannés illisibles -> hors couverture du pilote.
+# Les numéros « spéciaux » ont un autre motif d'URL (ex. mali-jo-2022-09-sp.pdf) : non couverts
+# par le schéma ; à traiter via un connecteur ou à la main.
+pays: mali
+source:
+  nom: Secrétariat général du Gouvernement du Mali
+  url: https://sgg-mali.ml
+schema_url: https://sgg-mali.ml/JO/{annee}/mali-jo-{annee}-{numero:02d}.pdf
+couverture:
+  annee_debut: 1997
+  annee_fin: 2026
+cadence_max_par_an: 60
+delai_s: 3
+destination: ~/projets/jo-mali
