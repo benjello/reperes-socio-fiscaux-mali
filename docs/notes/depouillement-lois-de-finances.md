@@ -103,3 +103,10 @@ mali-2000-20, **OCR — chiffres non vérifiés visuellement, non repris**) et 1
   autre source (lois de finances du MEF/DGB, hors JO) — hors du périmètre hors ligne.
 - Série d'exécution : rupture de périmètre entre format 96-060 et LOLF 2013 à traiter avant tout
   usage en série.
+
+## Complément — après OCR des 33 fascicules sans texte (2026-12-03)
+Les 33 fascicules restés sans couche texte (dont 6 de 2010, 2 de 2012) ont été océrisés
+(`socle-corpus ocr`, PDF intacts) et indexés. Ils **ne contiennent ni** la loi de règlement 2008,
+**ni** une loi de finances rectificative 2010 ; aucune mention nouvelle de la LFI 2011 (dont la date
+reste incertaine). Ces lois ne sont donc pas publiées dans le corpus moissonné : leur statut
+`a_reconstituer` est confirmé (source à chercher hors du J.O. en ligne : Assemblée nationale, DGB).
