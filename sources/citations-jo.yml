@@ -796,3 +796,275 @@ citations:
   verifie_le: '2026-12-03'
   cite_par:
   - dispositifs/taxe-fonciere.yml
+# --- Retraites (dépouillement hors ligne 2026-12-03, docs/notes/depouillement-retraites-accises.md)
+- jo: Journal officiel de la République du Mali, n°01 du 10 janvier 2004
+  texte: Loi n°03-036 du 30 décembre 2003 modifiant le Code de prévoyance sociale — art. 143-157 (53 ans et 13 ans d'activité ; liquidation à 58 ans, anticipation dès 53 ans avec abattement de 5 %/an ; salaire de référence 1/96 des huit dernières années ; 26 % + 2 % par 12 mois ; plancher « SMIG annuel × 2 » ; réversion 50 %) ; loi n°03-037 (Code du travail art. L.60, 58 ans, effet 1er janvier 2003)
+  fascicule: mali-2004-01
+  page_constatee: 3-4
+  statut: verifie
+  verifie_le: '2026-12-03'
+  note: Couche texte native. Anomalies imprimées signalées (signature « 30 octobre 2003 » ; 120/156 mois à l'art. 156).
+  cite_par:
+  - dispositifs/retraites.yml
+- jo: Journal officiel de la République du Mali, n°06 du 28 février 2006
+  texte: Loi n°06-008 du 23 janvier 2006 modifiant le Code de prévoyance sociale — art. 144 (anticipation entre 53 et 55 ans avec abattement de 5 %/an, sans abattement à 55 ans ; effet 1er janvier 2003) et 158 (paiement mensuel, 1er janvier 2006)
+  fascicule: mali-2006-06
+  page_constatee: 208
+  statut: verifie
+  verifie_le: '2026-12-03'
+  cite_par:
+  - dispositifs/retraites.yml
+- jo: Journal officiel de la République du Mali, n°52 du 30 décembre 2011
+  texte: Loi n°2011-079 du 29 décembre 2011 modifiant le Code du travail — art. L.60 (retraite à 60 ans catégorie A, 58 ans B à E dans le privé ; liquidation dès 57/55 ans ; effet 1er janvier 2012)
+  fascicule: mali-2011-52
+  page_constatee: 2043
+  statut: verifie
+  verifie_le: '2026-12-03'
+  cite_par:
+  - dispositifs/retraites.yml
+- jo: Journal officiel de la République du Mali, n°21 du 12 juillet 2019
+  texte: Loi n°2019-024 du 5 juillet 2019 modifiant le Statut général des fonctionnaires — art. 111-112 (limite d'âge 58, 61, 62, 65 ans ; retraite sur demande 55, 58, 59, 62 ans) ; loi n°2019-025 du 5 juillet 2019 modifiant le Code du travail — art. L.60 et L.60 bis (âges de retraite du privé, des contractuels et des établissements publics)
+  fascicule: mali-2019-21
+  page_constatee: 778, 780-781
+  statut: verifie
+  verifie_le: '2026-12-03'
+  cite_par:
+  - dispositifs/retraites.yml
+- jo: Journal officiel de la République du Mali, n°33 du 30 novembre 2006
+  texte: Décret n°06-445/P-RM du 24 octobre 2006 — revalorisation des pensions INPS au 1er octobre 2005 par tranches d'arrérages trimestriels (13 %, 15 %, 6 %, 3,5 %, 2,5 %, 2,15 %) et des rentes AT (10 %, 5 %)
+  fascicule: mali-2006-33
+  page_constatee: 1296-1297
+  statut: verifie
+  verifie_le: '2026-12-03'
+  cite_par:
+  - dispositifs/retraites.yml
+- jo: Journal officiel de la République du Mali, n°21 du 23 mai 2008
+  texte: Décret n°08-197/P-RM du 31 mars 2008 — revalorisation de 5 % des pensions et rentes INPS au 1er janvier 2008
+  fascicule: mali-2008-21
+  page_constatee: 808
+  statut: verifie
+  verifie_le: '2026-12-03'
+  cite_par:
+  - dispositifs/retraites.yml
+- jo: Journal officiel de la République du Mali, n°55 du 25 décembre 2015
+  texte: Décret n°2015-0793/P-RM du 7 décembre 2015 — revalorisation de 5 % des pensions et rentes INPS au 1er avril 2015
+  fascicule: mali-2015-55
+  page_constatee: 2167
+  statut: verifie
+  verifie_le: '2026-12-03'
+  cite_par:
+  - dispositifs/retraites.yml
+- jo: Journal officiel de la République du Mali, n°13 du 23 avril 2019
+  texte: Décret n°2019-0286/P-RM du 2 avril 2019 — revalorisation des pensions et rentes INPS de 5 % au 1er janvier 2019, 2020 et 2021
+  fascicule: mali-2019-13
+  page_constatee: 460-461
+  statut: verifie
+  verifie_le: '2026-12-03'
+  cite_par:
+  - dispositifs/retraites.yml
+- jo: Journal officiel de la République du Mali, n°36 du 31 décembre 2002
+  texte: Loi n°02-053 du 16 décembre 2002 portant Statut général des fonctionnaires — art. 111-112 (limite d'âge 55, 58, 59, 62 ans ; retraite sur demande 52, 55, 56, 58 ans)
+  fascicule: mali-2002-36
+  page_constatee: 1412
+  statut: verifie
+  verifie_le: '2026-12-03'
+  cite_par:
+  - dispositifs/retraites.yml
+- jo: Journal officiel de la République du Mali, n°23 du 20 août 2004
+  texte: Loi n°04-015 du 16 juillet 2004 modifiant l'ordonnance n°79-7/CMLN (art. 51, paiement mensuel des pensions des fonctionnaires) et loi n°04-016 (art. 74 de l'ordonnance n°33/CMLN, pensions militaires)
+  fascicule: mali-2004-23
+  page_constatee: 884-885
+  statut: verifie
+  verifie_le: '2026-12-03'
+  cite_par:
+  - dispositifs/retraites.yml
+- jo: Journal officiel de la République du Mali, n°32 du 14 septembre 2018
+  texte: Loi n°2018-053 du 11 juillet 2018 portant Code des pensions — art. 13-22 (salaire de référence des cinq dernières années, 2 % par annuité, proportionnelle ≥ 30 %), 30-33 (réversion), 73-74 (militaires), 103-104 (parlementaires 8 %/annuité, plafond 80 %), 135-143 (capitalisation, dispositions transitoires, abrogations)
+  fascicule: mali-2018-32
+  page_constatee: 1277-1278, 1282, 1284, 1287
+  statut: verifie
+  verifie_le: '2026-12-03'
+  cite_par:
+  - dispositifs/retraites.yml
+- jo: Journal officiel de la République du Mali, n°39 du 26 octobre 2018
+  texte: Décret n°2018-0707/P-RM du 4 septembre 2018 — art. 4-6 (27 et 25 ans de service pour la pension d'ancienneté, 15 ans pour la proportionnelle, 40 annuités maximum), art. 9 (effet 1er janvier 2019)
+  fascicule: mali-2018-39
+  page_constatee: 1546
+  statut: verifie
+  verifie_le: '2026-12-03'
+  cite_par:
+  - dispositifs/retraites.yml
+- jo: Journal officiel de la République du Mali, n°35 du 19 novembre 2021
+  texte: Décret n°2021-0768/PT-RM du 3 novembre 2021 — retraite complémentaire par capitalisation (art. 7-21 — part obligatoire 1 %, rente viagère, capital pour la part facultative, rendement fixé par le CA de la CMSS)
+  fascicule: mali-2021-35
+  page_constatee: 1404-1405
+  statut: verifie
+  verifie_le: '2026-12-03'
+  cite_par:
+  - dispositifs/retraites.yml
+# --- Droits d'accises (ISCP, TIPP)
+- jo: Journal officiel de la République du Mali, n°11 du 20 mai 1999
+  texte: Loi n°99-012 du 1er avril 1999 modifiant le CGI — art. 587-593 (ISCP) — intrants agricoles 5 %, cola 20 %, boissons gazeuses 10 %, alcools 50 %, tabacs 20 %, sel 50 %, essences 128 %, aviation 28 %, pétrole lampant 6 %, gazole 93 %, fuel-oils 5 %, huiles et graisses 13 %, véhicules 10 %, munitions 20 %, produits miniers 3 % ; art. 3 (effet à la promulgation)
+  fascicule: mali-1999-11
+  page_constatee: 417-423
+  statut: verifie
+  verifie_le: '2026-12-03'
+  note: Scan lu par OCR ; tous les taux vérifiés visuellement sur l'image des pages 418-422 (PDF p. 18-22). L'OCR lisait 9 % (gazole), 1 % (huiles) et 2 % (munitions) au lieu de 93 %, 13 % et 20 %.
+  cite_par:
+  - dispositifs/droits-accises.yml
+- jo: Journal officiel de la République du Mali, n°19 du 10 juillet 2000
+  texte: Décret n°00-223/P-RM du 3 mai 2000 — ISCP des engrais et pesticides 5 % → 0 %, sel 50 % → 10 %
+  fascicule: mali-2000-19
+  page_constatee: 725
+  statut: verifie
+  verifie_le: '2026-12-03'
+  note: Scan lu par OCR ; taux vérifiés visuellement sur l'image de la page 725 (PDF p. 5).
+  cite_par:
+  - dispositifs/droits-accises.yml
+- jo: Journal officiel de la République du Mali, n°25 du 10 septembre 2000
+  texte: Décret n°00-330/P-RM du 14 juillet 2000 — ISCP des voitures de tourisme (8703) 10 % → 0 %
+  fascicule: mali-2000-25
+  page_constatee: 971-972
+  statut: verifie
+  verifie_le: '2026-12-03'
+  note: Scan lu par OCR ; taux vérifiés visuellement sur l'image de la page 972 (PDF p. 12).
+  cite_par:
+  - dispositifs/droits-accises.yml
+- jo: Journal officiel de la République du Mali, n°20 du 20 juillet 2001
+  texte: Loi n°01-064 du 9 juillet 2001 modifiant le CGI — art. 587 nouveau (ISCP sans les carburants) et art. 593-1 à 593-6 (création de la TIPP, taux par arrêté)
+  fascicule: mali-2001-20
+  page_constatee: 773-774
+  statut: verifie
+  verifie_le: '2026-12-03'
+  note: Scan lu par OCR ; taux vérifiés visuellement sur l'image des pages 773-774 (PDF p. 13-14).
+  cite_par:
+  - dispositifs/droits-accises.yml
+- jo: Journal officiel de la République du Mali, n°28 du 10 octobre 2001
+  texte: Loi n°01-084 du 17 septembre 2001 modifiant le CGI — art. 587 nouveau (fourchettes de l'ISCP, taux fixés par décret)
+  fascicule: mali-2001-28
+  page_constatee: 1088
+  statut: verifie
+  verifie_le: '2026-12-03'
+  note: Scan lu par OCR ; fourchettes vérifiées visuellement sur l'image de la page 1088 (PDF p. 8).
+  cite_par:
+  - dispositifs/droits-accises.yml
+- jo: Journal officiel de la République du Mali, n°21 du 31 juillet 2002
+  texte: Décret n°02-329/P-RM du 5 juin 2002 fixant les taux de l'ISCP (cola 20 %, boissons 10 %, alcools 45 %, tabacs 25 %, parfumerie 15 %, munitions 45 %, mines 3 %)
+  fascicule: mali-2002-21
+  page_constatee: 818-819
+  statut: verifie
+  verifie_le: '2026-12-03'
+  cite_par:
+  - dispositifs/droits-accises.yml
+- jo: Journal officiel de la République du Mali, n°05 du 20 février 2004
+  texte: Loi n°04-009 du 14 janvier 2004 modifiant le CGI — art. 587 nouveau (fourchettes de l'ISCP ; armes ajoutées, parfumerie retirée)
+  fascicule: mali-2004-05
+  page_constatee: 170-171
+  statut: verifie
+  verifie_le: '2026-12-03'
+  cite_par:
+  - dispositifs/droits-accises.yml
+- jo: Journal officiel de la République du Mali, n°14 du 20 mai 2005
+  texte: Décret n°05-036/P-RM du 27 janvier 2005 fixant les taux de l'ISCP (cigarettes par gamme 25/20/15 %, alcools 45 %, armes et munitions 40 %)
+  fascicule: mali-2005-14
+  page_constatee: 528-530
+  statut: verifie
+  verifie_le: '2026-12-03'
+  cite_par:
+  - dispositifs/droits-accises.yml
+- jo: Journal officiel de la République du Mali, n°01 du 4 janvier 2008
+  texte: Décret n°07-370/P-RM du 26 septembre 2007 fixant les taux de l'ISCP (art. 240 du CGI 2006 ; taux de 2005 reconduits)
+  fascicule: mali-2008-01
+  page_constatee: 6-8
+  statut: verifie
+  verifie_le: '2026-12-03'
+  cite_par:
+  - dispositifs/droits-accises.yml
+- jo: Journal officiel de la République du Mali, n°24 du 15 juin 2012
+  texte: Décret n°2012-278/P-RM du 13 juin 2012 fixant les taux de l'ISCP (ajout sachets plastiques, marbres, lingots d'or, véhicules ≥ 13 CV à 5 %)
+  fascicule: mali-2012-24
+  page_constatee: 927-929
+  statut: verifie
+  verifie_le: '2026-12-03'
+  cite_par:
+  - dispositifs/droits-accises.yml
+- jo: Journal officiel de la République du Mali, n°18 du 10 avril 2015
+  texte: Décret n°2015-0188/P-RM du 18 mars 2015 fixant les taux de l'ISCP (alcools 50 %, tabacs 32/22 %, sachets 10 %)
+  fascicule: mali-2015-18
+  page_constatee: 702-704
+  statut: verifie
+  verifie_le: '2026-12-03'
+  cite_par:
+  - dispositifs/droits-accises.yml
+- jo: Journal officiel de la République du Mali, n°35 du 7 août 2015
+  texte: Ordonnance n°2015-024/P-RM du 6 août 2015 modifiant le CGI — art. 240 A (fourchettes de l'ISCP)
+  fascicule: mali-2015-35
+  page_constatee: 1376
+  statut: verifie
+  verifie_le: '2026-12-03'
+  cite_par:
+  - dispositifs/droits-accises.yml
+- jo: Journal officiel de la République du Mali, n°39 du 4 septembre 2015
+  texte: Décret n°2015-0548/P-RM du 6 août 2015 fixant les taux de l'ISCP (boissons non alcoolisées 12 %, alcools 50 %, tabacs 32/22 %)
+  fascicule: mali-2015-39
+  page_constatee: 1530-1533
+  statut: verifie
+  verifie_le: '2026-12-03'
+  cite_par:
+  - dispositifs/droits-accises.yml
+- jo: Journal officiel de la République du Mali, n°15 du 13 avril 2018
+  texte: Décret n°2018-0323/P-RM du 30 mars 2018 fixant les taux de l'ISCP (art. 240 A ; taux de 2015, eaux sucrées à 12 %)
+  fascicule: mali-2018-15
+  page_constatee: 594-598
+  statut: verifie
+  verifie_le: '2026-12-03'
+  cite_par:
+  - dispositifs/droits-accises.yml
+- jo: Journal officiel de la République du Mali, n°40 du 29 octobre 2018
+  texte: Décret n°2018-0738/P-RM du 21 septembre 2018 modifiant le décret n°2018-0323 (véhicules ≥ 13 CV à 10 %)
+  fascicule: mali-2018-40
+  page_constatee: 1583-1584
+  statut: verifie
+  verifie_le: '2026-12-03'
+  cite_par:
+  - dispositifs/droits-accises.yml
+- jo: Journal officiel de la République du Mali, n°31 du 30 septembre 2022
+  texte: Décret n°2022-0555/PT-RM du 20 septembre 2022 fixant les taux de l'ISCP (tabacs 37/27 %, boissons non alcoolisées 10-15 %, café, bouillons et cosmétiques 10 %)
+  fascicule: mali-2022-31
+  page_constatee: 1242-1245
+  statut: verifie
+  verifie_le: '2026-12-03'
+  cite_par:
+  - dispositifs/droits-accises.yml
+- jo: Journal officiel de la République du Mali, n°09 du 21 mars 2025
+  texte: Ordonnance n°2025-015/PT-RM du 17 mars 2025 modifiant le CGI — art. 240 nouveau (fourchettes de l'ISCP, taux minimal et maximal)
+  fascicule: mali-2025-09
+  page_constatee: 339
+  statut: verifie
+  verifie_le: '2026-12-03'
+  cite_par:
+  - dispositifs/droits-accises.yml
+- jo: Journal officiel de la République du Mali, n°31 du 21 novembre 2025
+  texte: Décret n°2025-0732/PT-RM du 29 octobre 2025 fixant les taux de l'ISCP — dispositif (réduction de 2 points pour les produits miniers sous protocole ; abrogation du décret n°2022-0555) ; annexe des taux non publiée dans le fascicule
+  fascicule: mali-2025-31
+  page_constatee: 1310
+  statut: verifie
+  verifie_le: '2026-12-03'
+  cite_par:
+  - dispositifs/droits-accises.yml
+- jo: Journal officiel de la République du Mali, n°01 du 10 janvier 2003
+  texte: Arrêté n°01-1958/MEF-SG du 10 août 2001 fixant les taux de la TIPP par axe d'approvisionnement (Dakar, Abidjan, Lomé, Cotonou), au kilogramme net
+  fascicule: mali-2003-01
+  page_constatee: 31-32
+  statut: verifie
+  verifie_le: '2026-12-03'
+  cite_par:
+  - dispositifs/droits-accises.yml
+- jo: Journal officiel de la République du Mali, n°19 du 28 juillet 2020
+  texte: Arrêté n°2020-2177/MEF-SG du 10 juin 2020 fixant les taux de la TIPP (onze axes) — annexe non publiée dans le fascicule
+  fascicule: mali-2020-19
+  page_constatee: 776
+  statut: verifie
+  verifie_le: '2026-12-03'
+  cite_par:
+  - dispositifs/droits-accises.yml
