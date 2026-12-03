@@ -49,16 +49,23 @@ etapes:
         jo: J.O. de la République du Mali n°15 du 15 août 1997, p. 634
         fascicule: mali-1997-15
 
-  - periode: disparition de l'IGR sur les salaires (entre 1997 et 2002)
+  - periode: disparition de l'IGR sur les salaires (1999, très probable)
     nature: >
       Dans le corpus, les exonérations citent « l'IGR dû au titre des traitements et salaires »
-      jusqu'en 1997, puis uniquement « l'impôt sur les traitements et salaires (ITS) » à partir de
-      2002 (p. ex. J.O. n°05 de 2002). Le texte opérant cette bascule (suppression de l'IGR,
-      généralisation de l'ITS) n'a pas pu être identifié : les fascicules 1998-2001 du corpus sont
-      des scans sans couche texte, non interrogeables par l'index plein-texte.
+      jusqu'au J.O. n°15 de 1999, puis uniquement « l'impôt sur les traitements et salaires ». La
+      loi n°99-011 du 1er avril 1999 refond le Code général des impôts : elle institue un impôt sur
+      les traitements et salaires unique, applicable à « toutes les sommes payées dans l'année aux
+      salariés par les employeurs publics et privés » (art. 1er nouveau), et abroge les articles 35
+      à 56, soit l'ancienne section II du chapitre des impôts sur le revenu (J.O. n°10 du 10 mai
+      1999, p. 362 et 365). Que ces articles abrogés aient porté l'IGR sur les salaires est très
+      probable mais non prouvé : le J.O. n'en reproduit pas le contenu (Code de 1970, hors corpus).
     statut: a_reconstituer
     textes:
-      - loi: Texte supprimant l'IGR / réformant l'ITS (vraisemblablement 1998-2001) — à reconstituer sur les scans 1998-2001 ou en bibliothèque
+      - titre: Loi n°99-011 du 1er avril 1999 portant modification du Code général des impôts
+        article: art. 1er nouveau (ITS unique) ; art. 35 à 56 abrogés
+        jo: J.O. de la République du Mali n°10 du 10 mai 1999, p. 362 et 365
+        fascicule: mali-1999-10
+        note: Contenu des articles 35 à 56 abrogés à confirmer sur le Code général des impôts de 1970.
 
   - periode: revenus 1999-2006
     nature: >
