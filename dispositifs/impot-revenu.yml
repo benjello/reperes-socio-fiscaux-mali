@@ -79,12 +79,12 @@ etapes:
       nouveau fixe la réduction pour charge de famille (marié sans enfant 10 %, 2,5 % par enfant
       jusqu'au dixième, enfant majeur infirme 10 %). C'est le barème « à sept tranches, de 0 % à
       40 % » que la réforme de 2015 remplacera.
-    date_effet: "1999-04-01"
+    date_effet: "1999-01-01"
     rupture: true
     statut: verifie
     textes:
       - titre: Loi n°99-011 du 1er avril 1999 portant modification du Code général des impôts
-        article: art. 5 à 13 (nouveaux) du CGI — barème art. 10, réductions art. 11
+        article: art. 5 à 13 (nouveaux) du CGI — barème art. 10, réductions art. 11 ; art. 2 de la loi (effet au 1er janvier 1999 pour les traitements et salaires)
         jo: J.O. de la République du Mali n°10 du 10 mai 1999, p. 363-364 (barème p. 364)
         fascicule: mali-1999-10
         url: https://sgg-mali.ml/JO/1999/mali-jo-1999-10.pdf

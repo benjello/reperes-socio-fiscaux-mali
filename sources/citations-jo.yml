@@ -454,3 +454,149 @@ citations:
   verifie_le: '2026-12-03'
   cite_par:
   - dispositifs/cotisations-sociales.yml
+# --- Dépouillement SMIG et impôt sur les sociétés (2026-12-03, hors ligne ; docs/notes/depouillement-smig-is.md)
+- jo: Journal officiel de la République du Mali, n°20 du 20 juillet 2004
+  texte: Décret n°04-253/P-RM du 5 juillet 2004 fixant le SMIG — taux horaire 164,19 FCFA, taux mensuel 28 460 FCFA (agricole et non agricole) ; hors ITS ; abroge le décret n°94-383
+  fascicule: mali-2004-20
+  page_constatee: 792-793
+  statut: verifie
+  verifie_le: '2026-12-03'
+  note: Couche texte native.
+  cite_par:
+  - dispositifs/smig.yml
+  - data/smig.csv
+- jo: Journal officiel de la République du Mali, n°25 du 29 mai 2015
+  texte: Décret n°2015-0363/P-RM du 19 mai 2015 fixant le SMIG — 201,92 FCFA/h et 35 000 FCFA/mois au 1er janvier 2015 ; 230,77 FCFA/h et 40 000 FCFA/mois au 1er janvier 2016 ; abroge le décret n°04-253
+  fascicule: mali-2015-25
+  page_constatee: 972-973
+  statut: verifie
+  verifie_le: '2026-12-03'
+  note: Couche texte native.
+  cite_par:
+  - dispositifs/smig.yml
+  - data/smig.csv
+- jo: Journal officiel de la République du Mali, n°07 du 11 mars 2022
+  texte: Décret n°2022-0125/PT-RM du 4 mars 2022 (application du Code du travail) — allocation d'apprentissage en % du SMIG (art. D.7-8) ; salaire minimum de la catégorie I à 40 000 FCFA/mois (art. D.86-10)
+  fascicule: mali-2022-07
+  page_constatee: 252-253
+  statut: verifie
+  verifie_le: '2026-12-03'
+  cite_par:
+  - dispositifs/smig.yml
+- jo: Journal officiel de la République du Mali, n°10 du 10 avril 2003
+  texte: Visa du décret n°94-383/P-RM du 2 décembre 1994 fixant le SMIG et le SMAG (texte et montants hors corpus)
+  fascicule: mali-2003-10
+  page_constatee: 2166
+  statut: verifie
+  verifie_le: '2026-12-03'
+  cite_par:
+  - dispositifs/smig.yml
+  - data/smig.csv
+- jo: Journal officiel de la République du Mali, n°10 du 10 mai 1999
+  texte: Loi n°99-011 du 1er avril 1999 modifiant le CGI — art. 199 (institution de l'IS), art. 201 (taux 35 % sociétés, 25 % particuliers), art. 204 (minimum forfaitaire 0,75 % du CA HT) ; art. 2 de la loi (effet sur les bénéfices des exercices clos en 1998)
+  fascicule: mali-1999-10
+  page_constatee: 381 et 392
+  statut: verifie
+  verifie_le: '2026-12-03'
+  note: Scan lu par OCR ; 25 %, 35 %, 0,75 %, 30 millions et la date d'effet vérifiés visuellement sur l'image des pages 381 (PDF p. 21) et 392 (PDF p. 32).
+  cite_par:
+  - dispositifs/impot-societes.yml
+- jo: Journal officiel de la République du Mali, n°28 du 10 octobre 2001
+  texte: Loi n°01-084 du 17 septembre 2001 modifiant le CGI — art. 210 nouveau renvoyant à « l'imposition forfaitaire prévue à l'article 204 »
+  fascicule: mali-2001-28
+  page_constatee: 1084
+  statut: verifie
+  verifie_le: '2026-12-03'
+  note: Scan lu par OCR ; aucun chiffre repris.
+  cite_par:
+  - dispositifs/impot-societes.yml
+- jo: Journal officiel de la République du Mali, n°03 du 31 janvier 2002
+  texte: Loi n°02-005 du 18 janvier 2002 modifiant le CGI — art. 201 nouveau (« Le taux de l'impôt est fixé à 35 % ») ; art. 224 nouveau (retenue-acompte IBIC/IS 10 %, 20 % sur honoraires)
+  fascicule: mali-2002-03
+  page_constatee: 88
+  statut: verifie
+  verifie_le: '2026-12-03'
+  cite_par:
+  - dispositifs/impot-societes.yml
+- jo: Journal officiel de la République du Mali, n°05 du 20 février 2004
+  texte: Loi n°04-009 du 14 janvier 2004 modifiant le CGI — art. 224 nouveau (retenue de 17,5 %, « minimum de perception » au titre de l'IBIC ou de l'IS)
+  fascicule: mali-2004-05
+  page_constatee: 168
+  statut: verifie
+  verifie_le: '2026-12-03'
+  cite_par:
+  - dispositifs/impot-societes.yml
+- jo: Journal officiel de la République du Mali, n°30 du 31 octobre 2005
+  texte: Loi n°05-048 du 18 août 2005 modifiant le CGI — réel simplifié, art. 185-9 (taux 35 %, application de l'art. 204)
+  fascicule: mali-2005-30
+  page_constatee: 1172-1173
+  statut: verifie
+  verifie_le: '2026-12-03'
+  cite_par:
+  - dispositifs/impot-societes.yml
+- jo: Journal officiel de la République du Mali, n°11 du 15 juin 1997
+  texte: Arrêté n°97-0501/MFC-SG du 7 avril 1997 exonérant la société PMU-Mali de l'impôt minimum forfaitaire (IMF)
+  fascicule: mali-1997-11
+  page_constatee: 447
+  statut: verifie
+  verifie_le: '2026-12-03'
+  cite_par:
+  - dispositifs/impot-societes.yml
+- jo: Journal officiel de la République du Mali, n°02 du 9 janvier 2009
+  texte: Arrêté n°07-1559/MEF-SG du 20 juin 2007 (PMU-Mali) — exonération de « l'impôt forfaitaire de 0,75 % du chiffre d'affaires » et de l'IS à hauteur de 75 % du bénéfice fiscal
+  fascicule: mali-2009-02
+  page_constatee: 71
+  statut: verifie
+  verifie_le: '2026-12-03'
+  note: Indice indirect du maintien du minimum de 0,75 % en 2007 ; ne remplace pas le texte du CGI 2006.
+  cite_par:
+  - dispositifs/impot-societes.yml
+- jo: Journal officiel de la République du Mali, n°28 du 9 juillet 2010
+  texte: Loi n°10-014 du 31 mai 2010 modifiant le CGI 2006 — art. 47, 49, 51, 55, 74, 80, 81, 87 (assiette de l'IS ; taux non modifié)
+  fascicule: mali-2010-28
+  page_constatee: 1082-1094
+  statut: verifie
+  verifie_le: '2026-12-03'
+  note: Scan lu par OCR ; aucun chiffre repris.
+  cite_par:
+  - dispositifs/impot-societes.yml
+- jo: Journal officiel de la République du Mali, n°26 du 20 septembre 2004
+  texte: Loi n°04-037 du 2 août 2004 (hydrocarbures) — art. 53, IBIC des titulaires de conventions pétrolières à 35 %
+  fascicule: mali-2004-26
+  page_constatee: 1011
+  statut: verifie
+  verifie_le: '2026-12-03'
+  cite_par:
+  - dispositifs/impot-societes.yml
+- jo: Journal officiel de la République du Mali, n°13 du 30 mars 2012
+  texte: Loi n°2012-016 du 27 février 2012 portant Code des investissements — IBIC-IS réduit à 25 % (7, 10 ou 15 ans) ; exonération de l'IMF des exercices déficitaires
+  fascicule: mali-2012-13
+  page_constatee: 484-486
+  statut: verifie
+  verifie_le: '2026-12-03'
+  cite_par:
+  - dispositifs/impot-societes.yml
+- jo: Journal officiel de la République du Mali, n°36 du 30 octobre 2019
+  texte: Ordonnance n°2019-022/P-RM du 27 septembre 2019 portant Code minier — art. 117, IBIC-IS à 25 % pendant trois ans
+  fascicule: mali-2019-36
+  page_constatee: 1397
+  statut: verifie
+  verifie_le: '2026-12-03'
+  cite_par:
+  - dispositifs/impot-societes.yml
+- jo: Journal officiel de la République du Mali, n°22 du 1er septembre 2023
+  texte: Loi n°2023-040 du 29 août 2023 portant Code minier — art. 139, IBIC ou IS à 25 % pendant trois ans
+  fascicule: mali-2023-22
+  page_constatee: 881
+  statut: verifie
+  verifie_le: '2026-12-03'
+  cite_par:
+  - dispositifs/impot-societes.yml
+- jo: Journal officiel de la République du Mali, n°03 du 7 février 2025
+  texte: Ordonnance n°2025-006/PT-RM du 7 février 2025 modifiant le CGI — contribution spéciale de solidarité de 0,5 % du CA HT des entreprises à l'IBIC ou à l'IS (art. 1er à 6)
+  fascicule: mali-2025-03
+  page_constatee: 89-90
+  statut: verifie
+  verifie_le: '2026-12-03'
+  cite_par:
+  - dispositifs/impot-societes.yml
