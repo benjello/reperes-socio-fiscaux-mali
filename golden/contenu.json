@@ -1,5 +1,5 @@
 {
- "n_pages": 11,
+ "n_pages": 14,
  "pages": {
   "fr/comment-constitue.html": {
    "empreinte": "6a0196d128253bbc6a6303382632a171dbb60312",
@@ -97,6 +97,17 @@
     "Base législative"
    ]
   },
+  "fr/fiscalite/_impot_societes.html": {
+   "empreinte": "943b6d2a71aac2dcf71958eec08560cc2aa211ee",
+   "figures": 0,
+   "n_cellules": 27,
+   "titres": [
+    "Table des matières",
+    "3 L’impôt sur les sociétés",
+    "3.1 Continuités et ruptures",
+    "Base législative"
+   ]
+  },
   "fr/fiscalite/_impots_indirects.html": {
    "empreinte": "3b981766d877efef45220e121b26bcb81e38acaf",
    "figures": 3,
@@ -123,14 +134,37 @@
    ]
   },
   "fr/index.html": {
-   "empreinte": "b3d905ae2bb47ec0b7716679e224b818ad126e11",
+   "empreinte": "ea258f1726c2ec511ea633da01ebf9af0e22da30",
    "figures": 0,
    "n_cellules": 0,
    "titres": [
     "Repères socio-fiscaux — Mali",
     "Les parties",
     "I. Les prélèvements",
-    "II. La protection sociale"
+    "II. La protection sociale",
+    "III. Le marché du travail"
+   ]
+  },
+  "fr/marche-travail/_salaire_minimum.html": {
+   "empreinte": "a70a94a38adc1ac76f17668330c802c7f5d176a3",
+   "figures": 1,
+   "n_cellules": 21,
+   "titres": [
+    "Table des matières",
+    "1 Le salaire minimum",
+    "1.1 Le montant dans le temps",
+    "1.2 Continuités et ruptures",
+    "Base législative"
+   ]
+  },
+  "fr/marche-travail/index.html": {
+   "empreinte": "0dc73cc0e0954f85126bfd05fc3ff5f83186d564",
+   "figures": 0,
+   "n_cellules": 0,
+   "titres": [
+    "Table des matières",
+    "Le marché du travail",
+    "Présentation"
    ]
   },
   "index.html": {

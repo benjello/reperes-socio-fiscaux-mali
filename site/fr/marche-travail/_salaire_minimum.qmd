@@ -1,0 +1,61 @@
+# Le salaire minimum {#sec-smig}
+
+```{python}
+#| echo: false
+from socle import dispositif
+from socle.quarto import racine
+from IPython.display import Markdown
+disp = dispositif.charger(racine() / "dispositifs" / "smig.yml")
+```
+
+Le **salaire minimum interprofessionnel garanti** (SMIG) est le plancher légal de rémunération des salariés. Il est fixé par décret et revalorisé par paliers.
+
+## Le montant dans le temps
+
+```{python}
+#| echo: false
+#| label: fig-smig
+#| fig-cap: "Le salaire minimum interprofessionnel garanti mensuel (FCFA), montants établis sur les textes"
+import csv
+import matplotlib.pyplot as plt
+from datetime import date
+lignes = list(csv.DictReader(open(racine() / "data" / "smig.csv", encoding="utf-8")))
+pts = []
+for l in lignes:
+    d = l.get("date_effet") or l.get("debut")
+    v = l.get("montant_mensuel") or l.get("smig_mensuel_fcfa")
+    if d and v and l.get("statut", "verifie") == "verifie":
+        pts.append((date.fromisoformat(d[:10]), float(v)))
+pts.sort()
+fig, ax = plt.subplots(figsize=(7, 3.2))
+if pts:
+    xs = [p[0] for p in pts] + [date(2026, 12, 31)]
+    ys = [p[1] for p in pts] + [pts[-1][1]]
+    ax.step(xs, ys, where="post", color="#1a5276")
+    ax.plot(xs[:-1], ys[:-1], "o", color="#1a5276", ms=4)
+    for x, y in pts:
+        ax.annotate(f"{int(y):,}".replace(",", "\u202f"), (x, y), textcoords="offset points",
+                    xytext=(0, 6), ha="center", fontsize=8)
+ax.set_ylabel("FCFA par mois")
+ax.set_ylim(0, max([p[1] for p in pts] or [1]) * 1.2)
+ax.spines[["top", "right"]].set_visible(False)
+plt.tight_layout()
+plt.show()
+```
+
+## Continuités et ruptures
+
+Les étapes sont datées et rattachées à leur texte ; celles qui n'ont pas pu être établies sur le
+texte même sont signalées comme restant à reconstituer.
+
+```{python}
+#| output: asis
+Markdown(dispositif.chronologie_md(disp))
+```
+
+## Base législative {.unnumbered}
+
+```{python}
+#| output: asis
+Markdown(dispositif.base_legislative_md(disp))
+```

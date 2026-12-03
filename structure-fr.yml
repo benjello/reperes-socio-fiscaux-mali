@@ -48,6 +48,7 @@ parties:
     - index.qmd
     - _impot_revenu.qmd
     - _impots_indirects.qmd
+    - _impot_societes.qmd
     annexes:
     - _annexe_comptes_nation.qmd
     - _annexe_lois_finances.qmd
@@ -64,4 +65,12 @@ parties:
     chapitres:
     - index.qmd
     - _cotisations.qmd
-
+- titre: III. Le marché du travail
+  resume: 'Le salaire minimum : montants successifs et textes qui les fixent.'
+  volumes:
+  - slug: marche-travail
+    titre: Le marché du travail
+    resume: 'Le salaire minimum interprofessionnel garanti, ses revalorisations et leurs textes.'
+    chapitres:
+    - index.qmd
+    - _salaire_minimum.qmd

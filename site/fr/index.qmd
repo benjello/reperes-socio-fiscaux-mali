@@ -27,4 +27,12 @@ Ce que financent les cotisations sociales : assurance maladie obligatoire, retra
 
   Les taux de cotisation par régime — assurance maladie obligatoire (2010), retraites des agents publics (CRM puis CMSS), accidents du travail, emploi —, chacun rattaché à son texte au Journal officiel, et ce qui reste à reconstituer.
 
+### III. Le marché du travail
+
+Le salaire minimum : montants successifs et textes qui les fixent.
+
+- [Le marché du travail](./marche-travail/)
+
+  Le salaire minimum interprofessionnel garanti, ses revalorisations et leurs textes.
+
 :::

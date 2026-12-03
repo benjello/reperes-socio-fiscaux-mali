@@ -13,6 +13,7 @@ book:
   - index.qmd
   - _impot_revenu.qmd
   - _impots_indirects.qmd
+  - _impot_societes.qmd
   appendices:
   - _annexe_comptes_nation.qmd
   - _annexe_lois_finances.qmd
