@@ -1,0 +1,172 @@
+# Dispositif « droits d'enregistrement et de timbre » du Mali — étapes datées et textes.
+# Validé par socle.dispositif. statut : verifie | annonce | a_reconstituer.
+# Dates = entrée en vigueur (date de promulgation quand la loi le prévoit ou à défaut de clause).
+# Lignée reconstituée hors ligne sur le corpus JO local (2026-12-03) : voir
+# docs/notes/depouillement-pf-enregistrement-foncier.md. Les droits d'enregistrement et de timbre
+# font partie du Code général des impôts (CGI 1970 : art. 596 et suivants ; CGI 2006 : art. 270 et
+# suivants pour les mutations, 373 et suivants pour le timbre).
+# Les clés `fascicule`, `page` et `note` des textes sont des compléments de traçabilité, ignorés par
+# le modèle socle.dispositif. Pour les fascicules lus par OCR (mali-1999-10, mali-2001-28,
+# mali-2001-34, mali-2010-28), chaque chiffre cité a été vérifié visuellement sur l'image de la page.
+# Sources nationales uniquement.
+
+id: droits-enregistrement
+titre: Droits d'enregistrement (mutations, baux, actes de sociétés) et droits de timbre
+etapes:
+  - periode: 1970 - mars 1999
+    nature: >
+      Sous le Code général des impôts de 1970 (ordonnance n°6/CMLN du 27 février 1970), les
+      droits d'enregistrement figurent au CGI (articles 596 et suivants), mais la rédaction
+      d'origine et ses modifications antérieures à 1999 ne sont pas publiées dans le corpus. Taux
+      des mutations, baux et actes de sociétés de cette période à reconstituer.
+    statut: a_reconstituer
+    textes:
+      - titre: Ordonnance n°6/CMLN du 27 février 1970 portant Code général des impôts
+        note: Hors corpus ; livre de l'enregistrement et du timbre à retrouver.
+
+  - periode: à compter du 1er avril 1999
+    nature: >
+      La loi n°99-011 du 1er avril 1999 réécrit plusieurs articles (effet à la date de promulgation
+      pour les impôts autres que les impôts sur le revenu, art. 2). **Mutations d'immeubles** (art.
+      659) : ventes, adjudications, cessions et autres actes translatifs de propriété ou d'usufruit
+      de « biens immeubles domaniaux » assujettis à un droit de **15 %**, réduit à **7 %** pour les
+      immeubles à usage d'habitation sans titre foncier ; **5 %** pour les acquisitions par les
+      banques ou établissements financiers au terme d'une adjudication infructueuse qu'ils ont
+      engagée (art. 659 bis) ; fractionnement possible notamment si le droit de mutation atteint
+      2 400 000 F (art. 671). **Actes de sociétés** (art. 761) : droit fixe de **6 000 F** pour la
+      formation ou la prorogation de sociétés sans transmission de biens, les augmentations de
+      capital et fusions, les cessions d'actions ou de parts et d'obligations négociables. Cessions
+      de créances à terme : **2 %** (art. 796). Marchés et adjudications au rabais : **3 %** (art.
+      810). Droit fixe de 6 000 F pour certains jugements (art. 790). Droit de **timbre** sur les
+      intentions d'exportation d'or et de coton et les transferts de fonds : 600 F par 50 000 F
+      jusqu'à 500 000 F, 3 000 F par 500 000 F au-delà (art. 993).
+    date_effet: "1999-04-01"
+    statut: verifie
+    textes:
+      - titre: Loi n°99-011 du 1er avril 1999 portant modification du Code général des impôts
+        article: art. 659, 659 bis, 671, 761, 790, 796, 810, 993 nouveaux du CGI ; art. 2 de la loi (effet)
+        jo: J.O. de la République du Mali n°10 du 10 mai 1999, p. 391-392
+        fascicule: mali-1999-10
+        url: https://sgg-mali.ml/JO/1999/mali-jo-1999-10.pdf
+        note: >
+          Fascicule lu par OCR ; 15 %, 7 %, 5 %, 2 400 000 F, 6 000 F, 2 %, 3 %, tarifs du timbre et
+          clause d'effet vérifiés visuellement sur l'image des pages 391-392 (PDF p. 31-32). Le mot
+          « domaniaux » est bien imprimé (art. 659) ; sa portée exacte est à éclaircir.
+
+  - periode: à compter du 17 septembre 2001 (baux)
+    nature: >
+      La loi n°01-084 du 17 septembre 2001 assujettit au droit de **3 %**, lorsque leur durée est
+      limitée, les baux, sous-baux et prorogations de baux d'immeubles, de fonds de commerce et
+      d'autres biens meubles, ainsi que les baux de biens domaniaux ; le droit est perçu sur le
+      montant cumulé de toutes les années (art. 782). Les contrats de crédit-bail ou de leasing
+      sont enregistrés au droit fixe de **6 000 F** (art. 782 et 790). Pas de clause d'effet :
+      date de promulgation retenue.
+    date_effet: "2001-09-17"
+    statut: verifie
+    textes:
+      - titre: Loi n°01-084 du 17 septembre 2001 portant modification de certaines dispositions du Code général des impôts
+        article: art. 782 et 790 nouveaux du CGI
+        jo: J.O. de la République du Mali n°28 du 10 octobre 2001, p. 1089
+        fascicule: mali-2001-28
+        url: https://sgg-mali.ml/JO/2001/mali-jo-2001-28.pdf
+        note: Fascicule lu par OCR (couche tronquée) ; texte et taux (3 %, 6 000 F) lus sur l'image de la page 1089 (PDF p. 9).
+
+  - periode: à compter de décembre 2001 (logements)
+    nature: >
+      La loi n°01-105 du 10 décembre 2001 relative au financement de l'habitat soumet les actes
+      translatifs à titre onéreux d'immeubles à usage exclusif d'habitation à des droits de mutation
+      progressifs : **2 %** jusqu'à 8 000 000 F CFA, **5 %** de 8 à 15 millions, **10 %** de 15 à 30
+      millions, **15 %** au-delà de 30 millions ; plafond de **5 %** pour l'acquéreur d'un terrain
+      destiné à la construction d'au moins deux logements à vendre. Exonérations : immeuble neuf
+      bâti vendu par un assujetti à la TVA ; dation en paiement au profit d'un prêteur (art. 15-16).
+      Inscription au livre foncier d'une sûreté réelle : **0,2 %** au budget + **0,1 %**
+      d'émoluments du conservateur (art. 17).
+    date_effet: "2001-12-10"
+    rupture: true
+    statut: verifie
+    textes:
+      - titre: Loi n°01-105 du 10 décembre 2001 relative au financement de l'habitat
+        article: art. 14 à 20
+        jo: J.O. de la République du Mali n°34 du 10 décembre 2001, p. 1327-1328
+        fascicule: mali-2001-34
+        url: https://sgg-mali.ml/JO/2001/mali-jo-2001-34.pdf
+        note: Fascicule lu par OCR ; seuils et taux (2/5/10/15 %, 8, 15 et 30 millions, 0,2 % et 0,1 %) vérifiés visuellement sur l'image des pages 1327-1328 (PDF p. 7-8).
+
+  - periode: à compter de janvier 2002 (papier timbré)
+    nature: >
+      La loi n°02-005 du 18 janvier 2002 fixe le prix des papiers timbrés et le droit de timbre de
+      dimension : papier registre **6 000 F**, papier normal **3 000 F**, « demi-reliure de papier normal » **1 500 F** ;
+      correspondances à l'Administration : 500 F (demandes d'attribution de terrain) ou 200 F (art.
+      927 nouveau).
+    date_effet: "2002-01-18"
+    statut: verifie
+    textes:
+      - titre: Loi n°02-005 du 18 janvier 2002 portant modification du Code général des impôts
+        article: art. 927 nouveau du CGI
+        jo: J.O. de la République du Mali n°03 du 31 janvier 2002, p. 88
+        fascicule: mali-2002-03
+        url: https://sgg-mali.ml/JO/2002/mali-jo-2002-03.pdf
+
+  - periode: CGI 2006 (exercice 2007 et suivants) — recodification
+    nature: >
+      Le CGI de 2006 (loi n°06-067) recodifie l'enregistrement et le timbre (mutations : art. 270 et
+      suivants ; timbre : art. 373 et suivants), mais le J.O. n°05 de 2007 ne le publie que par
+      extrait. Taux des baux, des actes de sociétés et sort du barème « habitation » de la loi
+      n°01-105 dans le nouveau code : à reconstituer.
+    date_effet: "2007-01-01"
+    statut: a_reconstituer
+    textes:
+      - titre: Loi n°06-067 du 29 décembre 2006 portant Code général des impôts
+        jo: J.O. de la République du Mali n°05 du 20 février 2007, p. 179-180 (publication par extrait)
+        fascicule: mali-2007-05
+        url: https://sgg-mali.ml/JO/2007/mali-jo-2007-05.pdf
+        note: Livre de l'enregistrement et du timbre non publié dans ce fascicule.
+
+  - periode: à compter du 31 mai 2010 (mutations)
+    nature: >
+      La loi n°10-014 du 31 mai 2010 réécrit l'article 270 du CGI : droit de **15 %** sur les
+      mutations à titre onéreux de « biens immeubles domaniaux » (même formule qu'en 1999), ramené à
+      **7 %** pour les immeubles d'habitation sans titre foncier, **et désormais** pour les immeubles
+      acquis par crédit-bail aux fins d'exploitation et les immeubles d'exploitation inscrits à
+      l'actif du bilan des entreprises.
+    date_effet: "2010-05-31"
+    rupture: true
+    statut: verifie
+    textes:
+      - titre: Loi n°10-014 du 31 mai 2010 portant modification de la loi n°06-067 du 29 décembre 2006 portant Code général des impôts
+        article: art. 270 nouveau du CGI
+        jo: J.O. de la République du Mali n°28 du 9 juillet 2010, p. 1093-1094
+        fascicule: mali-2010-28
+        url: https://sgg-mali.ml/JO/2010/mali-jo-2010-28.pdf
+        note: Fascicule lu par OCR ; 15 % et 7 % vérifiés visuellement sur l'image des pages 1093-1094 (PDF p. 13-14).
+
+  - periode: à compter de juillet 2015 (timbre proportionnel)
+    nature: >
+      L'ordonnance n°2015-019/P-RM du 30 juillet 2015 étend le droit de timbre au support
+      électronique (art. 373) et fixe le tarif du droit proportionnel de timbre sur les effets de
+      commerce, billets et transferts de fonds à **0,60 %**, ramené à **0,33 %** pour les transferts
+      de fonds à l'étranger (art. 380 et 384) ; le timbre sur les intentions d'exportation d'or et
+      de coton reste à 600 F par 50 000 F puis 3 000 F par 500 000 F (art. 425).
+    date_effet: "2015-07-30"
+    statut: verifie
+    textes:
+      - titre: Ordonnance n°2015-019/P-RM du 30 juillet 2015 portant modification de la loi n°06-067 du 29 décembre 2006, modifiée, portant Code général des impôts
+        article: art. 373, 380, 384 et 425 nouveaux du CGI
+        jo: J.O. de la République du Mali n°35 du 7 août 2015, p. 1373
+        fascicule: mali-2015-35
+        url: https://sgg-mali.ml/JO/2015/mali-jo-2015-35.pdf
+
+  - periode: à compter de mars 2025 (timbre à l'exportation)
+    nature: >
+      L'ordonnance n°2025-015/PT-RM du 17 mars 2025 remplace le tarif par tranche du timbre sur les
+      intentions d'exportation, étendu aux produits miniers et au coton : **1,2 %** jusqu'à
+      500 000 F CFA, **0,6 %** au-delà (art. 425 nouveau).
+    date_effet: "2025-03-17"
+    rupture: true
+    statut: verifie
+    textes:
+      - titre: Ordonnance n°2025-015/PT-RM du 17 mars 2025 portant modification de la loi n°06-067 du 29 décembre 2006, modifiée, portant Code général des impôts
+        article: art. 425 nouveau du CGI
+        jo: J.O. de la République du Mali n°09 du 21 mars 2025, p. 339-340
+        fascicule: mali-2025-09
+        url: https://sgg-mali.ml/JO/2025/mali-jo-2025-09.pdf

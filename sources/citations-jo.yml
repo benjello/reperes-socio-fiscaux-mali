@@ -600,3 +600,199 @@ citations:
   verifie_le: '2026-12-03'
   cite_par:
   - dispositifs/impot-societes.yml
+# --- Prestations familiales, droits d'enregistrement, taxe foncière (dépouillement hors ligne 2026-12-03,
+#     docs/notes/depouillement-pf-enregistrement-foncier.md)
+- jo: Journal officiel de la République du Mali, n°10 du 10 mai 1999
+  texte: Loi n°99-011 du 1er avril 1999 modifiant le CGI — art. 3 nouveau (allocations familiales affranchies de l'ITS)
+  fascicule: mali-1999-10
+  page_constatee: 362
+  statut: verifie
+  verifie_le: '2026-12-03'
+  note: Scan lu par OCR ; aucun chiffre repris.
+  cite_par:
+  - dispositifs/prestations-familiales.yml
+- jo: Journal officiel de la République du Mali, n°23 du 15 décembre 1998
+  texte: Loi n°98-044 du 3 août 1998 portant attribution d'allocations familiales à des fonctionnaires et agents des forces armées et de sécurité admis au programme de départ volontaire (art. 1er et 2, effet au 1er janvier 1997)
+  fascicule: mali-1998-23
+  page_constatee: 1013
+  statut: verifie
+  verifie_le: '2026-12-03'
+  note: Scan lu par OCR ; date d'effet vérifiée visuellement sur l'image de la page 1013 (PDF p. 23).
+  cite_par:
+  - dispositifs/prestations-familiales.yml
+- jo: Journal officiel de la République du Mali, n°10 du 10 avril 2003
+  texte: Décret n°03-110/P-RM du 20 mars 2003 portant revalorisation des prestations familiales (INPS) — prime de premier établissement 9 155 FCFA, allocations prénatale et de maternité 915 FCFA/mois, allocation familiale 1 000 FCFA/mois ; effet au 1er avril 2003
+  fascicule: mali-2003-10
+  page_constatee: 2166-2167
+  statut: verifie
+  verifie_le: '2026-12-03'
+  cite_par:
+  - dispositifs/prestations-familiales.yml
+- jo: Journal officiel de la République du Mali, n°01 du 10 janvier 2004
+  texte: Loi n°03-036 du 30 décembre 2003 portant modification du Code de prévoyance sociale — maintien des allocations familiales aux pensionnés et aux enfants des assurés décédés
+  fascicule: mali-2004-01
+  page_constatee: 3-4
+  statut: verifie
+  verifie_le: '2026-12-03'
+  cite_par:
+  - dispositifs/prestations-familiales.yml
+- jo: Journal officiel de la République du Mali, n°09 du 31 mars 2005
+  texte: Décret n°04-567/P-RM du 8 décembre 2004 (assurance volontaire INPS) — prestations familiales, art. 20 et 23 à 34 (stage de deux trimestres, enfants de plus d'un an et de moins de 14 ans, 18 ans en apprentissage, 21 ans pour études ou infirmité ; allocations prénatales et de maternité)
+  fascicule: mali-2005-09
+  page_constatee: 330-331
+  statut: verifie
+  verifie_le: '2026-12-03'
+  note: Scan lu par OCR ; âges et fractions vérifiés visuellement sur l'image des pages 330-331 (PDF p. 10-11) ; titre courant de la p. 331 erroné (« 20 Janvier 2002 »).
+  cite_par:
+  - dispositifs/prestations-familiales.yml
+- jo: Journal officiel de la République du Mali, n°44 du 31 octobre 2008
+  texte: Décret n°08-530/P-RM du 18 septembre 2008 portant fixation du taux des allocations familiales — 1 500 FCFA par mois et par enfant à compter du 1er juillet 2008
+  fascicule: mali-2008-44
+  page_constatee: 1728-1729
+  statut: verifie
+  verifie_le: '2026-12-03'
+  note: Titre courant de la p. 1729 erroné (« 30 Novembre 2006 »).
+  cite_par:
+  - dispositifs/prestations-familiales.yml
+- jo: Journal officiel de la République du Mali, n°22 du 8 mai 2015
+  texte: Liste de projets de textes mentionnant le « projet de décret fixant le taux des allocations familiales »
+  fascicule: mali-2015-22
+  page_constatee: 848
+  statut: verifie
+  verifie_le: '2026-12-03'
+  cite_par:
+  - dispositifs/prestations-familiales.yml
+- jo: Journal officiel de la République du Mali, n°25 du 29 mai 2015
+  texte: Décret n°2015-0362/P-RM du 19 mai 2015 fixant le taux des allocations familiales — 3 500 FCFA par mois et par enfant, 4 000 FCFA par enfant vivant avec un handicap, à compter du 1er juillet 2015 ; abroge le décret n°08-530
+  fascicule: mali-2015-25
+  page_constatee: 972
+  statut: verifie
+  verifie_le: '2026-12-03'
+  cite_par:
+  - dispositifs/prestations-familiales.yml
+- jo: Journal officiel de la République du Mali, n°27 du 1er juillet 2016
+  texte: Décret n°2016-0415/P-RM du 14 juin 2016 (indemnités et allocations des fonctionnaires de la Protection civile), art. 31-32 — allocations familiales selon le statut général des fonctionnaires
+  fascicule: mali-2016-27
+  page_constatee: 1068
+  statut: verifie
+  verifie_le: '2026-12-03'
+  cite_par:
+  - dispositifs/prestations-familiales.yml
+- jo: Journal officiel de la République du Mali, n°32 du 14 septembre 2018
+  texte: Loi n°2018-053 du 11 juillet 2018 portant Code des pensions des fonctionnaires, art. 26 — allocations familiales ajoutées aux pensions
+  fascicule: mali-2018-32
+  page_constatee: 1277
+  statut: verifie
+  verifie_le: '2026-12-03'
+  cite_par:
+  - dispositifs/prestations-familiales.yml
+- jo: Journal officiel de la République du Mali, n°10 du 10 mai 1999
+  texte: Loi n°99-011 du 1er avril 1999 modifiant le CGI — enregistrement et timbre, art. 659 (mutations 15 %, 7 % habitation sans titre foncier), 659 bis (5 %), 671, 761 (actes de sociétés, droit fixe 6 000 F), 790, 796 (2 %), 810 (3 %), 993 (timbre à l'exportation) ; art. 2 (effet à la promulgation)
+  fascicule: mali-1999-10
+  page_constatee: 391-392
+  statut: verifie
+  verifie_le: '2026-12-03'
+  note: Scan lu par OCR ; tous les taux et montants vérifiés visuellement sur l'image des pages 391-392 (PDF p. 31-32).
+  cite_par:
+  - dispositifs/droits-enregistrement.yml
+- jo: Journal officiel de la République du Mali, n°28 du 10 octobre 2001
+  texte: Loi n°01-084 du 17 septembre 2001 modifiant le CGI — art. 782 nouveau (baux à durée limitée 3 %, crédit-bail au droit fixe) et 790 nouveau (droit fixe 6 000 F)
+  fascicule: mali-2001-28
+  page_constatee: 1089
+  statut: verifie
+  verifie_le: '2026-12-03'
+  note: Scan lu par OCR (couche tronquée à gauche) ; texte et taux lus sur l'image de la page 1089 (PDF p. 9).
+  cite_par:
+  - dispositifs/droits-enregistrement.yml
+- jo: Journal officiel de la République du Mali, n°34 du 10 décembre 2001
+  texte: Loi n°01-105 du 10 décembre 2001 relative au financement de l'habitat, art. 14 à 20 — droits de mutation progressifs sur les logements (2/5/10/15 %), exonérations, inscription des sûretés (0,2 % + 0,1 %)
+  fascicule: mali-2001-34
+  page_constatee: 1327-1328
+  statut: verifie
+  verifie_le: '2026-12-03'
+  note: Scan lu par OCR (index « telecharge », OCR présent) ; seuils et taux vérifiés visuellement sur l'image des pages 1327-1328 (PDF p. 7-8).
+  cite_par:
+  - dispositifs/droits-enregistrement.yml
+- jo: Journal officiel de la République du Mali, n°03 du 31 janvier 2002
+  texte: Loi n°02-005 du 18 janvier 2002 modifiant le CGI — art. 927 nouveau (papier timbré 6 000 / 3 000 / 1 500 F ; correspondances 500 / 200 F)
+  fascicule: mali-2002-03
+  page_constatee: 88
+  statut: verifie
+  verifie_le: '2026-12-03'
+  cite_par:
+  - dispositifs/droits-enregistrement.yml
+- jo: Journal officiel de la République du Mali, n°28 du 9 juillet 2010
+  texte: Loi n°10-014 du 31 mai 2010 modifiant le CGI — art. 270 nouveau (mutations d'immeubles 15 %, ramené à 7 % pour l'habitation sans titre foncier, le crédit-bail et les immeubles d'exploitation)
+  fascicule: mali-2010-28
+  page_constatee: 1093-1094
+  statut: verifie
+  verifie_le: '2026-12-03'
+  note: Scan lu par OCR ; 15 % et 7 % vérifiés visuellement sur l'image des pages 1093-1094 (PDF p. 13-14).
+  cite_par:
+  - dispositifs/droits-enregistrement.yml
+- jo: Journal officiel de la République du Mali, n°35 du 7 août 2015
+  texte: Ordonnance n°2015-019/P-RM du 30 juillet 2015 modifiant le CGI — art. 373, 380, 384 (timbre proportionnel 0,60 %, 0,33 % transferts à l'étranger) et 425 (timbre à l'exportation)
+  fascicule: mali-2015-35
+  page_constatee: 1373
+  statut: verifie
+  verifie_le: '2026-12-03'
+  cite_par:
+  - dispositifs/droits-enregistrement.yml
+- jo: Journal officiel de la République du Mali, n°09 du 21 mars 2025
+  texte: Ordonnance n°2025-015/PT-RM du 17 mars 2025 modifiant le CGI — art. 425 nouveau (timbre sur les exportations de produits miniers et de coton, 1,2 % puis 0,6 %)
+  fascicule: mali-2025-09
+  page_constatee: 339-340
+  statut: verifie
+  verifie_le: '2026-12-03'
+  cite_par:
+  - dispositifs/droits-enregistrement.yml
+- jo: Journal officiel de la République du Mali, n°10 du 10 avril 2003
+  texte: Arrêtés d'agrément au Code des investissements — exonération quinquennale de l'impôt sur les revenus fonciers et de la taxe sur les biens de mainmorte (exemple)
+  fascicule: mali-2003-10
+  page_constatee: 2185-2186
+  statut: verifie
+  verifie_le: '2026-12-03'
+  cite_par:
+  - dispositifs/taxe-fonciere.yml
+- jo: Journal officiel de la République du Mali, n°10 du 10 mai 1999
+  texte: Loi n°99-011 du 1er avril 1999 modifiant le CGI — impôt sur les revenus fonciers, art. 80, 82, 86-102 (taux 15 % dur et semi-dur, 10 % banco) ; art. 2 (revenus perçus en 1998)
+  fascicule: mali-1999-10
+  page_constatee: 366-368 et 392
+  statut: verifie
+  verifie_le: '2026-12-03'
+  note: Scan lu par OCR ; 15 % et 10 % vérifiés visuellement sur l'image de la page 368 (PDF p. 8).
+  cite_par:
+  - dispositifs/taxe-fonciere.yml
+- jo: Journal officiel de la République du Mali, n°20 du 20 juillet 2000
+  texte: Loi n°00-044 du 7 juillet 2000 déterminant les ressources fiscales des communes, des cercles et des régions, art. 5 (aucune taxe foncière parmi les impôts transférés)
+  fascicule: mali-2000-20
+  page_constatee: 785-786
+  statut: verifie
+  verifie_le: '2026-12-03'
+  note: Scan lu par OCR ; aucun chiffre repris.
+  cite_par:
+  - dispositifs/taxe-fonciere.yml
+- jo: Journal officiel de la République du Mali, n°35 du 2 septembre 2011
+  texte: Lois n°2011-034 (CGI, art. 185-E à 185-M, taxe foncière, taux 3 %), n°2011-035 (LPF, déclaration et contentieux) et n°2011-036 (ressources fiscales des collectivités, répartition 60/25/15 %) du 15 juillet 2011
+  fascicule: mali-2011-35
+  page_constatee: 1363-1368
+  statut: verifie
+  verifie_le: '2026-12-03'
+  cite_par:
+  - dispositifs/taxe-fonciere.yml
+- jo: Journal officiel de la République du Mali, n°42 du 19 novembre 2018
+  texte: Loi n°2018-062 du 5 novembre 2018 modifiant les articles 9, 10 et 13 de la loi n°2011-036 (ressources fiscales des collectivités)
+  fascicule: mali-2018-42
+  page_constatee: 1659
+  statut: verifie
+  verifie_le: '2026-12-03'
+  cite_par:
+  - dispositifs/taxe-fonciere.yml
+- jo: Journal officiel de la République du Mali, n°21 du 11 septembre 2026
+  texte: Ordonnance n°2026-022/PT-RM du 4 septembre 2026 déterminant les ressources fiscales des Collectivités territoriales — taxe foncière 75 % commune, 25 % région, 100 % District de Bamako ; abroge les lois n°2011-036 et 96-058
+  fascicule: mali-2026-21
+  page_constatee: 863-867
+  statut: verifie
+  verifie_le: '2026-12-03'
+  cite_par:
+  - dispositifs/taxe-fonciere.yml
