@@ -1,5 +1,5 @@
 {
- "n_pages": 20,
+ "n_pages": 23,
  "pages": {
   "fr/comment-constitue.html": {
    "empreinte": "6a0196d128253bbc6a6303382632a171dbb60312",
@@ -12,25 +12,47 @@
     "Les barèmes et les séries chiffrées"
    ]
   },
-  "fr/cotisations-sociales/_cotisations.html": {
-   "empreinte": "b8eadbc09c4d41661a33f0e0bfcb60ada46b1129",
+  "fr/cotisations-sociales/_cotisations_sociales_agents_publics.html": {
+   "empreinte": "7d419acf6c143a8438b7fbd8d0dc52b2fa7a90af",
    "figures": 0,
-   "n_cellules": 30,
+   "n_cellules": 12,
    "titres": [
     "Table des matières",
-    "1 Les cotisations sociales",
-    "1.1 Les régimes et leurs taux",
+    "3 Les cotisations — les agents publics",
+    "3.1 Continuités et ruptures",
+    "Base législative"
+   ]
+  },
+  "fr/cotisations-sociales/_cotisations_sociales_non_salaries_et_regimes_universels.html": {
+   "empreinte": "5c1610941679c37ae5dee3b873549afaeca779a4",
+   "figures": 0,
+   "n_cellules": 9,
+   "titres": [
+    "Table des matières",
+    "2 Les cotisations — les non-salariés et les régimes universels",
+    "2.1 Continuités et ruptures",
+    "Base législative"
+   ]
+  },
+  "fr/cotisations-sociales/_cotisations_sociales_salaries_du_secteur_prive.html": {
+   "empreinte": "22a746ced9070dbb75a6eeb0cd9edafaf540b3e8",
+   "figures": 0,
+   "n_cellules": 15,
+   "titres": [
+    "Table des matières",
+    "1 Les cotisations — les salariés du secteur privé",
+    "1.1 Continuités et ruptures",
     "Base législative"
    ]
   },
   "fr/cotisations-sociales/_prestations_familiales.html": {
-   "empreinte": "664e551bd74223376b922d806ba29c77ce124629",
+   "empreinte": "73a4b56e3fe2dba2db4c161515123f0eed74e328",
    "figures": 0,
    "n_cellules": 27,
    "titres": [
     "Table des matières",
-    "2 Les prestations familiales",
-    "2.1 Continuités et ruptures",
+    "4 Les prestations familiales",
+    "4.1 Continuités et ruptures",
     "Base législative"
    ]
   },
@@ -211,13 +233,24 @@
     "Présentation"
    ]
   },
-  "fr/retraites/_retraites.html": {
-   "empreinte": "026c977b1c24061e9ea3c3e58e51980db11dcc00",
+  "fr/retraites/_retraites_agents_publics.html": {
+   "empreinte": "2059380680e781db61363a2d7cc8f8fd5d77be6c",
    "figures": 0,
-   "n_cellules": 36,
+   "n_cellules": 18,
    "titres": [
     "Table des matières",
-    "1 Les régimes de retraite",
+    "2 Les retraites — les agents publics",
+    "2.1 Continuités et ruptures",
+    "Base législative"
+   ]
+  },
+  "fr/retraites/_retraites_salaries_du_secteur_prive.html": {
+   "empreinte": "c49fa41a0785ae9a7f887296b9a1c1c8716dab45",
+   "figures": 0,
+   "n_cellules": 21,
+   "titres": [
+    "Table des matières",
+    "1 Les retraites — les salariés du secteur privé",
     "1.1 Continuités et ruptures",
     "Base législative"
    ]

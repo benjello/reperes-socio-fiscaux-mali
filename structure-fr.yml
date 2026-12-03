@@ -67,14 +67,17 @@ parties:
       au Journal officiel, et ce qui reste à reconstituer.'
     chapitres:
     - index.qmd
-    - _cotisations.qmd
+    - _cotisations_sociales_salaries_du_secteur_prive.qmd
+    - _cotisations_sociales_non_salaries_et_regimes_universels.qmd
+    - _cotisations_sociales_agents_publics.qmd
     - _prestations_familiales.qmd
   - slug: retraites
     titre: Les retraites
     resume: 'Âge de départ, durée requise, calcul de la pension et pension minimale, pour les salariés et les agents publics.'
     chapitres:
     - index.qmd
-    - _retraites.qmd
+    - _retraites_salaries_du_secteur_prive.qmd
+    - _retraites_agents_publics.qmd
 - titre: III. Le marché du travail
   resume: 'Le salaire minimum : montants successifs et textes qui les fixent.'
   volumes:

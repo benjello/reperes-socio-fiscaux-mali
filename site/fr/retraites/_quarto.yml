@@ -11,7 +11,8 @@ book:
       · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.fr)'
   chapters:
   - index.qmd
-  - _retraites.qmd
+  - _retraites_salaries_du_secteur_prive.qmd
+  - _retraites_agents_publics.qmd
 bibliography:
 - references.json
 csl: precis.csl

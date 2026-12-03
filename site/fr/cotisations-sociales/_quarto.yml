@@ -11,7 +11,9 @@ book:
       · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.fr)'
   chapters:
   - index.qmd
-  - _cotisations.qmd
+  - _cotisations_sociales_salaries_du_secteur_prive.qmd
+  - _cotisations_sociales_non_salaries_et_regimes_universels.qmd
+  - _cotisations_sociales_agents_publics.qmd
   - _prestations_familiales.qmd
 bibliography:
 - references.json
