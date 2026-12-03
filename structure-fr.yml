@@ -49,6 +49,8 @@ parties:
     - _impot_revenu.qmd
     - _impots_indirects.qmd
     - _impot_societes.qmd
+    - _droits_enregistrement.qmd
+    - _taxe_fonciere.qmd
     annexes:
     - _annexe_comptes_nation.qmd
     - _annexe_lois_finances.qmd
@@ -65,6 +67,7 @@ parties:
     chapitres:
     - index.qmd
     - _cotisations.qmd
+    - _prestations_familiales.qmd
 - titre: III. Le marché du travail
   resume: 'Le salaire minimum : montants successifs et textes qui les fixent.'
   volumes:

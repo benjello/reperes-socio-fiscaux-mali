@@ -12,6 +12,7 @@ book:
   chapters:
   - index.qmd
   - _cotisations.qmd
+  - _prestations_familiales.qmd
 bibliography:
 - references.json
 csl: precis.csl

@@ -1,0 +1,28 @@
+# Les droits d'enregistrement {#sec-enregistrement}
+
+```{python}
+#| echo: false
+from socle import dispositif
+from socle.quarto import racine
+from IPython.display import Markdown
+disp = dispositif.charger(racine() / "dispositifs" / "droits-enregistrement.yml")
+```
+
+Les **droits d'enregistrement** frappent les actes et mutations : ventes d'immeubles, baux, actes de sociétés. Leurs taux sont rattachés aux textes qui les fixent.
+
+## Continuités et ruptures
+
+Les étapes sont datées et rattachées à leur texte ; celles qui n'ont pas pu être établies sur le
+texte même sont signalées comme restant à reconstituer.
+
+```{python}
+#| output: asis
+Markdown(dispositif.chronologie_md(disp))
+```
+
+## Base législative {.unnumbered}
+
+```{python}
+#| output: asis
+Markdown(dispositif.base_legislative_md(disp))
+```
