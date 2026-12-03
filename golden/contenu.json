@@ -1,5 +1,5 @@
 {
- "n_pages": 17,
+ "n_pages": 20,
  "pages": {
   "fr/comment-constitue.html": {
    "empreinte": "6a0196d128253bbc6a6303382632a171dbb60312",
@@ -65,6 +65,17 @@
    "n_cellules": 414,
    "titres": [
     "Annexe B — Annexe — Les lois de finances, 1997-2026"
+   ]
+  },
+  "fr/fiscalite/_droits_accises.html": {
+   "empreinte": "71b6d98c738097cdf22fc447cd9e304c21174d84",
+   "figures": 0,
+   "n_cellules": 48,
+   "titres": [
+    "Table des matières",
+    "6 Les droits d’accises",
+    "6.1 Continuités et ruptures",
+    "Base législative"
    ]
   },
   "fr/fiscalite/_droits_enregistrement.html": {
@@ -197,6 +208,27 @@
    "titres": [
     "Table des matières",
     "Le marché du travail",
+    "Présentation"
+   ]
+  },
+  "fr/retraites/_retraites.html": {
+   "empreinte": "026c977b1c24061e9ea3c3e58e51980db11dcc00",
+   "figures": 0,
+   "n_cellules": 36,
+   "titres": [
+    "Table des matières",
+    "1 Les régimes de retraite",
+    "1.1 Continuités et ruptures",
+    "Base législative"
+   ]
+  },
+  "fr/retraites/index.html": {
+   "empreinte": "ace2a9f222da8850af38b9d6ae2eea0fc8df1ed7",
+   "figures": 0,
+   "n_cellules": 0,
+   "titres": [
+    "Table des matières",
+    "Les retraites",
     "Présentation"
    ]
   },

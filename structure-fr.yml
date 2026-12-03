@@ -51,6 +51,7 @@ parties:
     - _impot_societes.qmd
     - _droits_enregistrement.qmd
     - _taxe_fonciere.qmd
+    - _droits_accises.qmd
     annexes:
     - _annexe_comptes_nation.qmd
     - _annexe_lois_finances.qmd
@@ -68,6 +69,12 @@ parties:
     - index.qmd
     - _cotisations.qmd
     - _prestations_familiales.qmd
+  - slug: retraites
+    titre: Les retraites
+    resume: 'Âge de départ, durée requise, calcul de la pension et pension minimale, pour les salariés et les agents publics.'
+    chapitres:
+    - index.qmd
+    - _retraites.qmd
 - titre: III. Le marché du travail
   resume: 'Le salaire minimum : montants successifs et textes qui les fixent.'
   volumes:
