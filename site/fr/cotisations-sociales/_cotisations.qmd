@@ -1,0 +1,37 @@
+# Les cotisations sociales {#sec-cotisations}
+
+```{python}
+#| echo: false
+from socle import dispositif
+from socle.quarto import racine
+from IPython.display import Markdown
+disp = dispositif.charger(racine() / "dispositifs" / "cotisations-sociales.yml")
+```
+
+## Les régimes et leurs taux
+
+Les périodes sont datées par l'entrée en vigueur des textes. La lignée des régimes, rattachée à
+chaque texte :
+
+```{python}
+#| output: asis
+Markdown(dispositif.chronologie_md(disp))
+```
+
+::: {.callout-important title="Ce qui reste à reconstituer"}
+Les **taux du régime général de l'Institut national de prévoyance sociale (INPS)** pour les
+salariés — taux par branche, partage entre employeur et salarié, plafond — ne figurent dans aucun
+fascicule du Journal officiel consulté : le Code de prévoyance sociale (loi n°99-041 du 12 août 1999)
+et le décret fixant ses taux n'y sont pas publiés. Restent aussi à établir sur le texte : le taux de
+pension des fonctionnaires avant 2019 (4 % salarié et 8 % employeur, attesté seulement de façon
+indirecte), et les éventuels taux de l'assurance maladie universelle (RAMU).
+:::
+
+## Base législative {.unnumbered}
+
+Les textes qui régissent ces cotisations, du plus ancien au plus récent :
+
+```{python}
+#| output: asis
+Markdown(dispositif.base_legislative_md(disp))
+```

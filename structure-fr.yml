@@ -52,3 +52,16 @@ parties:
     - _annexe_comptes_nation.qmd
     - _annexe_lois_finances.qmd
     - _glossaire.qmd
+- titre: II. La protection sociale
+  resume: 'Ce que financent les cotisations sociales : assurance maladie obligatoire, retraites des
+    salariés et des agents publics, accidents du travail, politique de l''emploi.'
+  volumes:
+  - slug: cotisations-sociales
+    titre: Les cotisations sociales
+    resume: 'Les taux de cotisation par régime — assurance maladie obligatoire (2010), retraites
+      des agents publics (CRM puis CMSS), accidents du travail, emploi —, chacun rattaché à son texte
+      au Journal officiel, et ce qui reste à reconstituer.'
+    chapitres:
+    - index.qmd
+    - _cotisations.qmd
+

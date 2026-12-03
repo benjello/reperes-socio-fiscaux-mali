@@ -19,4 +19,12 @@ Ce que l'État prélève : l'impôt sur le revenu des personnes physiques (impô
 
   L'impôt sur les traitements et salaires — barème progressif et réduction pour charge de famille, de l'héritage colonial à aujourd'hui — et les impôts indirects — taxe sur la valeur ajoutée et droits de douane sous le tarif extérieur commun de la CEDEAO —, avec leur rendement dans le TOFE et, en annexe, les comptes nationaux et la pression fiscale rapportée au PIB.
 
+### II. La protection sociale
+
+Ce que financent les cotisations sociales : assurance maladie obligatoire, retraites des salariés et des agents publics, accidents du travail, politique de l'emploi.
+
+- [Les cotisations sociales](./cotisations-sociales/)
+
+  Les taux de cotisation par régime — assurance maladie obligatoire (2010), retraites des agents publics (CRM puis CMSS), accidents du travail, emploi —, chacun rattaché à son texte au Journal officiel, et ce qui reste à reconstituer.
+
 :::

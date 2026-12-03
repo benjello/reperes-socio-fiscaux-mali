@@ -1,5 +1,5 @@
 {
- "n_pages": 9,
+ "n_pages": 11,
  "pages": {
   "fr/comment-constitue.html": {
    "empreinte": "6a0196d128253bbc6a6303382632a171dbb60312",
@@ -10,6 +10,27 @@
     "Les sources",
     "La datation : continuités et ruptures",
     "Les barèmes et les séries chiffrées"
+   ]
+  },
+  "fr/cotisations-sociales/_cotisations.html": {
+   "empreinte": "b8eadbc09c4d41661a33f0e0bfcb60ada46b1129",
+   "figures": 0,
+   "n_cellules": 30,
+   "titres": [
+    "Table des matières",
+    "1 Les cotisations sociales",
+    "1.1 Les régimes et leurs taux",
+    "Base législative"
+   ]
+  },
+  "fr/cotisations-sociales/index.html": {
+   "empreinte": "9e3e55439d359eaa47b0a47253e04c915994716a",
+   "figures": 0,
+   "n_cellules": 0,
+   "titres": [
+    "Table des matières",
+    "Les cotisations sociales",
+    "Présentation"
    ]
   },
   "fr/fiscalite/_annexe_comptes_nation.html": {
@@ -102,13 +123,14 @@
    ]
   },
   "fr/index.html": {
-   "empreinte": "bf4625276db8f105ea92463f64b8fc033ea22a4d",
+   "empreinte": "b3d905ae2bb47ec0b7716679e224b818ad126e11",
    "figures": 0,
    "n_cellules": 0,
    "titres": [
     "Repères socio-fiscaux — Mali",
     "Les parties",
-    "I. Les prélèvements"
+    "I. Les prélèvements",
+    "II. La protection sociale"
    ]
   },
   "index.html": {
