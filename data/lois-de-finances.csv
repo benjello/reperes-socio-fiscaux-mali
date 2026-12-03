@@ -1,0 +1,77 @@
+annee_budgetaire,type,numero_loi,date_loi,jo_numero,jo_date,fascicule,page,recettes_totales,depenses_totales,statut,note
+1997,initiale,96-072,1996-12-27,01,1997-01-15,mali-1997-01,20,379593178000,400327556000,verifie,"Publiée intégralement (JO p.20-23), intitulée « portant adoption du budget d'Etat pour l'année 1997 » ; date tirée du sommaire (p.1) et des visas ; art.2 produits / art.3 plafond des crédits."
+1997,reglement,07-003,2007-01-29,07,2007-03-10,mali-2007-07,4,398079192424,390677324739,verifie,"Recettes art.2 (p.5) ; dépenses = ordonnancements art.3 (p.5-6), dotations 411 605 290 000 ; le JO imprime « budget d'Etat 1977 » à l'art.3 (coquille pour 1997)."
+1998,initiale,98-018,1998-02-03,,,mali-2003-27,31,,,verifie,Publication non trouvée ; attestée par visa (JO n°27 du 30/09/2003). LFI promulguée en février de l'exercice.
+1998,rectificative,98-064,1998-12-24,,,mali-2003-27,31,,,verifie,« portant modification de la loi 98-018 » ; publication non trouvée ; attestée par visa (JO n°27 du 30/09/2003).
+1998,reglement,07-004,2007-01-29,07,2007-03-10,mali-2007-07,8,429069772533,424607436426,verifie,"Règlement général du budget d'Etat 1998 ; recettes = montant définitif (art.2) ; dépenses = ordonnancements (art.3, p.9) ; dotations 449 786 161 000."
+1999,initiale,98-065,1998-12-24,,,mali-2003-27,32,,,verifie,Publication non trouvée ; attestée par visa (JO n°27 du 30/09/2003).
+1999,rectificative,99-044,1999-11-30,,,mali-2003-27,32,,,verifie,« portant modification de la loi 98-065 » ; publication non trouvée ; attestée par visa.
+1999,reglement,07-005,2007-01-29,07,2007-03-10,mali-2007-07,12,445372576041,443217905406,verifie,Recettes recouvrées art.2 ; dépenses = ordonnancements art.3 ; dotations 495 058 589 000.
+2000,initiale,99-045,1999-12-23,,,mali-2004-22,35,,,verifie,"Publication non trouvée ; attestée par visa (JO n°22 du 10/08/2004). Un visa (mali-2001-05 p.26, OCR) donne « 24 décembre 1999 » : variante isolée."
+2000,rectificative,00-061,2000-11-28,,,mali-2004-22,35,,,verifie,« portant modification de la loi n°99-045 » ; numéro imprimé « n°061 » puis « n°00-061 » sur la même page ; publication non trouvée.
+2000,reglement,07-006,2007-01-29,07,2007-03-10,mali-2007-07,16,455152701539,443087187813,verifie,Recettes recouvrées art.2 ; dépenses = ordonnancements art.3 (p.16-17) ; dotations 522 536 762 000 ; engagements 446 134 013 362.
+2001,initiale,00-072,2000-12-21,,,mali-2002-01,18,,,verifie,Publication non trouvée ; attestée par visa (JO n°01 du 10/01/2002).
+2001,rectificative,01-083,2001-09-07,,,mali-2004-10,37,,,verifie,« portant modification de la loi n°00-072 » ; publication non trouvée ; attestée par visa (JO n°10 du 10/04/2004).
+2001,reglement,07-007,2007-01-29,07,2007-03-10,mali-2007-07,19,506926740649,491960559447,verifie,Recettes recouvrées art.2 ; dépenses = ordonnancements art.3 (p.19-20) ; dotations 587 899 111 000.
+2002,initiale,01-112,2001-12-21,,,mali-2003-06,9,,,verifie,Publication non trouvée ; attestée par visa (JO n°06 du 28/02/2003).
+2002,rectificative,02-081,2002-12-31,,,mali-2003-06,9,,,verifie,"« portant modification de la loi n°01-112 » ; publication non trouvée ; attestée par visa et par le décret n°02-641 de répartition du « budget d'Etat rectifié 2002 » (même JO, sommaire p.2)."
+2002,reglement,07-008,2007-01-29,07,2007-03-10,mali-2007-07,23,593263234392,591506850167,verifie,Recettes recouvrées art.2 ; dépenses = ordonnancements art.3 ; dotations 679 330 540 000.
+2003,initiale,02-082,2002-12-31,,,mali-2003-30,5,,,verifie,Publication non trouvée ; attestée par visa (JO n°30 du 31/10/2003).
+2003,reglement,07-009,2007-01-29,07,2007-03-10,mali-2007-07,27,642550351259,621074466192,verifie,Recettes recouvrées art.2 ; dépenses = ordonnancements art.3 ; dotations 737 522 452 000.
+2004,initiale,03-035,2003-12-26,,,mali-2004-01,32,,,verifie,Publication non trouvée ; attestée par visa (JO n°01 du 10/01/2004).
+2004,reglement,07-010,2007-01-29,07,2007-03-10,mali-2007-07,31,638547983758,658337505776,verifie,Recettes art.2 ; dépenses = ordonnancements art.3 (p.31-32) ; dotations 787 198 778 000.
+2005,initiale,04-067,2004-12-27,,,mali-2005-12,15,,,verifie,"Publication non trouvée ; attestée par visa (JO n°12 du 30/04/2005). La loi de règlement 2005 (mali-2009-34 p.9) écrit « loi 04-057 du 27/12/2004 » : coquille (04-057 est une loi de ratification du 25/11/2004, mali-2005-19 p.11)."
+2005,reglement,09-026,2009-07-27,34,2009-08-21,mali-2009-34,5,753468344808,782197146364,verifie,Recettes art.2 ; dépenses = ordonnancements art.3 ; dotations 850 631 194 000.
+2006,initiale,05-068,2005-12-28,,,mali-2007-36,19,,,verifie,Publication non trouvée ; attestée par visa (JO n°36 du 31/12/2007).
+2006,reglement,09-027,2009-07-27,34,2009-08-21,mali-2009-34,9,867583569401,852510247353,verifie,« règlement définitif » ; recettes art.2 ; dépenses = ordonnancements art.3 ; dotations 935 759 371 000.
+2007,initiale,06-062,2006-12-29,,,mali-2007-04,15,,,verifie,Publication non trouvée ; attestée par visa (JO n°04 du 10/02/2007).
+2007,reglement,10-063,2010-12-31,06,2011-02-11,mali-2011-06,2,823022420350,882147459392,verifie,« portant loi de règlement du budget d'Etat 2007 » ; recettes art.2 (p.3) ; dépenses = ordonnancements art.3 ; dotations 994 399 544 511.
+2008,initiale,07-069,2007-12-24,,,mali-2008-07,11,,,verifie,Publication non trouvée ; attestée par visa (JO n°07 du 15/02/2008) et par le titre de la LFR 08-050.
+2008,rectificative,08-050,2008-12-26,05,2009-01-30,mali-2009-05,10,936207679000,1055680132000,verifie,Publiée par extrait (articles modifiés seulement) ; art.3 (nouveau) total ressources ; art.4 (nouveau) plafond des crédits ; déficit 119 472 453 000 (cohérent).
+2008,reglement,,,,,,,,,a_reconstituer,Loi de règlement 2008 non trouvée dans le corpus (19 fascicules 2010 sans couche texte : piste).
+2009,initiale,08-051,2008-12-29,05,2009-01-30,mali-2009-05,11,1001800338000,1129104258000,verifie,"Publiée intégralement pour les articles d'équilibre ; art.3 total ressources (tous budgets), art.4 plafond des crédits ; déficit 127 303 920 000 (cohérent). Un visa (mali-2010-14 p.16) écrit « 08-774 » : coquille."
+2009,rectificative,09-060,2009-12-28,03,2010-01-15,mali-2010-03,6,,,verifie,"Publiée par extrait : art.3 (nouveau) ne donne que le budget général (1 014 542 104 000), pas de total ni de plafond ; déficit art.12 (nouveau) 127 303 921 000."
+2009,reglement,2013-002,2013-01-15,03,2013-01-18,mali-2013-03,3,1109797073983,1021179586972,verifie,Recettes art.2 ; dépenses = ordonnancements art.3 (p.4) ; dotations 1 154 813 824 000.
+2010,initiale,09-061,2009-12-28,03,2010-01-15,mali-2010-03,7,,,verifie,Publiée par extrait : le texte saute de l'art.4 (« ressources évaluées comme suit : ») à l'art.14 ; aucun montant total.
+2010,rectificative,10-059,2010-12-30,,,mali-2011-04,5,,,verifie,« portant modification de la loi n°09-061 » ; publication non trouvée ; attestée par visa du décret de répartition du « budget d'Etat rectifié 2010 » (JO n°04 du 28/01/2011).
+2010,reglement,,,,,,,,,a_reconstituer,Non trouvée dans le corpus.
+2011,initiale,10-060,2010-12-30,,,mali-2011-04,5,,,verifie,"Publication non trouvée ; attestée par visa (JO n°04 du 28/01/2011). Des arrêtés de virement (mali-2013-12 p.23, mali-2014-22 p.20) la datent du « 17 décembre 2010 » : divergence non résolue."
+2011,reglement,,,,,,,,,a_reconstituer,Non trouvée dans le corpus.
+2012,initiale,2011-078,2011-12-23,,,mali-2012-02,16,,,verifie,Publication non trouvée ; attestée par visa (JO n°02 du 13/01/2012).
+2012,reglement,,,,,,,,,a_reconstituer,Non trouvée dans le corpus.
+2013,initiale,2012-063,2012-12-26,,,mali-2013-49,30,,,verifie,Publication non trouvée ; attestée par visa (JO n°49 du 06/12/2013) ; souvent imprimée « 2012-63 ».
+2013,rectificative,2013-010,2013-05-13,,,mali-2014-01,14,,,verifie,Attestée seulement par visa : « loi n°2012-063 … modifiée par la loi n°2013-010 du 13 mai 2013 » (JO n°01 du 03/01/2014 ; aussi mali-2014-21 p.24). Texte non trouvé.
+2013,reglement,,,,,,,,,a_reconstituer,Non trouvée dans le corpus.
+2014,initiale,2013-021,2013-12-03,,,mali-2014-32,5,,,verifie,"Ordonnance n°2013-021/P-RM (LFI prise par ordonnance), ratifiée par la loi n°2014-020 du 03/07/2014 publiée JO n°32 du 08/08/2014 p.5 ; texte de l'ordonnance non trouvé."
+2014,rectificative,,,,,mali-2014-34,12,,,a_reconstituer,Projet de loi « modificative de l'ordonnance n°2013-021 » inscrit en session extraordinaire du 14/07/2014 (JO n°34 du 22/08/2014) ; loi adoptée non trouvée.
+2014,reglement,,,,,,,,,a_reconstituer,Non trouvée dans le corpus.
+2015,initiale,2014-056,2014-12-26,,,mali-2015-04,8,,,verifie,Publication non trouvée ; attestée par visa (JO n°04 du 23/01/2015).
+2015,reglement,,,,,,,,,a_reconstituer,Non trouvée dans le corpus.
+2016,initiale,2015-054,2015-12-22,,,mali-2015-56,36,,,verifie,Publication non trouvée ; attestée par visa (JO n°56 du 31/12/2015).
+2016,reglement,2022-035,2022-07-28,22,2022-07-29,mali-2022-22,8,1645103095778,1889974355337,verifie,« règlement définitif » ; recettes art.2 ; dépenses = ordonnancements art.3 (dotations 2 056 488 729 000 ; engagements 1 903 090 557 773).
+2017,initiale,2016-056,2016-12-21,,,mali-2017-35,14,,,verifie,Publication non trouvée ; seule attestation : décret de convocation en session extraordinaire visant le « projet de loi portant modification de la loi n°2016-056 du 21 décembre 2016 » (JO n°35 du 01/09/2017).
+2017,rectificative,,,,,mali-2017-35,14,,,a_reconstituer,Projet de LFR 2017 inscrit en session extraordinaire (même page) ; loi adoptée non trouvée.
+2017,reglement,2022-036,2022-07-28,22,2022-07-29,mali-2022-22,10,1983707775930,2215912403371,verifie,« règlement définitif » ; recettes art.2 ; dépenses = ordonnancements art.3 (p.11) ; dotations 2 336 925 210 000.
+2018,initiale,2017-073,2017-12-26,,,mali-2017-52,50,,,verifie,Publication non trouvée ; attestée par visa (JO n°52 du 29/12/2017).
+2018,reglement,2022-055,2022-12-22,39,2022-12-23,mali-2022-39,4,1393403229880,1872040696613,verifie,"Format LOLF 2013 : recettes art.3 « montant définitif des recettes » ; dépenses « montant définitif des dépenses » (p.8). Budget général seul : 1 313 990 905 036 / 1 797 013 952 200 (art.15, p.11)."
+2019,initiale,2018-072,2018-12-21,47,2018-12-10,mali-2018-47,4,2023150017000,2410399755000,verifie,"Format LOLF 2013 ; art.16 (p.10) : recettes et dépenses budgétaires (tous budgets). Le JO n°47 est daté du 10/12/2018, antérieur à la loi ; la loi est republiée au JO n°32 du 11/12/2020 (p.3)."
+2019,rectificative,,,,,mali-2019-36,37,,,a_reconstituer,"Projet de loi portant modification de la loi n°2018-072 (session extraordinaire du 26/09/2019, JO n°36 du 30/10/2019) ; la LFI est ensuite visée « modifiée » (mali-2019-41 p.15) ; loi non trouvée."
+2019,reglement,2023-057,2023-11-16,34,2023-11-24,mali-2023-34,3,1902362352480,2073509820609,verifie,"« règlement définitif » ; recettes art.3 ; dépenses « montant définitif » (p.6). Budget général seul : 1 728 887 369 511 / 1 992 177 368 435 (art.15, p.10)."
+2020,initiale,2019-070,2019-12-24,,,mali-2020-01,3,,,verifie,Publication non trouvée ; attestée par visa (JO n°01 du 03/01/2020). Recettes initiales 2 181 827 866 000 lisibles dans la colonne « initiales » de l'ordonnance rectificative (mali-2020-22 p.3).
+2020,rectificative,2020-001,2020-09-04,22,2020-09-07,mali-2020-22,2,2107626770000,,verifie,"Ordonnance n°2020-001/P-CNSP « modifiant la loi n°2019-070 » ; publiée par extrait : art.4 (nouveau) recettes rectifiées seules, plafond de dépenses non publié. Ratifiée par la loi n°2021-007 du 08/03/2021 (mali-2021-08 p.4). La LFI 2021 donne pour « rectifiées 2020 » 2 145 626 770 000 (mali-2020-35 p.8) : écart inexpliqué."
+2020,reglement,,,,,mali-2025-23,37,,,a_reconstituer,Projet de loi portant règlement du budget d'Etat 2020 inscrit en session extraordinaire du CNT le 01/08/2025 (JO n°23 du 08/08/2025) ; loi non trouvée.
+2021,initiale,2020-013,2020-12-21,35,2020-12-28,mali-2020-35,2,2155161457000,2808088231000,verifie,Ordonnance n°2020-013/PT-RM ; art.16 (p.8).
+2021,rectificative,,,,,mali-2021-40,12,,,a_reconstituer,"Texte non trouvé ; existence attestée par la colonne « rectifiées 2021 » de la LFI 2022 (recettes 2 188 652 926 000, dépenses 2 841 579 700 000, en milliers dans le tableau art.15) et par le visa « ordonnance n°2020-013 … modifiée » (mali-2022-03 p.17)."
+2021,reglement,,,,,mali-2025-23,37,,,a_reconstituer,Projet de loi de règlement 2021 inscrit en session extraordinaire du 01/08/2025 ; loi non trouvée.
+2022,initiale,2021-071,2021-12-23,40,2021-12-24,mali-2021-40,7,2130721071000,2748284876000,verifie,Art.16 (p.12).
+2022,rectificative,2022-042,2022-11-15,36,2022-11-18,mali-2022-36,5,1982440374000,,verifie,Publiée par extrait : art.4 (nouveau) recettes rectifiées ; art.9 (nouveau) modifié mais non imprimé.
+2022,reglement,,,,,mali-2025-23,37,,,a_reconstituer,Projet de loi de règlement 2022 inscrit en session extraordinaire du 01/08/2025 ; loi non trouvée.
+2023,initiale,2022-051,2022-12-13,39,2022-12-23,mali-2022-39,2,,,verifie,Publiée par extrait : articles 1-3 puis 41-49 ; les articles d'équilibre (4-40) manquent. Un visa écrit « 2021-051 » (mali-2023-21 p.14) : coquille.
+2023,rectificative,2023-047,2023-08-31,23,2023-09-08,mali-2023-23,15,2304475312000,2994470220000,verifie,Art.16 (nouveau) p.19.
+2023,reglement,2026-009,2026-06-17,14,2026-06-26,mali-2026-14,3,2212507513051,2718679840225,verifie,"« règlement définitif » ; recettes art.3 (p.4) ; dépenses « montant définitif » (p.8). Budget général seul : 2 067 847 541 290 / 2 577 440 686 161 (art.15, p.12)."
+2024,initiale,2023-060,2023-12-22,37,2023-12-22,mali-2023-37,5,2387871747000,3070740433000,verifie,Art.16 (p.11).
+2024,rectificative,2024-014,2024-07-09,15,2024-07-12,mali-2024-15,2,2387871747000,3070740433000,verifie,Réaffectation à totaux inchangés : art.9 (nouveau) plafond 3 070 740 433 000 ; art.15 (nouveau) total des recettes 2 387 871 747 (milliers) (p.4).
+2024,reglement,,,,,,,,,a_reconstituer,Non trouvée (corpus arrêté au JO n°26 de 2026).
+2025,initiale,2024-037,2024-12-27,30,2024-12-27,mali-2024-30,13,2648900057000,3229886067000,verifie,Art.16 (p.19).
+2025,rectificative,,,,,mali-2025-33,9,,,a_reconstituer,"Texte non trouvé ; existence attestée par la colonne « rectifiées 2025 » de la LFI 2026, art.15 (recettes 2 739 696 949, dépenses 3 279 886 067, en milliers)."
+2026,initiale,2025-056,2025-12-18,33,2025-12-16,mali-2025-33,4,3057792044000,3578216683000,verifie,"Art.16 (p.9). Le JO n°33 est daté du 16/12/2025, antérieur à la loi."
