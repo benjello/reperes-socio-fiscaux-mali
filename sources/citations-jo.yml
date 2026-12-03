@@ -307,3 +307,150 @@ citations:
   note: lu par OCR (texte non décodable) ; taux du barème vérifiés visuellement sur l'image de la page
   cite_par:
   - dispositifs/impot-revenu.yml
+# --- Cotisations sociales (dépouillement hors ligne 2026-12-03, docs/notes/depouillement-cotisations.md)
+- jo: Journal officiel de la République du Mali, n°10 du 10 février 2000
+  texte: Loi n°99-047 du 28 décembre 1999 instituant l'assurance volontaire à certains régimes de prévoyance sociale de l'INPS (art. 1er, 2, 4)
+  fascicule: mali-2000-04
+  page_constatee: 129
+  statut: verifie
+  note: scan lu par OCR (ocr/mali-2000-04.txt, page PDF 9) ; aucun chiffre en jeu
+  verifie_le: '2026-12-03'
+  cite_par:
+  - dispositifs/cotisations-sociales.yml
+- jo: Journal officiel de la République du Mali, n°09 du 31 mars 2005
+  texte: Décret n°04-567/P-RM du 8 décembre 2004 (assurance volontaire INPS) — classes de revenus (art. 9) et taux 8 % / 2 % / 9 % (art. 10)
+  fascicule: mali-2005-09
+  page_constatee: 328-329
+  statut: verifie
+  note: lu par OCR ; taux et classes vérifiés visuellement sur l'image de la page 329 (PDF p. 9), dont le titre courant porte par erreur « 20 Janvier 2002 »
+  verifie_le: '2026-12-03'
+  cite_par:
+  - dispositifs/cotisations-sociales.yml
+- jo: Journal officiel de la République du Mali, n°30 du 24 juillet 2009
+  texte: Loi n°09-015 du 26 juin 2009 portant institution du régime d'assurance maladie obligatoire (art. 44 assiette, art. 47)
+  fascicule: mali-2009-30
+  page_constatee: 1164, 1168-1169
+  statut: verifie
+  verifie_le: '2026-12-03'
+  cite_par:
+  - dispositifs/cotisations-sociales.yml
+- jo: Journal officiel de la République du Mali, n°47 du 20 novembre 2009
+  texte: Décret n°09-552/P-RM du 12 octobre 2009 (modalités AMO) — art. 106 plancher SMIG, 110 part ouvrière ≤ 50 %, 111
+  fascicule: mali-2009-47
+  page_constatee: 1858, 1867
+  statut: verifie
+  verifie_le: '2026-12-03'
+  cite_par:
+  - dispositifs/cotisations-sociales.yml
+- jo: Journal officiel de la République du Mali, n°48 du 26 novembre 2010
+  texte: Décret n°10-578/P-RM du 26 octobre 2010 fixant le taux de cotisations AMO (3,06 % salarié ; 3,50 % employeur privé dont 2 % ex-maladie INPS ; 4,48 % État ; 0,75 % pensionnés ; 6,56 % volontaires)
+  fascicule: mali-2010-48
+  page_constatee: 1894
+  statut: verifie
+  verifie_le: '2026-12-03'
+  cite_par:
+  - dispositifs/cotisations-sociales.yml
+- jo: Journal officiel de la République du Mali, n°32 du 11 décembre 2020
+  texte: Loi n°2018-074 du 31 décembre 2018 portant institution du RAMU (art. 40-41)
+  fascicule: mali-2020-32
+  page_constatee: 1288, 1293
+  statut: verifie
+  verifie_le: '2026-12-03'
+  cite_par:
+  - dispositifs/cotisations-sociales.yml
+- jo: Journal officiel de la République du Mali, n°03 du 28 janvier 2022
+  texte: Décret n°2022-0018/PT-RM du 28 janvier 2022 (modalités RAMU) — art. 107 assiette, 121 deux parts, 133 abrogation du décret 09-552
+  fascicule: mali-2022-03
+  page_constatee: 83, 93-94, 96
+  statut: verifie
+  verifie_le: '2026-12-03'
+  cite_par:
+  - dispositifs/cotisations-sociales.yml
+- jo: Journal officiel de la République du Mali, n°08 du 20 mars 2007
+  texte: Arrêté de détachement du 28 juillet 2004 — contribution CRM de 12 % dont 4 % de retenue et 8 % à la charge de l'organisme employeur
+  fascicule: mali-2007-08
+  page_constatee: 288
+  statut: verifie
+  verifie_le: '2026-12-03'
+  cite_par:
+  - dispositifs/cotisations-sociales.yml
+- jo: Journal officiel de la République du Mali, n°29 du 18 juillet 2014
+  texte: Arrêté n°2013-4703/MESRS-SG du 20 décembre 2013 portant détachement — même formule 12 % (4 % + 8 %)
+  fascicule: mali-2014-29
+  page_constatee: 1146
+  statut: verifie
+  verifie_le: '2026-12-03'
+  cite_par:
+  - dispositifs/cotisations-sociales.yml
+- jo: Journal officiel de la République du Mali, n°32 du 14 septembre 2018
+  texte: Loi n°2018-053 du 11 juillet 2018 portant Code des pensions des fonctionnaires, des militaires et des parlementaires (art. 5, 6, 41)
+  fascicule: mali-2018-32
+  page_constatee: 1275-1276, 1279
+  statut: verifie
+  verifie_le: '2026-12-03'
+  cite_par:
+  - dispositifs/cotisations-sociales.yml
+- jo: Journal officiel de la République du Mali, n°39 du 26 octobre 2018
+  texte: Décret n°2018-0707/P-RM du 4 septembre 2018 (paramètres du Code des pensions) — 4 % + abondement 13 % ; parlementaires 12 % + 16 % ; effet 1er janvier 2019
+  fascicule: mali-2018-39
+  page_constatee: 1545-1546
+  statut: verifie
+  verifie_le: '2026-12-03'
+  cite_par:
+  - dispositifs/cotisations-sociales.yml
+- jo: Journal officiel de la République du Mali, n°35 du 19 novembre 2021
+  texte: Décret n°2021-0768/PT-RM du 3 novembre 2021 (modalités du Code des pensions) — retraite complémentaire, part obligatoire 1 % à la charge de l'assuré (art. 11-12)
+  fascicule: mali-2021-35
+  page_constatee: 1404-1405
+  statut: verifie
+  verifie_le: '2026-12-03'
+  cite_par:
+  - dispositifs/cotisations-sociales.yml
+- jo: Journal officiel de la République du Mali, n°26 du 30 juin 2017
+  texte: Loi n°2017-020 du 12 juin 2017 instituant la branche AT/MP des fonctionnaires, militaires et parlementaires (art. 8-10, cotisation entièrement à la charge de l'employeur)
+  fascicule: mali-2017-26
+  page_constatee: 1018-1020
+  statut: verifie
+  verifie_le: '2026-12-03'
+  cite_par:
+  - dispositifs/cotisations-sociales.yml
+- jo: Journal officiel de la République du Mali, n°52 du 29 décembre 2017
+  texte: Décret n°2017-1001/P-RM du 20 décembre 2017 — taux AT/MP agents publics 1,5 % (art. 22-23)
+  fascicule: mali-2017-52
+  page_constatee: 2054-2055
+  statut: verifie
+  verifie_le: '2026-12-03'
+  cite_par:
+  - dispositifs/cotisations-sociales.yml
+- jo: Journal officiel de la République du Mali, n°35 du 28 décembre 2020
+  texte: Ordonnance n°2020-015/PT-RM du 24 décembre 2020 — cotisation patronale ANPE/ONEF de 1 % de la masse salariale, recouvrée par l'INPS
+  fascicule: mali-2020-35
+  page_constatee: 1423-1424
+  statut: verifie
+  verifie_le: '2026-12-03'
+  cite_par:
+  - dispositifs/cotisations-sociales.yml
+- jo: Journal officiel de la République du Mali, n°30 du 27 décembre 2024
+  texte: Arrêté n°2024-4363/MTFPDS-SG du 27 décembre 2024 — cotisations forfaitaires des apprentis, 2 % de l'allocation mensuelle (art. A.7-1 nouveau)
+  fascicule: mali-2024-30
+  page_constatee: 1228
+  statut: verifie
+  verifie_le: '2026-12-03'
+  cite_par:
+  - dispositifs/cotisations-sociales.yml
+- jo: Journal officiel de la République du Mali, n°01 du 10 janvier 2004
+  texte: Loi n°03-036 du 30 décembre 2003 portant modification du Code de prévoyance sociale (pensions ; aucun taux de cotisation)
+  fascicule: mali-2004-01
+  page_constatee: 3-4
+  statut: verifie
+  verifie_le: '2026-12-03'
+  cite_par:
+  - dispositifs/cotisations-sociales.yml
+- jo: Journal officiel de la République du Mali, n°06 du 28 février 2006
+  texte: Loi n°06-008 du 23 janvier 2006 portant modification du Code de prévoyance sociale (art. 144 et 158 ; aucun taux)
+  fascicule: mali-2006-06
+  page_constatee: 208
+  statut: verifie
+  verifie_le: '2026-12-03'
+  cite_par:
+  - dispositifs/cotisations-sociales.yml
