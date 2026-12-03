@@ -8,13 +8,11 @@ séries**, et deux PIB exprimés dans des bases différentes ne sont pas compara
 
 Cette annexe rapporte aussi les recettes de l'État au PIB — la
 [pression fiscale](#g-pression-fiscale) —, en complément des encarts « Le rendement » des chapitres.
-Les chiffres ne sont lus que dans les **instantanés versionnés** du cache (le rendu ne dépend pas
-d'une source vive), et aucun ratio n'est calculé pour une année où l'une des deux séries manque.
+Les chiffres sont ceux des séries publiées par la BCEAO à la date de consultation indiquée en source, et aucun ratio n'est calculé pour une année où l'une des deux séries manque.
 
 ## Le PIB nominal
 
-Le PIB nominal du Mali, tel que diffusé par la base EDEN de la BCEAO [@bceaoeden]. La série
-ci-dessous est lue dans un **instantané versionné** (le rendu ne dépend pas de la source vive).
+Le PIB nominal du Mali, tel que diffusé par la base EDEN de la BCEAO [@bceaoeden]. La série ci-dessous est celle publiée à la date de consultation indiquée en source.
 
 ```{python}
 #| echo: false
@@ -51,11 +49,11 @@ un [changement de base](#g-rebasing) : la base pertinente accompagne la série.
 ## Rendement des recettes fiscales rapporté au PIB
 
 Le [TOFE](#g-tofe) détaillé de la BCEAO (base EDEN) isole, pour le Mali, la seule ligne agrégée
-**« Recettes fiscales »** (`ml-recettes-fiscales`) : les sous-lignes *Impôts directs* et *Impôts sur
+**« Recettes fiscales »** : les sous-lignes *Impôts directs* et *Impôts sur
 le commerce extérieur* y figurent sans valeur (tirets ou zéros). On présente donc le **rendement
 fiscal agrégé** et son rapport au PIB nominal — c'est la
 [pression fiscale](#g-pression-fiscale) *stricto sensu* (recettes fiscales seules, **hors dons**),
-calculée par `socle.plan` à partir des instantanés versionnés, pour les seules années où les deux
+calculée à partir des deux séries publiées, pour les seules années où les deux
 séries existent.
 
 ```{python}
@@ -86,8 +84,8 @@ Markdown(quarto.figure_tabs(
     caption="Recettes fiscales de l'État en % du PIB (base PIB 2015)",
     sources_md=sources_rf,
     note_lecture=("Pression fiscale stricto sensu : recettes fiscales seules, hors dons et hors "
-                  "recettes non fiscales. Calculée via `socle.plan` pour les années présentes dans "
-                  "les deux instantanés (2018-2022)."),
+                  "recettes non fiscales. Calculée pour les années couvertes par "
+                  "les deux séries (2018-2022)."),
 ))
 ```
 
@@ -141,7 +139,7 @@ Markdown(quarto.figure_tabs(
     fig, table, slug="recettes-pib",
     caption="Recettes totales et dons de l'État en % du PIB (base PIB 2015)",
     sources_md=sources,
-    note_lecture=("Ratio calculé uniquement pour les années présentes dans les deux instantanés "
+    note_lecture=("Ratio calculé uniquement pour les années couvertes par les deux séries "
                   "(PIB 2018-2022). Inclut les dons : majorant du taux de pression fiscale."),
 ))
 ```
@@ -183,7 +181,7 @@ le dire fabrique une fausse continuité. Les extractions de la base EDEN (PIB no
 
 ## Ce qui manque {.unnumbered}
 
-La ligne agrégée **« Recettes fiscales »** est en cache (`ml-recettes-fiscales`) et alimente le
+La ligne agrégée **« Recettes fiscales »** est disponible et alimente le
 ratio de pression fiscale ci-dessus. Restent à compléter, et sont portées au backlog du dépôt
 (`docs/notes/backlog-2025-11-30.md`) :
 
@@ -191,7 +189,7 @@ ratio de pression fiscale ci-dessus. Restent à compléter, et sont portées au 
   dans le TOFE EDEN du Mali, les sous-lignes *Impôts directs* (tirets) et *Impôts sur le commerce
   extérieur* (zéros) ne sont pas isolables — **à reconstituer**, à reprendre d'une source
   budgétaire plus fine (lois de règlement, DGI/DGD). Ces séries affineraient `structure_recettes_md`
-  (structure des recettes par catégorie) de `socle.plan`.
+  (structure des recettes par catégorie).
 - **Cotisations sociales et prestations**, pour passer des recettes fiscales aux
   [prélèvements obligatoires](#g-prelevements-obligatoires) complets.
 

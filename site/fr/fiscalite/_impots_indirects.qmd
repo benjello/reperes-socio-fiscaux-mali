@@ -166,8 +166,8 @@ Dans le cadre macro-économique, la TVA et les droits de douane sont des **recet
 [Tableau des opérations financières de l'État (TOFE)](#g-tofe) : la TVA s'impute sur la ligne
 agrégée **« Recettes fiscales »**, les droits de douane sur la ligne **« Impôts sur le commerce
 extérieur »**. Le TOFE détaillé de la BCEAO (base EDEN) n'isole, pour le Mali, que la ligne
-agrégée « Recettes fiscales » (`ml-recettes-fiscales`), dont la TVA est la composante dominante
-mais qui n'est pas TVA-seule ; elle est lue dans un **instantané versionné** du cache.
+agrégée « Recettes fiscales », dont la TVA est la composante dominante
+mais qui n'est pas TVA-seule ; elle est reprise telle que publiée par la BCEAO.
 
 ```{python}
 #| echo: false
