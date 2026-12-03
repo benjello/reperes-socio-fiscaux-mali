@@ -15,6 +15,7 @@ book:
   - _impots_indirects.qmd
   appendices:
   - _annexe_comptes_nation.qmd
+  - _annexe_lois_finances.qmd
   - _glossaire.qmd
 bibliography:
 - references.json

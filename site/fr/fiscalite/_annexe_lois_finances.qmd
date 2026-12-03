@@ -1,0 +1,51 @@
+# Annexe — Les lois de finances, 1997-2026 {#sec-lois-finances}
+
+Cette annexe dresse la chronologie des **lois de finances** du Mali : la loi de finances initiale
+de chaque année, les lois de finances rectificatives, et les lois de règlement qui arrêtent
+l'exécution du budget. Elle est établie par le dépouillement du *Journal officiel de la République
+du Mali*, et chaque ligne renvoie au numéro et à la page où la loi est publiée — ou, à défaut, au
+texte qui la vise.
+
+::: {.callout-note title="Comment lire ce tableau"}
+Une loi est dite **vérifiée** quand le Journal officiel la publie ou la vise expressément. Pour
+une large part des lois initiales (1998-2008, 2011-2018), le Journal officiel ne publie pas le
+texte : la loi n'y est attestée que par les visas d'autres textes. Les **montants** ne sont
+reportés que lorsque le texte les donne en clair. Les lois de règlement donnent les recettes et
+dépenses **exécutées** ; avant la réforme de 2013, les recettes y incluent les prêts extérieurs,
+après non : les deux séries ne s'enchaînent pas sans retraitement.
+:::
+
+```{python}
+#| echo: false
+#| output: asis
+import csv
+from socle.quarto import racine
+from IPython.display import Markdown
+
+TYPES = {"initiale": "initiale", "rectificative": "rectificative", "reglement": "de règlement"}
+
+
+def _mds(v: str) -> str:
+    return f"{int(v) / 1e9:,.1f}".replace(",", " ").replace(".", ",") if v else "—"
+
+
+lignes = list(csv.DictReader(open(racine() / "data" / "lois-de-finances.csv", encoding="utf-8")))
+lignes.sort(key=lambda r: (int(r["annee_budgetaire"]), list(TYPES).index(r["type"])))
+md = ["| Année | Loi | Numéro | Journal officiel | Recettes (Mds FCFA) | Dépenses (Mds FCFA) |",
+      "|---|---|---|---|--:|--:|"]
+for r in lignes:
+    if r["statut"] != "verifie":
+        md.append(f"| {r['annee_budgetaire']} | {TYPES[r['type']]} | *à reconstituer* | | | |")
+        continue
+    jo = f"n°{r['jo_numero']} du {r['jo_date']}, p. {r['page']}"
+    md.append(f"| {r['annee_budgetaire']} | {TYPES[r['type']]} | {r['numero_loi']} | {jo} | "
+              f"{_mds(r['recettes_totales'])} | {_mds(r['depenses_totales'])} |")
+Markdown("\n".join(md) + "\n\n: Les lois de finances du Mali, 1997-2026. Source : *Journal "
+         "officiel de la République du Mali*, dépouillement du corpus. {#tbl-lois-finances}")
+```
+
+::: {.callout-important title="Ce qui reste à reconstituer"}
+Cinq lois de finances rectificatives (2014, 2017, 2019, 2021, 2025) et onze lois de règlement
+(2008, 2010-2015, 2020-2022, 2024) sont attestées ou attendues sans que leur texte figure dans le
+corpus. Une partie peut se trouver dans des fascicules sans couche texte, en cours d'océrisation.
+:::

@@ -1,5 +1,5 @@
 {
- "n_pages": 8,
+ "n_pages": 9,
  "pages": {
   "fr/comment-constitue.html": {
    "empreinte": "6a0196d128253bbc6a6303382632a171dbb60312",
@@ -25,6 +25,14 @@
     "A.4 Les bases successives",
     "Ce qui manque",
     "Base documentaire"
+   ]
+  },
+  "fr/fiscalite/_annexe_lois_finances.html": {
+   "empreinte": "37643b87db474ca38383e563548e46f65c02ae92",
+   "figures": 0,
+   "n_cellules": 414,
+   "titres": [
+    "Annexe B — Annexe — Les lois de finances, 1997-2026"
    ]
   },
   "fr/fiscalite/_glossaire.html": {
