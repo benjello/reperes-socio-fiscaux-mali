@@ -11,7 +11,12 @@ rétropolation officielle de l'INSTAT — classeur `comptes-nationaux-scn2008_pu
 
 Écrit aussi `data/seriescache/ml-pib-volume.csv` : PIB **en volume chaîné, référence 2015**
 (feuille « PIB_Chaine », « PIB chaîné (base 100 = 2015) en milliards FCFA ») ; contrôle : volume
-2015 = PIB courant 2015, et les croissances égalent la feuille « Croissance ».
+2015 = PIB courant 2015, et les croissances égalent la feuille « Croissance ». La feuille chaînée
+s'arrête en 2022 alors que les comptes vont jusqu'en 2023 : **2023 = somme des quatre trimestres**
+du classeur trimestriel INSTAT (`tab-pib2004_4t2025_pub.xlsx`, feuille « PIB_Trim_CHainé »),
+après contrôle que cette somme égale l'annuel sur 2004-2022 (à 0,1 Md) et que la croissance 2023
+qui en résulte égale la feuille « Croissance » (4,76 %). Les trimestres 2024-2025 (provisoires,
+hors comptes annuels) ne sont pas repris.
 
 Cette série remplace la capture EDEN 2018-2022 (identique à ± 0,01 Md sur ces années) : EDEN
 n'a repris la base 2015 qu'à partir de 2014, sans rétropolation.
@@ -34,12 +39,17 @@ RACINE = Path(__file__).resolve().parent.parent
 CACHE = RACINE / "data" / "seriescache"
 DEFAUT = RACINE.parent / "sources-afrique-ouest" / "corpus" / "mali" / "instat-cn"
 CLASSEUR = "comptes-nationaux-scn2008_pub.xlsx"
+TRIMESTRIEL = "tab-pib2004_4t2025_pub.xlsx"
+FEUILLE_TRIM = "PIB_Trim_CHainé_Millards_Fcfa"
 LIBELLE_PIB = "Produit intérieur brut au prix du marché"
 SOURCE = "INSTAT, comptes nationaux SCN 2008 base 2015, 1980-2023 (classeur du 2026-01-21)"
 
 
 SOURCE_VOLUME = (
     "INSTAT, comptes nationaux SCN 2008, PIB chaîné référence 2015, 1980-2022 (classeur du 2026-01-21)"
+)
+SOURCE_VOLUME_TRIM = (
+    "INSTAT, PIB trimestriel chaîné référence 2015, somme des trimestres (tab-pib2004_4t2025)"
 )
 
 
@@ -54,12 +64,26 @@ def base_2015(dossier: Path, feuille: str = "PIB Courant") -> list[tuple[int, fl
     raise SystemExit("ligne PIB introuvable")
 
 
-def ecrire(nom: str, points: list[tuple[int, float]], source: str) -> None:
+def annuel_trimestriel(dossier: Path) -> dict[int, float]:
+    """PIB chaîné annuel = somme des quatre trimestres (années complètes seulement)."""
+    ws = openpyxl.load_workbook(dossier / TRIMESTRIEL, read_only=True, data_only=True)[FEUILLE_TRIM]
+    lignes = list(ws.iter_rows(values_only=True))
+    entete = next(l for l in lignes if l and l[0] == "Libellés")
+    pib = next(l for l in lignes if l and str(l[0] or "").strip() == "PIB")
+    sommes: dict[int, list[float]] = {}
+    for t, v in zip(entete, pib):
+        if isinstance(t, str) and t.startswith("T") and isinstance(v, int | float):
+            sommes.setdefault(int(t[-4:]), []).append(float(v))
+    return {a: sum(vs) for a, vs in sommes.items() if len(vs) == 4}
+
+
+def ecrire(nom: str, points: list[tuple[int, float]], source: str | dict[int, str]) -> None:
     with (CACHE / f"{nom}.csv").open("w", newline="", encoding="utf-8") as fh:
         w = csv.writer(fh)
         w.writerow(["periode", "valeur", "base", "source"])
         for a, v in points:
-            w.writerow([a, f"{v:.1f}", "2015", source])
+            s = source if isinstance(source, str) else source[a]
+            w.writerow([a, f"{v:.1f}", "2015", s])
     print(f"{nom}: {points[0][0]}-{points[-1][0]} ({len(points)} ans)")
 
 
@@ -75,9 +99,22 @@ def main() -> None:
     for (_, v0), (a1, v1) in pairwise(volume):
         if abs((v1 / v0 - 1) * 100 - croissance[a1]) > 0.1:
             raise SystemExit(f"croissance {a1} incohérente avec la feuille Croissance")
+    trim = annuel_trimestriel(dossier)
+    for a, v in volume:
+        if a in trim and abs(trim[a] - v) > 0.15:
+            raise SystemExit(f"somme des trimestres {a} ({trim[a]:.1f}) différente de l'annuel ({v})")
+    sources = {a: SOURCE_VOLUME for a, _ in volume}
+    derniere = volume[-1][0]
+    for a in sorted(dict(courant)):
+        if a > derniere:  # années des comptes annuels absentes de la feuille chaînée
+            v1 = trim[a]
+            if abs((v1 / trim[a - 1] - 1) * 100 - croissance[a]) > 0.1:
+                raise SystemExit(f"croissance trimestrielle {a} incohérente avec la feuille Croissance")
+            volume.append((a, round(v1, 1)))
+            sources[a] = SOURCE_VOLUME_TRIM
     CACHE.mkdir(parents=True, exist_ok=True)
     ecrire("ml-pib-nominal", courant, SOURCE)
-    ecrire("ml-pib-volume", volume, SOURCE_VOLUME)
+    ecrire("ml-pib-volume", volume, sources)
 
 
 if __name__ == "__main__":

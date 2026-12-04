@@ -39,8 +39,12 @@
     - nom: INSTAT — comptes-nationaux-scn2008_pub.xlsx (« Comptes Nationaux 2023 selon le SCN 2008 », cellule A1 du 2026-01-21), feuille « PIB_Chaine », ligne « Produit intérieur brut au prix du marché »
       url: https://www.instat-mali.org/fr/publications/comptes-nationaux
       consulte_le: 2026-12-04
+    - nom: INSTAT — tab-pib2004_4t2025_pub.xlsx (PIB trimestriel), feuille « PIB_Trim_CHainé_Millards_Fcfa », ligne « PIB » (année 2023 seulement)
+      url: https://www.instat-mali.org/fr/publications/comptes-nationaux
+      consulte_le: 2026-12-04
   caveats:
-    - 'Snapshot : data/seriescache/ml-pib-volume.csv (1980-2022 ; 2023 absent de la feuille chaînée), rafraîchi par scripts/instat_pib.py, qui contrôle que le volume 2015 égale le PIB courant 2015 (9 213,0) et que les croissances égalent la feuille « Croissance » du classeur (à 0,1 point).'
+    - 'Snapshot : data/seriescache/ml-pib-volume.csv (1980-2023), rafraîchi par scripts/instat_pib.py, qui contrôle que le volume 2015 égale le PIB courant 2015 (9 213,0) et que les croissances égalent la feuille « Croissance » du classeur (à 0,1 point).'
+    - 'La feuille chaînée du classeur annuel s''arrête en 2022 : 2023 (12 544,6) = somme des quatre trimestres du classeur trimestriel INSTAT, qui égale l''annuel à 0,1 Md près sur 2004-2022 et redonne la croissance 2023 de la feuille « Croissance » (4,76 %). Les trimestres 2024-2025, provisoires et hors comptes annuels, ne sont pas repris.'
     - 'Volume chaîné : non additif entre composantes ; n''en tirer que des croissances. 1990-2014 : rétropolation INSTAT (voir ml.pib_nominal) ; 2008 : la sous-évaluation probable de l''agriculture vivrière en valeur ne touche pas le volume de la même façon (déflateur de la branche en baisse), à garder en tête.'
     - 'Le PIB à prix constants d''EDEN (tableau A_17) n''est pas aux prix de 2015 et saute en 2013-2014 (5 046 → 6 973) : non retenu.'
 
@@ -59,6 +63,8 @@
   caveats:
     - 'Snapshot : data/seriescache/ml-tofe-recettes.csv (2015-2023) ; valeurs identiques au miroir DBnomics (vérifié le 2026-12-04).'
     - 'Inclut les dons : ne pas l''utiliser comme numérateur d''une pression fiscale (voir ml.recettes_fiscales).'
+    - 'Périmètre large : la ligne « recettes en capital » d''EDEN (450 Md en 2020, 697 en 2022) est le poste « fonds spéciaux et budgets annexes » au sens du FMI (CR 25/255, tableau 2a : 545 en 2021, 631 en 2022), surtout les ressources propres des établissements publics nationaux (EPN), avec une dépense miroir (« autres dépenses (divers) ») : neutre sur le solde. Le DPBEP n''en compte que les comptes spéciaux et budgets annexes (138,4 en 2020, 112,9 en 2022 : recettes totales et dons 2022 = 1 839,8) et la GFS du FMI exclut les EPN (2020 : 1 635 contre 2 072 ici). Détail : sources-afrique-ouest/docs/notes/fmi-acces.md.'
+    - '2023 (2 691) fragile : dans le millésime EDEN, les recettes en capital 2023 recopient 2022 (697,17) ; le FMI donne 2 733 (CR 25/255).'
 
 - id: ml.recettes_fiscales
   titre: Recettes fiscales de l'État (TOFE)
