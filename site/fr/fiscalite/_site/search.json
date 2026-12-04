@@ -414,17 +414,6 @@
     ]
   },
   {
-    "objectID": "_glossaire.html#g-pression-fiscale",
-    "href": "_glossaire.html#g-pression-fiscale",
-    "title": "Glossaire",
-    "section": "Pression fiscale",
-    "text": "Pression fiscale\nRapport entre les recettes fiscales (ou les prélèvements obligatoires) et le produit intérieur brut, exprimé en pourcentage. Il mesure le poids du prélèvement public dans l’économie ; un ratio incluant les dons en constitue un majorant.\nSynonymes : taux de pression fiscale.\nVoir aussi : Prélèvements obligatoires, Tableau des opérations financières de l’État.",
-    "crumbs": [
-      "Annexes",
-      "Glossaire"
-    ]
-  },
-  {
     "objectID": "_glossaire.html#g-prelevements-communautaires",
     "href": "_glossaire.html#g-prelevements-communautaires",
     "title": "Glossaire",
@@ -441,6 +430,17 @@
     "title": "Glossaire",
     "section": "Prélèvements obligatoires",
     "text": "Prélèvements obligatoires\nEnsemble des impôts, taxes et cotisations sociales effectivement versés aux administrations publiques, sans contrepartie directe. Dans le plan comptes nationaux, ils réunissent les catégories « recette fiscale » et « cotisation ».\nVoir aussi : Pression fiscale, Tableau des opérations financières de l’État.",
+    "crumbs": [
+      "Annexes",
+      "Glossaire"
+    ]
+  },
+  {
+    "objectID": "_glossaire.html#g-pression-fiscale",
+    "href": "_glossaire.html#g-pression-fiscale",
+    "title": "Glossaire",
+    "section": "Pression fiscale",
+    "text": "Pression fiscale\nRapport entre les recettes fiscales (ou les prélèvements obligatoires) et le produit intérieur brut, exprimé en pourcentage. Il mesure le poids du prélèvement public dans l’économie ; un ratio incluant les dons en constitue un majorant.\nSynonymes : taux de pression fiscale.\nVoir aussi : Prélèvements obligatoires, Tableau des opérations financières de l’État.",
     "crumbs": [
       "Annexes",
       "Glossaire"

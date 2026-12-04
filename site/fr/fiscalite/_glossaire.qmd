@@ -42,14 +42,6 @@ Impôt malien sur les revenus du travail salarié (traitements, indemnités, pri
 
 *Voir aussi :* [Impôt cédulaire](#g-impot-cedulaire), [Réduction pour charge de famille](#g-quotient-familial).
 
-## Pression fiscale {#g-pression-fiscale}
-
-Rapport entre les recettes fiscales (ou les prélèvements obligatoires) et le produit intérieur brut, exprimé en pourcentage. Il mesure le poids du prélèvement public dans l'économie ; un ratio incluant les dons en constitue un majorant.
-
-*Synonymes :* taux de pression fiscale.
-
-*Voir aussi :* [Prélèvements obligatoires](#g-prelevements-obligatoires), [Tableau des opérations financières de l'État](#g-tofe).
-
 ## Prélèvements communautaires {#g-prelevements-communautaires}
 
 Prélèvements additionnels aux droits de douane finançant les institutions régionales : redevance statistique, prélèvement communautaire de solidarité (UEMOA), prélèvement communautaire (CEDEAO), et depuis 2025 prélèvement confédéral de solidarité de l'AES.
@@ -61,6 +53,14 @@ Prélèvements additionnels aux droits de douane finançant les institutions ré
 Ensemble des impôts, taxes et cotisations sociales effectivement versés aux administrations publiques, sans contrepartie directe. Dans le plan comptes nationaux, ils réunissent les catégories « recette fiscale » et « cotisation ».
 
 *Voir aussi :* [Pression fiscale](#g-pression-fiscale), [Tableau des opérations financières de l'État](#g-tofe).
+
+## Pression fiscale {#g-pression-fiscale}
+
+Rapport entre les recettes fiscales (ou les prélèvements obligatoires) et le produit intérieur brut, exprimé en pourcentage. Il mesure le poids du prélèvement public dans l'économie ; un ratio incluant les dons en constitue un majorant.
+
+*Synonymes :* taux de pression fiscale.
+
+*Voir aussi :* [Prélèvements obligatoires](#g-prelevements-obligatoires), [Tableau des opérations financières de l'État](#g-tofe).
 
 ## Réduction pour charge de famille {#g-quotient-familial}
 
