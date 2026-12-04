@@ -9,6 +9,7 @@ site:
   - fr
   langue_defaut: fr
   csl: precis.csl
+  glossaire: ../glossaire.yml  # régénère les _glossaire.qmd des volumes à l'assemblage (socle)
   theme:
   - cosmo
   - legendes.scss
