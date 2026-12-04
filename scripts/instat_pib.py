@@ -15,8 +15,13 @@ rétropolation officielle de l'INSTAT — classeur `comptes-nationaux-scn2008_pu
 s'arrête en 2022 alors que les comptes vont jusqu'en 2023 : **2023 = somme des quatre trimestres**
 du classeur trimestriel INSTAT (`tab-pib2004_4t2025_pub.xlsx`, feuille « PIB_Trim_CHainé »),
 après contrôle que cette somme égale l'annuel sur 2004-2022 (à 0,1 Md) et que la croissance 2023
-qui en résulte égale la feuille « Croissance » (4,76 %). Les trimestres 2024-2025 (provisoires,
-hors comptes annuels) ne sont pas repris.
+qui en résulte égale la feuille « Croissance » (4,76 %).
+
+Décision humaine du 2026-12-05 : **2024-2025 = somme des quatre trimestres provisoires** du classeur
+trimestriel, pour le PIB courant (feuille « PIB_Trim_CRT_Milliards_FCFA ») comme pour le volume, avec
+une source qui dit « provisoire, hors comptes annuels ». Contrôle : la somme des trimestres courants égale
+l'annuel sur toutes les années communes (à 0,15 Md). Ces années sont à remplacer par les comptes annuels
+quand l'INSTAT les publiera (le WDI 2024-2025 diffère : 16 226,6 et 17 498,1).
 
 Cette série remplace la capture EDEN 2018-2022 (identique à ± 0,01 Md sur ces années) : EDEN
 n'a repris la base 2015 qu'à partir de 2014, sans rétropolation.
@@ -41,6 +46,7 @@ DEFAUT = RACINE.parent / "sources-afrique-ouest" / "corpus" / "mali" / "instat-c
 CLASSEUR = "comptes-nationaux-scn2008_pub.xlsx"
 TRIMESTRIEL = "tab-pib2004_4t2025_pub.xlsx"
 FEUILLE_TRIM = "PIB_Trim_CHainé_Millards_Fcfa"
+FEUILLE_TRIM_COURANT = "PIB_Trim_CRT_Milliards_FCFA"
 LIBELLE_PIB = "Produit intérieur brut au prix du marché"
 SOURCE = "INSTAT, comptes nationaux SCN 2008 base 2015, 1980-2023 (classeur du 2026-01-21)"
 
@@ -50,6 +56,10 @@ SOURCE_VOLUME = (
 )
 SOURCE_VOLUME_TRIM = (
     "INSTAT, PIB trimestriel chaîné référence 2015, somme des trimestres (tab-pib2004_4t2025)"
+)
+SOURCE_PROVISOIRE = (
+    "INSTAT, PIB trimestriel {quoi}, somme des trimestres provisoires (tab-pib2004_4t2025), "
+    "hors comptes annuels"
 )
 
 
@@ -64,9 +74,9 @@ def base_2015(dossier: Path, feuille: str = "PIB Courant") -> list[tuple[int, fl
     raise SystemExit("ligne PIB introuvable")
 
 
-def annuel_trimestriel(dossier: Path) -> dict[int, float]:
-    """PIB chaîné annuel = somme des quatre trimestres (années complètes seulement)."""
-    ws = openpyxl.load_workbook(dossier / TRIMESTRIEL, read_only=True, data_only=True)[FEUILLE_TRIM]
+def annuel_trimestriel(dossier: Path, feuille: str = FEUILLE_TRIM) -> dict[int, float]:
+    """PIB annuel = somme des quatre trimestres (années complètes seulement)."""
+    ws = openpyxl.load_workbook(dossier / TRIMESTRIEL, read_only=True, data_only=True)[feuille]
     lignes = list(ws.iter_rows(values_only=True))
     entete = next(l for l in lignes if l and l[0] == "Libellés")
     pib = next(l for l in lignes if l and str(l[0] or "").strip() == "PIB")
@@ -112,8 +122,21 @@ def main() -> None:
                 raise SystemExit(f"croissance trimestrielle {a} incohérente avec la feuille Croissance")
             volume.append((a, round(v1, 1)))
             sources[a] = SOURCE_VOLUME_TRIM
+    trim_crt = annuel_trimestriel(dossier, FEUILLE_TRIM_COURANT)
+    for a, v in courant:
+        if a in trim_crt and abs(trim_crt[a] - v) > 0.15:
+            raise SystemExit(f"somme des trimestres courants {a} ({trim_crt[a]:.1f}) ≠ annuel ({v})")
+    src_courant = {a: SOURCE for a, _ in courant}
+    for a in sorted(trim_crt):
+        if a > courant[-1][0]:
+            courant.append((a, round(trim_crt[a], 1)))
+            src_courant[a] = SOURCE_PROVISOIRE.format(quoi="courant")
+    for a in sorted(trim):
+        if a > volume[-1][0]:
+            volume.append((a, round(trim[a], 1)))
+            sources[a] = SOURCE_PROVISOIRE.format(quoi="chaîné référence 2015")
     CACHE.mkdir(parents=True, exist_ok=True)
-    ecrire("ml-pib-nominal", courant, SOURCE)
+    ecrire("ml-pib-nominal", courant, src_courant)
     ecrire("ml-pib-volume", volume, sources)
 
 

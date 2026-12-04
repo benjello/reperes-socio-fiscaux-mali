@@ -67,9 +67,9 @@
    ]
   },
   "fr/fiscalite/_annexe_comptes_nation.html": {
-   "empreinte": "65facb5f2817d74628c8d4a8c9812ef09b894e6d",
+   "empreinte": "2be8265d9777bf51e509bfe6859ce70cbfb713e7",
    "figures": 4,
-   "n_cellules": 501,
+   "n_cellules": 517,
    "titres": [
     "Table des matières",
     "Annexe A — Annexe — Les comptes nationaux",
@@ -175,9 +175,9 @@
    ]
   },
   "fr/fiscalite/_impots_indirects.html": {
-   "empreinte": "3b981766d877efef45220e121b26bcb81e38acaf",
+   "empreinte": "a4361842e9c6f559010ba26caf1b81440d5d8ab8",
    "figures": 3,
-   "n_cellules": 86,
+   "n_cellules": 92,
    "titres": [
     "Table des matières",
     "2 Les impôts indirects",

@@ -1,7 +1,6 @@
 {
  "_annexe_comptes_nation.qmd": {
-  "catalog.yml": "9258ef878a92068dd54697d72e0fad618dcedc28",
-  "data/seriescache/ml-pib-nominal.csv": "3f654d3208f64741c452e9bbdf297a814b2a2222",
+  "data/seriescache/ml-pib-nominal.csv": "52fbfdd99c29be32a926eb782d4b41e708bc4a1c",
   "data/seriescache/ml-tofe-recettes.csv": "7c2c18d9342c5d1866dd72a475ca4e8667d95d2a",
   "dispositifs/pib.yml": "9a177ffa17dcebdad645b106ab31225d650d8dd8",
   "plan-macro.yml": "5f8a871f1c7905f2fe8dcc2a4fd3e6dfff472039"
@@ -20,7 +19,7 @@
   "dispositifs/impot-societes.yml": "ebea76a4727f07fae4a8bc0a407274725a6f9fb8"
  },
  "_impots_indirects.qmd": {
-  "data/seriescache/ml-recettes-fiscales.csv": "7af630dc55212faedf61977c4c43f8c3c4a3698d",
+  "data/seriescache/ml-recettes-fiscales.csv": "7255087d57491722fddc94f3f0f899199012f9a4",
   "dispositifs/droits-douane.yml": "b07f854def75645b4589c156b2baccfd37496869",
   "dispositifs/tva.yml": "ee9bc98e46078883b3736fc18dc80e1a81bd2ba8"
  },

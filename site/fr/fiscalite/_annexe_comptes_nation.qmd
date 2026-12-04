@@ -8,7 +8,8 @@ séries**, et deux PIB exprimés dans des bases différentes ne sont pas compara
 
 Cette annexe rapporte aussi les recettes de l'État au PIB — la
 [pression fiscale](#g-pression-fiscale) —, en complément des encarts « Le rendement » des chapitres.
-Les chiffres sont ceux des séries publiées par l'INSTAT (PIB) et la BCEAO (recettes de l'État) à la date de consultation indiquée en source, et aucun ratio n'est calculé pour une année où l'une des deux séries manque.
+Les chiffres sont ceux des séries publiées par l'INSTAT (PIB), la BCEAO et, depuis 2023, le TOFE du
+ministère des Finances (recettes de l'État), à la date de consultation indiquée en source, et aucun ratio n'est calculé pour une année où l'une des deux séries manque.
 
 ## Le PIB nominal
 
@@ -32,13 +33,16 @@ fig = quarto.figure_serie(annees, valeurs, xlabel="Année",
 table = "| Année | PIB nominal (Md FCFA) |\n|---|---|\n" + "\n".join(
     f"| {a} | {v:,.0f} |".replace(",", " ") for a, v in zip(annees, valeurs))
 sources = ("- INSTAT, comptes nationaux selon le SCN 2008, base 2015, 1980-2023 [@instat2026cnscn2008].\n"
+           "- 2024-2025 : INSTAT, somme des quatre trimestres provisoires du PIB trimestriel "
+           "[@instat2026pibtrim].\n"
            "- Changements de base : voir la chronologie ci-dessous.")
 Markdown(quarto.figure_tabs(
     fig, table, slug="pib-nominal",
     caption="PIB nominal du Mali (base 2015), en milliards de FCFA",
     sources_md=sources,
     note_lecture=("Série en base 2015 sur toute la période : l'INSTAT a rétropolé 1980-2014. "
-                  "Avant 1990, la méthode de rétropolation n'est pas publiée."),
+                  "Avant 1990, la méthode de rétropolation n'est pas publiée. 2024 et 2025 sont "
+                  "provisoires (somme des comptes trimestriels, en attendant les comptes annuels)."),
 ))
 ```
 
@@ -49,7 +53,8 @@ un [changement de base](#g-rebasing) : la base pertinente accompagne la série.
 
 ## Rendement des recettes fiscales rapporté au PIB
 
-Le [TOFE](#g-tofe) détaillé de la BCEAO (base EDEN) isole, pour le Mali, la seule ligne agrégée
+Le [TOFE](#g-tofe) détaillé de la BCEAO (base EDEN, jusqu'en 2022, prolongé de 2023 à 2025 par le TOFE
+du ministère des Finances) isole, pour le Mali, la seule ligne agrégée
 **« Recettes fiscales »** : les sous-lignes *Impôts directs* et *Impôts sur
 le commerce extérieur* y figurent sans valeur (tirets ou zéros). On présente donc le **rendement
 fiscal agrégé** et son rapport au PIB nominal — c'est la
@@ -77,7 +82,8 @@ table_rf = "\n".join(corps) + "\n\n: Recettes fiscales de l'État en % du PIB {#
 
 fig_rf = quarto.figure_serie(annees_rf, ratios_rf, xlabel="Année",
                              ylabel="Recettes fiscales (% du PIB)") if annees_rf else None
-sources_rf = ("- Recettes fiscales : BCEAO EDEN, TOFE du Mali, ligne « Recettes fiscales » [@bceaoeden].\n"
+sources_rf = ("- Recettes fiscales : BCEAO EDEN, TOFE du Mali, ligne « Recettes fiscales », 2018-2022 "
+              "[@bceaoeden] ; 2023-2025 : DPBEP 2027-2029, tableau 6, réalisations [@mali2026plf2027].\n"
               "- PIB nominal : INSTAT, comptes nationaux base 2015 (SCN 2008) "
               "[@instat2026cnscn2008 ; @instat2021rebasing].")
 Markdown(quarto.figure_tabs(
@@ -87,7 +93,9 @@ Markdown(quarto.figure_tabs(
     note_lecture=("Pression fiscale stricto sensu : recettes fiscales seules, hors dons et hors "
                   "recettes non fiscales. Calculée pour les années couvertes par "
                   "les deux séries"
-                  + (f" ({annees_rf[0]}-{annees_rf[-1]})." if annees_rf else ".")),
+                  + (f" ({annees_rf[0]}-{annees_rf[-1]})." if annees_rf else ".")
+                  + " 2024-2025 incluent les paiements miniers exceptionnels (environ 185 et 187 Md "
+                    "selon le FMI) ; 2025 est provisoire au numérateur comme au dénominateur."),
 ))
 ```
 
@@ -197,69 +205,10 @@ une croissance ou un ratio d'un segment à l'autre.
 ```{python}
 #| echo: false
 #| output: asis
-import csv as _csv
-import re as _re
-import matplotlib.pyplot as _plt
-from socle import quarto as _q
-from socle.serie import charger_catalogue as _charger
-from socle.quarto import racine as _racine
+# Figure commune aux dépôts UEMOA (socle_uemoa.figures, factorisée le 2026-12-05).
+from socle_uemoa.figures import pib_nominal_long
 
-_P = "ml"
-_cache = _racine() / "data" / "seriescache"
-_lire = lambda s: list(_csv.DictReader(open(_cache / f"{_P}-pib-nominal-{s}.csv", encoding="utf-8")))
-_eden, _wdi, _weo = _lire("eden-long"), _lire("wdi"), _lire("weo")
-
-_segments = {}
-for _r in _eden:
-    _segments.setdefault(_r["base"], []).append((int(_r["periode"]), float(_r["valeur"])))
-
-_fig, _ax = _plt.subplots(figsize=(7.5, 4.5))
-_styles = ["-", "--", "-.", ":"]
-for _i, (_b, _pts) in enumerate(_segments.items()):
-    _ax.plot([a for a, _ in _pts], [v for _, v in _pts], _styles[_i % 4], color="#1f4e79", lw=2,
-             label=f"BCEAO EDEN {_pts[0][0]}-{_pts[-1][0]}")
-    if _i:
-        _ax.axvline(_pts[0][0] - 0.5, color="grey", lw=0.8, ls=":")
-_ax.plot([int(r["periode"]) for r in _wdi], [float(r["valeur"]) for r in _wdi], color="#c55a11",
-         lw=1.2, alpha=0.8, label="Banque mondiale (WDI)")
-_ax.plot([int(r["periode"]) for r in _weo], [float(r["valeur"]) for r in _weo], color="#548235",
-         lw=1.2, alpha=0.8, label="FMI (WEO avril 2026)")
-_ax.set_yscale("log")
-_ax.set_xlabel("Année")
-_ax.set_ylabel("PIB nominal (milliards FCFA, échelle log.)")
-_ax.grid(True, alpha=0.3, which="both")
-_ax.legend(fontsize=8)
-_fig.tight_layout()
-
-_par = {}
-for _nom, _rows in (("eden", _eden), ("wdi", _wdi), ("weo", _weo)):
-    for _r in _rows:
-        _par.setdefault(int(_r["periode"]), {})[_nom] = float(_r["valeur"])
-        if _nom == "eden":
-            _par[int(_r["periode"])]["segment"] = _r["base"]
-_f = lambda d, k: f"{d[k]:,.0f}".replace(",", " ") if k in d else "–"
-_table = ("| Année | BCEAO EDEN | Segment EDEN | Banque mondiale | FMI WEO |\n|---|---|---|---|---|\n"
-          + "\n".join(f"| {a} | {_f(d, 'eden')} | {d.get('segment', '–')} | {_f(d, 'wdi')} | {_f(d, 'weo')} |"
-                      for a, d in sorted(_par.items())))
-
-_cat = {s.id: s for s in _charger(_racine() / "catalog.yml")}
-_src = []
-for _s in ("eden_long", "wdi", "weo"):
-    _e = _cat[f"{_P}.pib_nominal_{_s}"]
-    _src.append(f"**{_e.titre}**\n")
-    _src += [f"- [{x.nom}]({x.url}), consulté le {x.consulte_le}." if x.url else f"- {x.nom}." for x in _e.sources]
-    _src += [f"- ⚠️ {_re.sub(r'^Snapshot \S+\.csv\.\s*', '', c)}" for c in _e.caveats]
-    _src.append("")
-
-_a0, _a1 = min(_par), max(_par)
-Markdown(_q.figure_tabs(
-    _fig, _table, slug="pib-nominal-long",
-    caption=f"PIB nominal du Mali selon trois diffuseurs, {_a0}-{_a1}, en milliards de FCFA (séries non raccordées)",
-    sources_md="\n".join(_src),
-    note_lecture=("Échelle logarithmique. Les traits bleus sont les segments de la série BCEAO, "
-                  "séparés par un pointillé vertical à chaque rupture de base ; ils ne sont pas reliés. "
-                  "Les écarts entre diffuseurs viennent de bases et de raccords différents."),
-))
+Markdown(pib_nominal_long("ml", "du Mali"))
 ```
 
 ## Limites des séries {.unnumbered}
