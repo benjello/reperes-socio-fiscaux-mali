@@ -1,0 +1,23 @@
+# Catalogue des séries macro du Mali. Validé par socle.serie.charger_catalogue().
+# Ce dépôt n'a pas encore de catalogue complet (contrairement au Sénégal) : seule la série
+# ci-dessous (IPC) a une entrée pour l'instant ; les autres séries en cache
+# (ml-pib-nominal.csv, ml-recettes-fiscales.csv, ml-tofe-recettes.csv) restent à documenter ici
+# (report, voir sources-afrique-ouest/docs/notes/backlog-stats.md).
+
+- id: ml.ipc
+  titre: Indice des prix à la consommation (IHPC harmonisé UEMOA, ensemble)
+  unite: indice base 100 en 2014
+  perimetre: Mali
+  frequence: A
+  base: "2014 (IHPC harmonisé UEMOA, en vigueur depuis le 1er janvier 2019, remplace la base 2008)"
+  sources:
+    - nom: BCEAO, EDEN (tableau A_5, IHPC annuel), via DBnomics (BCEAO/IHPC, série DDDSR3017A0BP)
+      url: https://api.db.nomics.world/v22/series/BCEAO/IHPC/DDDSR3017A0BP
+      consulte_le: 2026-12-04
+  caveats:
+    - 'Écart avec la Banque mondiale (FP.CPI.TOTL) sur 1995-2014 : hausse de 1,362 ici contre 1,546 (≈ 12 % de moins) ; concordance avant 1994 et après 2014. À citer dans la note de lecture (règle 9) ; choix de source à trancher (sources-afrique-ouest/docs/notes/backlog-stats.md).'
+    - Série continue 1971-2024 (54 points), pas de point isolé écarté.
+    - 'Les valeurs antérieures à 2014 sont une rétropolation faite en amont (BCEAO/INS, méthode non
+      détaillée par DBnomics) : on ne raccorde rien nous-mêmes, on reprend la série déjà rebasée.'
+    - 'edenpub.bceao.int renvoyait 404 le 2026-12-03 : accès par le miroir DBnomics.'
+    - 'Snapshot : data/seriescache/ml-ipc.csv ; régénéré par sources-afrique-ouest/scripts/ihpc_bceao_extraire.py.'
