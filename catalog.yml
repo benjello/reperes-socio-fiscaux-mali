@@ -81,7 +81,7 @@
   caveats:
     - 'Snapshot : data/seriescache/ml-recettes-fiscales.csv (2018-2022) ; valeurs identiques au miroir DBnomics (vérifié le 2026-12-04).'
     - 'Agrégat seul : la TVA n''y est pas isolée. Les recettes fiscales de l''OCDE (Statistiques des recettes publiques en Afrique, S1311) sont proches mais pas identiques (2018 : 1 105 contre 1 126) : concepts à réconcilier avant de mêler les deux sources.'
-    - 'OCDE 2025 à écarter pour l''instant : +20,9 % contre +6,0 % pour les recouvrements DGI + DGD (2 185 → 2 317 Md, la somme 2024 égale EDEN à 0,08 % près) et 6,5 % pour la Commission de l''UEMOA ; voir sources-afrique-ouest/docs/notes/uemoa-rsesm-2025.md.'
+    - 'OCDE 2024-2025 à ne pas mêler aux sources nationales : +20,9 % en 2025 contre +6,0 % pour les recouvrements DGI + DGD (2 185 → 2 317 Md) et +12,9 % au TOFE du PLF 2027 (2 185,4 → 2 466,1, y compris des paiements miniers exceptionnels, environ 187 Md selon le FMI, CR 26/165). La TVA OCDE 2025 (678,9) égale la TVA nationale (682,4) ; ce sont les années OCDE 2022-2024 qui sont plus basses de 61 à 152 Md (rupture de série OCDE). Voir sources-afrique-ouest/docs/notes/uemoa-rsesm-2025.md.'
     - 'Les sous-lignes « Impôts directs » et « Impôts sur le commerce extérieur » du TOFE valent 0 ou tiret après 2015 (nouveau format du TOFE) : pas de rendement par impôt dans EDEN pour le Mali.'
 
 - id: ml.ipc
