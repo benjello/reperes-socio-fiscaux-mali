@@ -33,7 +33,8 @@ etapes:
       Migration des comptes nationaux annuels vers le SCN 2008, avec pour nouvelle année de base
       l'exercice 2015. La réévaluation relève le PIB de base de +18,9 % (soit +1 465,3 Md FCFA) :
       PIB 2015 = 9 212,9 Md FCFA (SCN 2008) contre 7 747,6 Md FCFA (SCN 1993), avec rétropolation
-      des années antérieures. Série diffusée via la base EDEN de la BCEAO.
+      des années antérieures jusqu'en 1980 (classeur INSTAT « Comptes Nationaux 2023 selon le
+      SCN 2008 », 1980-2023). La base EDEN de la BCEAO ne reprend la base 2015 qu'à partir de 2014.
     date_effet: "2021-01"
     rupture: true
     statut: verifie
@@ -42,3 +43,5 @@ etapes:
         url: https://www.instat-mali.org/laravel-filemanager/files/shares/pub/note-analyse-comptnat2015-2016_pub.pdf
       - titre: INSTAT — Comptes nationaux (SCN 2008, base 2015)
         url: https://www.instat-mali.org/fr/publications/comptes-nationaux
+      - titre: INSTAT — Comptes nationaux 2023 selon le SCN 2008, base 2015, série rétropolée 1980-2023 (classeur, 2026-01-21)
+        url: https://www.instat-mali.org/laravel-filemanager/files/shares/pub/comptes-nationaux-scn2008_pub.xlsx

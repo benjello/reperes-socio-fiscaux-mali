@@ -324,6 +324,36 @@
       "container-title": "Journal officiel de la République du Mali, n°21 du 11 septembre 2026",
       "page": "863-869",
       "URL": "https://sgg-mali.ml/JO/2026/mali-jo-2026-21.pdf"
+    },
+    {
+      "id": "instat2026cnscn2008",
+      "type": "dataset",
+      "author": [
+        {
+          "literal": "INSTAT"
+        }
+      ],
+      "title": "Comptes nationaux 2023 selon le SCN 2008 (base 2015), série 1980-2023",
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            1,
+            21
+          ]
+        ]
+      },
+      "publisher": "Institut national de la statistique du Mali",
+      "URL": "https://www.instat-mali.org/laravel-filemanager/files/shares/pub/comptes-nationaux-scn2008_pub.xlsx",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            4
+          ]
+        ]
+      }
     }
   ]
 }
