@@ -189,7 +189,7 @@ Markdown(quarto.figure_tabs(
     sources_md=sources_rf,
     note_lecture=("Ligne agrégée « Recettes fiscales » du TOFE (hors dons, hors recettes non "
                   "fiscales) : rendement du poste fiscal, dont la TVA est la composante dominante. "
-                  "Série EDEN capturée puis mise en cache."),
+                  "Extraction datée de la base EDEN (BCEAO)."),
 ))
 ```
 

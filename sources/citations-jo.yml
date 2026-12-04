@@ -1068,3 +1068,69 @@ citations:
   verifie_le: '2026-12-03'
   cite_par:
   - dispositifs/droits-accises.yml
+# --- Chapitre pilote ITS (relecture ciblée 2026-12-04, docs/notes/depouillement-its.md « Complément »)
+- jo: Journal officiel de la République du Mali, n°10 du 10 mai 1999
+  texte: Loi n°99-011 du 1er avril 1999 modifiant le CGI — ITS, art. 1er à 34 nouveaux (assiette, exemptions art. 3, déduction de 4 % art. 7, arrondi art. 9, barème art. 10, réductions art. 11-12, retenue art. 13 et 16-18) ; art. 35 à 56 abrogés (p. 366) ; art. 2 de la loi, effet au 1er janvier 1999 (p. 392)
+  fascicule: mali-1999-10
+  page_constatee: 362-366 et 392
+  statut: verifie
+  verifie_le: '2026-12-04'
+  note: Scan lu par OCR ; barème de l'art. 10 revérifié sur l'image de la page 364 (PDF p. 4). L'abrogation des art. 35 à 56 est p. 366 (PDF p. 6), non p. 365.
+  cite_par:
+  - site/fr/fiscalite/_impot_revenu.qmd
+  - site/fr/fiscalite/references.json (id mali1999loi011)
+- jo: Journal officiel de la République du Mali, n°20 du 20 juillet 2004
+  texte: Décret n°04-253/P-RM du 5 juillet 2004 fixant le SMIG, art. 2 (le salaire minimum n'est pas soumis à l'ITS)
+  fascicule: mali-2004-20
+  page_constatee: 793
+  statut: verifie
+  verifie_le: '2026-12-04'
+  cite_par:
+  - site/fr/fiscalite/_impot_revenu.qmd
+  - site/fr/fiscalite/references.json (id mali2004smig)
+- jo: Journal officiel de la République du Mali, n°25 du 29 mai 2015
+  texte: Décret n°2015-0363/P-RM du 19 mai 2015 fixant le SMIG, art. 2 (les salaires minima ne sont pas soumis à l'ITS)
+  fascicule: mali-2015-25
+  page_constatee: 973
+  statut: verifie
+  verifie_le: '2026-12-04'
+  cite_par:
+  - site/fr/fiscalite/_impot_revenu.qmd
+  - site/fr/fiscalite/references.json (id mali2015smig)
+- jo: Journal officiel de la République du Mali, n°2 du 31 janvier 1997
+  texte: Loi n°96-051 du 16 octobre 1996 déterminant les ressources fiscales des communes, art. 5 (montant intégral de l'ITS des agents payés sur le budget communal)
+  fascicule: mali-1997-02
+  page_constatee: 44-45
+  statut: verifie
+  verifie_le: '2026-12-04'
+  cite_par:
+  - site/fr/fiscalite/_impot_revenu.qmd
+  - site/fr/fiscalite/references.json (id mali1996loi051)
+- jo: Journal officiel de la République du Mali, n°20 du 20 juillet 2000
+  texte: Loi n°00-044 du 7 juillet 2000 déterminant les ressources fiscales des communes, des cercles et des régions, art. 5 (100 % de l'ITS des agents payés sur le budget de chaque collectivité)
+  fascicule: mali-2000-20
+  page_constatee: 785-786
+  statut: verifie
+  verifie_le: '2026-12-04'
+  note: Scan lu par OCR ; les 100 % vérifiés sur l'image des pages 785-786 (PDF p. 25-26).
+  cite_par:
+  - site/fr/fiscalite/_impot_revenu.qmd
+  - site/fr/fiscalite/references.json (id mali2000loi044)
+- jo: Journal officiel de la République du Mali, n°35 du 2 septembre 2011
+  texte: Loi n°2011-036 du 15 juillet 2011 relative aux ressources fiscales des communes, des cercles et des régions, art. 3 et 11 (100 % de l'ITS des agents des collectivités et de leurs établissements publics)
+  fascicule: mali-2011-35
+  page_constatee: 1365-1368
+  statut: verifie
+  verifie_le: '2026-12-04'
+  cite_par:
+  - site/fr/fiscalite/_impot_revenu.qmd
+  - site/fr/fiscalite/references.json (id mali2011loi036)
+- jo: Journal officiel de la République du Mali, n°21 du 11 septembre 2026
+  texte: Ordonnance n°2026-022/PT-RM du 4 septembre 2026 déterminant les ressources fiscales des collectivités territoriales, art. 3, 11-12, 19 (100 % de l'ITS des agents des communes, régions, District de Bamako) ; art. 23 (abroge les lois 2011-036 et 96-058)
+  fascicule: mali-2026-21
+  page_constatee: 863-869
+  statut: verifie
+  verifie_le: '2026-12-04'
+  cite_par:
+  - site/fr/fiscalite/_impot_revenu.qmd
+  - site/fr/fiscalite/references.json (id mali2026ord022)

@@ -47,5 +47,9 @@ Markdown("\n".join(md) + "\n\n: Les lois de finances du Mali, 1997-2026. Source 
 ::: {.callout-important title="Ce qui reste à reconstituer"}
 Cinq lois de finances rectificatives (2014, 2017, 2019, 2021, 2025) et onze lois de règlement
 (2008, 2010-2015, 2020-2022, 2024) sont attestées ou attendues sans que leur texte figure dans le
-corpus. Une partie peut se trouver dans des fascicules sans couche texte, en cours d'océrisation.
+corpus. Pour quatre de ces lois de règlement (2010, 2011, 2012, 2014), comme pour celles de
+2020 à 2022, le Journal officiel atteste seulement l'inscription du projet de loi à l'ordre du
+jour d'une session extraordinaire. Les numéros dépourvus de couche texte ont été océrisés et
+relus : ces lois ne sont pas publiées dans les numéros disponibles et restent à chercher dans d'autres sources (Assemblée nationale, direction
+générale du budget).
 :::

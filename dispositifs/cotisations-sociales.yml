@@ -10,6 +10,7 @@ titre: Cotisations sociales (INPS, AMO/RAMU, CMSS-fonction publique)
 etapes:
   # ---------------------------------------------------------------- Régime général INPS (salariés)
   - periode: régime général des salariés (INPS), avant 1999 et depuis le Code de 1999
+    regime: salariés du secteur privé
     nature: >
       Le régime général des travailleurs salariés relevant du Code du travail est géré par l'Institut
       national de prévoyance sociale (INPS, créé par la loi n°96-004 du 26 janvier 1996) et régi par
@@ -43,6 +44,7 @@ etapes:
 
   # ---------------------------------------------------------------- Assurance volontaire INPS
   - periode: assurance volontaire INPS (non-salariés), depuis 2004
+    regime: non-salariés et régimes universels
     nature: >
       La loi n°99-047 du 28 décembre 1999 ouvre aux non-salariés (professions libérales, artisanales,
       commerciales, industrielles, travailleurs indépendants) une assurance volontaire aux régimes des
@@ -70,6 +72,7 @@ etapes:
 
   # ---------------------------------------------------------------- AMO
   - periode: assurance maladie obligatoire (AMO), depuis 2010
+    regime: salariés du secteur privé
     nature: >
       La loi n°09-015 du 26 juin 2009 institue l'AMO ; la cotisation des salariés et fonctionnaires
       est assise sur l'ensemble des rémunérations, primes et indemnités comprises (art. 44), sans
@@ -97,6 +100,7 @@ etapes:
         note: Couche texte native ; date d'effet non précisée par le décret (date de signature retenue).
 
   - periode: régime d'assurance maladie universelle (RAMU), depuis 2018-2022
+    regime: non-salariés et régimes universels
     nature: >
       La loi n°2018-074 du 31 décembre 2018 institue le RAMU et renvoie taux et assiette à un décret
       (art. 41). Le décret n°2022-0018/PT-RM du 28 janvier 2022 reprend l'assiette (ensemble des
@@ -117,6 +121,7 @@ etapes:
 
   # ---------------------------------------------------------------- Fonction publique : pensions
   - periode: pensions des fonctionnaires (Caisse des retraites du Mali), jusqu'en 2018
+    regime: agents publics
     nature: >
       Sous l'ordonnance n°79-7/CMLN du 18 janvier 1979 (régime des pensions des fonctionnaires, hors
       corpus), le corpus atteste, par les arrêtés de détachement, une « contribution de 12 % prévue par
@@ -138,6 +143,7 @@ etapes:
         note: Hors corpus ; citée en visa du décret n°2017-1001/P-RM (J.O. n°52 du 29 décembre 2017, p. 2054).
 
   - periode: pensions des fonctionnaires, militaires et parlementaires (CMSS), depuis 2019
+    regime: agents publics
     nature: >
       La loi n°2018-053 du 11 juillet 2018 portant Code des pensions pose une retenue salariale et un
       « abondement » de l'État (part patronale), taux fixés par décret (art. 6, 41). Le décret
@@ -166,6 +172,7 @@ etapes:
 
   # ---------------------------------------------------------------- Fonction publique : AT/MP
   - periode: accidents du travail et maladies professionnelles des agents publics (CMSS), depuis 2017
+    regime: agents publics
     nature: >
       La loi n°2017-020 du 12 juin 2017 crée une branche AT/MP pour les fonctionnaires de l'État et des
       collectivités, les militaires et les parlementaires, financée par une cotisation « entièrement
@@ -187,6 +194,7 @@ etapes:
 
   # ---------------------------------------------------------------- Contributions annexes
   - periode: cotisation patronale emploi (ANPE/ONEF), depuis 2020 (antérieurement 1961)
+    regime: salariés du secteur privé
     nature: >
       L'ordonnance n°2020-015/PT-RM du 24 décembre 2020 crée, au profit de l'ANPE et de l'ONEF, une
       cotisation à la charge des employeurs de 1 % de la masse salariale, recouvrée par l'INPS selon les
@@ -202,6 +210,7 @@ etapes:
         fascicule: mali-2020-35
 
   - periode: apprentis, depuis 2024
+    regime: salariés du secteur privé
     nature: >
       Les cotisations sociales légales dues sur les allocations versées aux apprentis sont forfaitaires :
       2 % de l'allocation mensuelle (arrêté n°2024-4363/MTFPDS-SG, art. A.7-1 nouveau de l'arrêté

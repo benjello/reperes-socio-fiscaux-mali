@@ -1,187 +1,674 @@
-# L'impôt sur le revenu {#sec-ir}
-
-Au Mali, l'imposition des revenus du travail repose sur l'**impôt sur les traitements et salaires**
-(ITS) : il frappe l'ensemble des rémunérations versées par un employeur public ou privé — salaires,
-indemnités, primes, gratifications, pensions —, selon un **barème progressif par tranches** de revenu
-annuel imposable, corrigé d'une **réduction pour charge de famille**. L'impôt est retenu à la source
-par l'employeur et reversé à l'administration.
+# L'impôt sur les traitements et salaires {#sec-ir}
 
 ```{python}
 #| echo: false
 import sys; sys.path.insert(0, ".")
 import pandas as pd
+from IPython.display import Markdown
 from socle import bareme as bar
 from socle import figtools_riche as fr
 
-fr.set_cache_dir(".figcache")  # cache local des vues riches (figdata, liens de base législative)
+fr.set_cache_dir(".figcache")
 
-# Barème de l'ITS en vigueur, article 10 (nouveau) du Code général des impôts.
-# Convention : [(seuil, taux)], le taux s'applique à la fraction du revenu au-dessus du seuil.
-BAREME_ITS = [
+# Barèmes de l'article 10 du Code général des impôts, tels que publiés au Journal officiel.
+# Convention : [(seuil, taux)] ; le taux s'applique à la fraction du revenu au-dessus du seuil.
+# 1999 : loi n°99-011, art. 10 nouveau (J.O. n°10 du 10 mai 1999, p. 364).
+BAREME_1999 = [
+    (0, 0.00),
+    (175_000, 0.05),
+    (600_000, 0.13),
+    (1_200_000, 0.20),
+    (1_800_000, 0.28),
+    (2_400_000, 0.34),
+    (3_500_000, 0.40),
+]
+# 2015 : loi n°2016-010, art. 10 nouveau, à compter du 1er juillet 2015 (J.O. n°19 du 6 mai 2016,
+# p. 724). Bornes supérieures du texte : 330 000 ; 578 400 ; 1 176 400 ; 1 789 733 ; 2 384 195 ;
+# 3 494 130 (chaque tranche suivante commence au franc suivant).
+BAREME_2015 = [
     (0, 0.00),
     (330_000, 0.05),
     (578_400, 0.12),
     (1_176_400, 0.18),
-    (1_789_734, 0.26),
-    (2_384_196, 0.31),
+    (1_789_733, 0.26),
+    (2_384_195, 0.31),
     (3_494_130, 0.37),
 ]
+
+def fcfa(x):
+    return f"{x:,.0f}".replace(",", "\u202f")
 ```
 
-## Avant l'indépendance : l'héritage colonial (Soudan français)
+L'**[impôt sur les traitements et salaires](#g-impot-traitements-salaires)** (ITS) est l'impôt
+malien sur les revenus du travail salarié et sur les pensions. Il frappe « toutes les sommes payées
+dans l'année aux salariés par les employeurs publics et privés » — traitements, indemnités, primes,
+gratifications — ainsi que les pensions et rentes viagères. L'employeur le calcule et le retient
+chaque mois sur la paie, pour le compte du Trésor, et le reverse au plus tard le 15 du mois suivant.
+Son produit va au budget de l'État, à l'exception de l'impôt retenu sur les agents des collectivités
+territoriales, qui revient à celles-ci (textes de [1999](#r-ir-1999) et de [1996](#r-ir-1996)).
 
-Avant 1960, le Mali — alors [Soudan français](#g-soudan-francais) — relève du cadre fiscal de
-l'[Afrique occidentale française](#g-aof). Son pilier est l'[impôt de capitation](#g-impot-capitation),
-forfait par tête longtemps régressif, auquel s'ajoutent progressivement des
-[impôts cédulaires](#g-impot-cedulaire) sur les revenus. À l'indépendance, le pays hérite de cette
-architecture, puis la refond.
+L'impôt se calcule en deux temps. Un **barème progressif à sept tranches** s'applique au revenu
+annuel net : en 2026, il exonère les 330 000 premiers francs CFA et culmine à 37 % au-delà de
+3 494 130 FCFA. L'impôt ainsi obtenu est ensuite diminué d'une
+**[réduction pour charge de famille](#g-quotient-familial)**, proportionnelle à l'impôt, puis d'une
+réduction de deux points de taux instituée en 2008. Le salaire minimum n'est pas soumis à l'impôt.
 
-::: {.callout-note title="À reconstituer via les Journaux officiels"}
-Les textes et barèmes précis de la fiscalité directe coloniale du Soudan français, puis des premiers
-impôts sur les salaires de la République du Mali (1960-2006), n'ont pas été retrouvés en ligne : ils
-restent **à reconstituer** dans les Journaux officiels de l'AOF, du Soudan français et de la
-République du Mali. Le Journal officiel malien mis en ligne par le Secrétariat général du
-gouvernement ne couvre pas les premières décennies.
+L'architecture actuelle date de 1999 : cette année-là, l'État refond l'imposition des salaires en un
+impôt unique dont le Code général des impôts de 2006 reprend la rédaction. Trois textes l'ont
+ensuite infléchie : l'exonération du salaire minimum en 2004, la réduction de deux points en 2008 et
+le barème de 2015, qui relève le seuil d'imposition et abaisse tous les taux (@tbl-ir-ruptures).
+
+: Les quatre ruptures de l'impôt sur les traitements et salaires, 1999-2015 {#tbl-ir-ruptures}
+
+| Date d'effet | Rupture | Ce qui change | Section |
+|---|---|---|---|
+| [1^er^ janvier 1999]{.insecable} | refondation de l'impôt ([loi de 1999](#r-ir-1999)) | un impôt unique sur toutes les sommes versées par les employeurs publics et privés ; barème de sept tranches, de 0 % à 40 % ; réduction pour charge de famille ; retenue mensuelle | @sec-ir-mise-en-place |
+| [5 juillet 2004]{.insecable} | exonération du salaire minimum ([décret de 2004](#r-ir-smig-2004)) | le salaire minimum n'est plus soumis à l'impôt | @sec-ir-smig |
+| [1^er^ janvier 2008]{.insecable} | réduction de deux points ([loi de 2008](#r-ir-2008)) | l'impôt liquidé est réduit de deux points de taux « au profit de l'employé » | @sec-ir-deux-points |
+| [1^er^ juillet 2015]{.insecable} | nouveau barème ([loi de 2016](#r-ir-2015)) | seuil d'imposition porté à 330 000 FCFA, toutes les bornes redessinées, taux de 5 % à 37 % | @sec-ir-2015 |
+
+Le chapitre suit l'ordre des dates : la mise en place de 1999 et ce qui la précède
+(@sec-ir-mise-en-place), le calcul de l'impôt (@sec-ir-calcul), les réformes qui ont suivi
+(@sec-ir-reformes), l'état du droit au 1^er^ janvier 2026 (@sec-ir-etat-du-droit), les deux
+dispositifs secondaires (@sec-ir-secondaires), puis ce que l'impôt rapporte et à qui
+(@sec-ir-rendement).
+
+::: {.callout-note title="Comment les dates sont-elles lues dans ce chapitre ?"}
+Les dates sont celles à partir desquelles un texte s'applique aux revenus, et non celles de sa
+publication. Les deux grandes lois de l'impôt sont rétroactives : la loi du 1^er^ avril 1999 vaut
+pour les traitements et salaires à compter du 1^er^ janvier 1999 ; la loi du 19 avril 2016 fixe un
+barème applicable « à compter du 1^er^ juillet 2015 ». Le détail, texte par texte, est replié
+ci-dessous.
 :::
 
-## Le barème progressif en vigueur
+:::: {.chronologie-repliable titre="Dates d'effet de l'impôt sur les traitements et salaires : ce que dit chaque texte, 1999-2015"}
 
-Le revenu imposable est déterminé après déductions (retenues de retraite dans la limite de 4 % du
-salaire brut, indemnités couvrant des frais professionnels), le salaire minimum interprofessionnel
-garanti (SMIG) étant exonéré. Le barème ci-dessous, à **sept tranches**, s'applique au revenu annuel
-imposable. Le bloc présente, en onglets, le **graphique** des taux, les **données** du barème, les
-**sources** et la **base législative**.
+: Ce que les textes disent de leur date d'application, 1999-2015 {#tbl-ir-dates}
+
+| Date d'effet | Texte | Ce que le texte dit de sa date |
+|---|---|---|
+| [1^er^ janvier 1999]{.insecable} | loi n°99-011 du 1^er^ avril 1999, art. 2 [@mali1999loi011, p. 392] | effet « à compter du 1^er^ janvier 1999 pour l'imposition des traitements et salaires, l'impôt synthétique et l'impôt sur les revenus des valeurs mobilières » ; loi adoptée le 11 mars 1999, publiée au J.O. du 10 mai 1999 |
+| [5 juillet 2004]{.insecable} | décret n°04-253/P-RM du 5 juillet 2004, art. 3 [@mali2004smig, p. 793] | le décret « prend effet à compter de sa date de signature » |
+| [1^er^ janvier 2008]{.insecable} | loi n°08-002 du 8 février 2008, art. 12 A [@mali2008loi002, p. 324] | réduction « à compter du 1^er^ janvier 2008 », pour un impôt portant « sur un revenu afférent à une période postérieure au 31 décembre 2007 » |
+| [1^er^ janvier 2015]{.insecable} | décret n°2015-0363/P-RM du 19 mai 2015, art. 1^er^ et 2 [@mali2015smig, p. 973] | salaire minimum fixé « à compter du 1^er^ janvier 2015 » puis « du 1^er^ janvier 2016 » ; ces « salaires minima » ne sont pas soumis à l'impôt |
+| [1^er^ juillet 2015]{.insecable} | loi n°2016-010 du 19 avril 2016, art. 10 nouveau [@mali2016loi010, pp. 723-724] | « A compter du 1^er^ juillet 2015, les taux applicables au revenu imposable sont fixés comme suit » ; loi adoptée le 31 mars 2016, publiée au J.O. du 6 mai 2016 |
+
+<!-- TODO (juriste) : modalités de régularisation des retenues opérées entre le 1er juillet 2015 et
+la publication de la loi n°2016-010 ; aucun texte ne les précise dans le matériau. -->
+
+::::
+
+## La mise en place, 1999 {#sec-ir-mise-en-place}
+
+En 1999, l'État refond l'imposition des salaires : un seul impôt, assis sur l'ensemble des sommes
+versées aux salariés et aux pensionnés, calculé par un barème progressif puis réduit selon la
+famille, et retenu chaque mois par l'employeur. C'est l'architecture que l'on retrouve en 2026.
+
+### Ce qui précède : le Code de 1970, deux impôts sur les salaires {#sec-ir-antecedents}
+
+De 1970 à la fin de 2006, la fiscalité directe du Mali relève du Code général des impôts adopté par
+l'ordonnance n°6/CMLN du 27 février 1970. Le texte de ce code n'est connu ici que par les textes qui
+le visent ou l'abrogent ([registre](#r-ir-1970)) ; ses barèmes ne le sont pas.
+
+Sous ce code, deux impôts frappent les salaires au milieu des années 1990. En 1996, l'État transfère
+aux communes « le montant intégral de l'impôt sur les traitements et salaires des personnes payées
+sur le budget de la commune » ([loi de 1996](#r-ir-1996)) : un impôt de ce nom existe donc. En 1997,
+des arrêtés accordant un régime fiscal à des projets les exonèrent de presque tous les impôts
+« à l'exception de l'impôt général sur le revenu dû au titre des traitements et salaires
+(IGR/salaires) » ([arrêtés de 1997](#r-ir-1997)) : un impôt général sur le revenu frappe lui aussi
+une part des salaires. L'imposition malienne des revenus suit alors une logique
+[cédulaire](#g-impot-cedulaire) — un impôt par catégorie de revenu — doublée d'un impôt général.
+
+<!-- RECHERCHE : imposition des salaires au Soudan français (AOF) et de 1960 à 1970 ; CGI de 1970
+(ordonnance n°6/CMLN) et ses barèmes. Voir le backlog du pays, « Chapitre pilote ITS ». -->
+
+Avant 1960, le Mali est le [Soudan français](#g-soudan-francais), colonie de
+l'[Afrique occidentale française](#g-aof). Les textes de l'imposition des salaires de la période
+coloniale et des dix premières années de l'indépendance ne sont pas identifiés ici ; le chapitre
+part donc du Code de 1970.
+
+<!-- TODO (documentaliste) : régime colonial de l'impôt sur les salaires (impôt cédulaire,
+capitation) et textes 1960-1970, à établir sur les J.O. de l'AOF, du Soudan français et de la
+République du Mali (plan, Q4). Rien n'est écrit sans texte. -->
+
+### La loi de 1999 {#sec-ir-1999}
+
+La loi n°99-011 du 1^er^ avril 1999 réécrit le chapitre des impôts sur le revenu du Code général
+des impôts. Sa première section s'ouvre sur l'article qui définit encore l'impôt :
+« Il est institué au profit du budget de l'Etat un impôt sur les traitements et salaires applicable
+à toutes les sommes payées dans l'année aux salariés par les employeurs publics et privés,
+directement ou par l'entremise d'un tiers, en contrepartie ou à l'occasion du travail »
+([loi de 1999](#r-ir-1999)). La loi ne comporte pas d'exposé des motifs au *Journal officiel* : ces
+mots, et la place de l'impôt en tête du code, sont les seuls qu'elle donne de son objet.
+
+- **Ce qu'elle reprend.** Le nom de l'impôt sur les traitements et salaires, déjà en usage sous le
+  Code de 1970.
+- **Ce qu'elle écarte.** Elle abroge les articles 35 à 56 de l'ancien chapitre. Après elle,
+  l'« IGR dû au titre des traitements et salaires » disparaît des exonérations publiées, qui ne
+  citent plus que l'impôt sur les traitements et salaires (encadré ci-dessous).
+- **Son architecture.** Trente-quatre articles « nouveaux » : le champ (art. 1^er^ à 4), la base
+  imposable (art. 5 à 8), le calcul (art. 9 à 12), la retenue et les obligations des employeurs
+  (art. 13 à 25), le contrôle et les sanctions (art. 26 à 33), les contribuables en congé hors du
+  Mali (art. 34). Le calcul est décrit à la section suivante (@sec-ir-calcul).
+- **Son entrée en vigueur.** Promulguée le 1^er^ avril 1999, la loi s'applique aux traitements et
+  salaires à compter du 1^er^ janvier 1999.
+
+::: {.callout-important title="La disparition de l'IGR sur les salaires : ce qui est attesté et ce qui ne l'est pas"}
+Sont attestés : la coexistence, en 1996-1997, d'un impôt sur les traitements et salaires et d'un
+impôt général sur le revenu dû au titre des salaires ; l'abrogation, par la loi de 1999, des
+articles 35 à 56 du code ; l'absence de toute mention de l'IGR sur les salaires dans les
+exonérations publiées après 1999. N'est pas attesté : que les articles abrogés aient porté cet
+impôt. Leur contenu, qui figure dans le Code de 1970, n'est pas publié au *Journal officiel* de 1999.
+:::
+
+<!-- TODO (documentaliste) : contenu des articles 35 à 56 du CGI de 1970 ; relecture en mode image
+de la loi n°97-024 (J.O. n°11 de 1997, p. 434) (plan, Q2). -->
+
+Le barème de 1999 compte sept tranches de revenu annuel imposable, de 0 % à 40 %
+(@tbl-ir-bareme-1999). Il est donné ici en entier parce qu'il sert de point de comparaison au barème
+de 2015.
+
+: Barème de l'impôt sur les traitements et salaires de 1999 (art. 10 nouveau du Code général des impôts) {#tbl-ir-bareme-1999}
+
+| Revenu annuel imposable<br>(FCFA courants) | Taux marginal<br>(%) |
+|---|---:|
+| de 0 à 175 000 | 0 |
+| de 175 001 à 600 000 | 5 |
+| de 600 001 à 1 200 000 | 13 |
+| de 1 200 001 à 1 800 000 | 20 |
+| de 1 800 001 à 2 400 000 | 28 |
+| de 2 400 001 à 3 500 000 | 34 |
+| au-delà de 3 500 000 | 40 |
+
+Source : loi n°99-011 du 1^er^ avril 1999, art. 10 nouveau [@mali1999loi011, p. 364]. Le taux de
+chaque ligne s'applique à la seule fraction du revenu comprise dans la tranche.
+
+<!-- TODO (données) : seuils en FCFA constants, faute d'indice des prix à la consommation dans le
+dépôt (plan, Q7). -->
+
+:::: {.chronologie-repliable titre="Loi de 1999 sur l'impôt sur les traitements et salaires : ce que fixe chaque article, art. 1er à 34"}
+
+: Loi n°99-011 du 1^er^ avril 1999 : les articles de l'impôt sur les traitements et salaires {#tbl-ir-articles-1999}
+
+| Articles (nouveaux) | Objet | Ce qu'ils fixent | Page du J.O. |
+|---|---|---|---|
+| 1^er^ | institution | impôt « au profit du budget de l'Etat » sur toutes les sommes payées par les employeurs publics et privés : traitements, indemnités, émoluments, commissions, participations, primes, gratifications, gages, pourboires | 362 |
+| 2 | autres revenus imposables | pensions et rentes viagères ; rémunérations des dirigeants de sociétés par actions pour leur fonction de direction | 362 |
+| 3 | exemptions | allocations familiales et d'assistance à la famille ; majorations pour charges de famille servies à tous les salariés ; indemnités de mission, de déplacement, de risque ; retraite du combattant et pensions de guerre ; rentes et indemnités d'accident du travail ; indemnités de licenciement et de départ à la retraite dans la limite du Code du travail | 362-363 |
+| 4 | personnes imposables | résidents habituels au Mali, quels que soient leur statut et leur nationalité ; non-résidents dont l'activité et l'employeur sont au Mali ; réserve des conventions contre les doubles impositions | 363 |
+| 5 et 6 | base imposable | montant total net des rémunérations, avantages en argent et en nature compris ; évaluation des logements de fonction et des avantages du secteur privé | 363 |
+| 7 | déductions | retenues pour pension ou retraite « dans la limite de 4 % des salaires bruts », sauf plafond propre fixé par la loi (loi n°95-071 citée) ; allocations et indemnités couvrant des frais d'emploi, dans un maximum fixé par arrêté (le texte imprimé passe du a) au c)) | 363-364 |
+| 8 | expatriés | déduction d'une indemnité de dépaysement fixée par arrêté | 364 |
+| 9 | calcul | calcul et retenue par l'employeur ; revenu net « arrondi aux mille francs inférieurs » ; barème puis réductions | 364 |
+| 10 | barème | sept tranches, de 0 % à 40 % (@tbl-ir-bareme-1999) | 364 |
+| 11 et 12 | famille | taux de réduction ; enfants à charge ; situation au 1^er^ janvier (@sec-ir-calcul) | 364 |
+| 13 à 25 | retenue et obligations | retenue à chaque paiement mensuel ; versement le 15 du mois suivant, ou chaque trimestre si les retenues mensuelles n'excèdent pas 5 000 francs ; état annuel des salaires remis en janvier ; fiches de paie | 364-366 |
+| 26 | contrôle | totalisation annuelle ; les retenues sont des acomptes sur l'impôt définitif | 366 |
+| 27 à 33 | sanctions | amendes pour défaut de retenue, de déclaration ou de versement ; 2 % par mois de retard, plafonnés à 20 % | 366 |
+| 34 | congés hors du Mali | domicile fiscal maintenu | 366 |
+| 35 à 56 | — | abrogés | 366 |
+
+Source : [@mali1999loi011, pp. 362-366].
+
+::::
+
+## Comment se calcule l'impôt {#sec-ir-calcul}
+
+L'impôt d'un salarié se calcule sur son revenu annuel, en six étapes que fixent les articles 1^er^
+à 13 du Code général des impôts et les articles 12 A et 12 B ajoutés en 2008. Les règles d'assiette
+et de retenue sont celles de 1999 ; le barème est celui de 2015 ; les deux réductions s'appliquent
+à l'impôt après le barème.
+
+1. **Les sommes imposables** (art. 1^er^ et 2). Toutes les rémunérations versées par un employeur
+   public ou privé, les pensions et rentes viagères, et les avantages en nature évalués selon
+   l'article 6 — moins les sommes que l'article 3 exempte : allocations familiales, indemnités de
+   mission ou de risque, rentes d'accident du travail, indemnités de licenciement dans la limite du
+   Code du travail. Le salaire minimum, exclu de l'impôt par décret, est traité à part
+   (@sec-ir-smig).
+2. **Le revenu net imposable** (art. 7). On déduit les retenues pour la retraite dans la limite de
+   4 % du salaire brut et les allocations couvrant des frais d'emploi effectivement engagés.
+3. **L'impôt brut** (art. 9 et 10). Le barème progressif s'applique au revenu net imposable,
+   tranche par tranche.
+4. **La réduction pour charge de famille** (art. 11 et 12). L'impôt brut est réduit d'un pourcentage
+   qui dépend de la situation du contribuable au 1^er^ janvier de l'année.
+5. **La réduction de deux points** (art. 12 A et 12 B, depuis 2008). L'impôt liquidé est diminué de
+   deux points de taux (@sec-ir-deux-points).
+6. **La retenue** (art. 13 et 18). L'employeur retient l'impôt sur chaque paie mensuelle et le
+   verse au Trésor au plus tard le 15 du mois suivant ; les retenues de l'année sont des acomptes
+   sur l'impôt définitif (art. 26 de la loi de 1999).
+
+Soit $R$ le revenu annuel net imposable, $s_k$ le seuil inférieur de la tranche $k$ du barème et
+$t_k$ son taux, $s_{K+1}$ étant infini pour la dernière tranche $K$. L'impôt brut $I_b$, l'impôt
+liquidé $I$ après la réduction pour charge de famille au taux $\rho$, le taux réel $\tau$ et l'impôt
+dû $I_d$ après la réduction de $\delta$ points s'écrivent :
+
+$$
+I_b = \sum_{k=1}^{K} t_k \, \max\big(0,\ \min(R, s_{k+1}) - s_k\big), \qquad
+I = I_b \,(1 - \rho), \qquad
+\tau = \frac{I}{R}, \qquad
+I_d = (\tau - \delta)\, R .
+$$
+
+Depuis le 1^er^ juillet 2015, $K = 7$, les seuils $s_k$ vont de 0 à 3 494 130 FCFA et les taux $t_k$
+de 0 % à 37 % (@sec-ir-etat-du-droit) ; $\delta = 2$ points depuis le 1^er^ janvier 2008. La
+dernière égalité est une lecture de l'article 12 B, discutée avec la réduction de deux points
+(@sec-ir-deux-points).
+
+Le taux $\rho$ additionne les réductions auxquelles ouvre droit la famille du contribuable
+(@tbl-ir-reductions). Un enfant est à charge s'il n'a pas de revenus distincts et s'il est mineur,
+infirme, ou âgé de moins de 25 ans et poursuit ses études ou accomplit son service militaire ; les
+enfants adoptifs comptent, dans la limite de quatre (art. 12).
+
+: Réduction pour charge de famille, en pourcentage de l'impôt brut (art. 11 du Code général des impôts, rédaction de 1999) {#tbl-ir-reductions}
+
+| Situation | Réduction de l'impôt brut<br>(%) |
+|---|---:|
+| célibataire, divorcé ou veuf, sans enfant à charge | 0 |
+| marié, sans enfant à charge | 10 |
+| par enfant à charge, jusqu'au dixième inclus | 2,5 |
+| par enfant majeur infirme | 10 |
+
+Source : loi n°99-011 du 1^er^ avril 1999, art. 11 nouveau [@mali1999loi011, p. 364]. En cas
+d'imposition séparée des époux, chacun bénéficie des 10 % et des réductions des enfants à sa charge ;
+les époux peuvent se répartir la réduction attachée aux enfants, sans en changer le total.
+
+La réduction est proportionnelle à l'impôt : elle allège davantage, en francs, les revenus élevés.
+Un couple marié avec deux enfants voit ainsi son impôt brut réduit de 15 %, quel que soit son
+revenu.
+
+:::: {.chronologie-repliable titre="Calcul de l'impôt : règles d'assiette, de retenue et de versement, textes de 1999, 2008 et 2016"}
+
+: Textes des règles de calcul, 1999-2016 {#tbl-ir-calcul-textes}
+
+| Étape | Texte et article | Ce qu'il dit |
+|---|---|---|
+| arrondi du revenu | loi de 1999, art. 9 § 2 [@mali1999loi011, p. 364] | les retenues portent sur le montant net « arrondi aux mille francs inférieurs » |
+| ordre du calcul | loi de 1999, art. 9 § 3 ; loi de 2016, art. 9 nouveau [@mali2016loi010, p. 723] | barème de l'article 10, puis « réductions pour charge de famille visées à l'article 11 » ; la rédaction de 2016 ne reprend que cet ordre, sans la règle d'arrondi ni la mention de la retenue par l'employeur |
+| réduction de deux points | loi de 2008, art. 12 A et 12 B [@mali2008loi002, p. 324] | réduction de deux points de pourcentage ; taux réel = impôt liquidé selon les articles 9 à 12 / revenu imposable annuel |
+| versement | loi de 1999, art. 18 et 19 [@mali1999loi011, p. 365] | au plus tard le 15 du mois suivant ; par trimestre si les retenues mensuelles n'excèdent pas 5 000 francs |
+| régularisation | loi de 1999, art. 26 [@mali1999loi011, p. 366] | totalisation annuelle des rémunérations ; retenues insuffisantes = acomptes ; retenues excédentaires = certificat de l'administration ou dégrèvement |
+
+<!-- TODO (documentaliste) : rédaction des articles 3 à 13 dans le Code de 2006 (publié par
+extrait) : vérifier que la règle d'arrondi, les exemptions et la déduction de 4 % y sont reprises
+(plan, Q1). -->
+
+::::
+
+## Les grandes réformes {#sec-ir-reformes}
+
+Après 1999, l'impôt change trois fois : en 2004, l'État exonère le salaire minimum ; en 2008, il
+réduit l'impôt de deux points ; en 2015, il redessine le barème. Entre ces dates, le Code général des
+impôts de 2006 reprend l'impôt sans en changer, dans ce que publie le *Journal officiel*, la
+rédaction (@tbl-ir-reformes).
+
+: Les réformes de l'impôt sur les traitements et salaires après 1999 {#tbl-ir-reformes}
+
+| Date d'effet | Ce que le texte dit de son objet | Avant → après | Ce qui y naît |
+|---|---|---|---|
+| [5 juillet 2004]{.insecable} | « Le Salaire minimum ci-dessus fixé n'est pas soumis à l'Impôt sur les traitements et salaires (ITS) » | salaire minimum imposable selon le barème → hors du champ | l'exonération du salaire minimum (@sec-ir-smig) |
+| [29 décembre 2006]{.insecable} | « Il est institué au profit du budget de l'Etat un Impôt sur les Traitements et Salaires » | Code de 1970, modifié en 1999 → Code de 2006 | rien |
+| [1^er^ janvier 2008]{.insecable} | « l'impôt calculé est réduit de deux points de pourcentage au profit de l'employé » | impôt liquidé → impôt liquidé diminué de deux points de taux | la réduction de deux points (@sec-ir-deux-points) |
+| [1^er^ juillet 2015]{.insecable} | modification des articles 9 et 10, sans autre objet énoncé | barème de 1999 (0 % jusqu'à 175 000 FCFA, 40 % au-delà de 3 500 000) → barème de 2015 (0 % jusqu'à 330 000, 37 % au-delà de 3 494 130) | rien |
+
+<!-- TODO (documentaliste) : contexte de chaque réforme dans les mots des sources de l'époque —
+exposés des motifs, débats de l'Assemblée nationale, communiqués du Conseil des ministres
+(janvier 2008, mars 2016 : extraits repérés dans les J.O. de 2008 et de 2016) ; rien n'est écrit
+sans eux (plan, Q3). -->
+
+### 2004 : le salaire minimum hors de l'impôt {#sec-ir-reforme-2004}
+
+En 2004, le décret qui fixe le salaire minimum interprofessionnel garanti dispose aussi qu'il
+« n'est pas soumis à l'Impôt sur les traitements et salaires » ([décret de 2004](#r-ir-smig-2004)).
+Le décret de 2015 reconduit la règle pour les nouveaux montants. Cette exonération, sa portée et
+son évolution sont présentées comme dispositif secondaire (@sec-ir-smig).
+
+### 2006 : le Code général des impôts recodifié {#sec-ir-2006}
+
+En décembre 2006, l'État adopte un nouveau Code général des impôts (loi n°06-067 du 29 décembre
+2006), qui abroge le Code de 1970 ([registre](#r-ir-2006)). Son article 1^er^ reprend mot pour mot
+l'article 1^er^ nouveau de 1999 : l'impôt sur les traitements et salaires est « institué au profit
+du budget de l'Etat » sur toutes les sommes payées par les employeurs publics et privés. Le
+*Journal officiel* ne publie le code que par extrait — articles 1^er^, 2 et 444 à 446 —, sans les
+articles 3 à 13, donc sans le barème.
+
+::: {.callout-important title="Le barème de 2006 à 2015 : ce qui est attesté et ce qui ne l'est pas"}
+Sont attestés : le barème de 1999, à sept tranches de 0 % à 40 % (@tbl-ir-bareme-1999) ; la
+reprise, en 2006, de l'article qui institue l'impôt ; le barème applicable à compter du 1^er^
+juillet 2015. N'est pas attesté : le barème du Code de 2006. Aucun texte publié ne modifie
+l'article 10 entre 1999 et 2016, mais le texte du code n'étant pas publié, rien n'établit que le
+barème de 1999 ait valu sans changement jusqu'en juin 2015.
+:::
+
+<!-- RECHERCHE : barème de l'article 10 du CGI de 2006 (texte intégral, numéro spécial, édition de
+la direction générale des impôts). Voir le backlog du pays (plan, Q1). -->
+
+### 2008 : la réduction de deux points {#sec-ir-reforme-2008}
+
+En février 2008, l'État insère dans le code deux articles, 12 A et 12 B : « A compter du 1^er^
+janvier 2008, l'impôt calculé est réduit de deux points de pourcentage au profit de l'employé »
+([loi de 2008](#r-ir-2008)). La réduction s'applique à tous les salariés, après la réduction pour
+charge de famille. Son mécanisme et la lecture de l'article 12 B sont présentés comme dispositif
+secondaire (@sec-ir-deux-points).
+
+**Entre 2008 et 2015**, aucun texte publié ne modifie les articles de l'impôt.
+
+### 2015 : un nouveau barème {#sec-ir-2015}
+
+Par la loi n°2016-010 du 19 avril 2016, l'État remplace le barème et la règle de calcul
+([loi de 2016](#r-ir-2015)). L'article unique de la loi modifie deux articles du code. L'article 9
+nouveau ne garde du calcul que son ordre : le barème, puis les réductions pour charge de famille.
+L'article 10 nouveau fixe, « à compter du 1^er^ juillet 2015 », un barème de sept tranches. La loi,
+adoptée le 31 mars 2016, s'applique ainsi à des revenus perçus neuf mois plus tôt. Elle ne dit pas
+ce qu'elle cherche au-delà de son intitulé.
+
+- **Le seuil d'imposition presque doublé.** La tranche exonérée passe de 175 000 FCFA, dans le
+  barème de 1999, à 330 000 FCFA.
+- **Tous les taux baissent.** 5 %, 12 %, 18 %, 26 %, 31 % et 37 %, contre 5 %, 13 %, 20 %, 28 %,
+  34 % et 40 % en 1999.
+- **Les bornes supérieures sont légèrement abaissées.** 578 400, 1 176 400, 1 789 733, 2 384 195 et
+  3 494 130 FCFA, contre 600 000, 1 200 000, 1 800 000, 2 400 000 et 3 500 000 en 1999 : les tranches
+  intermédiaires commencent un peu plus bas, mais à un taux plus faible.
+- **L'impôt baisse à tous les niveaux de revenu**, à revenu nominal égal (@tbl-ir-montants) : pour
+  un revenu imposable de 1 200 000 FCFA, le taux moyen passe de 8,3 % à 7,4 % de l'impôt brut ; pour
+  6 000 000 FCFA, de 29,4 % à 27,0 %.
+
+La figure compare les deux barèmes ; les deux sont attestés sur leur texte, mais la comparaison
+saute la période 2006-2015, dont le barème n'est pas établi (@fig-ir-bareme).
 
 ```{python}
 #| label: fig-ir-bareme
 #| echo: false
 #| output: asis
-from IPython.display import Markdown
+fig = bar.figure({"1999": BAREME_1999, "depuis le 1er juillet 2015": BAREME_2015},
+                 assiette_max=6_000_000, unite="FCFA courants",
+                 libelle_assiette="Revenu annuel imposable")
+from matplotlib.ticker import FuncFormatter
+_ax = fig.axes[0]
+_ax.xaxis.set_major_formatter(FuncFormatter(lambda x, _p: f"{x / 1e6:g}".replace(".", ",")))
+_ax.set_xlabel("Revenu annuel imposable (millions de FCFA courants)")
 
-fig = bar.figure({"barème en vigueur": BAREME_ITS}, assiette_max=6_000_000, unite="FCFA")
-
-# Tranches du barème pour l'onglet « Données » (table interactive, triable/filtrable).
 lignes_df = []
-for i, (seuil, taux) in enumerate(BAREME_ITS):
-    fin = BAREME_ITS[i + 1][0] if i + 1 < len(BAREME_ITS) else None
-    borne = (f"au-delà de {seuil:,.0f}".replace(",", " ") if fin is None
-             else f"de {seuil:,.0f} à {fin:,.0f}".replace(",", " "))
-    lignes_df.append({
-        "Tranche (FCFA)": f"{borne} FCFA",
-        "Seuil (FCFA)": seuil,
-        "Taux marginal (%)": round(taux * 100, 1),
-    })
+for nom, bareme in (("1999", BAREME_1999), ("depuis le 1er juillet 2015", BAREME_2015)):
+    for i, (seuil, taux) in enumerate(bareme):
+        fin = bareme[i + 1][0] if i + 1 < len(bareme) else None
+        borne = (f"au-delà de {fcfa(seuil)}" if fin is None
+                 else f"de {fcfa(seuil + (1 if seuil else 0))} à {fcfa(fin)}")
+        lignes_df.append({
+            "Barème": nom,
+            "Tranche (FCFA courants)": borne,
+            "Seuil (FCFA courants)": seuil,
+            "Taux marginal (%)": round(taux * 100, 1),
+        })
 df_bareme = pd.DataFrame(lignes_df)
 
 fr.register_provenance(
     "ir-bareme",
-    titre="Barème de l'impôt sur les traitements et salaires (art. 10 nouveau du CGI)",
-    source_ligne=("Barème : Code général des impôts du Mali, art. 10 (nouveau) — "
-                  "loi n°2016-010 du 19 avril 2016 (J.O. n°19 du 6 mai 2016, p. 723), "
-                  "à effet du 1er juillet 2015."),
-    unite="FCFA",
-    perimetre="Barème progressif par tranches, sur le revenu annuel imposable.")
+    titre="Barèmes de l'impôt sur les traitements et salaires, 1999 et 2015 (art. 10 du CGI)",
+    source_ligne=("Barème de 1999 : loi n°99-011 du 1er avril 1999, art. 10 nouveau "
+                  "(J.O. n°10 du 10 mai 1999, p. 364). Barème de 2015 : loi n°2016-010 du "
+                  "19 avril 2016, art. 10 nouveau, à compter du 1er juillet 2015 "
+                  "(J.O. n°19 du 6 mai 2016, p. 724)."),
+    unite="FCFA courants",
+    perimetre="Barème progressif par tranches, sur le revenu annuel net imposable.")
 
 fr.figure_tabs(
     fig, df_bareme, "ir-bareme", slug="ir-bareme", nominal=False,
-    caption="Taux marginal et taux moyen de l'impôt sur les traitements et salaires, Mali",
-    note_lecture=("Taux marginal en escalier, taux moyen en courbe, jusqu'à 6 M FCFA "
-                  "de revenu annuel imposable."),
+    caption=("Taux marginal et taux moyen de l'impôt sur les traitements et salaires, "
+             "barèmes de 1999 et de 2015, Mali"),
+    note_lecture=("Taux marginal en escalier, taux moyen en courbe, avant réductions pour "
+                  "charge de famille et de deux points, jusqu'à 6 millions de FCFA de revenu "
+                  "annuel imposable. Montants en FCFA courants : les deux barèmes sont comparés "
+                  "à revenu nominal égal, sans tenir compte de l'évolution des prix entre 1999 "
+                  "et 2015."),
     generated="{{< meta date >}}")
 ```
 
-::: {.callout-note appearance="simple" title="Base législative du barème"}
-- **Article 10 (nouveau) du Code général des impôts** (loi n°06-067 du 29 décembre 2006), tel que
-  modifié par la **loi n°2016-010 du 19 avril 2016**
-  ([J.O. n°19 du 6 mai 2016, p. 723](https://sgg-mali.ml/JO/2016/mali-jo-2016-19.pdf)).
-- Le barème s'applique au **revenu annuel imposable** ; la réduction pour charge de famille
-  (article 11) intervient ensuite sur l'impôt brut.
-:::
-
-### Quelques montants
-
-Le @tbl-ir-exemples applique le barème à des revenus annuels imposables donnés, avant réduction pour
-charge de famille.
+<!-- TODO (données) : version en FCFA constants des seuils et de la figure (indice des prix à la
+consommation de l'INSTAT, année de référence à choisir) ; aucun indice des prix dans le dépôt
+(plan, Q7). -->
 
 ```{python}
-#| label: tbl-ir-exemples
-#| tbl-cap: "Impôt sur les traitements et salaires selon le revenu annuel imposable (barème en vigueur)"
+#| label: tbl-ir-montants
+#| tbl-cap: "Impôt brut selon le revenu annuel imposable, barèmes de 1999 et de 2015 (FCFA courants)"
 #| output: asis
-revenus = [330_000, 600_000, 1_200_000, 2_400_000, 3_500_000, 6_000_000]
-lignes = ["| Revenu annuel imposable (FCFA) | Impôt brut (FCFA) | Taux moyen |", "|---|---|---|"]
+revenus = [480_000, 600_000, 1_200_000, 2_400_000, 3_600_000, 6_000_000]
+lignes = ["| Revenu annuel imposable<br>(FCFA courants) | Impôt brut, barème de 1999<br>(FCFA courants) "
+          "| Taux moyen, 1999<br>(%) | Impôt brut, barème de 2015<br>(FCFA courants) "
+          "| Taux moyen, 2015<br>(%) |",
+          "|---:|---:|---:|---:|---:|"]
 for r in revenus:
-    m = bar.montant_du(BAREME_ITS, r)
-    tm = bar.taux_moyen(BAREME_ITS, r)
-    lignes.append(f"| {r:,.0f} | {m:,.0f} | {tm:.1%} |".replace(",", " "))
+    m99, m15 = bar.montant_du(BAREME_1999, r), bar.montant_du(BAREME_2015, r)
+    lignes.append(f"| {fcfa(r)} | {fcfa(m99)} | {bar.taux_moyen(BAREME_1999, r) * 100:.1f} "
+                  f"| {fcfa(m15)} | {bar.taux_moyen(BAREME_2015, r) * 100:.1f} |".replace(".", ","))
 Markdown("\n".join(lignes))
 ```
 
-### Continuités et ruptures du barème
+Impôt brut calculé sur les barèmes de @tbl-ir-bareme-1999 et de @sec-ir-etat-du-droit, avant
+réduction pour charge de famille et réduction de deux points. 480 000 FCFA est le montant annuel du
+salaire minimum de 2016 (12 × 40 000 FCFA), donné comme repère : ce salaire n'est pas imposable
+(@sec-ir-smig).
 
-On remonte aussi loin que les textes le permettent. Les périodes sont des **années de revenu**, et
-non les dates de publication des lois. La lignée du dispositif, rattachée à chaque texte :
+:::: {.chronologie-repliable titre="Impôt sur les traitements et salaires : registre des textes, avec leur portée, 1970-2026"}
 
-```{python}
-#| output: asis
-from socle import dispositif
-from socle.quarto import racine
-disp = dispositif.charger(racine() / "dispositifs" / "impot-revenu.yml")
-Markdown(dispositif.chronologie_md(disp))
-```
+: Registre des textes de l'impôt sur les traitements et salaires, 1970-2026 {#tbl-ir-registre}
 
-Avant le 1er juillet 2015, le barème comportait déjà sept tranches, mais d'un taux maximal de **40 %**
-au-delà de 3 500 000 FCFA. La loi n°2016-010 abaisse ce taux supérieur à **37 %** et redéfinit les
-bornes des tranches.
+| Date d'effet | Portée | Texte et article | Ce qu'il établit |
+|---|---|---|---|
+| []{#r-ir-1970}1970 | antécédent | ordonnance n°6/CMLN du 27 février 1970 portant adoption du Code général des impôts, connue par l'article 446 de la loi n°06-067 qui l'abroge [@mali2006cgi, art. 446], J.O. n°05 du 20 février 2007, p. 179 | Code de 1970, en vigueur jusqu'à la fin de 2006 ; texte et barèmes non publiés au *Journal officiel* depuis 1997 |
+| []{#r-ir-1996}1996 | rupture (affectation) | loi n°96-051 du 16 octobre 1996, art. 5 [@mali1996loi051, p. 45] | « le montant intégral de l'impôt sur les traitements et salaires des personnes payées sur le budget de la commune » revient aux communes |
+| []{#r-ir-1997}1997 | antécédent | arrêtés de régime fiscal et douanier de projets (PSARK, PAIB), J.O. n°15 du 15 août 1997, [p. 634](https://sgg-mali.ml/JO/1997/mali-jo-1997-15.pdf) | exonérations « à l'exception de l'impôt général sur le revenu dû au titre des traitements et salaires (IGR/salaires) » |
+| []{#r-ir-1999}[1^er^ janvier 1999]{.insecable} | **rupture** : refondation | loi n°99-011 du 1^er^ avril 1999, art. 1^er^ à 34 nouveaux, art. 35 à 56 abrogés ; art. 2 de la loi [@mali1999loi011, pp. 362-366 et 392] | impôt unique au profit du budget de l'État ; barème de sept tranches de 0 % à 40 % ; réductions pour charge de famille ; retenue mensuelle |
+| 2000 | étape (de l'affectation de 1996) | loi n°00-044 du 7 juillet 2000, art. 5 [@mali2000loi044, pp. 785-786] | 100 % de l'impôt des agents payés sur le budget de la commune, du cercle et de la région |
+| []{#r-ir-smig-2004}[5 juillet 2004]{.insecable} | **rupture** : exonération du salaire minimum | décret n°04-253/P-RM du 5 juillet 2004, art. 2 [@mali2004smig, p. 793] | le salaire minimum (28 460 FCFA par mois) n'est pas soumis à l'impôt |
+| []{#r-ir-2006}[29 décembre 2006]{.insecable} | étape (de la refondation de 1999) | loi n°06-067 du 29 décembre 2006 portant Code général des impôts, art. 1^er^, 2 et 446 [@mali2006cgi], J.O. n°05 du 20 février 2007, pp. 179-180 | recodification ; même article 1^er^ qu'en 1999 ; abrogation du Code de 1970 ; publication par extrait, sans le barème |
+| []{#r-ir-2008}[1^er^ janvier 2008]{.insecable} | **rupture** : réduction de deux points | loi n°08-002 du 8 février 2008, art. 12 A et 12 B nouveaux [@mali2008loi002, p. 324] | impôt liquidé réduit de deux points de pourcentage au profit de l'employé |
+| 2011 | ajustement (affectation) | loi n°2011-036 du 15 juillet 2011, art. 3 et 11 [@mali2011loi036, pp. 1365-1368] | 100 % de l'impôt des agents des communes, cercles, régions et de leurs établissements publics |
+| []{#r-ir-smig-2015}[1^er^ janvier 2015]{.insecable} | étape (de l'exonération de 2004) | décret n°2015-0363/P-RM du 19 mai 2015, art. 2 [@mali2015smig, p. 973] | les salaires minima de 2015 (35 000 FCFA par mois) et de 2016 (40 000 FCFA) ne sont pas soumis à l'impôt |
+| []{#r-ir-2015}[1^er^ juillet 2015]{.insecable} | **rupture** : nouveau barème | loi n°2016-010 du 19 avril 2016, art. 9 et 10 nouveaux [@mali2016loi010, pp. 723-724] | barème de sept tranches de 0 % à 37 % ; seuil d'imposition de 330 000 FCFA |
+| [4 septembre 2026]{.insecable} | ajustement (affectation) | ordonnance n°2026-022/PT-RM du 4 septembre 2026, art. 3, 11, 12, 19 et 23 [@mali2026ord022, pp. 863-869] | 100 % de l'impôt des agents des communes, des régions, du District de Bamako et de leurs établissements publics ; abroge la loi de 2011 |
 
-::: {.callout-important title="Ce qui reste à reconstituer"}
-Le dépouillement du Journal officiel (1997-2021) a daté la lignée ci-dessus. Le barème **à sept
-tranches, de 0 % à 40 %**, est désormais établi sur le texte même : loi n°99-011 du 1er avril 1999
-(J.O. n°10 du 10 mai 1999, p. 364). Restent deux trous. Le **barème du Code de 2006** : le J.O.
-n°05 du 20 février 2007 ne publie le code que **par extrait**, sans l'article 10 — la reconduction
-du barème de 1999 est vraisemblable mais non prouvée. La **suppression de l'IGR sur les
-salaires** est très probablement l'œuvre de la même loi n°99-011, qui institue un impôt unique
-sur les traitements et salaires et abroge les articles 35 à 56 du code — mais le J.O. ne dit pas
-ce que contenaient ces articles (code de 1970, hors corpus). Enfin les périodes **1960-1970** et
-**coloniale** restent hors du corpus en ligne.
+Les lois qui modifient le Code général des impôts après 2016 (loi n°2018-009, loi n°2023-048,
+ordonnances n°2025-006 et n°2025-015) portent sur d'autres articles que ceux de l'impôt sur les
+traitements et salaires.
+
+::::
+
+## L'état du droit au 1^er^ janvier 2026 {#sec-ir-etat-du-droit}
+
+Au 1^er^ janvier 2026, l'impôt sur les traitements et salaires se calcule sur le barème de 2015,
+puis se réduit selon la famille et de deux points de taux ; le salaire minimum en est exonéré. Aucun
+texte publié depuis la loi de 2016 ne modifie les articles 1^er^ à 13 du code
+([registre](#r-ir-2015)).
+
+: Barème de l'impôt sur les traitements et salaires au 1^er^ janvier 2026 (art. 10 du Code général des impôts, à compter du 1^er^ juillet 2015) {#tbl-ir-bareme-2026}
+
+| Revenu annuel imposable<br>(FCFA courants) | Taux marginal<br>(%) |
+|---|---:|
+| de 0 à 330 000 | 0 |
+| de 330 001 à 578 400 | 5 |
+| de 578 401 à 1 176 400 | 12 |
+| de 1 176 401 à 1 789 733 | 18 |
+| de 1 789 734 à 2 384 195 | 26 |
+| de 2 384 196 à 3 494 130 | 31 |
+| au-delà de 3 494 130 | 37 |
+
+Source : loi n°2016-010 du 19 avril 2016, art. 10 nouveau [@mali2016loi010, p. 724].
+
+- **Le barème** : sept tranches, de 0 % jusqu'à 330 000 FCFA à 37 % au-delà de 3 494 130 FCFA
+  (@tbl-ir-bareme-2026).
+- **La réduction pour charge de famille** : 10 % pour le contribuable marié, 2,5 % par enfant à
+  charge jusqu'au dixième, 10 % par enfant majeur infirme (@tbl-ir-reductions).
+- **La réduction de deux points** de taux, depuis 2008 (@sec-ir-deux-points).
+- **L'exonération du salaire minimum**, de 40 000 FCFA par mois depuis le 1^er^ janvier 2016
+  (@sec-ir-smig).
+
+::: {.callout-note title="Les taux de la réduction pour charge de famille en 2026"}
+Les taux de la réduction pour charge de famille sont ceux que fixe l'article 11 dans sa rédaction
+de 1999. La loi de 2016 renvoie à cet article sans le reproduire, et le texte du Code de 2006 n'est
+publié que par extrait ; aucun texte publié ne modifie ces taux.
 :::
 
-## Réduction pour charge de famille
+<!-- RECHERCHE : rédaction de l'article 11 dans le CGI de 2006 et ses éditions successives (plan, Q1). -->
 
-L'impôt brut issu du barème est ensuite réduit selon la situation familiale (article 11 du Code
-général des impôts) :
+<!-- TODO (documentaliste) : population couverte — nombre de salariés et de pensionnés soumis à la
+retenue, et nombre d'exonérés (salaire minimum, revenus sous le seuil) ; aucune donnée dans le
+matériau (effectifs INPS, fonction publique, enquêtes emploi de l'INSTAT). -->
 
-- **célibataire, divorcé(e) ou veuf(ve) sans enfant à charge** : aucune réduction ;
-- **contribuable marié sans enfant à charge** : réduction de **10 %** ;
-- **par enfant à charge**, jusqu'au dixième inclus : **2,5 %** supplémentaires ;
-- un **enfant majeur infirme** ouvre droit à une réduction de **10 %**.
+## Les dispositifs secondaires {#sec-ir-secondaires}
 
-Un enfant est à charge s'il n'a pas de revenus distincts ; les enfants majeurs de moins de 25 ans
-poursuivant leurs études, et les enfants infirmes, sont comptés. La situation retenue est celle du
-1er janvier de l'année d'imposition.
+Deux dispositifs aménagent l'impôt après sa mise en place : l'exonération du salaire minimum, née en
+2004 d'un décret sur les salaires et non d'une loi fiscale, et la réduction de deux points, née en
+2008.
 
-## Le rendement {#sec-ir-rendement}
+### L'exonération du salaire minimum {#sec-ir-smig}
 
-Dans le cadre macro-économique, l'impôt sur les traitements et salaires est une **recette
-fiscale**, imputée sur la ligne **« Impôts directs »** du
-[Tableau des opérations financières de l'État (TOFE)](#g-tofe).
+Depuis le 5 juillet 2004, le salaire minimum interprofessionnel garanti n'est pas soumis à l'impôt
+sur les traitements et salaires. La règle figure dans les décrets qui fixent le salaire minimum
+lui-même, en 2004 puis en 2015 ([registre](#r-ir-smig-2004)) ; ses montants sont présentés au
+[livre du marché du travail](../marche-travail/_salaire_minimum.html).
 
-::: {.callout-note title="Série de rendement à reconstituer"}
-Dans le TOFE détaillé de la BCEAO (base EDEN) pour le Mali, la sous-ligne *Impôts directs* figure
-sans valeur (tirets) : le rendement propre de l'impôt n'est **pas isolable** dans EDEN
-[@bceaoeden] — **à reconstituer**, à reprendre d'une source budgétaire plus fine (lois de
-règlement, DGI). Seule la ligne agrégée « Recettes fiscales » est en cache : son niveau et son
-rapport au PIB — la [pression fiscale](#g-pression-fiscale) — sont présentés dans
-l'[annexe comptes nationaux](_annexe_comptes_nation.html).
-:::
+- **Le texte.** « Le Salaire minimum ci-dessus fixé n'est pas soumis à l'Impôt sur les traitements
+  et salaires (ITS) » (décret de 2004, art. 2) ; « Les salaires minima ci-dessus fixés ne sont pas
+  soumis à l'impôt sur les traitements et salaires » (décret de 2015, art. 2).
+- **Son public.** Les salariés payés au salaire minimum, des secteurs agricole et non agricole,
+  que les deux décrets fixent au même montant.
+- **Sa portée face au barème.** En 2004, le salaire minimum annuel (12 × 28 460 = 341 520 FCFA)
+  dépasse le seuil d'imposition du barème de 1999 (175 000 FCFA) : l'exonération retire de l'impôt
+  un revenu qui, avant elle, y était soumis. En 2016, le salaire minimum annuel (480 000 FCFA)
+  dépasse encore le seuil du barème de 2015 (330 000 FCFA) (@tbl-ir-smig).
+
+: Salaire minimum annuel et seuil d'imposition du barème, 2004-2016 {#tbl-ir-smig}
+
+| Date d'effet | Salaire minimum mensuel<br>(FCFA courants) | Salaire minimum annuel<br>(FCFA courants) | Seuil d'imposition du barème<br>(FCFA courants) | Barème |
+|---|---:|---:|---:|---|
+| [5 juillet 2004]{.insecable} | 28 460 | 341 520 | 175 000 | 1999 (attesté en 1999) |
+| [1^er^ janvier 2015]{.insecable} | 35 000 | 420 000 | non établi, puis 330 000 au 1^er^ juillet | Code de 2006, puis 2015 |
+| [1^er^ janvier 2016]{.insecable} | 40 000 | 480 000 | 330 000 | 2015 |
+
+Montants mensuels : décrets de 2004 et de 2015 [@mali2004smig, p. 793 ; @mali2015smig, p. 973].
+Montants annuels calculés (12 mois). Le salaire minimum est un montant brut et le seuil s'applique
+au revenu net imposable : la comparaison donne un ordre de grandeur. De 2007 à juin 2015, le
+barème est celui du Code de 2006, qui n'est pas établi (@sec-ir-2006).
+
+<!-- TODO (données) : montants en FCFA constants (indice des prix, plan Q7). -->
+<!-- TODO (juriste) : portée de l'exonération pour un salaire supérieur au minimum (fraction
+exonérée ou seulement les salaires égaux au minimum ?) : les décrets ne le disent pas. -->
+
+:::: {.chronologie-repliable titre="Exonération du salaire minimum : textes et montants, 2004-2016"}
+
+: Textes de l'exonération du salaire minimum, 2004-2016 {#tbl-ir-smig-textes}
+
+| Date d'effet | Portée | Texte et article | Ce qu'il établit |
+|---|---|---|---|
+| [5 juillet 2004]{.insecable} | rupture | décret n°04-253/P-RM du 5 juillet 2004, art. 1^er^ à 4 [@mali2004smig, pp. 792-793] | salaire minimum de 164,19 FCFA de l'heure et 28 460 FCFA par mois, indemnité spéciale de solidarité comprise ; non soumis à l'impôt (art. 2) ; effet à la signature ; abroge le décret n°94-383 du 2 décembre 1994 |
+| [1^er^ janvier 2015]{.insecable} | étape | décret n°2015-0363/P-RM du 19 mai 2015, art. 1^er^ à 3 [@mali2015smig, p. 973] | 201,92 FCFA de l'heure et 35 000 FCFA par mois au 1^er^ janvier 2015 ; 230,77 FCFA et 40 000 FCFA au 1^er^ janvier 2016 ; non soumis à l'impôt (art. 2) ; abroge le décret de 2004 |
+
+::::
+
+### La réduction de deux points {#sec-ir-deux-points}
+
+Depuis le 1^er^ janvier 2008, l'impôt liquidé — après le barème et la réduction pour charge de
+famille — est réduit de « deux points de pourcentage au profit de l'employé » ([loi de
+2008](#r-ir-2008)). La réduction vaut pour tous les salariés et pour les revenus postérieurs au
+31 décembre 2007.
+
+L'article 12 B en donne le calcul. Le **taux réel** $\tau$ est « le rapport entre le montant de
+l'impôt liquidé conformément aux dispositions des articles 9 à 12 » — l'impôt $I$ après la
+réduction pour charge de famille — « et le montant annuel du revenu imposable » $R$. L'impôt dû
+« est obtenu en multipliant le montant des droits liquidés […] par le taux réel amputé de la
+réduction de deux points ».
+
+- **La lettre et sa lecture.** Prise à la lettre, la phrase multiplie un montant d'impôt par un
+  taux. Appliqué au revenu imposable, le taux réel diminué de $\delta = 2$ points donne
+  $I_d = (\tau - \delta)\,R = I - \delta R$ : l'impôt diminue de 2 % du revenu imposable. C'est
+  cette lecture que retient la formule de @sec-ir-calcul ; le texte ne la formule pas lui-même.
+- **Son effet.** Dans cette lecture, la réduction vaut 2 % du revenu imposable, quel que soit le
+  revenu : 24 000 FCFA par an pour un revenu de 1 200 000 FCFA, dont l'impôt brut de 2015 est de
+  88 428 FCFA (@tbl-ir-montants).
+- **Un cas que le texte ne règle pas.** Lorsque le taux réel est inférieur à deux points — pour un
+  revenu de 480 000 FCFA, le taux moyen du barème de 2015 est de 1,6 % —, l'article ne dit pas si
+  l'impôt devient nul.
+
+<!-- TODO (juriste) : lecture de l'article 12 B (multiplication des « droits liquidés » par un
+taux) et cas d'un taux réel inférieur à deux points ; confronter à la pratique de la direction
+générale des impôts (plan, Q8). -->
+
+:::: {.chronologie-repliable titre="Réduction de deux points : le texte des articles 12 A et 12 B, 2008"}
+
+: Texte de la réduction de deux points (loi n°08-002 du 8 février 2008) {#tbl-ir-deux-points-texte}
+
+| Article | Texte |
+|---|---|
+| 12 A | « A compter du 1^er^ janvier 2008, l'impôt calculé est réduit de deux points de pourcentage au profit de l'employé sous réserve qu'il porte sur un revenu afférent à une période postérieure au 31 décembre 2007. » |
+| 12 B | « Le montant annuel de l'impôt dû est obtenu en multipliant le montant des droits liquidés en application des dispositions des articles 9 à 12 ci-dessus par le taux réel amputé de la réduction de deux points de pourcentage. Le taux réel est égal au rapport entre : le montant de l'impôt liquidé conformément aux dispositions des articles 9 à 12 ci-avant (numérateur) ; et le montant annuel du revenu imposable (dénominateur). » |
+
+Source : [@mali2008loi002, p. 324]. Loi adoptée par l'Assemblée nationale le 24 janvier 2008.
+
+::::
+
+## Ce que l'impôt rapporte, et à qui {#sec-ir-rendement}
+
+L'impôt sur les traitements et salaires est une recette du budget de l'État, sauf la part retenue
+sur les agents des collectivités territoriales, qui leur revient en totalité depuis 1996. Son
+produit n'est pas isolé dans les séries budgétaires disponibles.
+
+### À qui va le produit {#sec-ir-affectation}
+
+Depuis 1996, l'impôt retenu sur les agents payés par une collectivité territoriale revient à cette
+collectivité. La loi de 1996 transfère aux communes « le montant intégral » de l'impôt de leurs
+agents ; celle de 2000 étend la règle aux cercles et aux régions, à 100 % ; celle de 2011 nomme
+aussi les établissements publics locaux ([registre](#r-ir-1996)). L'ordonnance du 4 septembre
+2026, postérieure à l'état du droit décrit ici, reconduit les 100 % pour les communes, les régions
+et le District de Bamako. Le reste de l'impôt va au budget de l'État (art. 1^er^).
+
+: Part de l'impôt des agents des collectivités territoriales qui revient à celles-ci, 1996-2026 {#tbl-ir-affectation}
+
+| Texte | Collectivités bénéficiaires | Part de l'impôt de leurs agents<br>(%) |
+|---|---|---:|
+| loi n°96-051 du 16 octobre 1996, art. 5 [@mali1996loi051, p. 45] | communes | 100 (« montant intégral ») |
+| loi n°00-044 du 7 juillet 2000, art. 5 [@mali2000loi044, pp. 785-786] | communes, cercles, régions | 100 |
+| loi n°2011-036 du 15 juillet 2011, art. 3 et 11 [@mali2011loi036, pp. 1365-1368] | communes, cercles, régions et leurs établissements publics | 100 |
+| ordonnance n°2026-022/PT-RM du 4 septembre 2026, art. 3, 11, 12 et 19 [@mali2026ord022, pp. 863-868] | communes, régions, District de Bamako et leurs établissements publics | 100 |
+
+### Le rendement {#sec-ir-rendement-montants}
+
+Le produit de l'impôt sur les traitements et salaires n'apparaît, dans les séries disponibles, que
+fondu dans des agrégats. Dans le [Tableau des opérations financières de l'État](#g-tofe) diffusé par
+la BCEAO, la sous-ligne « Impôts directs » du Mali est vide ; seules les recettes fiscales totales
+sont publiées [@bceaoeden]. Les lois de règlement publiées au *Journal officiel* ne donnent que les
+totaux des recettes et des dépenses. Les recettes fiscales et leur rapport au PIB — la
+[pression fiscale](#g-pression-fiscale), PIB en base 2015 — sont présentés dans
+l'[annexe des comptes nationaux](_annexe_comptes_nation.html).
+
+<!-- TODO (documentaliste) : série budgétaire du produit de l'ITS (lois de règlement détaillées,
+rapports annuels de la direction générale des impôts, TOFE détaillé du ministère de l'Économie et
+des Finances), puis sa part dans les recettes fiscales et dans le PIB (base 2015, sans chaînage
+avec la base antérieure) ; part revenant aux collectivités (plan, Q6). -->
 
 ## Base législative {.unnumbered}
 
-Les textes qui régissent le dispositif, du plus ancien au plus récent :
+Les textes de l'impôt sur les traitements et salaires, du plus ancien au plus récent :
 
-```{python}
-#| output: asis
-Markdown(dispositif.base_legislative_md(disp))
-```
-
-L'assiette, les déductions, la retenue à la source et la réduction pour charge de famille relèvent du
-chapitre de l'impôt sur les traitements et salaires du Code général des impôts (articles 1 à 13).
+- Ordonnance n°6/CMLN du 27 février 1970 portant adoption du Code général des impôts (abrogée par la
+  loi n°06-067, art. 446).
+- Loi n°96-051 du 16 octobre 1996 déterminant les ressources fiscales des communes, art. 5
+  [@mali1996loi051].
+- Loi n°99-011 du 1^er^ avril 1999 portant modification du Code général des impôts, art. 1^er^ à 34
+  nouveaux (impôt sur les traitements et salaires), art. 35 à 56 abrogés, art. 2 (date d'effet)
+  [@mali1999loi011].
+- Loi n°00-044 du 7 juillet 2000 déterminant les ressources fiscales des communes, des cercles et
+  des régions, art. 5 [@mali2000loi044].
+- Décret n°04-253/P-RM du 5 juillet 2004 fixant le salaire minimum interprofessionnel garanti,
+  art. 2 [@mali2004smig].
+- Loi n°06-067 du 29 décembre 2006 portant Code général des impôts, art. 1^er^ et suivants
+  [@mali2006cgi] (J.O. n°05 du 20 février 2007, pp. 179-180, publication par extrait).
+- Loi n°08-002 du 8 février 2008 portant modification du Code général des impôts, art. 12 A et
+  12 B [@mali2008loi002].
+- Loi n°2011-036 du 15 juillet 2011 relative aux ressources fiscales des communes, des cercles et
+  des régions, art. 3 et 11 [@mali2011loi036].
+- Décret n°2015-0363/P-RM du 19 mai 2015 fixant le salaire minimum interprofessionnel garanti,
+  art. 2 [@mali2015smig].
+- Loi n°2016-010 du 19 avril 2016 portant modification du Code général des impôts, art. 9 et 10
+  nouveaux [@mali2016loi010].
+- Ordonnance n°2026-022/PT-RM du 4 septembre 2026 déterminant les ressources fiscales des
+  collectivités territoriales [@mali2026ord022].

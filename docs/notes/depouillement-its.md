@@ -67,3 +67,37 @@ L'index plein-texte couvre : 1997 (20 fasc.), 2002-2021 (quasi complet), 2022 (1
   finances/annexes fiscales 2022-2026 dès téléchargement (accord humain requis).
 - 1997 : seuls 20 fascicules sur ~60 annoncés dans la base `fascicules` sont indexés ; le reste
   de l'année n'a pas été balayé.
+
+## Complément du 2026-12-04 (chapitre pilote, relecture ciblée)
+
+Relecture des pages déjà citées et de quatre textes voisins, pour la rédaction du chapitre
+(`docs/notes/fiscalite-impot-revenu-plan.md`). Hors ligne, pdftotext ou OCR + image de la page.
+
+| Fascicule | Page J.O. | Constat |
+|---|---|---|
+| mali-1999-10 | 362 | Loi 99-011, art. 1er nouveau (ITS « au profit du budget de l'Etat », toutes sommes payées par les employeurs publics et privés) ; art. 2 (pensions et rentes viagères ; rémunérations des dirigeants de sociétés par actions) ; art. 3 (exemptions : allocations familiales, majorations pour charges de famille…) |
+| mali-1999-10 | 363 | art. 3 suite (indemnités de mission, de risque ; pensions de guerre ; rentes d'accident du travail ; indemnités de licenciement et de départ dans la limite du Code du travail) ; art. 4 (résidence habituelle au Mali) ; art. 5 (montant net, avantages en nature) ; art. 6 (évaluation des avantages en nature) ; art. 7 (déduction des retenues pour pension « dans la limite de 4 % des salaires bruts » ; frais inhérents à la fonction) |
+| mali-1999-10 | 364 | art. 9 nouveau : 1. calcul et retenue par l'employeur pour le compte du Trésor ; 2. montant net « arrondi aux mille francs inférieurs » ; 3. barème (art. 10) puis réductions (art. 11). Art. 10 : barème **vérifié visuellement sur l'image le 2026-12-04** (0 % jusqu'à 175 000 ; 5 % ; 13 % ; 20 % ; 28 % ; 34 % ; 40 % au-delà de 3 500 000). Art. 11 : 0 % / 10 % / 2,5 % par enfant jusqu'au dixième / 10 % enfant majeur infirme ; imposition séparée des époux. Art. 12 : enfants à charge (mineurs, infirmes, moins de 25 ans aux études ou au service militaire ; adoptés, plafond de 4) ; situation au 1er janvier. Art. 13 : retenue mensuelle à chaque paiement |
+| mali-1999-10 | 365 | art. 16 (retenue par tout payeur) ; art. 18 (versement au plus tard le 15 du mois suivant) ; art. 19 (versement trimestriel si retenues mensuelles ≤ 5 000 F) ; art. 22 (état annuel des salaires en janvier) |
+| mali-1999-10 | 366 | art. 26 (régularisation annuelle) ; art. 27-33 (sanctions) ; « ARTICLES 35 à 56 (abrogés) » — **p. 366** et non 365 comme indiqué plus haut |
+| mali-1999-10 | 392 | art. 2 de la loi : effet « à compter du 1er janvier 1999 pour l'imposition des traitements et salaires » |
+| mali-2007-05 | 179 | Loi 06-067, art. 1 : même rédaction que l'art. 1er nouveau de 1999 ; art. 2 (rémunérations des dirigeants « à l'exception de celles visées à l'article 25 ») |
+| mali-2008-09 | 324 | Loi 08-002, art. 12 A (réduction de deux points « au profit de l'employé », revenus postérieurs au 31-12-2007) ; art. 12 B : « le montant annuel de l'impôt dû est obtenu en multipliant le montant des droits liquidés en application des articles 9 à 12 […] par le taux réel amputé de la réduction de deux points » ; taux réel = impôt liquidé (art. 9 à 12) / revenu imposable annuel. La lettre multiplie des « droits liquidés » par un taux : lecture à faire trancher (voir backlog) |
+| mali-2016-19 | 723-724 | Loi 2016-010, article unique : art. 9 nouveau (a) barème art. 10, b) réductions art. 11) — la règle d'arrondi et la retenue par l'employeur de l'art. 9 de 1999 n'y figurent plus ; art. 10 nouveau « A compter du 1er juillet 2015 » ; bornes lues sur le tableau p. 724 : 0-330 000 ; 330 001-578 400 ; 578 401-1 176 400 ; 1 176 401-1 789 733 ; 1 789 734-2 384 195 ; 2 384 196-3 494 130 ; au-delà de 3 494 130 |
+| mali-2004-20 | 793 | Décret 04-253 du 5-7-2004, **art. 2** : « Le Salaire minimum ci-dessus fixé n'est pas soumis à l'Impôt sur les traitements et salaires (ITS) » ; effet à la date de signature (art. 3) |
+| mali-2015-25 | 973 | Décret 2015-0363 du 19-5-2015, **art. 2** : « Les salaires minima ci-dessus fixés ne sont pas soumis à l'impôt sur les traitements et salaires » ; abroge le décret 04-253 (art. 3) |
+| mali-1997-02 | 45 | Loi 96-051 (titre lu p. 44 : « déterminant les ressources fiscales des communes »), art. 5 : « le montant intégral de l'impôt sur les traitements et salaires des personnes payées sur le budget de la commune et de ses démembrements » transféré aux communes |
+| mali-2000-20 | 785-786 | Loi 00-044 du 7-7-2000 (ressources fiscales des communes, cercles et régions), art. 5 : 100 % de l'ITS des personnes payées sur le budget de la commune, du cercle, de la région (et démembrements) — OCR, **100 % vérifié sur l'image** des deux pages |
+| mali-2011-35 | 1365, 1367-1368 | Loi 2011-036 du 15-7-2011 (ressources fiscales des communes, cercles et régions), art. 3 (ITS sur les rémunérations payées par le budget des collectivités ou de leurs établissements publics locaux) et art. 11 (100 % à la commune, au cercle, à la région) — couche texte native |
+| mali-2026-21 | 863-868 | Ordonnance 2026-022/PT-RM du 4-9-2026 (ressources fiscales des collectivités territoriales) : art. 3 et suivants, 100 % de l'ITS des agents des communes, régions, District de Bamako et de leurs établissements publics ; art. 23 abroge la loi 2011-036 et la loi 96-058 (District de Bamako) — couche texte native |
+
+**Veille 2022-2026 (FTS, 2026-12-04)** : le corpus couvre désormais 2022 à septembre 2026. Les textes
+modifiant le CGI repérés (loi 2023-048 ; ord. 2025-006, art. 253 AE ; ord. 2025-015, art. 425) ne
+touchent pas les articles 1 à 13. L'ord. 2025-007 (contribution spéciale de solidarité) est assise sur
+le chiffre d'affaires, non sur les salaires (mali-2025-03 p. 90). Requêtes : `"traitements et
+salaires"` (≥ mali-2022) ; `NEAR("portant modification" "06-067", 10)` (≥ mali-2021).
+
+**Divergence relevée** : le barème de la page publiée jusqu'ici portait des bornes 1 789 734 et
+2 384 196 (reprises d'une source non textuelle) ; le tableau de la loi donne les bornes supérieures
+1 789 733 et 2 384 195 (les tranches suivantes commençant à 1 789 734 et 2 384 196). Seuils retenus :
+ceux du texte.

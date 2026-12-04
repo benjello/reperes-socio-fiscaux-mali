@@ -2,7 +2,8 @@
 
 Livrable : `data/lois-de-finances.csv` (76 lignes, une par loi attendue ou trouvée). Rejeu mécanique :
 `uv run python scripts/verifier_lois_finances.py` (numéro de loi présent sur la page citée,
-montants présents sur la page citée ou les 8 suivantes) → 0 anomalie au 2026-12-02.
+montants présents sur la page citée ou les 8 suivantes ; à défaut de numéro, exercice présent sur la
+page) → 0 anomalie au 2026-12-02, puis au 2026-12-03 après OCR.
 Méthode : `socle-socio-fiscal/docs/conventions/du-corpus-au-repere.md`, hors ligne strict (PDF
 locaux `~/projets/jo-mali/` + `corpus_cache.db`), aucun accès web, aucun PDF modifié.
 
@@ -92,10 +93,12 @@ mali-2000-20, **OCR — chiffres non vérifiés visuellement, non repris**) et 1
 
 ## Impasses et reports (à verser au backlog)
 
-- **19 fascicules 2010 sans couche texte** (n°6, 10, 15-31) et 1997 n°21-24, 2005 n°9, 2006 n°8-21
-  (6), 2009 n°52, 2012 n°5-6 : non lus (OCR à lancer avec `socle-corpus ocr`) ; piste pour le
-  règlement 2008, la LFR 2010 et la LFI 2011.
-- 2001 n°31-36 au statut `telecharge` (non indexés au sens de la table `fascicules`).
+- ~~19 fascicules 2010 sans couche texte et 14 autres~~ : **fait** (OCR 2026-12-03, voir complément) ;
+  piste close sans résultat pour le règlement 2008.
+- 2001 n°31-36 au statut `telecharge` alors qu'ils ont un OCR et une entrée FTS : statut à corriger
+  (libellé seul, le texte est cherchable).
+- mali-2024-32 : fichier vide sur sgg-mali.ml (HEAD 200, 0 octet ; téléchargement ciblé refusé
+  « contenu non-PDF » le 2026-12-03) → seul numéro du champ non lisible.
 - LFR 2014, 2017, 2019, 2021, 2025 : existence attestée (projet en session extraordinaire ou
   colonne « rectifiées »), texte et numéro introuvables.
 - Lois de règlement 2008, 2010-2015, 2020-2022, 2024 : non trouvées.
@@ -104,9 +107,30 @@ mali-2000-20, **OCR — chiffres non vérifiés visuellement, non repris**) et 1
 - Série d'exécution : rupture de périmètre entre format 96-060 et LOLF 2013 à traiter avant tout
   usage en série.
 
-## Complément — après OCR des 33 fascicules sans texte (2026-12-03)
-Les 33 fascicules restés sans couche texte (dont 6 de 2010, 2 de 2012) ont été océrisés
-(`socle-corpus ocr`, PDF intacts) et indexés. Ils **ne contiennent ni** la loi de règlement 2008,
-**ni** une loi de finances rectificative 2010 ; aucune mention nouvelle de la LFI 2011 (dont la date
-reste incertaine). Ces lois ne sont donc pas publiées dans le corpus moissonné : leur statut
-`a_reconstituer` est confirmé (source à chercher hors du J.O. en ligne : Assemblée nationale, DGB).
+## Complément — après OCR des 33 fascicules sans texte (2026-12-03, contrôle du soir)
+**État de l'OCR (vérifié dans `corpus_cache.db` et `ocr/`)** : les 33 fascicules (1997 n°21-24 ; 2005 n°9 ;
+2006 n°8, 9, 11, 12, 17, 21 ; 2009 n°52 ; **2010 n°6, 10, 15-31, soit 19** ; 2012 n°5-6) sont au statut
+`indexe_ocr`, avec `ocr/<clé>.txt` complet (40 pages chacun = 40 pages du PDF, aucune page vide hors
+1 page de 2009-52) et une entrée FTS. Aucun fascicule ne reste illisible. PDF intacts.
+
+**Relecture** (regex sur l'OCR, accents normalisés, césures recollées) : les 19 fascicules 2010 couvrent
+le 05/02 → 30/07/2010 et ne contiennent **aucune** mention de loi de finances ; les autres n'apportent
+que des visas de LFI déjà `verifie` (en mali-2006-09 : 02-082 pour 2003 p.22 et 31, 01-112 pour 2002
+p.24, 03-035 pour 2004 p.29 ; 04-067 pour 2005, imprimé « Décret N°04-067 », en mali-2006-08 p.10).
+- **Règlement 2008** : non publié dans le corpus → reste `a_reconstituer`.
+- **LFR 2010 (n°10-059) et LFI 2011 (n°10-060)** : déjà `verifie` par visa (mali-2011-04 p.5) ; leur
+  publication serait postérieure à juillet 2010 (lois du 30/12/2010), hors des 19 fascicules océrisés.
+  La divergence de date de la LFI 2011 (30/12 vs 17/12/2010) reste non résolue.
+
+**Indices nouveaux** (passe regex complète sur tout le FTS, `règlement … budget d'Etat 20xx` /
+`loi de règlement 20xx`, pages relues en pdftotext) : inscription du **projet** de loi de règlement en
+session extraordinaire, versée au CSV (fascicule + page, statut inchangé `a_reconstituer`) :
+2010 → mali-2012-01 p.23 (décret 2011-819 du 16/12/2011, session du 19/12/2011 ; le même ordre du
+jour porte le règlement 2009, publié ensuite en mali-2013-03) ; 2011 → mali-2014-10 p.8 (décret
+2014-0116 du 25/02/2014) ; 2012 → mali-2014-05 p.13 (décret 2014-0029 du 17/01/2014) ; 2014 →
+mali-2015-56 p.39 (décret 2015-0857 du 28/12/2015). Aucune loi de règlement adoptée 2008, 2010-2015
+n'apparaît (ni titre, ni visa).
+
+`scripts/verifier_lois_finances.py` contrôle désormais aussi les lignes sans numéro : l'exercice doit
+figurer sur la page citée. Rejeu : **76 lignes, 0 anomalie** ; golden identique, `socle-recette` OK.
+Bilan inchangé (60 `verifie`, 16 `a_reconstituer`).

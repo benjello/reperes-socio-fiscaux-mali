@@ -14,8 +14,7 @@ etapes:
       Barèmes et textes précis à reconstituer dans les Journaux officiels de l'AOF et du Soudan
       français ; le Journal officiel de la République du Mali en ligne ne remonte pas à cette période.
     statut: a_reconstituer
-    textes:
-      - loi: Fiscalité directe de l'AOF (capitation, cédules) — références à reconstituer
+    textes: []
 
   - periode: revenus 1960-1970
     nature: >
@@ -23,8 +22,7 @@ etapes:
       salaires. Les textes antérieurs au Code général des impôts de 1970 sont hors du corpus JO
       local (qui commence en 1997 pour la couche texte).
     statut: a_reconstituer
-    textes:
-      - loi: Textes 1960-1970 — références à reconstituer
+    textes: []
 
   - periode: revenus 1970 - années 1990
     nature: >
@@ -57,13 +55,13 @@ etapes:
       les traitements et salaires unique, applicable à « toutes les sommes payées dans l'année aux
       salariés par les employeurs publics et privés » (art. 1er nouveau), et abroge les articles 35
       à 56, soit l'ancienne section II du chapitre des impôts sur le revenu (J.O. n°10 du 10 mai
-      1999, p. 362 et 365). Que ces articles abrogés aient porté l'IGR sur les salaires est très
+      1999, p. 362 et 366). Que ces articles abrogés aient porté l'IGR sur les salaires est très
       probable mais non prouvé : le J.O. n'en reproduit pas le contenu (Code de 1970, hors corpus).
     statut: a_reconstituer
     textes:
       - titre: Loi n°99-011 du 1er avril 1999 portant modification du Code général des impôts
         article: art. 1er nouveau (ITS unique) ; art. 35 à 56 abrogés
-        jo: J.O. de la République du Mali n°10 du 10 mai 1999, p. 362 et 365
+        jo: J.O. de la République du Mali n°10 du 10 mai 1999, p. 362 et 366
         fascicule: mali-1999-10
         note: Contenu des articles 35 à 56 abrogés à confirmer sur le Code général des impôts de 1970.
 
@@ -85,7 +83,7 @@ etapes:
     textes:
       - titre: Loi n°99-011 du 1er avril 1999 portant modification du Code général des impôts
         article: art. 5 à 13 (nouveaux) du CGI — barème art. 10, réductions art. 11 ; art. 2 de la loi (effet au 1er janvier 1999 pour les traitements et salaires)
-        jo: J.O. de la République du Mali n°10 du 10 mai 1999, p. 363-364 (barème p. 364)
+        jo: J.O. de la République du Mali n°10 du 10 mai 1999, p. 363-364 (barème p. 364) et p. 392 (art. 2, effet)
         fascicule: mali-1999-10
         url: https://sgg-mali.ml/JO/1999/mali-jo-1999-10.pdf
         note: >
@@ -142,12 +140,10 @@ etapes:
 
   - periode: revenus 2016-2026 (veille)
     nature: >
-      Aucune modification des articles 1 à 13 du CGI (ITS) n'a été trouvée dans les fascicules
-      indexés jusqu'en 2021 : les lois modifiant le CGI après 2016 repérées dans le corpus
-      (loi n°2018-009 du 12 février 2018, art. 253 C) ne touchent pas l'ITS. Le barème de la loi
-      n°2016-010 paraît donc toujours en vigueur fin 2021. Au-delà : le corpus ne contient
-      quasiment rien de 2022 (un seul fascicule) et rien de 2023-2026 ; les lois de finances et
-      annexes fiscales 2022-2026 restent à dépouiller.
-    statut: a_reconstituer
-    textes:
-      - loi: Lois de finances / modifications éventuelles du CGI 2022-2026 — fascicules non disponibles localement
+      Aucune modification des articles 1 à 13 du CGI (ITS) n'apparaît dans les fascicules indexés
+      de 2016 à septembre 2026 : les textes modifiant le CGI repérés (loi n°2018-009, art. 253 C ;
+      loi n°2023-048 ; ordonnances n°2025-006, art. 253 AE, et n°2025-015, art. 425) ne touchent
+      pas l'ITS. Le barème de la loi n°2016-010 est donc celui du 1er janvier 2026. Voir
+      docs/notes/depouillement-its.md (complément du 2026-12-04).
+    statut: verifie
+    textes: []

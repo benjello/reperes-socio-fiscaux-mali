@@ -28,23 +28,23 @@ annee_budgetaire,type,numero_loi,date_loi,jo_numero,jo_date,fascicule,page,recet
 2007,reglement,10-063,2010-12-31,06,2011-02-11,mali-2011-06,2,823022420350,882147459392,verifie,« portant loi de règlement du budget d'Etat 2007 » ; recettes art.2 (p.3) ; dépenses = ordonnancements art.3 ; dotations 994 399 544 511.
 2008,initiale,07-069,2007-12-24,,,mali-2008-07,11,,,verifie,Publication non trouvée ; attestée par visa (JO n°07 du 15/02/2008) et par le titre de la LFR 08-050.
 2008,rectificative,08-050,2008-12-26,05,2009-01-30,mali-2009-05,10,936207679000,1055680132000,verifie,Publiée par extrait (articles modifiés seulement) ; art.3 (nouveau) total ressources ; art.4 (nouveau) plafond des crédits ; déficit 119 472 453 000 (cohérent).
-2008,reglement,,,,,,,,,a_reconstituer,Loi de règlement 2008 non trouvée dans le corpus (19 fascicules 2010 sans couche texte : piste).
+2008,reglement,,,,,,,,,a_reconstituer,"Non trouvée dans le corpus, y compris après OCR (2026-12-03) des 19 fascicules 2010 sans couche texte (n°6, 10, 15-31, février-juillet 2010) : aucune mention."
 2009,initiale,08-051,2008-12-29,05,2009-01-30,mali-2009-05,11,1001800338000,1129104258000,verifie,"Publiée intégralement pour les articles d'équilibre ; art.3 total ressources (tous budgets), art.4 plafond des crédits ; déficit 127 303 920 000 (cohérent). Un visa (mali-2010-14 p.16) écrit « 08-774 » : coquille."
 2009,rectificative,09-060,2009-12-28,03,2010-01-15,mali-2010-03,6,,,verifie,"Publiée par extrait : art.3 (nouveau) ne donne que le budget général (1 014 542 104 000), pas de total ni de plafond ; déficit art.12 (nouveau) 127 303 921 000."
 2009,reglement,2013-002,2013-01-15,03,2013-01-18,mali-2013-03,3,1109797073983,1021179586972,verifie,Recettes art.2 ; dépenses = ordonnancements art.3 (p.4) ; dotations 1 154 813 824 000.
 2010,initiale,09-061,2009-12-28,03,2010-01-15,mali-2010-03,7,,,verifie,Publiée par extrait : le texte saute de l'art.4 (« ressources évaluées comme suit : ») à l'art.14 ; aucun montant total.
 2010,rectificative,10-059,2010-12-30,,,mali-2011-04,5,,,verifie,« portant modification de la loi n°09-061 » ; publication non trouvée ; attestée par visa du décret de répartition du « budget d'Etat rectifié 2010 » (JO n°04 du 28/01/2011).
-2010,reglement,,,,,,,,,a_reconstituer,Non trouvée dans le corpus.
+2010,reglement,,,,,mali-2012-01,23,,,a_reconstituer,"Projet de loi portant règlement général du budget d'Etat 2010 inscrit en session extraordinaire du 19/12/2011 (décret n°2011-819/P-RM du 16/12/2011, JO n°01 du 06/01/2012) ; loi adoptée non trouvée."
 2011,initiale,10-060,2010-12-30,,,mali-2011-04,5,,,verifie,"Publication non trouvée ; attestée par visa (JO n°04 du 28/01/2011). Des arrêtés de virement (mali-2013-12 p.23, mali-2014-22 p.20) la datent du « 17 décembre 2010 » : divergence non résolue."
-2011,reglement,,,,,,,,,a_reconstituer,Non trouvée dans le corpus.
+2011,reglement,,,,,mali-2014-10,8,,,a_reconstituer,"Projet « portant règlement général du budget d'Etat 2011 » ajouté à la session extraordinaire de janvier 2014 (décret n°2014-0116/P-RM du 25/02/2014 modifiant le décret n°2014-0029/P-RM, JO n°10 du 07/03/2014) ; loi adoptée non trouvée."
 2012,initiale,2011-078,2011-12-23,,,mali-2012-02,16,,,verifie,Publication non trouvée ; attestée par visa (JO n°02 du 13/01/2012).
-2012,reglement,,,,,,,,,a_reconstituer,Non trouvée dans le corpus.
+2012,reglement,,,,,mali-2014-05,13,,,a_reconstituer,"Projet « portant règlement général du budget d'Etat 2012 » inscrit en session extraordinaire du 22/01/2014 (décret n°2014-0029/P-RM du 17/01/2014, JO n°05 du 31/01/2014) ; loi adoptée non trouvée."
 2013,initiale,2012-063,2012-12-26,,,mali-2013-49,30,,,verifie,Publication non trouvée ; attestée par visa (JO n°49 du 06/12/2013) ; souvent imprimée « 2012-63 ».
 2013,rectificative,2013-010,2013-05-13,,,mali-2014-01,14,,,verifie,Attestée seulement par visa : « loi n°2012-063 … modifiée par la loi n°2013-010 du 13 mai 2013 » (JO n°01 du 03/01/2014 ; aussi mali-2014-21 p.24). Texte non trouvé.
 2013,reglement,,,,,,,,,a_reconstituer,Non trouvée dans le corpus.
 2014,initiale,2013-021,2013-12-03,,,mali-2014-32,5,,,verifie,"Ordonnance n°2013-021/P-RM (LFI prise par ordonnance), ratifiée par la loi n°2014-020 du 03/07/2014 publiée JO n°32 du 08/08/2014 p.5 ; texte de l'ordonnance non trouvé."
 2014,rectificative,,,,,mali-2014-34,12,,,a_reconstituer,Projet de loi « modificative de l'ordonnance n°2013-021 » inscrit en session extraordinaire du 14/07/2014 (JO n°34 du 22/08/2014) ; loi adoptée non trouvée.
-2014,reglement,,,,,,,,,a_reconstituer,Non trouvée dans le corpus.
+2014,reglement,,,,,mali-2015-56,39,,,a_reconstituer,"Projet de loi de règlement 2014 inscrit en session extraordinaire du 29/12/2015 (décret n°2015-0857/P-RM du 28/12/2015, JO n°56 du 31/12/2015) ; loi adoptée non trouvée."
 2015,initiale,2014-056,2014-12-26,,,mali-2015-04,8,,,verifie,Publication non trouvée ; attestée par visa (JO n°04 du 23/01/2015).
 2015,reglement,,,,,,,,,a_reconstituer,Non trouvée dans le corpus.
 2016,initiale,2015-054,2015-12-22,,,mali-2015-56,36,,,verifie,Publication non trouvée ; attestée par visa (JO n°56 du 31/12/2015).

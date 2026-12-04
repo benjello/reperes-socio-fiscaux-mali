@@ -51,6 +51,11 @@ def main() -> int:
             if not re.search(aa + r"\s?-?\s?0*" + nn.lstrip("0"), page):
                 print(f"numéro absent : {r['annee_budgetaire']} {r['type']} {r['numero_loi']} {r['fascicule']} p.{p}")
                 anomalies += 1
+        elif r["annee_budgetaire"] not in page:
+            # Indice sans numéro (projet inscrit en session, colonne « rectifiées ») :
+            # l'exercice visé doit au moins figurer sur la page citée.
+            print(f"exercice absent : {r['annee_budgetaire']} {r['type']} {r['fascicule']} p.{p}")
+            anomalies += 1
         montants = [m for m in (r["recettes_totales"], r["depenses_totales"]) if m]
         if montants:
             suite = " ".join(texte_page(r["fascicule"], p + j) for j in range(9))

@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>1&nbsp; L’impôt sur le revenu – Fiscalité</title>
+<title>1&nbsp; L’impôt sur les traitements et salaires – Fiscalité</title>
 <style>
 code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
@@ -88,6 +88,35 @@ div.csl-indent {
   }
 }</script>
 
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN") {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
 
 </head>
 
@@ -100,7 +129,7 @@ div.csl-indent {
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Basculer la barre latérale" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./_impot_revenu.html"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">L’impôt sur le revenu</span></a></li></ol></nav>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./_impot_revenu.html"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">L’impôt sur les traitements et salaires</span></a></li></ol></nav>
         <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Basculer la barre latérale" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
       <button type="button" class="btn quarto-search-button" aria-label="Recherche" onclick="window.quartoOpenSearch();">
@@ -134,7 +163,7 @@ div.csl-indent {
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./_impot_revenu.html" class="sidebar-item-text sidebar-link active">
- <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">L’impôt sur le revenu</span></span></a>
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">L’impôt sur les traitements et salaires</span></span></a>
   </div>
 </li>
         <li class="sidebar-item">
@@ -206,14 +235,30 @@ div.csl-indent {
     <h2 id="toc-title">Table des matières</h2>
    
   <ul>
-  <li><a href="#avant-lindépendance-lhéritage-colonial-soudan-français" id="toc-avant-lindépendance-lhéritage-colonial-soudan-français" class="nav-link active" data-scroll-target="#avant-lindépendance-lhéritage-colonial-soudan-français"><span class="header-section-number">1.1</span> Avant l’indépendance : l’héritage colonial (Soudan français)</a></li>
-  <li><a href="#le-barème-progressif-en-vigueur" id="toc-le-barème-progressif-en-vigueur" class="nav-link" data-scroll-target="#le-barème-progressif-en-vigueur"><span class="header-section-number">1.2</span> Le barème progressif en vigueur</a>
+  <li><a href="#sec-ir-mise-en-place" id="toc-sec-ir-mise-en-place" class="nav-link active" data-scroll-target="#sec-ir-mise-en-place"><span class="header-section-number">1.1</span> La mise en place, 1999</a>
   <ul>
-  <li><a href="#quelques-montants" id="toc-quelques-montants" class="nav-link" data-scroll-target="#quelques-montants"><span class="header-section-number">1.2.1</span> Quelques montants</a></li>
-  <li><a href="#continuités-et-ruptures-du-barème" id="toc-continuités-et-ruptures-du-barème" class="nav-link" data-scroll-target="#continuités-et-ruptures-du-barème"><span class="header-section-number">1.2.2</span> Continuités et ruptures du barème</a></li>
+  <li><a href="#sec-ir-antecedents" id="toc-sec-ir-antecedents" class="nav-link" data-scroll-target="#sec-ir-antecedents"><span class="header-section-number">1.1.1</span> Ce qui précède : le Code de 1970, deux impôts sur les salaires</a></li>
+  <li><a href="#sec-ir-1999" id="toc-sec-ir-1999" class="nav-link" data-scroll-target="#sec-ir-1999"><span class="header-section-number">1.1.2</span> La loi de 1999</a></li>
   </ul></li>
-  <li><a href="#réduction-pour-charge-de-famille" id="toc-réduction-pour-charge-de-famille" class="nav-link" data-scroll-target="#réduction-pour-charge-de-famille"><span class="header-section-number">1.3</span> Réduction pour charge de famille</a></li>
-  <li><a href="#sec-ir-rendement" id="toc-sec-ir-rendement" class="nav-link" data-scroll-target="#sec-ir-rendement"><span class="header-section-number">1.4</span> Le rendement</a></li>
+  <li><a href="#sec-ir-calcul" id="toc-sec-ir-calcul" class="nav-link" data-scroll-target="#sec-ir-calcul"><span class="header-section-number">1.2</span> Comment se calcule l’impôt</a></li>
+  <li><a href="#sec-ir-reformes" id="toc-sec-ir-reformes" class="nav-link" data-scroll-target="#sec-ir-reformes"><span class="header-section-number">1.3</span> Les grandes réformes</a>
+  <ul>
+  <li><a href="#sec-ir-reforme-2004" id="toc-sec-ir-reforme-2004" class="nav-link" data-scroll-target="#sec-ir-reforme-2004"><span class="header-section-number">1.3.1</span> 2004 : le salaire minimum hors de l’impôt</a></li>
+  <li><a href="#sec-ir-2006" id="toc-sec-ir-2006" class="nav-link" data-scroll-target="#sec-ir-2006"><span class="header-section-number">1.3.2</span> 2006 : le Code général des impôts recodifié</a></li>
+  <li><a href="#sec-ir-reforme-2008" id="toc-sec-ir-reforme-2008" class="nav-link" data-scroll-target="#sec-ir-reforme-2008"><span class="header-section-number">1.3.3</span> 2008 : la réduction de deux points</a></li>
+  <li><a href="#sec-ir-2015" id="toc-sec-ir-2015" class="nav-link" data-scroll-target="#sec-ir-2015"><span class="header-section-number">1.3.4</span> 2015 : un nouveau barème</a></li>
+  </ul></li>
+  <li><a href="#sec-ir-etat-du-droit" id="toc-sec-ir-etat-du-droit" class="nav-link" data-scroll-target="#sec-ir-etat-du-droit"><span class="header-section-number">1.4</span> L’état du droit au 1<sup>er</sup> janvier 2026</a></li>
+  <li><a href="#sec-ir-secondaires" id="toc-sec-ir-secondaires" class="nav-link" data-scroll-target="#sec-ir-secondaires"><span class="header-section-number">1.5</span> Les dispositifs secondaires</a>
+  <ul>
+  <li><a href="#sec-ir-smig" id="toc-sec-ir-smig" class="nav-link" data-scroll-target="#sec-ir-smig"><span class="header-section-number">1.5.1</span> L’exonération du salaire minimum</a></li>
+  <li><a href="#sec-ir-deux-points" id="toc-sec-ir-deux-points" class="nav-link" data-scroll-target="#sec-ir-deux-points"><span class="header-section-number">1.5.2</span> La réduction de deux points</a></li>
+  </ul></li>
+  <li><a href="#sec-ir-rendement" id="toc-sec-ir-rendement" class="nav-link" data-scroll-target="#sec-ir-rendement"><span class="header-section-number">1.6</span> Ce que l’impôt rapporte, et à qui</a>
+  <ul>
+  <li><a href="#sec-ir-affectation" id="toc-sec-ir-affectation" class="nav-link" data-scroll-target="#sec-ir-affectation"><span class="header-section-number">1.6.1</span> À qui va le produit</a></li>
+  <li><a href="#sec-ir-rendement-montants" id="toc-sec-ir-rendement-montants" class="nav-link" data-scroll-target="#sec-ir-rendement-montants"><span class="header-section-number">1.6.2</span> Le rendement</a></li>
+  </ul></li>
   <li><a href="#base-législative" id="toc-base-législative" class="nav-link" data-scroll-target="#base-législative">Base législative</a></li>
   </ul>
 </nav>
@@ -223,7 +268,7 @@ div.csl-indent {
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title"><span id="sec-ir" class="quarto-section-identifier"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">L’impôt sur le revenu</span></span></h1>
+<h1 class="title"><span id="sec-ir" class="quarto-section-identifier"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">L’impôt sur les traitements et salaires</span></span></h1>
 </div>
 
 
@@ -240,40 +285,555 @@ div.csl-indent {
 </header>
 
 
-<p>Au Mali, l’imposition des revenus du travail repose sur l’<strong>impôt sur les traitements et salaires</strong> (ITS) : il frappe l’ensemble des rémunérations versées par un employeur public ou privé — salaires, indemnités, primes, gratifications, pensions —, selon un <strong>barème progressif par tranches</strong> de revenu annuel imposable, corrigé d’une <strong>réduction pour charge de famille</strong>. L’impôt est retenu à la source par l’employeur et reversé à l’administration.</p>
-<section id="avant-lindépendance-lhéritage-colonial-soudan-français" class="level2" data-number="1.1">
-<h2 data-number="1.1" class="anchored" data-anchor-id="avant-lindépendance-lhéritage-colonial-soudan-français"><span class="header-section-number">1.1</span> Avant l’indépendance : l’héritage colonial (Soudan français)</h2>
-<p>Avant 1960, le Mali — alors <a href="_glossaire.html#g-soudan-francais">Soudan français</a> — relève du cadre fiscal de l’<a href="_glossaire.html#g-aof">Afrique occidentale française</a>. Son pilier est l’<a href="_glossaire.html#g-impot-capitation">impôt de capitation</a>, forfait par tête longtemps régressif, auquel s’ajoutent progressivement des <a href="_glossaire.html#g-impot-cedulaire">impôts cédulaires</a> sur les revenus. À l’indépendance, le pays hérite de cette architecture, puis la refond.</p>
-<div class="callout callout-style-default callout-note callout-titled" title="À reconstituer via les Journaux officiels">
+<p>L’<strong><a href="_glossaire.html#g-impot-traitements-salaires">impôt sur les traitements et salaires</a></strong> (ITS) est l’impôt malien sur les revenus du travail salarié et sur les pensions. Il frappe « toutes les sommes payées dans l’année aux salariés par les employeurs publics et privés » — traitements, indemnités, primes, gratifications — ainsi que les pensions et rentes viagères. L’employeur le calcule et le retient chaque mois sur la paie, pour le compte du Trésor, et le reverse au plus tard le 15 du mois suivant. Son produit va au budget de l’État, à l’exception de l’impôt retenu sur les agents des collectivités territoriales, qui revient à celles-ci (textes de <a href="#r-ir-1999">1999</a> et de <a href="#r-ir-1996">1996</a>).</p>
+<p>L’impôt se calcule en deux temps. Un <strong>barème progressif à sept tranches</strong> s’applique au revenu annuel net : en 2026, il exonère les 330 000 premiers francs CFA et culmine à 37 % au-delà de 3 494 130 FCFA. L’impôt ainsi obtenu est ensuite diminué d’une <strong><a href="_glossaire.html#g-quotient-familial">réduction pour charge de famille</a></strong>, proportionnelle à l’impôt, puis d’une réduction de deux points de taux instituée en 2008. Le salaire minimum n’est pas soumis à l’impôt.</p>
+<p>L’architecture actuelle date de 1999 : cette année-là, l’État refond l’imposition des salaires en un impôt unique dont le Code général des impôts de 2006 reprend la rédaction. Trois textes l’ont ensuite infléchie : l’exonération du salaire minimum en 2004, la réduction de deux points en 2008 et le barème de 2015, qui relève le seuil d’imposition et abaisse tous les taux (<a href="#tbl-ir-ruptures" class="quarto-xref">tableau&nbsp;<span>1.1</span></a>).</p>
+<div id="tbl-ir-ruptures" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-ir-ruptures-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Tableau&nbsp;1.1&nbsp;— Les quatre ruptures de l’impôt sur les traitements et salaires, 1999-2015
+</figcaption>
+<div aria-describedby="tbl-ir-ruptures-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Date d’effet</th>
+<th>Rupture</th>
+<th>Ce qui change</th>
+<th>Section</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><span class="insecable">1<sup>er</sup> janvier 1999</span></td>
+<td>refondation de l’impôt (<a href="#r-ir-1999">loi de 1999</a>)</td>
+<td>un impôt unique sur toutes les sommes versées par les employeurs publics et privés ; barème de sept tranches, de 0 % à 40 % ; réduction pour charge de famille ; retenue mensuelle</td>
+<td><a href="#sec-ir-mise-en-place" class="quarto-xref"><span>Section 1.1</span></a></td>
+</tr>
+<tr class="even">
+<td><span class="insecable">5 juillet 2004</span></td>
+<td>exonération du salaire minimum (<a href="#r-ir-smig-2004">décret de 2004</a>)</td>
+<td>le salaire minimum n’est plus soumis à l’impôt</td>
+<td><a href="#sec-ir-smig" class="quarto-xref"><span>Section 1.5.1</span></a></td>
+</tr>
+<tr class="odd">
+<td><span class="insecable">1<sup>er</sup> janvier 2008</span></td>
+<td>réduction de deux points (<a href="#r-ir-2008">loi de 2008</a>)</td>
+<td>l’impôt liquidé est réduit de deux points de taux « au profit de l’employé »</td>
+<td><a href="#sec-ir-deux-points" class="quarto-xref"><span>Section 1.5.2</span></a></td>
+</tr>
+<tr class="even">
+<td><span class="insecable">1<sup>er</sup> juillet 2015</span></td>
+<td>nouveau barème (<a href="#r-ir-2015">loi de 2016</a>)</td>
+<td>seuil d’imposition porté à 330 000 FCFA, toutes les bornes redessinées, taux de 5 % à 37 %</td>
+<td><a href="#sec-ir-2015" class="quarto-xref"><span>Section 1.3.4</span></a></td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>Le chapitre suit l’ordre des dates : la mise en place de 1999 et ce qui la précède (<a href="#sec-ir-mise-en-place" class="quarto-xref"><span>Section 1.1</span></a>), le calcul de l’impôt (<a href="#sec-ir-calcul" class="quarto-xref"><span>Section 1.2</span></a>), les réformes qui ont suivi (<a href="#sec-ir-reformes" class="quarto-xref"><span>Section 1.3</span></a>), l’état du droit au 1<sup>er</sup> janvier 2026 (<a href="#sec-ir-etat-du-droit" class="quarto-xref"><span>Section 1.4</span></a>), les deux dispositifs secondaires (<a href="#sec-ir-secondaires" class="quarto-xref"><span>Section 1.5</span></a>), puis ce que l’impôt rapporte et à qui (<a href="#sec-ir-rendement" class="quarto-xref"><span>Section 1.6</span></a>).</p>
+<div class="callout callout-style-default callout-note callout-titled" title="Comment les dates sont-elles lues dans ce chapitre ?">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-À reconstituer via les Journaux officiels
+Comment les dates sont-elles lues dans ce chapitre ?
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>Les textes et barèmes précis de la fiscalité directe coloniale du Soudan français, puis des premiers impôts sur les salaires de la République du Mali (1960-2006), n’ont pas été retrouvés en ligne : ils restent <strong>à reconstituer</strong> dans les Journaux officiels de l’AOF, du Soudan français et de la République du Mali. Le Journal officiel malien mis en ligne par le Secrétariat général du gouvernement ne couvre pas les premières décennies.</p>
+<p>Les dates sont celles à partir desquelles un texte s’applique aux revenus, et non celles de sa publication. Les deux grandes lois de l’impôt sont rétroactives : la loi du 1<sup>er</sup> avril 1999 vaut pour les traitements et salaires à compter du 1<sup>er</sup> janvier 1999 ; la loi du 19 avril 2016 fixe un barème applicable « à compter du 1<sup>er</sup> juillet 2015 ». Le détail, texte par texte, est replié ci-dessous.</p>
 </div>
+</div>
+<div class="chronologie-repliable" data-titre="Dates d'effet de l'impôt sur les traitements et salaires : ce que dit chaque texte, 1999-2015">
+<div id="tbl-ir-dates" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-ir-dates-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Tableau&nbsp;1.2&nbsp;— Ce que les textes disent de leur date d’application, 1999-2015
+</figcaption>
+<div aria-describedby="tbl-ir-dates-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Date d’effet</th>
+<th>Texte</th>
+<th>Ce que le texte dit de sa date</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><span class="insecable">1<sup>er</sup> janvier 1999</span></td>
+<td>loi n°99-011 du 1<sup>er</sup> avril 1999, art. 2 <span class="citation" data-cites="mali1999loi011">(<a href="#ref-mali1999loi011" role="doc-biblioref">Loi n°99-011 du 1er avril 1999 portant modification du Code général des impôts, p. 392</a>)</span></td>
+<td>effet « à compter du 1<sup>er</sup> janvier 1999 pour l’imposition des traitements et salaires, l’impôt synthétique et l’impôt sur les revenus des valeurs mobilières » ; loi adoptée le 11 mars 1999, publiée au J.O. du 10 mai 1999</td>
+</tr>
+<tr class="even">
+<td><span class="insecable">5 juillet 2004</span></td>
+<td>décret n°04-253/P-RM du 5 juillet 2004, art. 3 <span class="citation" data-cites="mali2004smig">(<a href="#ref-mali2004smig" role="doc-biblioref">Décret n°04-253/P-RM du 5 juillet 2004 fixant le salaire minimum interprofessionnel garanti, p. 793</a>)</span></td>
+<td>le décret « prend effet à compter de sa date de signature »</td>
+</tr>
+<tr class="odd">
+<td><span class="insecable">1<sup>er</sup> janvier 2008</span></td>
+<td>loi n°08-002 du 8 février 2008, art. 12 A <span class="citation" data-cites="mali2008loi002">(<a href="#ref-mali2008loi002" role="doc-biblioref">Loi n°08-002 du 8 février 2008 portant modification de la loi n°06-067 du 29 décembre 2006 portant Code général des impôts, p. 324</a>)</span></td>
+<td>réduction « à compter du 1<sup>er</sup> janvier 2008 », pour un impôt portant « sur un revenu afférent à une période postérieure au 31 décembre 2007 »</td>
+</tr>
+<tr class="even">
+<td><span class="insecable">1<sup>er</sup> janvier 2015</span></td>
+<td>décret n°2015-0363/P-RM du 19 mai 2015, art. 1<sup>er</sup> et 2 <span class="citation" data-cites="mali2015smig">(<a href="#ref-mali2015smig" role="doc-biblioref">Décret n°2015-0363/P-RM du 19 mai 2015 fixant le salaire minimum interprofessionnel garanti, p. 973</a>)</span></td>
+<td>salaire minimum fixé « à compter du 1<sup>er</sup> janvier 2015 » puis « du 1<sup>er</sup> janvier 2016 » ; ces « salaires minima » ne sont pas soumis à l’impôt</td>
+</tr>
+<tr class="odd">
+<td><span class="insecable">1<sup>er</sup> juillet 2015</span></td>
+<td>loi n°2016-010 du 19 avril 2016, art. 10 nouveau <span class="citation" data-cites="mali2016loi010">(<a href="#ref-mali2016loi010" role="doc-biblioref">Loi n°2016-010 du 19 avril 2016 portant modification de la loi n°06-067 du 29 décembre 2006, modifiée, portant Code général des impôts</a>, pp.&nbsp;723-724)</span></td>
+<td>« A compter du 1<sup>er</sup> juillet 2015, les taux applicables au revenu imposable sont fixés comme suit » ; loi adoptée le 31 mars 2016, publiée au J.O. du 6 mai 2016</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<!-- TODO (juriste) : modalités de régularisation des retenues opérées entre le 1er juillet 2015 et
+la publication de la loi n°2016-010 ; aucun texte ne les précise dans le matériau. -->
+</div>
+<section id="sec-ir-mise-en-place" class="level2" data-number="1.1">
+<h2 data-number="1.1" class="anchored" data-anchor-id="sec-ir-mise-en-place"><span class="header-section-number">1.1</span> La mise en place, 1999</h2>
+<p>En 1999, l’État refond l’imposition des salaires : un seul impôt, assis sur l’ensemble des sommes versées aux salariés et aux pensionnés, calculé par un barème progressif puis réduit selon la famille, et retenu chaque mois par l’employeur. C’est l’architecture que l’on retrouve en 2026.</p>
+<section id="sec-ir-antecedents" class="level3" data-number="1.1.1">
+<h3 data-number="1.1.1" class="anchored" data-anchor-id="sec-ir-antecedents"><span class="header-section-number">1.1.1</span> Ce qui précède : le Code de 1970, deux impôts sur les salaires</h3>
+<p>De 1970 à la fin de 2006, la fiscalité directe du Mali relève du Code général des impôts adopté par l’ordonnance n°6/CMLN du 27 février 1970. Le texte de ce code n’est connu ici que par les textes qui le visent ou l’abrogent (<a href="#r-ir-1970">registre</a>) ; ses barèmes ne le sont pas.</p>
+<p>Sous ce code, deux impôts frappent les salaires au milieu des années 1990. En 1996, l’État transfère aux communes « le montant intégral de l’impôt sur les traitements et salaires des personnes payées sur le budget de la commune » (<a href="#r-ir-1996">loi de 1996</a>) : un impôt de ce nom existe donc. En 1997, des arrêtés accordant un régime fiscal à des projets les exonèrent de presque tous les impôts « à l’exception de l’impôt général sur le revenu dû au titre des traitements et salaires (IGR/salaires) » (<a href="#r-ir-1997">arrêtés de 1997</a>) : un impôt général sur le revenu frappe lui aussi une part des salaires. L’imposition malienne des revenus suit alors une logique <a href="_glossaire.html#g-impot-cedulaire">cédulaire</a> — un impôt par catégorie de revenu — doublée d’un impôt général.</p>
+<!-- RECHERCHE : imposition des salaires au Soudan français (AOF) et de 1960 à 1970 ; CGI de 1970
+(ordonnance n°6/CMLN) et ses barèmes. Voir le backlog du pays, « Chapitre pilote ITS ». -->
+<p>Avant 1960, le Mali est le <a href="_glossaire.html#g-soudan-francais">Soudan français</a>, colonie de l’<a href="_glossaire.html#g-aof">Afrique occidentale française</a>. Les textes de l’imposition des salaires de la période coloniale et des dix premières années de l’indépendance ne sont pas identifiés ici ; le chapitre part donc du Code de 1970.</p>
+<!-- TODO (documentaliste) : régime colonial de l'impôt sur les salaires (impôt cédulaire,
+capitation) et textes 1960-1970, à établir sur les J.O. de l'AOF, du Soudan français et de la
+République du Mali (plan, Q4). Rien n'est écrit sans texte. -->
+</section>
+<section id="sec-ir-1999" class="level3" data-number="1.1.2">
+<h3 data-number="1.1.2" class="anchored" data-anchor-id="sec-ir-1999"><span class="header-section-number">1.1.2</span> La loi de 1999</h3>
+<p>La loi n°99-011 du 1<sup>er</sup> avril 1999 réécrit le chapitre des impôts sur le revenu du Code général des impôts. Sa première section s’ouvre sur l’article qui définit encore l’impôt : « Il est institué au profit du budget de l’Etat un impôt sur les traitements et salaires applicable à toutes les sommes payées dans l’année aux salariés par les employeurs publics et privés, directement ou par l’entremise d’un tiers, en contrepartie ou à l’occasion du travail » (<a href="#r-ir-1999">loi de 1999</a>). La loi ne comporte pas d’exposé des motifs au <em>Journal officiel</em> : ces mots, et la place de l’impôt en tête du code, sont les seuls qu’elle donne de son objet.</p>
+<ul>
+<li><strong>Ce qu’elle reprend.</strong> Le nom de l’impôt sur les traitements et salaires, déjà en usage sous le Code de 1970.</li>
+<li><strong>Ce qu’elle écarte.</strong> Elle abroge les articles 35 à 56 de l’ancien chapitre. Après elle, l’« IGR dû au titre des traitements et salaires » disparaît des exonérations publiées, qui ne citent plus que l’impôt sur les traitements et salaires (encadré ci-dessous).</li>
+<li><strong>Son architecture.</strong> Trente-quatre articles « nouveaux » : le champ (art. 1<sup>er</sup> à 4), la base imposable (art. 5 à 8), le calcul (art. 9 à 12), la retenue et les obligations des employeurs (art. 13 à 25), le contrôle et les sanctions (art. 26 à 33), les contribuables en congé hors du Mali (art. 34). Le calcul est décrit à la section suivante (<a href="#sec-ir-calcul" class="quarto-xref"><span>Section 1.2</span></a>).</li>
+<li><strong>Son entrée en vigueur.</strong> Promulguée le 1<sup>er</sup> avril 1999, la loi s’applique aux traitements et salaires à compter du 1<sup>er</sup> janvier 1999.</li>
+</ul>
+<div class="callout callout-style-default callout-important callout-titled" title="La disparition de l'IGR sur les salaires : ce qui est attesté et ce qui ne l'est pas">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+La disparition de l’IGR sur les salaires : ce qui est attesté et ce qui ne l’est pas
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Sont attestés : la coexistence, en 1996-1997, d’un impôt sur les traitements et salaires et d’un impôt général sur le revenu dû au titre des salaires ; l’abrogation, par la loi de 1999, des articles 35 à 56 du code ; l’absence de toute mention de l’IGR sur les salaires dans les exonérations publiées après 1999. N’est pas attesté : que les articles abrogés aient porté cet impôt. Leur contenu, qui figure dans le Code de 1970, n’est pas publié au <em>Journal officiel</em> de 1999.</p>
+</div>
+</div>
+<!-- TODO (documentaliste) : contenu des articles 35 à 56 du CGI de 1970 ; relecture en mode image
+de la loi n°97-024 (J.O. n°11 de 1997, p. 434) (plan, Q2). -->
+<p>Le barème de 1999 compte sept tranches de revenu annuel imposable, de 0 % à 40 % (<a href="#tbl-ir-bareme-1999" class="quarto-xref">tableau&nbsp;<span>1.3</span></a>). Il est donné ici en entier parce qu’il sert de point de comparaison au barème de 2015.</p>
+<div id="tbl-ir-bareme-1999" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-ir-bareme-1999-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Tableau&nbsp;1.3&nbsp;— Barème de l’impôt sur les traitements et salaires de 1999 (art. 10 nouveau du Code général des impôts)
+</figcaption>
+<div aria-describedby="tbl-ir-bareme-1999-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Revenu annuel imposable<br>(FCFA courants)</th>
+<th style="text-align: right;">Taux marginal<br>(%)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>de 0 à 175 000</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr class="even">
+<td>de 175 001 à 600 000</td>
+<td style="text-align: right;">5</td>
+</tr>
+<tr class="odd">
+<td>de 600 001 à 1 200 000</td>
+<td style="text-align: right;">13</td>
+</tr>
+<tr class="even">
+<td>de 1 200 001 à 1 800 000</td>
+<td style="text-align: right;">20</td>
+</tr>
+<tr class="odd">
+<td>de 1 800 001 à 2 400 000</td>
+<td style="text-align: right;">28</td>
+</tr>
+<tr class="even">
+<td>de 2 400 001 à 3 500 000</td>
+<td style="text-align: right;">34</td>
+</tr>
+<tr class="odd">
+<td>au-delà de 3 500 000</td>
+<td style="text-align: right;">40</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>Source : loi n°99-011 du 1<sup>er</sup> avril 1999, art. 10 nouveau <span class="citation" data-cites="mali1999loi011">(<a href="#ref-mali1999loi011" role="doc-biblioref">Loi n°99-011 du 1er avril 1999 portant modification du Code général des impôts, p. 364</a>)</span>. Le taux de chaque ligne s’applique à la seule fraction du revenu comprise dans la tranche.</p>
+<!-- TODO (données) : seuils en FCFA constants, faute d'indice des prix à la consommation dans le
+dépôt (plan, Q7). -->
+<div class="chronologie-repliable" data-titre="Loi de 1999 sur l'impôt sur les traitements et salaires : ce que fixe chaque article, art. 1er à 34">
+<div id="tbl-ir-articles-1999" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-ir-articles-1999-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Tableau&nbsp;1.4&nbsp;— Loi n°99-011 du 1<sup>er</sup> avril 1999 : les articles de l’impôt sur les traitements et salaires
+</figcaption>
+<div aria-describedby="tbl-ir-articles-1999-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Articles (nouveaux)</th>
+<th>Objet</th>
+<th>Ce qu’ils fixent</th>
+<th>Page du J.O.</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1<sup>er</sup></td>
+<td>institution</td>
+<td>impôt « au profit du budget de l’Etat » sur toutes les sommes payées par les employeurs publics et privés : traitements, indemnités, émoluments, commissions, participations, primes, gratifications, gages, pourboires</td>
+<td>362</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>autres revenus imposables</td>
+<td>pensions et rentes viagères ; rémunérations des dirigeants de sociétés par actions pour leur fonction de direction</td>
+<td>362</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>exemptions</td>
+<td>allocations familiales et d’assistance à la famille ; majorations pour charges de famille servies à tous les salariés ; indemnités de mission, de déplacement, de risque ; retraite du combattant et pensions de guerre ; rentes et indemnités d’accident du travail ; indemnités de licenciement et de départ à la retraite dans la limite du Code du travail</td>
+<td>362-363</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>personnes imposables</td>
+<td>résidents habituels au Mali, quels que soient leur statut et leur nationalité ; non-résidents dont l’activité et l’employeur sont au Mali ; réserve des conventions contre les doubles impositions</td>
+<td>363</td>
+</tr>
+<tr class="odd">
+<td>5 et 6</td>
+<td>base imposable</td>
+<td>montant total net des rémunérations, avantages en argent et en nature compris ; évaluation des logements de fonction et des avantages du secteur privé</td>
+<td>363</td>
+</tr>
+<tr class="even">
+<td>7</td>
+<td>déductions</td>
+<td>retenues pour pension ou retraite « dans la limite de 4 % des salaires bruts », sauf plafond propre fixé par la loi (loi n°95-071 citée) ; allocations et indemnités couvrant des frais d’emploi, dans un maximum fixé par arrêté (le texte imprimé passe du a) au c))</td>
+<td>363-364</td>
+</tr>
+<tr class="odd">
+<td>8</td>
+<td>expatriés</td>
+<td>déduction d’une indemnité de dépaysement fixée par arrêté</td>
+<td>364</td>
+</tr>
+<tr class="even">
+<td>9</td>
+<td>calcul</td>
+<td>calcul et retenue par l’employeur ; revenu net « arrondi aux mille francs inférieurs » ; barème puis réductions</td>
+<td>364</td>
+</tr>
+<tr class="odd">
+<td>10</td>
+<td>barème</td>
+<td>sept tranches, de 0 % à 40 % (<a href="#tbl-ir-bareme-1999" class="quarto-xref">tableau&nbsp;<span>1.3</span></a>)</td>
+<td>364</td>
+</tr>
+<tr class="even">
+<td>11 et 12</td>
+<td>famille</td>
+<td>taux de réduction ; enfants à charge ; situation au 1<sup>er</sup> janvier (<a href="#sec-ir-calcul" class="quarto-xref"><span>Section 1.2</span></a>)</td>
+<td>364</td>
+</tr>
+<tr class="odd">
+<td>13 à 25</td>
+<td>retenue et obligations</td>
+<td>retenue à chaque paiement mensuel ; versement le 15 du mois suivant, ou chaque trimestre si les retenues mensuelles n’excèdent pas 5 000 francs ; état annuel des salaires remis en janvier ; fiches de paie</td>
+<td>364-366</td>
+</tr>
+<tr class="even">
+<td>26</td>
+<td>contrôle</td>
+<td>totalisation annuelle ; les retenues sont des acomptes sur l’impôt définitif</td>
+<td>366</td>
+</tr>
+<tr class="odd">
+<td>27 à 33</td>
+<td>sanctions</td>
+<td>amendes pour défaut de retenue, de déclaration ou de versement ; 2 % par mois de retard, plafonnés à 20 %</td>
+<td>366</td>
+</tr>
+<tr class="even">
+<td>34</td>
+<td>congés hors du Mali</td>
+<td>domicile fiscal maintenu</td>
+<td>366</td>
+</tr>
+<tr class="odd">
+<td>35 à 56</td>
+<td>—</td>
+<td>abrogés</td>
+<td>366</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>Source : <span class="citation" data-cites="mali1999loi011">(<a href="#ref-mali1999loi011" role="doc-biblioref">Loi n°99-011 du 1er avril 1999 portant modification du Code général des impôts</a>, pp.&nbsp;362-366)</span>.</p>
 </div>
 </section>
-<section id="le-barème-progressif-en-vigueur" class="level2" data-number="1.2">
-<h2 data-number="1.2" class="anchored" data-anchor-id="le-barème-progressif-en-vigueur"><span class="header-section-number">1.2</span> Le barème progressif en vigueur</h2>
-<p>Le revenu imposable est déterminé après déductions (retenues de retraite dans la limite de 4 % du salaire brut, indemnités couvrant des frais professionnels), le salaire minimum interprofessionnel garanti (SMIG) étant exonéré. Le barème ci-dessous, à <strong>sept tranches</strong>, s’applique au revenu annuel imposable. Le bloc présente, en onglets, le <strong>graphique</strong> des taux, les <strong>données</strong> du barème, les <strong>sources</strong> et la <strong>base législative</strong>.</p>
+</section>
+<section id="sec-ir-calcul" class="level2" data-number="1.2">
+<h2 data-number="1.2" class="anchored" data-anchor-id="sec-ir-calcul"><span class="header-section-number">1.2</span> Comment se calcule l’impôt</h2>
+<p>L’impôt d’un salarié se calcule sur son revenu annuel, en six étapes que fixent les articles 1<sup>er</sup> à 13 du Code général des impôts et les articles 12 A et 12 B ajoutés en 2008. Les règles d’assiette et de retenue sont celles de 1999 ; le barème est celui de 2015 ; les deux réductions s’appliquent à l’impôt après le barème.</p>
+<ol type="1">
+<li><strong>Les sommes imposables</strong> (art. 1<sup>er</sup> et 2). Toutes les rémunérations versées par un employeur public ou privé, les pensions et rentes viagères, et les avantages en nature évalués selon l’article 6 — moins les sommes que l’article 3 exempte : allocations familiales, indemnités de mission ou de risque, rentes d’accident du travail, indemnités de licenciement dans la limite du Code du travail. Le salaire minimum, exclu de l’impôt par décret, est traité à part (<a href="#sec-ir-smig" class="quarto-xref"><span>Section 1.5.1</span></a>).</li>
+<li><strong>Le revenu net imposable</strong> (art. 7). On déduit les retenues pour la retraite dans la limite de 4 % du salaire brut et les allocations couvrant des frais d’emploi effectivement engagés.</li>
+<li><strong>L’impôt brut</strong> (art. 9 et 10). Le barème progressif s’applique au revenu net imposable, tranche par tranche.</li>
+<li><strong>La réduction pour charge de famille</strong> (art. 11 et 12). L’impôt brut est réduit d’un pourcentage qui dépend de la situation du contribuable au 1<sup>er</sup> janvier de l’année.</li>
+<li><strong>La réduction de deux points</strong> (art. 12 A et 12 B, depuis 2008). L’impôt liquidé est diminué de deux points de taux (<a href="#sec-ir-deux-points" class="quarto-xref"><span>Section 1.5.2</span></a>).</li>
+<li><strong>La retenue</strong> (art. 13 et 18). L’employeur retient l’impôt sur chaque paie mensuelle et le verse au Trésor au plus tard le 15 du mois suivant ; les retenues de l’année sont des acomptes sur l’impôt définitif (art. 26 de la loi de 1999).</li>
+</ol>
+<p>Soit <span class="math inline">\(R\)</span> le revenu annuel net imposable, <span class="math inline">\(s_k\)</span> le seuil inférieur de la tranche <span class="math inline">\(k\)</span> du barème et <span class="math inline">\(t_k\)</span> son taux, <span class="math inline">\(s_{K+1}\)</span> étant infini pour la dernière tranche <span class="math inline">\(K\)</span>. L’impôt brut <span class="math inline">\(I_b\)</span>, l’impôt liquidé <span class="math inline">\(I\)</span> après la réduction pour charge de famille au taux <span class="math inline">\(\rho\)</span>, le taux réel <span class="math inline">\(\tau\)</span> et l’impôt dû <span class="math inline">\(I_d\)</span> après la réduction de <span class="math inline">\(\delta\)</span> points s’écrivent :</p>
+<p><span class="math display">\[
+I_b = \sum_{k=1}^{K} t_k \, \max\big(0,\ \min(R, s_{k+1}) - s_k\big), \qquad
+I = I_b \,(1 - \rho), \qquad
+\tau = \frac{I}{R}, \qquad
+I_d = (\tau - \delta)\, R .
+\]</span></p>
+<p>Depuis le 1<sup>er</sup> juillet 2015, <span class="math inline">\(K = 7\)</span>, les seuils <span class="math inline">\(s_k\)</span> vont de 0 à 3 494 130 FCFA et les taux <span class="math inline">\(t_k\)</span> de 0 % à 37 % (<a href="#sec-ir-etat-du-droit" class="quarto-xref"><span>Section 1.4</span></a>) ; <span class="math inline">\(\delta = 2\)</span> points depuis le 1<sup>er</sup> janvier 2008. La dernière égalité est une lecture de l’article 12 B, discutée avec la réduction de deux points (<a href="#sec-ir-deux-points" class="quarto-xref"><span>Section 1.5.2</span></a>).</p>
+<p>Le taux <span class="math inline">\(\rho\)</span> additionne les réductions auxquelles ouvre droit la famille du contribuable (<a href="#tbl-ir-reductions" class="quarto-xref">tableau&nbsp;<span>1.5</span></a>). Un enfant est à charge s’il n’a pas de revenus distincts et s’il est mineur, infirme, ou âgé de moins de 25 ans et poursuit ses études ou accomplit son service militaire ; les enfants adoptifs comptent, dans la limite de quatre (art. 12).</p>
+<div id="tbl-ir-reductions" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-ir-reductions-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Tableau&nbsp;1.5&nbsp;— Réduction pour charge de famille, en pourcentage de l’impôt brut (art. 11 du Code général des impôts, rédaction de 1999)
+</figcaption>
+<div aria-describedby="tbl-ir-reductions-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Situation</th>
+<th style="text-align: right;">Réduction de l’impôt brut<br>(%)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>célibataire, divorcé ou veuf, sans enfant à charge</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr class="even">
+<td>marié, sans enfant à charge</td>
+<td style="text-align: right;">10</td>
+</tr>
+<tr class="odd">
+<td>par enfant à charge, jusqu’au dixième inclus</td>
+<td style="text-align: right;">2,5</td>
+</tr>
+<tr class="even">
+<td>par enfant majeur infirme</td>
+<td style="text-align: right;">10</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>Source : loi n°99-011 du 1<sup>er</sup> avril 1999, art. 11 nouveau <span class="citation" data-cites="mali1999loi011">(<a href="#ref-mali1999loi011" role="doc-biblioref">Loi n°99-011 du 1er avril 1999 portant modification du Code général des impôts, p. 364</a>)</span>. En cas d’imposition séparée des époux, chacun bénéficie des 10 % et des réductions des enfants à sa charge ; les époux peuvent se répartir la réduction attachée aux enfants, sans en changer le total.</p>
+<p>La réduction est proportionnelle à l’impôt : elle allège davantage, en francs, les revenus élevés. Un couple marié avec deux enfants voit ainsi son impôt brut réduit de 15 %, quel que soit son revenu.</p>
+<div class="chronologie-repliable" data-titre="Calcul de l'impôt : règles d'assiette, de retenue et de versement, textes de 1999, 2008 et 2016">
+<div id="tbl-ir-calcul-textes" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-ir-calcul-textes-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Tableau&nbsp;1.6&nbsp;— Textes des règles de calcul, 1999-2016
+</figcaption>
+<div aria-describedby="tbl-ir-calcul-textes-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Étape</th>
+<th>Texte et article</th>
+<th>Ce qu’il dit</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>arrondi du revenu</td>
+<td>loi de 1999, art. 9 § 2 <span class="citation" data-cites="mali1999loi011">(<a href="#ref-mali1999loi011" role="doc-biblioref">Loi n°99-011 du 1er avril 1999 portant modification du Code général des impôts, p. 364</a>)</span></td>
+<td>les retenues portent sur le montant net « arrondi aux mille francs inférieurs »</td>
+</tr>
+<tr class="even">
+<td>ordre du calcul</td>
+<td>loi de 1999, art. 9 § 3 ; loi de 2016, art. 9 nouveau <span class="citation" data-cites="mali2016loi010">(<a href="#ref-mali2016loi010" role="doc-biblioref">Loi n°2016-010 du 19 avril 2016 portant modification de la loi n°06-067 du 29 décembre 2006, modifiée, portant Code général des impôts, p. 723</a>)</span></td>
+<td>barème de l’article 10, puis « réductions pour charge de famille visées à l’article 11 » ; la rédaction de 2016 ne reprend que cet ordre, sans la règle d’arrondi ni la mention de la retenue par l’employeur</td>
+</tr>
+<tr class="odd">
+<td>réduction de deux points</td>
+<td>loi de 2008, art. 12 A et 12 B <span class="citation" data-cites="mali2008loi002">(<a href="#ref-mali2008loi002" role="doc-biblioref">Loi n°08-002 du 8 février 2008 portant modification de la loi n°06-067 du 29 décembre 2006 portant Code général des impôts, p. 324</a>)</span></td>
+<td>réduction de deux points de pourcentage ; taux réel = impôt liquidé selon les articles 9 à 12 / revenu imposable annuel</td>
+</tr>
+<tr class="even">
+<td>versement</td>
+<td>loi de 1999, art. 18 et 19 <span class="citation" data-cites="mali1999loi011">(<a href="#ref-mali1999loi011" role="doc-biblioref">Loi n°99-011 du 1er avril 1999 portant modification du Code général des impôts, p. 365</a>)</span></td>
+<td>au plus tard le 15 du mois suivant ; par trimestre si les retenues mensuelles n’excèdent pas 5 000 francs</td>
+</tr>
+<tr class="odd">
+<td>régularisation</td>
+<td>loi de 1999, art. 26 <span class="citation" data-cites="mali1999loi011">(<a href="#ref-mali1999loi011" role="doc-biblioref">Loi n°99-011 du 1er avril 1999 portant modification du Code général des impôts, p. 366</a>)</span></td>
+<td>totalisation annuelle des rémunérations ; retenues insuffisantes = acomptes ; retenues excédentaires = certificat de l’administration ou dégrèvement</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<!-- TODO (documentaliste) : rédaction des articles 3 à 13 dans le Code de 2006 (publié par
+extrait) : vérifier que la règle d'arrondi, les exemptions et la déduction de 4 % y sont reprises
+(plan, Q1). -->
+</div>
+</section>
+<section id="sec-ir-reformes" class="level2" data-number="1.3">
+<h2 data-number="1.3" class="anchored" data-anchor-id="sec-ir-reformes"><span class="header-section-number">1.3</span> Les grandes réformes</h2>
+<p>Après 1999, l’impôt change trois fois : en 2004, l’État exonère le salaire minimum ; en 2008, il réduit l’impôt de deux points ; en 2015, il redessine le barème. Entre ces dates, le Code général des impôts de 2006 reprend l’impôt sans en changer, dans ce que publie le <em>Journal officiel</em>, la rédaction (<a href="#tbl-ir-reformes" class="quarto-xref">tableau&nbsp;<span>1.7</span></a>).</p>
+<div id="tbl-ir-reformes" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-ir-reformes-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Tableau&nbsp;1.7&nbsp;— Les réformes de l’impôt sur les traitements et salaires après 1999
+</figcaption>
+<div aria-describedby="tbl-ir-reformes-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Date d’effet</th>
+<th>Ce que le texte dit de son objet</th>
+<th>Avant → après</th>
+<th>Ce qui y naît</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><span class="insecable">5 juillet 2004</span></td>
+<td>« Le Salaire minimum ci-dessus fixé n’est pas soumis à l’Impôt sur les traitements et salaires (ITS) »</td>
+<td>salaire minimum imposable selon le barème → hors du champ</td>
+<td>l’exonération du salaire minimum (<a href="#sec-ir-smig" class="quarto-xref"><span>Section 1.5.1</span></a>)</td>
+</tr>
+<tr class="even">
+<td><span class="insecable">29 décembre 2006</span></td>
+<td>« Il est institué au profit du budget de l’Etat un Impôt sur les Traitements et Salaires »</td>
+<td>Code de 1970, modifié en 1999 → Code de 2006</td>
+<td>rien</td>
+</tr>
+<tr class="odd">
+<td><span class="insecable">1<sup>er</sup> janvier 2008</span></td>
+<td>« l’impôt calculé est réduit de deux points de pourcentage au profit de l’employé »</td>
+<td>impôt liquidé → impôt liquidé diminué de deux points de taux</td>
+<td>la réduction de deux points (<a href="#sec-ir-deux-points" class="quarto-xref"><span>Section 1.5.2</span></a>)</td>
+</tr>
+<tr class="even">
+<td><span class="insecable">1<sup>er</sup> juillet 2015</span></td>
+<td>modification des articles 9 et 10, sans autre objet énoncé</td>
+<td>barème de 1999 (0 % jusqu’à 175 000 FCFA, 40 % au-delà de 3 500 000) → barème de 2015 (0 % jusqu’à 330 000, 37 % au-delà de 3 494 130)</td>
+<td>rien</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<!-- TODO (documentaliste) : contexte de chaque réforme dans les mots des sources de l'époque —
+exposés des motifs, débats de l'Assemblée nationale, communiqués du Conseil des ministres
+(janvier 2008, mars 2016 : extraits repérés dans les J.O. de 2008 et de 2016) ; rien n'est écrit
+sans eux (plan, Q3). -->
+<section id="sec-ir-reforme-2004" class="level3" data-number="1.3.1">
+<h3 data-number="1.3.1" class="anchored" data-anchor-id="sec-ir-reforme-2004"><span class="header-section-number">1.3.1</span> 2004 : le salaire minimum hors de l’impôt</h3>
+<p>En 2004, le décret qui fixe le salaire minimum interprofessionnel garanti dispose aussi qu’il « n’est pas soumis à l’Impôt sur les traitements et salaires » (<a href="#r-ir-smig-2004">décret de 2004</a>). Le décret de 2015 reconduit la règle pour les nouveaux montants. Cette exonération, sa portée et son évolution sont présentées comme dispositif secondaire (<a href="#sec-ir-smig" class="quarto-xref"><span>Section 1.5.1</span></a>).</p>
+</section>
+<section id="sec-ir-2006" class="level3" data-number="1.3.2">
+<h3 data-number="1.3.2" class="anchored" data-anchor-id="sec-ir-2006"><span class="header-section-number">1.3.2</span> 2006 : le Code général des impôts recodifié</h3>
+<p>En décembre 2006, l’État adopte un nouveau Code général des impôts (loi n°06-067 du 29 décembre 2006), qui abroge le Code de 1970 (<a href="#r-ir-2006">registre</a>). Son article 1<sup>er</sup> reprend mot pour mot l’article 1<sup>er</sup> nouveau de 1999 : l’impôt sur les traitements et salaires est « institué au profit du budget de l’Etat » sur toutes les sommes payées par les employeurs publics et privés. Le <em>Journal officiel</em> ne publie le code que par extrait — articles 1<sup>er</sup>, 2 et 444 à 446 —, sans les articles 3 à 13, donc sans le barème.</p>
+<div class="callout callout-style-default callout-important callout-titled" title="Le barème de 2006 à 2015 : ce qui est attesté et ce qui ne l'est pas">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Le barème de 2006 à 2015 : ce qui est attesté et ce qui ne l’est pas
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Sont attestés : le barème de 1999, à sept tranches de 0 % à 40 % (<a href="#tbl-ir-bareme-1999" class="quarto-xref">tableau&nbsp;<span>1.3</span></a>) ; la reprise, en 2006, de l’article qui institue l’impôt ; le barème applicable à compter du 1<sup>er</sup> juillet 2015. N’est pas attesté : le barème du Code de 2006. Aucun texte publié ne modifie l’article 10 entre 1999 et 2016, mais le texte du code n’étant pas publié, rien n’établit que le barème de 1999 ait valu sans changement jusqu’en juin 2015.</p>
+</div>
+</div>
+<!-- RECHERCHE : barème de l'article 10 du CGI de 2006 (texte intégral, numéro spécial, édition de
+la direction générale des impôts). Voir le backlog du pays (plan, Q1). -->
+</section>
+<section id="sec-ir-reforme-2008" class="level3" data-number="1.3.3">
+<h3 data-number="1.3.3" class="anchored" data-anchor-id="sec-ir-reforme-2008"><span class="header-section-number">1.3.3</span> 2008 : la réduction de deux points</h3>
+<p>En février 2008, l’État insère dans le code deux articles, 12 A et 12 B : « A compter du 1<sup>er</sup> janvier 2008, l’impôt calculé est réduit de deux points de pourcentage au profit de l’employé » (<a href="#r-ir-2008">loi de 2008</a>). La réduction s’applique à tous les salariés, après la réduction pour charge de famille. Son mécanisme et la lecture de l’article 12 B sont présentés comme dispositif secondaire (<a href="#sec-ir-deux-points" class="quarto-xref"><span>Section 1.5.2</span></a>).</p>
+<p><strong>Entre 2008 et 2015</strong>, aucun texte publié ne modifie les articles de l’impôt.</p>
+</section>
+<section id="sec-ir-2015" class="level3" data-number="1.3.4">
+<h3 data-number="1.3.4" class="anchored" data-anchor-id="sec-ir-2015"><span class="header-section-number">1.3.4</span> 2015 : un nouveau barème</h3>
+<p>Par la loi n°2016-010 du 19 avril 2016, l’État remplace le barème et la règle de calcul (<a href="#r-ir-2015">loi de 2016</a>). L’article unique de la loi modifie deux articles du code. L’article 9 nouveau ne garde du calcul que son ordre : le barème, puis les réductions pour charge de famille. L’article 10 nouveau fixe, « à compter du 1<sup>er</sup> juillet 2015 », un barème de sept tranches. La loi, adoptée le 31 mars 2016, s’applique ainsi à des revenus perçus neuf mois plus tôt. Elle ne dit pas ce qu’elle cherche au-delà de son intitulé.</p>
+<ul>
+<li><strong>Le seuil d’imposition presque doublé.</strong> La tranche exonérée passe de 175 000 FCFA, dans le barème de 1999, à 330 000 FCFA.</li>
+<li><strong>Tous les taux baissent.</strong> 5 %, 12 %, 18 %, 26 %, 31 % et 37 %, contre 5 %, 13 %, 20 %, 28 %, 34 % et 40 % en 1999.</li>
+<li><strong>Les bornes supérieures sont légèrement abaissées.</strong> 578 400, 1 176 400, 1 789 733, 2 384 195 et 3 494 130 FCFA, contre 600 000, 1 200 000, 1 800 000, 2 400 000 et 3 500 000 en 1999 : les tranches intermédiaires commencent un peu plus bas, mais à un taux plus faible.</li>
+<li><strong>L’impôt baisse à tous les niveaux de revenu</strong>, à revenu nominal égal (<a href="#tbl-ir-montants" class="quarto-xref">tableau&nbsp;<span>1.8</span></a>) : pour un revenu imposable de 1 200 000 FCFA, le taux moyen passe de 8,3 % à 7,4 % de l’impôt brut ; pour 6 000 000 FCFA, de 29,4 % à 27,0 %.</li>
+</ul>
+<p>La figure compare les deux barèmes ; les deux sont attestés sur leur texte, mais la comparaison saute la période 2006-2015, dont le barème n’est pas établi (<a href="#fig-ir-bareme" class="quarto-xref">figure&nbsp;<span>1.1</span></a>).</p>
 <div id="fig-ir-bareme" class="cell quarto-float quarto-figure quarto-figure-center anchored" data-execution_count="2">
 <figure class="quarto-float quarto-float-fig figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-fig" id="fig-ir-bareme-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figure&nbsp;1.1&nbsp;— Taux marginal et taux moyen de l’impôt sur les traitements et salaires, Mali
+Figure&nbsp;1.1&nbsp;— Taux marginal et taux moyen de l’impôt sur les traitements et salaires, barèmes de 1999 et de 2015, Mali
 </figcaption>
 <div aria-describedby="fig-ir-bareme-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <div class="tabset-margin-container"></div><div class="panel-tabset">
 <ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-1-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-1" role="tab" aria-controls="tabset-1-1" aria-selected="true" aria-current="page">📈 Graphique</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-2" role="tab" aria-controls="tabset-1-2" aria-selected="false">📊 Données</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-3-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-3" role="tab" aria-controls="tabset-1-3" aria-selected="false">🔗 Sources</a></li></ul>
 <div class="tab-content">
 <div id="tabset-1-1" class="tab-pane active" role="tabpanel" aria-labelledby="tabset-1-1-tab">
-<p><img src="_fig/ir-bareme.png" class="img-fluid figure-img" alt="Taux marginal et taux moyen de l'impôt sur les traitements et salaires, Mali"></p>
+<p><img src="_fig/ir-bareme.png" class="img-fluid figure-img" alt="Taux marginal et taux moyen de l'impôt sur les traitements et salaires, barèmes de 1999 et de 2015, Mali"></p>
 <div class="figure-source">
-<p>Source : Barème : Code général des impôts du Mali, art. 10 (nouveau) — loi n°2016-010 du 19 avril 2016 (J.O. n°19 du 6 mai 2016, p.&nbsp;723), à effet du 1er juillet 2015.</p>
+<p>Source : Barème de 1999 : loi n°99-011 du 1er avril 1999, art. 10 nouveau (J.O. n°10 du 10 mai 1999, p.&nbsp;364). Barème de 2015 : loi n°2016-010 du 19 avril 2016, art. 10 nouveau, à compter du 1er juillet 2015 (J.O. n°19 du 6 mai 2016, p.&nbsp;724).</p>
 </div>
 <div class="callout callout-style-simple callout-note callout-titled" title="Comment lire cette figure">
 <div class="callout-header d-flex align-content-center">
@@ -285,14 +845,14 @@ Comment lire cette figure
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>Taux marginal en escalier, taux moyen en courbe, jusqu’à 6 M FCFA de revenu annuel imposable.</p>
+<p>Taux marginal en escalier, taux moyen en courbe, avant réductions pour charge de famille et de deux points, jusqu’à 6 millions de FCFA de revenu annuel imposable. Montants en FCFA courants : les deux barèmes sont comparés à revenu nominal égal, sans tenir compte de l’évolution des prix entre 1999 et 2015.</p>
 </div>
 </div>
 </div>
 <div id="tabset-1-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-2-tab">
 <p><a href="figdata/ir-bareme.csv" download="">⬇️ Télécharger les données (sourcées)</a></p>
 <!--| quarto-html-table-processing: none -->
-<table id="itables_51f13a20_215b_4eb8_bc95_ae3b0606fcc4" hidden="hidden">
+<table id="itables_2865e910_3758_4ce1_983e_0c402f3a4a7b" hidden="hidden">
 <tbody>
 <tr>
 <td style="vertical-align:middle; text-align:left">
@@ -324,15 +884,18 @@ Comment lire cette figure
 </tr>
 </tbody>
 </table>
-<div id="itables_51f13a20_215b_4eb8_bc95_ae3b0606fcc4_fallback">
+<div id="itables_2865e910_3758_4ce1_983e_0c402f3a4a7b_fallback">
 <table style="border-collapse:collapse">
 <thead>
 <tr style="text-align: right;">
 <th style="border:1px solid #ddd;padding:8px">
-<sup><noscript><span title="JavaScript not allowed. Please trust this notebook to get interactive tables.">🔒</span></noscript><a href="https://itables.org/fallbacks/static_preview.html" title="ITables v2.9.2 static preview">ⓘ</a></sup>Tranche (FCFA)
+<sup><noscript><span title="JavaScript not allowed. Please trust this notebook to get interactive tables.">🔒</span></noscript><a href="https://itables.org/fallbacks/static_preview.html" title="ITables v2.9.2 static preview">ⓘ</a></sup>Barème
 </th>
 <th style="border:1px solid #ddd;padding:8px">
-Seuil (FCFA)
+Tranche (FCFA courants)
+</th>
+<th style="border:1px solid #ddd;padding:8px">
+Seuil (FCFA courants)
 </th>
 <th style="border:1px solid #ddd;padding:8px">
 Taux marginal (%)
@@ -342,7 +905,10 @@ Taux marginal (%)
 <tbody>
 <tr>
 <td style="border:1px solid #ddd;padding:8px">
-de 0 à 330 000 FCFA
+1999
+</td>
+<td style="border:1px solid #ddd;padding:8px">
+de 0 à 175 000
 </td>
 <td style="border:1px solid #ddd;padding:8px">
 0
@@ -353,7 +919,108 @@ de 0 à 330 000 FCFA
 </tr>
 <tr>
 <td style="border:1px solid #ddd;padding:8px">
-de 330 000 à 578 400 FCFA
+1999
+</td>
+<td style="border:1px solid #ddd;padding:8px">
+de 175 001 à 600 000
+</td>
+<td style="border:1px solid #ddd;padding:8px">
+175000
+</td>
+<td style="border:1px solid #ddd;padding:8px">
+5.0
+</td>
+</tr>
+<tr>
+<td style="border:1px solid #ddd;padding:8px">
+1999
+</td>
+<td style="border:1px solid #ddd;padding:8px">
+de 600 001 à 1 200 000
+</td>
+<td style="border:1px solid #ddd;padding:8px">
+600000
+</td>
+<td style="border:1px solid #ddd;padding:8px">
+13.0
+</td>
+</tr>
+<tr>
+<td style="border:1px solid #ddd;padding:8px">
+1999
+</td>
+<td style="border:1px solid #ddd;padding:8px">
+de 1 200 001 à 1 800 000
+</td>
+<td style="border:1px solid #ddd;padding:8px">
+1200000
+</td>
+<td style="border:1px solid #ddd;padding:8px">
+20.0
+</td>
+</tr>
+<tr>
+<td style="border:1px solid #ddd;padding:8px">
+1999
+</td>
+<td style="border:1px solid #ddd;padding:8px">
+de 1 800 001 à 2 400 000
+</td>
+<td style="border:1px solid #ddd;padding:8px">
+1800000
+</td>
+<td style="border:1px solid #ddd;padding:8px">
+28.0
+</td>
+</tr>
+<tr>
+<td style="border:1px solid #ddd;padding:8px">
+1999
+</td>
+<td style="border:1px solid #ddd;padding:8px">
+de 2 400 001 à 3 500 000
+</td>
+<td style="border:1px solid #ddd;padding:8px">
+2400000
+</td>
+<td style="border:1px solid #ddd;padding:8px">
+34.0
+</td>
+</tr>
+<tr>
+<td style="border:1px solid #ddd;padding:8px">
+1999
+</td>
+<td style="border:1px solid #ddd;padding:8px">
+au-delà de 3 500 000
+</td>
+<td style="border:1px solid #ddd;padding:8px">
+3500000
+</td>
+<td style="border:1px solid #ddd;padding:8px">
+40.0
+</td>
+</tr>
+<tr>
+<td style="border:1px solid #ddd;padding:8px">
+depuis le 1er juillet 2015
+</td>
+<td style="border:1px solid #ddd;padding:8px">
+de 0 à 330 000
+</td>
+<td style="border:1px solid #ddd;padding:8px">
+0
+</td>
+<td style="border:1px solid #ddd;padding:8px">
+0.0
+</td>
+</tr>
+<tr>
+<td style="border:1px solid #ddd;padding:8px">
+depuis le 1er juillet 2015
+</td>
+<td style="border:1px solid #ddd;padding:8px">
+de 330 001 à 578 400
 </td>
 <td style="border:1px solid #ddd;padding:8px">
 330000
@@ -364,7 +1031,10 @@ de 330 000 à 578 400 FCFA
 </tr>
 <tr>
 <td style="border:1px solid #ddd;padding:8px">
-de 578 400 à 1 176 400 FCFA
+depuis le 1er juillet 2015
+</td>
+<td style="border:1px solid #ddd;padding:8px">
+de 578 401 à 1 176 400
 </td>
 <td style="border:1px solid #ddd;padding:8px">
 578400
@@ -375,7 +1045,10 @@ de 578 400 à 1 176 400 FCFA
 </tr>
 <tr>
 <td style="border:1px solid #ddd;padding:8px">
-de 1 176 400 à 1 789 734 FCFA
+depuis le 1er juillet 2015
+</td>
+<td style="border:1px solid #ddd;padding:8px">
+de 1 176 401 à 1 789 733
 </td>
 <td style="border:1px solid #ddd;padding:8px">
 1176400
@@ -386,10 +1059,13 @@ de 1 176 400 à 1 789 734 FCFA
 </tr>
 <tr>
 <td style="border:1px solid #ddd;padding:8px">
-de 1 789 734 à 2 384 196 FCFA
+depuis le 1er juillet 2015
 </td>
 <td style="border:1px solid #ddd;padding:8px">
-1789734
+de 1 789 734 à 2 384 195
+</td>
+<td style="border:1px solid #ddd;padding:8px">
+1789733
 </td>
 <td style="border:1px solid #ddd;padding:8px">
 26.0
@@ -397,10 +1073,13 @@ de 1 789 734 à 2 384 196 FCFA
 </tr>
 <tr>
 <td style="border:1px solid #ddd;padding:8px">
-de 2 384 196 à 3 494 130 FCFA
+depuis le 1er juillet 2015
 </td>
 <td style="border:1px solid #ddd;padding:8px">
-2384196
+de 2 384 196 à 3 494 130
+</td>
+<td style="border:1px solid #ddd;padding:8px">
+2384195
 </td>
 <td style="border:1px solid #ddd;padding:8px">
 31.0
@@ -408,7 +1087,10 @@ de 2 384 196 à 3 494 130 FCFA
 </tr>
 <tr>
 <td style="border:1px solid #ddd;padding:8px">
-au-delà de 3 494 130 FCFA
+depuis le 1er juillet 2015
+</td>
+<td style="border:1px solid #ddd;padding:8px">
+au-delà de 3 494 130
 </td>
 <td style="border:1px solid #ddd;padding:8px">
 3494130
@@ -420,29 +1102,29 @@ au-delà de 3 494 130 FCFA
 </tbody>
 </table>
 </div>
-<script>document.getElementById("itables_51f13a20_215b_4eb8_bc95_ae3b0606fcc4")?.removeAttribute("hidden");document.getElementById("itables_51f13a20_215b_4eb8_bc95_ae3b0606fcc4_fallback")?.setAttribute("hidden", "hidden");</script>
+<script>document.getElementById("itables_2865e910_3758_4ce1_983e_0c402f3a4a7b")?.removeAttribute("hidden");document.getElementById("itables_2865e910_3758_4ce1_983e_0c402f3a4a7b_fallback")?.setAttribute("hidden", "hidden");</script>
 <link href="https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.css" rel="stylesheet">
 <script type="module">
     import { ITable, jQuery as $ } from 'https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.js';
 
-    document.querySelectorAll("#itables_51f13a20_215b_4eb8_bc95_ae3b0606fcc4:not(.dataTable)").forEach(table => {
+    document.querySelectorAll("#itables_2865e910_3758_4ce1_983e_0c402f3a4a7b:not(.dataTable)").forEach(table => {
         if (!(table instanceof HTMLTableElement))
             return;
 
         let dt_args = {
           "buttons": ["csvHtml5", "excelHtml5"],
           "classes": ["display", "compact", "nowrap"],
-          "columnDefs": [{"render": "function (data, type, row, meta) { return type === 'sort' || type === 'type' ? data[1] : data[0]; }", "targets": [2]}],
-          "data_json": "[[\"de 0 \\u00e0 330 000 FCFA\", 0, [\"0.0\", 0.0]], [\"de 330 000 \\u00e0 578 400 FCFA\", 330000, [\"5.0\", 5.0]], [\"de 578 400 \\u00e0 1 176 400 FCFA\", 578400, [\"12.0\", 12.0]], [\"de 1 176 400 \\u00e0 1 789 734 FCFA\", 1176400, [\"18.0\", 18.0]], [\"de 1 789 734 \\u00e0 2 384 196 FCFA\", 1789734, [\"26.0\", 26.0]], [\"de 2 384 196 \\u00e0 3 494 130 FCFA\", 2384196, [\"31.0\", 31.0]], [\"au-del\\u00e0 de 3 494 130 FCFA\", 3494130, [\"37.0\", 37.0]]]",
+          "columnDefs": [{"render": "function (data, type, row, meta) { return type === 'sort' || type === 'type' ? data[1] : data[0]; }", "targets": [3]}],
+          "data_json": "[[\"1999\", \"de 0 \\u00e0 175\\u202f000\", 0, [\"0.0\", 0.0]], [\"1999\", \"de 175\\u202f001 \\u00e0 600\\u202f000\", 175000, [\"5.0\", 5.0]], [\"1999\", \"de 600\\u202f001 \\u00e0 1\\u202f200\\u202f000\", 600000, [\"13.0\", 13.0]], [\"1999\", \"de 1\\u202f200\\u202f001 \\u00e0 1\\u202f800\\u202f000\", 1200000, [\"20.0\", 20.0]], [\"1999\", \"de 1\\u202f800\\u202f001 \\u00e0 2\\u202f400\\u202f000\", 1800000, [\"28.0\", 28.0]], [\"1999\", \"de 2\\u202f400\\u202f001 \\u00e0 3\\u202f500\\u202f000\", 2400000, [\"34.0\", 34.0]], [\"1999\", \"au-del\\u00e0 de 3\\u202f500\\u202f000\", 3500000, [\"40.0\", 40.0]], [\"depuis le 1er juillet 2015\", \"de 0 \\u00e0 330\\u202f000\", 0, [\"0.0\", 0.0]], [\"depuis le 1er juillet 2015\", \"de 330\\u202f001 \\u00e0 578\\u202f400\", 330000, [\"5.0\", 5.0]], [\"depuis le 1er juillet 2015\", \"de 578\\u202f401 \\u00e0 1\\u202f176\\u202f400\", 578400, [\"12.0\", 12.0]], [\"depuis le 1er juillet 2015\", \"de 1\\u202f176\\u202f401 \\u00e0 1\\u202f789\\u202f733\", 1176400, [\"18.0\", 18.0]], [\"depuis le 1er juillet 2015\", \"de 1\\u202f789\\u202f734 \\u00e0 2\\u202f384\\u202f195\", 1789733, [\"26.0\", 26.0]], [\"depuis le 1er juillet 2015\", \"de 2\\u202f384\\u202f196 \\u00e0 3\\u202f494\\u202f130\", 2384195, [\"31.0\", 31.0]], [\"depuis le 1er juillet 2015\", \"au-del\\u00e0 de 3\\u202f494\\u202f130\", 3494130, [\"37.0\", 37.0]]]",
           "keys_to_be_evaluated": [["columnDefs", 0, "render"]],
-          "layout": {"bottomEnd": null, "bottomStart": null, "topEnd": null, "topStart": "buttons"},
+          "layout": {"bottomEnd": "paging", "bottomStart": "info", "topEnd": "search", "topStart": "buttons"},
           "order": [],
           "paging": false,
           "scrollCollapse": true,
           "scrollX": true,
           "scrollY": "420px",
           "style": {"caption-side": "bottom", "margin": "0", "table-layout": "auto", "width": "auto"},
-          "table_html": "<table><thead>\n    <tr style=\"text-align: right;\">\n      \n      <th>Tranche (FCFA)</th>\n      <th>Seuil (FCFA)</th>\n      <th>Taux marginal (%)</th>\n    </tr>\n  </thead></table>",
+          "table_html": "<table><thead>\n    <tr style=\"text-align: right;\">\n      \n      <th>Bar\u00e8me</th>\n      <th>Tranche (FCFA courants)</th>\n      <th>Seuil (FCFA courants)</th>\n      <th>Taux marginal (%)</th>\n    </tr>\n  </thead></table>",
           "text_in_header_can_be_selected": true
         };
         new ITable(table, dt_args);
@@ -451,9 +1133,9 @@ au-delà de 3 494 130 FCFA
 </div>
 <div id="tabset-1-3" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-3-tab">
 <div class="figure-sources-detail">
-<p><strong>Barème de l’impôt sur les traitements et salaires (art. 10 nouveau du CGI)</strong></p>
+<p><strong>Barèmes de l’impôt sur les traitements et salaires, 1999 et 2015 (art. 10 du CGI)</strong></p>
 <ul>
-<li><em>périmètre</em> : Barème progressif par tranches, sur le revenu annuel imposable. · <em>unité</em> : FCFA</li>
+<li><em>périmètre</em> : Barème progressif par tranches, sur le revenu annuel net imposable. · <em>unité</em> : FCFA courants</li>
 </ul>
 </div>
 </div>
@@ -462,197 +1144,521 @@ au-delà de 3 494 130 FCFA
 </div>
 </figure>
 </div>
-<div class="callout callout-style-simple callout-note callout-titled" title="Base législative du barème">
-<div class="callout-header d-flex align-content-center">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-Base législative du barème
-</div>
-</div>
-<div class="callout-body-container callout-body">
-<ul>
-<li><strong>Article 10 (nouveau) du Code général des impôts</strong> (loi n°06-067 du 29 décembre 2006), tel que modifié par la <strong>loi n°2016-010 du 19 avril 2016</strong> (<a href="https://sgg-mali.ml/JO/2016/mali-jo-2016-19.pdf">J.O. n°19 du 6 mai 2016, p.&nbsp;723</a>).</li>
-<li>Le barème s’applique au <strong>revenu annuel imposable</strong> ; la réduction pour charge de famille (article 11) intervient ensuite sur l’impôt brut.</li>
-</ul>
-</div>
-</div>
-<section id="quelques-montants" class="level3" data-number="1.2.1">
-<h3 data-number="1.2.1" class="anchored" data-anchor-id="quelques-montants"><span class="header-section-number">1.2.1</span> Quelques montants</h3>
-<p>Le <a href="#tbl-ir-exemples" class="quarto-xref">tableau&nbsp;<span>1.1</span></a> applique le barème à des revenus annuels imposables donnés, avant réduction pour charge de famille.</p>
-<div id="tbl-ir-exemples" class="cell quarto-float quarto-figure quarto-figure-center anchored" data-execution_count="3">
+<!-- TODO (données) : version en FCFA constants des seuils et de la figure (indice des prix à la
+consommation de l'INSTAT, année de référence à choisir) ; aucun indice des prix dans le dépôt
+(plan, Q7). -->
+<div id="tbl-ir-montants" class="cell quarto-float quarto-figure quarto-figure-center anchored" data-execution_count="3">
 <figure class="quarto-float quarto-float-tbl figure">
-<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-ir-exemples-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Tableau&nbsp;1.1&nbsp;— Impôt sur les traitements et salaires selon le revenu annuel imposable (barème en vigueur)
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-ir-montants-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Tableau&nbsp;1.8&nbsp;— Impôt brut selon le revenu annuel imposable, barèmes de 1999 et de 2015 (FCFA courants)
 </figcaption>
-<div aria-describedby="tbl-ir-exemples-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<div aria-describedby="tbl-ir-montants-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <table class="cell caption-top table table-sm table-striped small">
+<colgroup>
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+</colgroup>
 <thead>
 <tr class="header">
-<th>Revenu annuel imposable (FCFA)</th>
-<th>Impôt brut (FCFA)</th>
-<th>Taux moyen</th>
+<th style="text-align: right;">Revenu annuel imposable<br>(FCFA courants)</th>
+<th style="text-align: right;">Impôt brut, barème de 1999<br>(FCFA courants)</th>
+<th style="text-align: right;">Taux moyen, 1999<br>(%)</th>
+<th style="text-align: right;">Impôt brut, barème de 2015<br>(FCFA courants)</th>
+<th style="text-align: right;">Taux moyen, 2015<br>(%)</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td>330 000</td>
-<td>0</td>
-<td>0.0%</td>
+<td style="text-align: right;">480 000</td>
+<td style="text-align: right;">15 250</td>
+<td style="text-align: right;">3,2</td>
+<td style="text-align: right;">7 500</td>
+<td style="text-align: right;">1,6</td>
 </tr>
 <tr class="even">
-<td>600 000</td>
-<td>15 012</td>
-<td>2.5%</td>
+<td style="text-align: right;">600 000</td>
+<td style="text-align: right;">21 250</td>
+<td style="text-align: right;">3,5</td>
+<td style="text-align: right;">15 012</td>
+<td style="text-align: right;">2,5</td>
 </tr>
 <tr class="odd">
-<td>1 200 000</td>
-<td>88 428</td>
-<td>7.4%</td>
+<td style="text-align: right;">1 200 000</td>
+<td style="text-align: right;">99 250</td>
+<td style="text-align: right;">8,3</td>
+<td style="text-align: right;">88 428</td>
+<td style="text-align: right;">7,4</td>
 </tr>
 <tr class="even">
-<td>2 400 000</td>
-<td>354 039</td>
-<td>14.8%</td>
+<td style="text-align: right;">2 400 000</td>
+<td style="text-align: right;">387 250</td>
+<td style="text-align: right;">16,1</td>
+<td style="text-align: right;">354 040</td>
+<td style="text-align: right;">14,8</td>
 </tr>
 <tr class="odd">
-<td>3 500 000</td>
-<td>695 392</td>
-<td>19.9%</td>
+<td style="text-align: right;">3 600 000</td>
+<td style="text-align: right;">801 250</td>
+<td style="text-align: right;">22,3</td>
+<td style="text-align: right;">732 392</td>
+<td style="text-align: right;">20,3</td>
 </tr>
 <tr class="even">
-<td>6 000 000</td>
-<td>1 620 392</td>
-<td>27.0%</td>
+<td style="text-align: right;">6 000 000</td>
+<td style="text-align: right;">1 761 250</td>
+<td style="text-align: right;">29,4</td>
+<td style="text-align: right;">1 620 392</td>
+<td style="text-align: right;">27,0</td>
 </tr>
 </tbody>
 </table>
 </div>
 </figure>
 </div>
-</section>
-<section id="continuités-et-ruptures-du-barème" class="level3" data-number="1.2.2">
-<h3 data-number="1.2.2" class="anchored" data-anchor-id="continuités-et-ruptures-du-barème"><span class="header-section-number">1.2.2</span> Continuités et ruptures du barème</h3>
-<p>On remonte aussi loin que les textes le permettent. Les périodes sont des <strong>années de revenu</strong>, et non les dates de publication des lois. La lignée du dispositif, rattachée à chaque texte :</p>
+<p>Impôt brut calculé sur les barèmes de <a href="#tbl-ir-bareme-1999" class="quarto-xref">tableau&nbsp;<span>1.3</span></a> et de <a href="#sec-ir-etat-du-droit" class="quarto-xref"><span>Section 1.4</span></a>, avant réduction pour charge de famille et réduction de deux points. 480 000 FCFA est le montant annuel du salaire minimum de 2016 (12 × 40 000 FCFA), donné comme repère : ce salaire n’est pas imposable (<a href="#sec-ir-smig" class="quarto-xref"><span>Section 1.5.1</span></a>).</p>
+<div class="chronologie-repliable" data-titre="Impôt sur les traitements et salaires : registre des textes, avec leur portée, 1970-2026">
+<div id="tbl-ir-registre" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-ir-registre-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Tableau&nbsp;1.9&nbsp;— Registre des textes de l’impôt sur les traitements et salaires, 1970-2026
+</figcaption>
+<div aria-describedby="tbl-ir-registre-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <table class="caption-top table">
 <thead>
 <tr class="header">
-<th>Période</th>
-<th>Régime</th>
-<th>Texte(s)</th>
+<th>Date d’effet</th>
+<th>Portée</th>
+<th>Texte et article</th>
+<th>Ce qu’il établit</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td>1900-1960 (époque coloniale, Soudan français / AOF)</td>
-<td><em>À reconstituer</em> — Fiscalité directe coloniale du Soudan français, territoire de l’Afrique occidentale française : impôt de capitation (forfait par tête), puis apparition d’impôts cédulaires sur les revenus. Barèmes et textes précis à reconstituer dans les Journaux officiels de l’AOF et du Soudan français ; le Journal officiel de la République du Mali en ligne ne remonte pas à cette période.</td>
-<td>Fiscalité directe de l’AOF (capitation, cédules) — références à reconstituer</td>
+<td><span id="r-ir-1970"></span>1970</td>
+<td>antécédent</td>
+<td>ordonnance n°6/CMLN du 27 février 1970 portant adoption du Code général des impôts, connue par l’article 446 de la loi n°06-067 qui l’abroge <span class="citation" data-cites="mali2006cgi">(<a href="#ref-mali2006cgi" role="doc-biblioref">Loi n°06-067 du 29 décembre 2006 portant Code général des impôts</a>, art. 446)</span>, J.O. n°05 du 20 février 2007, p.&nbsp;179</td>
+<td>Code de 1970, en vigueur jusqu’à la fin de 2006 ; texte et barèmes non publiés au <em>Journal officiel</em> depuis 1997</td>
 </tr>
 <tr class="even">
-<td>revenus 1960-1970</td>
-<td><em>À reconstituer</em> — Après l’indépendance (1960), le Mali hérite puis refond son dispositif d’imposition des salaires. Les textes antérieurs au Code général des impôts de 1970 sont hors du corpus JO local (qui commence en 1997 pour la couche texte).</td>
-<td>Textes 1960-1970 — références à reconstituer</td>
+<td><span id="r-ir-1996"></span>1996</td>
+<td>rupture (affectation)</td>
+<td>loi n°96-051 du 16 octobre 1996, art. 5 <span class="citation" data-cites="mali1996loi051">(<a href="#ref-mali1996loi051" role="doc-biblioref">Loi n°96-051 du 16 octobre 1996 déterminant les ressources fiscales des communes, p. 45</a>)</span></td>
+<td>« le montant intégral de l’impôt sur les traitements et salaires des personnes payées sur le budget de la commune » revient aux communes</td>
 </tr>
 <tr class="odd">
-<td>revenus 1970 - années 1990</td>
-<td>Le Code général des impôts de 1970 (ordonnance n°6/CMLN du 27 février 1970) régit la fiscalité directe jusqu’à fin 2006. Sous son empire coexistent, sur les salaires, un impôt cédulaire sur les traitements et salaires (ITS) et un impôt général sur le revenu (IGR) dont une fraction est « due au titre des traitements et salaires » (IGR/salaires) : les deux impôts apparaissent côte à côte dans le corpus 1996-1997. Les barèmes de l’époque ne figurent pas dans le corpus (le CGI de 1970 lui-même est antérieur au corpus).</td>
-<td>Ordonnance n°6/CMLN du 27 février 1970 portant adoption du Code général des impôts ; Loi n°96-051 du 16 octobre 1996 déterminant les ressources fiscales des communes, art. 5 (transfert aux communes de « l’impôt sur les traitements et salaires » des personnels communaux) (J.O. de la République du Mali n°2 du 31 janvier 1997, p.&nbsp;45) ; Arrêtés de régime fiscal et douanier de projets (p.&nbsp;ex. PSARK, PAIB), 1997, exonérations « à l’exception de l’impôt général sur le revenu dû au titre des traitements et salaires (IGR/salaires) » (J.O. de la République du Mali n°15 du 15 août 1997, p.&nbsp;634)</td>
+<td><span id="r-ir-1997"></span>1997</td>
+<td>antécédent</td>
+<td>arrêtés de régime fiscal et douanier de projets (PSARK, PAIB), J.O. n°15 du 15 août 1997, <a href="https://sgg-mali.ml/JO/1997/mali-jo-1997-15.pdf">p.&nbsp;634</a></td>
+<td>exonérations « à l’exception de l’impôt général sur le revenu dû au titre des traitements et salaires (IGR/salaires) »</td>
 </tr>
 <tr class="even">
-<td>disparition de l’IGR sur les salaires (1999, très probable)</td>
-<td><em>À reconstituer</em> — Dans le corpus, les exonérations citent « l’IGR dû au titre des traitements et salaires » jusqu’au J.O. n°15 de 1999, puis uniquement « l’impôt sur les traitements et salaires ». La loi n°99-011 du 1er avril 1999 refond le Code général des impôts : elle institue un impôt sur les traitements et salaires unique, applicable à « toutes les sommes payées dans l’année aux salariés par les employeurs publics et privés » (art. 1er nouveau), et abroge les articles 35 à 56, soit l’ancienne section II du chapitre des impôts sur le revenu (J.O. n°10 du 10 mai 1999, p.&nbsp;362 et 365). Que ces articles abrogés aient porté l’IGR sur les salaires est très probable mais non prouvé : le J.O. n’en reproduit pas le contenu (Code de 1970, hors corpus).</td>
-<td>Loi n°99-011 du 1er avril 1999 portant modification du Code général des impôts, art. 1er nouveau (ITS unique) ; art. 35 à 56 abrogés (J.O. de la République du Mali n°10 du 10 mai 1999, p.&nbsp;362 et 365)</td>
+<td><span id="r-ir-1999"></span><span class="insecable">1<sup>er</sup> janvier 1999</span></td>
+<td><strong>rupture</strong> : refondation</td>
+<td>loi n°99-011 du 1<sup>er</sup> avril 1999, art. 1<sup>er</sup> à 34 nouveaux, art. 35 à 56 abrogés ; art. 2 de la loi <span class="citation" data-cites="mali1999loi011">(<a href="#ref-mali1999loi011" role="doc-biblioref">Loi n°99-011 du 1er avril 1999 portant modification du Code général des impôts</a>, pp.&nbsp;362-366 et 392)</span></td>
+<td>impôt unique au profit du budget de l’État ; barème de sept tranches de 0 % à 40 % ; réductions pour charge de famille ; retenue mensuelle</td>
 </tr>
 <tr class="odd">
-<td>revenus 1999-2006</td>
-<td><strong>Rupture</strong> — La loi n°99-011 du 1er avril 1999 modifie le Code général des impôts et réécrit le chapitre de l’impôt sur les traitements et salaires (articles 5 à 13 « nouveaux ») : assiette nette, évaluation des avantages en nature, déductions (cotisations de retraite dans la limite de 4 % des salaires bruts), retenue à la source par l’employeur. L’article 10 nouveau fixe un <strong>barème à sept tranches de revenu annuel imposable</strong> : 0 % jusqu’à 175 000 FCFA, 5 % (175 001-600 000), 13 % (600 001-1 200 000), 20 % (1 200 001-1 800 000), 28 % (1 800 001-2 400 000), 34 % (2 400 001-3 500 000), 40 % au-delà de 3 500 000. L’article 11 nouveau fixe la réduction pour charge de famille (marié sans enfant 10 %, 2,5 % par enfant jusqu’au dixième, enfant majeur infirme 10 %). C’est le barème « à sept tranches, de 0 % à 40 % » que la réforme de 2015 remplacera.</td>
-<td><a href="https://sgg-mali.ml/JO/1999/mali-jo-1999-10.pdf">Loi n°99-011 du 1er avril 1999 portant modification du Code général des impôts, art. 5 à 13 (nouveaux) du CGI — barème art. 10, réductions art. 11</a> (J.O. de la République du Mali n°10 du 10 mai 1999, p.&nbsp;363-364 (barème p.&nbsp;364))</td>
+<td>2000</td>
+<td>étape (de l’affectation de 1996)</td>
+<td>loi n°00-044 du 7 juillet 2000, art. 5 <span class="citation" data-cites="mali2000loi044">(<a href="#ref-mali2000loi044" role="doc-biblioref">Loi n°00-044 du 7 juillet 2000 déterminant les ressources fiscales des communes, des cercles et des régions</a>, pp.&nbsp;785-786)</span></td>
+<td>100 % de l’impôt des agents payés sur le budget de la commune, du cercle et de la région</td>
 </tr>
 <tr class="even">
-<td>revenus 2006-2015</td>
-<td>Le Code général des impôts de 2006 (loi n°06-067) institue « au profit du budget de l’État un Impôt sur les Traitements et Salaires » (article 1), abroge le CGI de 1970 (article 446) et codifie l’ITS aux articles 1 et suivants. Le J.O. n°05 du 20 février 2007 ne publie le code que par extrait (articles 1, 2, 444 à 446) : le barème initial de l’article 10 n’y figure pas et reste à reconstituer (numéro spécial probable, absent du corpus). La loi n°08-002 du 8 février 2008 insère les articles 12 A et 12 B : l’impôt calculé est réduit de deux points de pourcentage au profit de l’employé à compter du 1er janvier 2008.</td>
-<td><a href="https://sgg-mali.ml/JO/2007/mali-jo-2007-05.pdf">Loi n°06-067 du 29 décembre 2006 portant Code général des impôts, art. 1 et 2 (institution de l’ITS) ; art. 446 (abrogation de l’ordonnance n°6/CMLN du 27 février 1970)</a> (J.O. de la République du Mali n°05 du 20 février 2007, p.&nbsp;179-180 (publication par extrait, barème art. 10 non reproduit)) ; <a href="https://sgg-mali.ml/JO/2008/mali-jo-2008-09.pdf">Loi n°08-002 du 8 février 2008 portant modification de la loi n°06-067 du 29 décembre 2006 portant Code général des impôts, art. 12 A et 12 B nouveaux du CGI (réduction de deux points de pourcentage au profit de l’employé, à compter du 1er janvier 2008)</a> (J.O. de la République du Mali n°09 du 29 février 2008, p.&nbsp;324) ; Barème de l’article 10 du CGI 2006</td>
+<td><span id="r-ir-smig-2004"></span><span class="insecable">5 juillet 2004</span></td>
+<td><strong>rupture</strong> : exonération du salaire minimum</td>
+<td>décret n°04-253/P-RM du 5 juillet 2004, art. 2 <span class="citation" data-cites="mali2004smig">(<a href="#ref-mali2004smig" role="doc-biblioref">Décret n°04-253/P-RM du 5 juillet 2004 fixant le salaire minimum interprofessionnel garanti, p. 793</a>)</span></td>
+<td>le salaire minimum (28 460 FCFA par mois) n’est pas soumis à l’impôt</td>
 </tr>
 <tr class="odd">
-<td>revenus à compter du 1er juillet 2015</td>
-<td><strong>Rupture</strong> — Refonte du barème de l’ITS (article 10 nouveau) : sept tranches de revenu annuel imposable, de 0 % (jusqu’à 330 000 FCFA) à 37 % (au-delà de 3 494 130 FCFA) — tranches intermédiaires 5 % (330 001-578 400), 12 % (578 401-1 176 400), 18 % (1 176 401-1 789 733), 26 % (1 789 734-2 384 195), 31 % (2 384 196-3 494 130). L’article 9 nouveau articule barème puis réductions pour charge de famille (article 11). Le salaire minimum interprofessionnel garanti (SMIG) est exonéré.</td>
-<td><a href="https://sgg-mali.ml/JO/2016/mali-jo-2016-19.pdf">Loi n°2016-010 du 19 avril 2016 portant modification de la loi n°06-067 du 29 décembre 2006, art. 9 et 10 (nouveaux) du CGI</a> (J.O. de la République du Mali n°19 du 6 mai 2016, p.&nbsp;723-724 (tableau du barème p.&nbsp;724))</td>
+<td><span id="r-ir-2006"></span><span class="insecable">29 décembre 2006</span></td>
+<td>étape (de la refondation de 1999)</td>
+<td>loi n°06-067 du 29 décembre 2006 portant Code général des impôts, art. 1<sup>er</sup>, 2 et 446 <span class="citation" data-cites="mali2006cgi">(<a href="#ref-mali2006cgi" role="doc-biblioref">Loi n°06-067 du 29 décembre 2006 portant Code général des impôts</a>)</span>, J.O. n°05 du 20 février 2007, pp.&nbsp;179-180</td>
+<td>recodification ; même article 1<sup>er</sup> qu’en 1999 ; abrogation du Code de 1970 ; publication par extrait, sans le barème</td>
 </tr>
 <tr class="even">
-<td>revenus 2016-2026 (veille)</td>
-<td><em>À reconstituer</em> — Aucune modification des articles 1 à 13 du CGI (ITS) n’a été trouvée dans les fascicules indexés jusqu’en 2021 : les lois modifiant le CGI après 2016 repérées dans le corpus (loi n°2018-009 du 12 février 2018, art. 253 C) ne touchent pas l’ITS. Le barème de la loi n°2016-010 paraît donc toujours en vigueur fin 2021. Au-delà : le corpus ne contient quasiment rien de 2022 (un seul fascicule) et rien de 2023-2026 ; les lois de finances et annexes fiscales 2022-2026 restent à dépouiller.</td>
-<td>Lois de finances / modifications éventuelles du CGI 2022-2026 — fascicules non disponibles localement</td>
+<td><span id="r-ir-2008"></span><span class="insecable">1<sup>er</sup> janvier 2008</span></td>
+<td><strong>rupture</strong> : réduction de deux points</td>
+<td>loi n°08-002 du 8 février 2008, art. 12 A et 12 B nouveaux <span class="citation" data-cites="mali2008loi002">(<a href="#ref-mali2008loi002" role="doc-biblioref">Loi n°08-002 du 8 février 2008 portant modification de la loi n°06-067 du 29 décembre 2006 portant Code général des impôts, p. 324</a>)</span></td>
+<td>impôt liquidé réduit de deux points de pourcentage au profit de l’employé</td>
+</tr>
+<tr class="odd">
+<td>2011</td>
+<td>ajustement (affectation)</td>
+<td>loi n°2011-036 du 15 juillet 2011, art. 3 et 11 <span class="citation" data-cites="mali2011loi036">(<a href="#ref-mali2011loi036" role="doc-biblioref">Loi n°2011-036 du 15 juillet 2011 relative aux ressources fiscales des communes, des cercles et des régions</a>, pp.&nbsp;1365-1368)</span></td>
+<td>100 % de l’impôt des agents des communes, cercles, régions et de leurs établissements publics</td>
+</tr>
+<tr class="even">
+<td><span id="r-ir-smig-2015"></span><span class="insecable">1<sup>er</sup> janvier 2015</span></td>
+<td>étape (de l’exonération de 2004)</td>
+<td>décret n°2015-0363/P-RM du 19 mai 2015, art. 2 <span class="citation" data-cites="mali2015smig">(<a href="#ref-mali2015smig" role="doc-biblioref">Décret n°2015-0363/P-RM du 19 mai 2015 fixant le salaire minimum interprofessionnel garanti, p. 973</a>)</span></td>
+<td>les salaires minima de 2015 (35 000 FCFA par mois) et de 2016 (40 000 FCFA) ne sont pas soumis à l’impôt</td>
+</tr>
+<tr class="odd">
+<td><span id="r-ir-2015"></span><span class="insecable">1<sup>er</sup> juillet 2015</span></td>
+<td><strong>rupture</strong> : nouveau barème</td>
+<td>loi n°2016-010 du 19 avril 2016, art. 9 et 10 nouveaux <span class="citation" data-cites="mali2016loi010">(<a href="#ref-mali2016loi010" role="doc-biblioref">Loi n°2016-010 du 19 avril 2016 portant modification de la loi n°06-067 du 29 décembre 2006, modifiée, portant Code général des impôts</a>, pp.&nbsp;723-724)</span></td>
+<td>barème de sept tranches de 0 % à 37 % ; seuil d’imposition de 330 000 FCFA</td>
+</tr>
+<tr class="even">
+<td><span class="insecable">4 septembre 2026</span></td>
+<td>ajustement (affectation)</td>
+<td>ordonnance n°2026-022/PT-RM du 4 septembre 2026, art. 3, 11, 12, 19 et 23 <span class="citation" data-cites="mali2026ord022">(<a href="#ref-mali2026ord022" role="doc-biblioref">Ordonnance n°2026-022/PT-RM du 4 septembre 2026 déterminant les ressources fiscales des collectivités territoriales</a>, pp.&nbsp;863-869)</span></td>
+<td>100 % de l’impôt des agents des communes, des régions, du District de Bamako et de leurs établissements publics ; abroge la loi de 2011</td>
 </tr>
 </tbody>
 </table>
-<p>Avant le 1er juillet 2015, le barème comportait déjà sept tranches, mais d’un taux maximal de <strong>40 %</strong> au-delà de 3 500 000 FCFA. La loi n°2016-010 abaisse ce taux supérieur à <strong>37 %</strong> et redéfinit les bornes des tranches.</p>
-<div class="callout callout-style-default callout-important callout-titled" title="Ce qui reste à reconstituer">
-<div class="callout-header d-flex align-content-center">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
 </div>
-<div class="callout-title-container flex-fill">
-Ce qui reste à reconstituer
+</figure>
 </div>
-</div>
-<div class="callout-body-container callout-body">
-<p>Le dépouillement du Journal officiel (1997-2021) a daté la lignée ci-dessus. Le barème <strong>à sept tranches, de 0 % à 40 %</strong>, est désormais établi sur le texte même : loi n°99-011 du 1er avril 1999 (J.O. n°10 du 10 mai 1999, p.&nbsp;364). Restent deux trous. Le <strong>barème du Code de 2006</strong> : le J.O. n°05 du 20 février 2007 ne publie le code que <strong>par extrait</strong>, sans l’article 10 — la reconduction du barème de 1999 est vraisemblable mais non prouvée. La <strong>suppression de l’IGR sur les salaires</strong> est très probablement l’œuvre de la même loi n°99-011, qui institue un impôt unique sur les traitements et salaires et abroge les articles 35 à 56 du code — mais le J.O. ne dit pas ce que contenaient ces articles (code de 1970, hors corpus). Enfin les périodes <strong>1960-1970</strong> et <strong>coloniale</strong> restent hors du corpus en ligne.</p>
-</div>
+<p>Les lois qui modifient le Code général des impôts après 2016 (loi n°2018-009, loi n°2023-048, ordonnances n°2025-006 et n°2025-015) portent sur d’autres articles que ceux de l’impôt sur les traitements et salaires.</p>
 </div>
 </section>
 </section>
-<section id="réduction-pour-charge-de-famille" class="level2" data-number="1.3">
-<h2 data-number="1.3" class="anchored" data-anchor-id="réduction-pour-charge-de-famille"><span class="header-section-number">1.3</span> Réduction pour charge de famille</h2>
-<p>L’impôt brut issu du barème est ensuite réduit selon la situation familiale (article 11 du Code général des impôts) :</p>
+<section id="sec-ir-etat-du-droit" class="level2" data-number="1.4">
+<h2 data-number="1.4" class="anchored" data-anchor-id="sec-ir-etat-du-droit"><span class="header-section-number">1.4</span> L’état du droit au 1<sup>er</sup> janvier 2026</h2>
+<p>Au 1<sup>er</sup> janvier 2026, l’impôt sur les traitements et salaires se calcule sur le barème de 2015, puis se réduit selon la famille et de deux points de taux ; le salaire minimum en est exonéré. Aucun texte publié depuis la loi de 2016 ne modifie les articles 1<sup>er</sup> à 13 du code (<a href="#r-ir-2015">registre</a>).</p>
+<div id="tbl-ir-bareme-2026" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-ir-bareme-2026-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Tableau&nbsp;1.10&nbsp;— Barème de l’impôt sur les traitements et salaires au 1<sup>er</sup> janvier 2026 (art. 10 du Code général des impôts, à compter du 1<sup>er</sup> juillet 2015)
+</figcaption>
+<div aria-describedby="tbl-ir-bareme-2026-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Revenu annuel imposable<br>(FCFA courants)</th>
+<th style="text-align: right;">Taux marginal<br>(%)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>de 0 à 330 000</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr class="even">
+<td>de 330 001 à 578 400</td>
+<td style="text-align: right;">5</td>
+</tr>
+<tr class="odd">
+<td>de 578 401 à 1 176 400</td>
+<td style="text-align: right;">12</td>
+</tr>
+<tr class="even">
+<td>de 1 176 401 à 1 789 733</td>
+<td style="text-align: right;">18</td>
+</tr>
+<tr class="odd">
+<td>de 1 789 734 à 2 384 195</td>
+<td style="text-align: right;">26</td>
+</tr>
+<tr class="even">
+<td>de 2 384 196 à 3 494 130</td>
+<td style="text-align: right;">31</td>
+</tr>
+<tr class="odd">
+<td>au-delà de 3 494 130</td>
+<td style="text-align: right;">37</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>Source : loi n°2016-010 du 19 avril 2016, art. 10 nouveau <span class="citation" data-cites="mali2016loi010">(<a href="#ref-mali2016loi010" role="doc-biblioref">Loi n°2016-010 du 19 avril 2016 portant modification de la loi n°06-067 du 29 décembre 2006, modifiée, portant Code général des impôts, p. 724</a>)</span>.</p>
 <ul>
-<li><strong>célibataire, divorcé(e) ou veuf(ve) sans enfant à charge</strong> : aucune réduction ;</li>
-<li><strong>contribuable marié sans enfant à charge</strong> : réduction de <strong>10 %</strong> ;</li>
-<li><strong>par enfant à charge</strong>, jusqu’au dixième inclus : <strong>2,5 %</strong> supplémentaires ;</li>
-<li>un <strong>enfant majeur infirme</strong> ouvre droit à une réduction de <strong>10 %</strong>.</li>
+<li><strong>Le barème</strong> : sept tranches, de 0 % jusqu’à 330 000 FCFA à 37 % au-delà de 3 494 130 FCFA (<a href="#tbl-ir-bareme-2026" class="quarto-xref">tableau&nbsp;<span>1.10</span></a>).</li>
+<li><strong>La réduction pour charge de famille</strong> : 10 % pour le contribuable marié, 2,5 % par enfant à charge jusqu’au dixième, 10 % par enfant majeur infirme (<a href="#tbl-ir-reductions" class="quarto-xref">tableau&nbsp;<span>1.5</span></a>).</li>
+<li><strong>La réduction de deux points</strong> de taux, depuis 2008 (<a href="#sec-ir-deux-points" class="quarto-xref"><span>Section 1.5.2</span></a>).</li>
+<li><strong>L’exonération du salaire minimum</strong>, de 40 000 FCFA par mois depuis le 1<sup>er</sup> janvier 2016 (<a href="#sec-ir-smig" class="quarto-xref"><span>Section 1.5.1</span></a>).</li>
 </ul>
-<p>Un enfant est à charge s’il n’a pas de revenus distincts ; les enfants majeurs de moins de 25 ans poursuivant leurs études, et les enfants infirmes, sont comptés. La situation retenue est celle du 1er janvier de l’année d’imposition.</p>
-</section>
-<section id="sec-ir-rendement" class="level2" data-number="1.4">
-<h2 data-number="1.4" class="anchored" data-anchor-id="sec-ir-rendement"><span class="header-section-number">1.4</span> Le rendement</h2>
-<p>Dans le cadre macro-économique, l’impôt sur les traitements et salaires est une <strong>recette fiscale</strong>, imputée sur la ligne <strong>« Impôts directs »</strong> du <a href="_glossaire.html#g-tofe">Tableau des opérations financières de l’État (TOFE)</a>.</p>
-<div class="callout callout-style-default callout-note callout-titled" title="Série de rendement à reconstituer">
+<div class="callout callout-style-default callout-note callout-titled" title="Les taux de la réduction pour charge de famille en 2026">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-Série de rendement à reconstituer
+Les taux de la réduction pour charge de famille en 2026
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>Dans le TOFE détaillé de la BCEAO (base EDEN) pour le Mali, la sous-ligne <em>Impôts directs</em> figure sans valeur (tirets) : le rendement propre de l’impôt n’est <strong>pas isolable</strong> dans EDEN <span class="citation" data-cites="bceaoeden">(<a href="#ref-bceaoeden" role="doc-biblioref">BCEAO</a>)</span> — <strong>à reconstituer</strong>, à reprendre d’une source budgétaire plus fine (lois de règlement, DGI). Seule la ligne agrégée « Recettes fiscales » est en cache : son niveau et son rapport au PIB — la <a href="_glossaire.html#g-pression-fiscale">pression fiscale</a> — sont présentés dans l’<a href="_annexe_comptes_nation.html">annexe comptes nationaux</a>.</p>
+<p>Les taux de la réduction pour charge de famille sont ceux que fixe l’article 11 dans sa rédaction de 1999. La loi de 2016 renvoie à cet article sans le reproduire, et le texte du Code de 2006 n’est publié que par extrait ; aucun texte publié ne modifie ces taux.</p>
 </div>
 </div>
+<!-- RECHERCHE : rédaction de l'article 11 dans le CGI de 2006 et ses éditions successives (plan, Q1). -->
+<!-- TODO (documentaliste) : population couverte — nombre de salariés et de pensionnés soumis à la
+retenue, et nombre d'exonérés (salaire minimum, revenus sous le seuil) ; aucune donnée dans le
+matériau (effectifs INPS, fonction publique, enquêtes emploi de l'INSTAT). -->
+</section>
+<section id="sec-ir-secondaires" class="level2" data-number="1.5">
+<h2 data-number="1.5" class="anchored" data-anchor-id="sec-ir-secondaires"><span class="header-section-number">1.5</span> Les dispositifs secondaires</h2>
+<p>Deux dispositifs aménagent l’impôt après sa mise en place : l’exonération du salaire minimum, née en 2004 d’un décret sur les salaires et non d’une loi fiscale, et la réduction de deux points, née en 2008.</p>
+<section id="sec-ir-smig" class="level3" data-number="1.5.1">
+<h3 data-number="1.5.1" class="anchored" data-anchor-id="sec-ir-smig"><span class="header-section-number">1.5.1</span> L’exonération du salaire minimum</h3>
+<p>Depuis le 5 juillet 2004, le salaire minimum interprofessionnel garanti n’est pas soumis à l’impôt sur les traitements et salaires. La règle figure dans les décrets qui fixent le salaire minimum lui-même, en 2004 puis en 2015 (<a href="#r-ir-smig-2004">registre</a>) ; ses montants sont présentés au <a href="../marche-travail/_salaire_minimum.html">livre du marché du travail</a>.</p>
+<ul>
+<li><strong>Le texte.</strong> « Le Salaire minimum ci-dessus fixé n’est pas soumis à l’Impôt sur les traitements et salaires (ITS) » (décret de 2004, art. 2) ; « Les salaires minima ci-dessus fixés ne sont pas soumis à l’impôt sur les traitements et salaires » (décret de 2015, art. 2).</li>
+<li><strong>Son public.</strong> Les salariés payés au salaire minimum, des secteurs agricole et non agricole, que les deux décrets fixent au même montant.</li>
+<li><strong>Sa portée face au barème.</strong> En 2004, le salaire minimum annuel (12 × 28 460 = 341 520 FCFA) dépasse le seuil d’imposition du barème de 1999 (175 000 FCFA) : l’exonération retire de l’impôt un revenu qui, avant elle, y était soumis. En 2016, le salaire minimum annuel (480 000 FCFA) dépasse encore le seuil du barème de 2015 (330 000 FCFA) (<a href="#tbl-ir-smig" class="quarto-xref">tableau&nbsp;<span>1.11</span></a>).</li>
+</ul>
+<div id="tbl-ir-smig" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-ir-smig-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Tableau&nbsp;1.11&nbsp;— Salaire minimum annuel et seuil d’imposition du barème, 2004-2016
+</figcaption>
+<div aria-describedby="tbl-ir-smig-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 16%">
+<col style="width: 22%">
+<col style="width: 22%">
+<col style="width: 22%">
+<col style="width: 16%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Date d’effet</th>
+<th style="text-align: right;">Salaire minimum mensuel<br>(FCFA courants)</th>
+<th style="text-align: right;">Salaire minimum annuel<br>(FCFA courants)</th>
+<th style="text-align: right;">Seuil d’imposition du barème<br>(FCFA courants)</th>
+<th>Barème</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><span class="insecable">5 juillet 2004</span></td>
+<td style="text-align: right;">28 460</td>
+<td style="text-align: right;">341 520</td>
+<td style="text-align: right;">175 000</td>
+<td>1999 (attesté en 1999)</td>
+</tr>
+<tr class="even">
+<td><span class="insecable">1<sup>er</sup> janvier 2015</span></td>
+<td style="text-align: right;">35 000</td>
+<td style="text-align: right;">420 000</td>
+<td style="text-align: right;">non établi, puis 330 000 au 1<sup>er</sup> juillet</td>
+<td>Code de 2006, puis 2015</td>
+</tr>
+<tr class="odd">
+<td><span class="insecable">1<sup>er</sup> janvier 2016</span></td>
+<td style="text-align: right;">40 000</td>
+<td style="text-align: right;">480 000</td>
+<td style="text-align: right;">330 000</td>
+<td>2015</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>Montants mensuels : décrets de 2004 et de 2015 <span class="citation" data-cites="mali2004smig mali2015smig">(<a href="#ref-mali2004smig" role="doc-biblioref">Décret n°04-253/P-RM du 5 juillet 2004 fixant le salaire minimum interprofessionnel garanti, p. 793</a>&nbsp;; <a href="#ref-mali2015smig" role="doc-biblioref">Décret n°2015-0363/P-RM du 19 mai 2015 fixant le salaire minimum interprofessionnel garanti, p. 973</a>)</span>. Montants annuels calculés (12 mois). Le salaire minimum est un montant brut et le seuil s’applique au revenu net imposable : la comparaison donne un ordre de grandeur. De 2007 à juin 2015, le barème est celui du Code de 2006, qui n’est pas établi (<a href="#sec-ir-2006" class="quarto-xref"><span>Section 1.3.2</span></a>).</p>
+<!-- TODO (données) : montants en FCFA constants (indice des prix, plan Q7). -->
+<!-- TODO (juriste) : portée de l'exonération pour un salaire supérieur au minimum (fraction
+exonérée ou seulement les salaires égaux au minimum ?) : les décrets ne le disent pas. -->
+<div class="chronologie-repliable" data-titre="Exonération du salaire minimum : textes et montants, 2004-2016">
+<div id="tbl-ir-smig-textes" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-ir-smig-textes-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Tableau&nbsp;1.12&nbsp;— Textes de l’exonération du salaire minimum, 2004-2016
+</figcaption>
+<div aria-describedby="tbl-ir-smig-textes-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Date d’effet</th>
+<th>Portée</th>
+<th>Texte et article</th>
+<th>Ce qu’il établit</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><span class="insecable">5 juillet 2004</span></td>
+<td>rupture</td>
+<td>décret n°04-253/P-RM du 5 juillet 2004, art. 1<sup>er</sup> à 4 <span class="citation" data-cites="mali2004smig">(<a href="#ref-mali2004smig" role="doc-biblioref">Décret n°04-253/P-RM du 5 juillet 2004 fixant le salaire minimum interprofessionnel garanti</a>, pp.&nbsp;792-793)</span></td>
+<td>salaire minimum de 164,19 FCFA de l’heure et 28 460 FCFA par mois, indemnité spéciale de solidarité comprise ; non soumis à l’impôt (art. 2) ; effet à la signature ; abroge le décret n°94-383 du 2 décembre 1994</td>
+</tr>
+<tr class="even">
+<td><span class="insecable">1<sup>er</sup> janvier 2015</span></td>
+<td>étape</td>
+<td>décret n°2015-0363/P-RM du 19 mai 2015, art. 1<sup>er</sup> à 3 <span class="citation" data-cites="mali2015smig">(<a href="#ref-mali2015smig" role="doc-biblioref">Décret n°2015-0363/P-RM du 19 mai 2015 fixant le salaire minimum interprofessionnel garanti, p. 973</a>)</span></td>
+<td>201,92 FCFA de l’heure et 35 000 FCFA par mois au 1<sup>er</sup> janvier 2015 ; 230,77 FCFA et 40 000 FCFA au 1<sup>er</sup> janvier 2016 ; non soumis à l’impôt (art. 2) ; abroge le décret de 2004</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+</div>
+</section>
+<section id="sec-ir-deux-points" class="level3" data-number="1.5.2">
+<h3 data-number="1.5.2" class="anchored" data-anchor-id="sec-ir-deux-points"><span class="header-section-number">1.5.2</span> La réduction de deux points</h3>
+<p>Depuis le 1<sup>er</sup> janvier 2008, l’impôt liquidé — après le barème et la réduction pour charge de famille — est réduit de « deux points de pourcentage au profit de l’employé » (<a href="#r-ir-2008">loi de 2008</a>). La réduction vaut pour tous les salariés et pour les revenus postérieurs au 31 décembre 2007.</p>
+<p>L’article 12 B en donne le calcul. Le <strong>taux réel</strong> <span class="math inline">\(\tau\)</span> est « le rapport entre le montant de l’impôt liquidé conformément aux dispositions des articles 9 à 12 » — l’impôt <span class="math inline">\(I\)</span> après la réduction pour charge de famille — « et le montant annuel du revenu imposable » <span class="math inline">\(R\)</span>. L’impôt dû « est obtenu en multipliant le montant des droits liquidés […] par le taux réel amputé de la réduction de deux points ».</p>
+<ul>
+<li><strong>La lettre et sa lecture.</strong> Prise à la lettre, la phrase multiplie un montant d’impôt par un taux. Appliqué au revenu imposable, le taux réel diminué de <span class="math inline">\(\delta = 2\)</span> points donne <span class="math inline">\(I_d = (\tau - \delta)\,R = I - \delta R\)</span> : l’impôt diminue de 2 % du revenu imposable. C’est cette lecture que retient la formule de <a href="#sec-ir-calcul" class="quarto-xref"><span>Section 1.2</span></a> ; le texte ne la formule pas lui-même.</li>
+<li><strong>Son effet.</strong> Dans cette lecture, la réduction vaut 2 % du revenu imposable, quel que soit le revenu : 24 000 FCFA par an pour un revenu de 1 200 000 FCFA, dont l’impôt brut de 2015 est de 88 428 FCFA (<a href="#tbl-ir-montants" class="quarto-xref">tableau&nbsp;<span>1.8</span></a>).</li>
+<li><strong>Un cas que le texte ne règle pas.</strong> Lorsque le taux réel est inférieur à deux points — pour un revenu de 480 000 FCFA, le taux moyen du barème de 2015 est de 1,6 % —, l’article ne dit pas si l’impôt devient nul.</li>
+</ul>
+<!-- TODO (juriste) : lecture de l'article 12 B (multiplication des « droits liquidés » par un
+taux) et cas d'un taux réel inférieur à deux points ; confronter à la pratique de la direction
+générale des impôts (plan, Q8). -->
+<div class="chronologie-repliable" data-titre="Réduction de deux points : le texte des articles 12 A et 12 B, 2008">
+<div id="tbl-ir-deux-points-texte" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-ir-deux-points-texte-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Tableau&nbsp;1.13&nbsp;— Texte de la réduction de deux points (loi n°08-002 du 8 février 2008)
+</figcaption>
+<div aria-describedby="tbl-ir-deux-points-texte-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Article</th>
+<th>Texte</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>12 A</td>
+<td>« A compter du 1<sup>er</sup> janvier 2008, l’impôt calculé est réduit de deux points de pourcentage au profit de l’employé sous réserve qu’il porte sur un revenu afférent à une période postérieure au 31 décembre 2007. »</td>
+</tr>
+<tr class="even">
+<td>12 B</td>
+<td>« Le montant annuel de l’impôt dû est obtenu en multipliant le montant des droits liquidés en application des dispositions des articles 9 à 12 ci-dessus par le taux réel amputé de la réduction de deux points de pourcentage. Le taux réel est égal au rapport entre : le montant de l’impôt liquidé conformément aux dispositions des articles 9 à 12 ci-avant (numérateur) ; et le montant annuel du revenu imposable (dénominateur). »</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>Source : <span class="citation" data-cites="mali2008loi002">(<a href="#ref-mali2008loi002" role="doc-biblioref">Loi n°08-002 du 8 février 2008 portant modification de la loi n°06-067 du 29 décembre 2006 portant Code général des impôts, p. 324</a>)</span>. Loi adoptée par l’Assemblée nationale le 24 janvier 2008.</p>
+</div>
+</section>
+</section>
+<section id="sec-ir-rendement" class="level2" data-number="1.6">
+<h2 data-number="1.6" class="anchored" data-anchor-id="sec-ir-rendement"><span class="header-section-number">1.6</span> Ce que l’impôt rapporte, et à qui</h2>
+<p>L’impôt sur les traitements et salaires est une recette du budget de l’État, sauf la part retenue sur les agents des collectivités territoriales, qui leur revient en totalité depuis 1996. Son produit n’est pas isolé dans les séries budgétaires disponibles.</p>
+<section id="sec-ir-affectation" class="level3" data-number="1.6.1">
+<h3 data-number="1.6.1" class="anchored" data-anchor-id="sec-ir-affectation"><span class="header-section-number">1.6.1</span> À qui va le produit</h3>
+<p>Depuis 1996, l’impôt retenu sur les agents payés par une collectivité territoriale revient à cette collectivité. La loi de 1996 transfère aux communes « le montant intégral » de l’impôt de leurs agents ; celle de 2000 étend la règle aux cercles et aux régions, à 100 % ; celle de 2011 nomme aussi les établissements publics locaux (<a href="#r-ir-1996">registre</a>). L’ordonnance du 4 septembre 2026, postérieure à l’état du droit décrit ici, reconduit les 100 % pour les communes, les régions et le District de Bamako. Le reste de l’impôt va au budget de l’État (art. 1<sup>er</sup>).</p>
+<div id="tbl-ir-affectation" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-ir-affectation-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Tableau&nbsp;1.14&nbsp;— Part de l’impôt des agents des collectivités territoriales qui revient à celles-ci, 1996-2026
+</figcaption>
+<div aria-describedby="tbl-ir-affectation-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 30%">
+<col style="width: 30%">
+<col style="width: 40%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Texte</th>
+<th>Collectivités bénéficiaires</th>
+<th style="text-align: right;">Part de l’impôt de leurs agents<br>(%)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>loi n°96-051 du 16 octobre 1996, art. 5 <span class="citation" data-cites="mali1996loi051">(<a href="#ref-mali1996loi051" role="doc-biblioref">Loi n°96-051 du 16 octobre 1996 déterminant les ressources fiscales des communes, p. 45</a>)</span></td>
+<td>communes</td>
+<td style="text-align: right;">100 (« montant intégral »)</td>
+</tr>
+<tr class="even">
+<td>loi n°00-044 du 7 juillet 2000, art. 5 <span class="citation" data-cites="mali2000loi044">(<a href="#ref-mali2000loi044" role="doc-biblioref">Loi n°00-044 du 7 juillet 2000 déterminant les ressources fiscales des communes, des cercles et des régions</a>, pp.&nbsp;785-786)</span></td>
+<td>communes, cercles, régions</td>
+<td style="text-align: right;">100</td>
+</tr>
+<tr class="odd">
+<td>loi n°2011-036 du 15 juillet 2011, art. 3 et 11 <span class="citation" data-cites="mali2011loi036">(<a href="#ref-mali2011loi036" role="doc-biblioref">Loi n°2011-036 du 15 juillet 2011 relative aux ressources fiscales des communes, des cercles et des régions</a>, pp.&nbsp;1365-1368)</span></td>
+<td>communes, cercles, régions et leurs établissements publics</td>
+<td style="text-align: right;">100</td>
+</tr>
+<tr class="even">
+<td>ordonnance n°2026-022/PT-RM du 4 septembre 2026, art. 3, 11, 12 et 19 <span class="citation" data-cites="mali2026ord022">(<a href="#ref-mali2026ord022" role="doc-biblioref">Ordonnance n°2026-022/PT-RM du 4 septembre 2026 déterminant les ressources fiscales des collectivités territoriales</a>, pp.&nbsp;863-868)</span></td>
+<td>communes, régions, District de Bamako et leurs établissements publics</td>
+<td style="text-align: right;">100</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+</section>
+<section id="sec-ir-rendement-montants" class="level3" data-number="1.6.2">
+<h3 data-number="1.6.2" class="anchored" data-anchor-id="sec-ir-rendement-montants"><span class="header-section-number">1.6.2</span> Le rendement</h3>
+<p>Le produit de l’impôt sur les traitements et salaires n’apparaît, dans les séries disponibles, que fondu dans des agrégats. Dans le <a href="_glossaire.html#g-tofe">Tableau des opérations financières de l’État</a> diffusé par la BCEAO, la sous-ligne « Impôts directs » du Mali est vide ; seules les recettes fiscales totales sont publiées <span class="citation" data-cites="bceaoeden">(<a href="#ref-bceaoeden" role="doc-biblioref">BCEAO</a>)</span>. Les lois de règlement publiées au <em>Journal officiel</em> ne donnent que les totaux des recettes et des dépenses. Les recettes fiscales et leur rapport au PIB — la <a href="_glossaire.html#g-pression-fiscale">pression fiscale</a>, PIB en base 2015 — sont présentés dans l’<a href="_annexe_comptes_nation.html">annexe des comptes nationaux</a>.</p>
+<!-- TODO (documentaliste) : série budgétaire du produit de l'ITS (lois de règlement détaillées,
+rapports annuels de la direction générale des impôts, TOFE détaillé du ministère de l'Économie et
+des Finances), puis sa part dans les recettes fiscales et dans le PIB (base 2015, sans chaînage
+avec la base antérieure) ; part revenant aux collectivités (plan, Q6). -->
+</section>
 </section>
 <section id="base-législative" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="base-législative">Base législative</h2>
-<p>Les textes qui régissent le dispositif, du plus ancien au plus récent :</p>
+<p>Les textes de l’impôt sur les traitements et salaires, du plus ancien au plus récent :</p>
 <ul>
-<li>Fiscalité directe de l’AOF (capitation, cédules) — références à reconstituer</li>
-<li>Textes 1960-1970 — références à reconstituer</li>
-<li>Ordonnance n°6/CMLN du 27 février 1970 portant adoption du Code général des impôts</li>
-<li>Loi n°96-051 du 16 octobre 1996 déterminant les ressources fiscales des communes, art. 5 (transfert aux communes de « l’impôt sur les traitements et salaires » des personnels communaux) (J.O. de la République du Mali n°2 du 31 janvier 1997, p.&nbsp;45)</li>
-<li>Arrêtés de régime fiscal et douanier de projets (p.&nbsp;ex. PSARK, PAIB), 1997, exonérations « à l’exception de l’impôt général sur le revenu dû au titre des traitements et salaires (IGR/salaires) » (J.O. de la République du Mali n°15 du 15 août 1997, p.&nbsp;634)</li>
-<li>Loi n°99-011 du 1er avril 1999 portant modification du Code général des impôts, art. 1er nouveau (ITS unique) ; art. 35 à 56 abrogés (J.O. de la République du Mali n°10 du 10 mai 1999, p.&nbsp;362 et 365)</li>
-<li><a href="https://sgg-mali.ml/JO/1999/mali-jo-1999-10.pdf">Loi n°99-011 du 1er avril 1999 portant modification du Code général des impôts, art. 5 à 13 (nouveaux) du CGI — barème art. 10, réductions art. 11</a> (J.O. de la République du Mali n°10 du 10 mai 1999, p.&nbsp;363-364 (barème p.&nbsp;364))</li>
-<li><a href="https://sgg-mali.ml/JO/2007/mali-jo-2007-05.pdf">Loi n°06-067 du 29 décembre 2006 portant Code général des impôts, art. 1 et 2 (institution de l’ITS) ; art. 446 (abrogation de l’ordonnance n°6/CMLN du 27 février 1970)</a> (J.O. de la République du Mali n°05 du 20 février 2007, p.&nbsp;179-180 (publication par extrait, barème art. 10 non reproduit))</li>
-<li><a href="https://sgg-mali.ml/JO/2008/mali-jo-2008-09.pdf">Loi n°08-002 du 8 février 2008 portant modification de la loi n°06-067 du 29 décembre 2006 portant Code général des impôts, art. 12 A et 12 B nouveaux du CGI (réduction de deux points de pourcentage au profit de l’employé, à compter du 1er janvier 2008)</a> (J.O. de la République du Mali n°09 du 29 février 2008, p.&nbsp;324)</li>
-<li>Barème de l’article 10 du CGI 2006</li>
-<li><a href="https://sgg-mali.ml/JO/2016/mali-jo-2016-19.pdf">Loi n°2016-010 du 19 avril 2016 portant modification de la loi n°06-067 du 29 décembre 2006, art. 9 et 10 (nouveaux) du CGI</a> (J.O. de la République du Mali n°19 du 6 mai 2016, p.&nbsp;723-724 (tableau du barème p.&nbsp;724))</li>
-<li>Lois de finances / modifications éventuelles du CGI 2022-2026 — fascicules non disponibles localement</li>
+<li>Ordonnance n°6/CMLN du 27 février 1970 portant adoption du Code général des impôts (abrogée par la loi n°06-067, art. 446).</li>
+<li>Loi n°96-051 du 16 octobre 1996 déterminant les ressources fiscales des communes, art. 5 <span class="citation" data-cites="mali1996loi051">(<a href="#ref-mali1996loi051" role="doc-biblioref">Loi n°96-051 du 16 octobre 1996 déterminant les ressources fiscales des communes</a>)</span>.</li>
+<li>Loi n°99-011 du 1<sup>er</sup> avril 1999 portant modification du Code général des impôts, art. 1<sup>er</sup> à 34 nouveaux (impôt sur les traitements et salaires), art. 35 à 56 abrogés, art. 2 (date d’effet) <span class="citation" data-cites="mali1999loi011">(<a href="#ref-mali1999loi011" role="doc-biblioref">Loi n°99-011 du 1er avril 1999 portant modification du Code général des impôts</a>)</span>.</li>
+<li>Loi n°00-044 du 7 juillet 2000 déterminant les ressources fiscales des communes, des cercles et des régions, art. 5 <span class="citation" data-cites="mali2000loi044">(<a href="#ref-mali2000loi044" role="doc-biblioref">Loi n°00-044 du 7 juillet 2000 déterminant les ressources fiscales des communes, des cercles et des régions</a>)</span>.</li>
+<li>Décret n°04-253/P-RM du 5 juillet 2004 fixant le salaire minimum interprofessionnel garanti, art. 2 <span class="citation" data-cites="mali2004smig">(<a href="#ref-mali2004smig" role="doc-biblioref">Décret n°04-253/P-RM du 5 juillet 2004 fixant le salaire minimum interprofessionnel garanti</a>)</span>.</li>
+<li>Loi n°06-067 du 29 décembre 2006 portant Code général des impôts, art. 1<sup>er</sup> et suivants <span class="citation" data-cites="mali2006cgi">(<a href="#ref-mali2006cgi" role="doc-biblioref">Loi n°06-067 du 29 décembre 2006 portant Code général des impôts</a>)</span> (J.O. n°05 du 20 février 2007, pp.&nbsp;179-180, publication par extrait).</li>
+<li>Loi n°08-002 du 8 février 2008 portant modification du Code général des impôts, art. 12 A et 12 B <span class="citation" data-cites="mali2008loi002">(<a href="#ref-mali2008loi002" role="doc-biblioref">Loi n°08-002 du 8 février 2008 portant modification de la loi n°06-067 du 29 décembre 2006 portant Code général des impôts</a>)</span>.</li>
+<li>Loi n°2011-036 du 15 juillet 2011 relative aux ressources fiscales des communes, des cercles et des régions, art. 3 et 11 <span class="citation" data-cites="mali2011loi036">(<a href="#ref-mali2011loi036" role="doc-biblioref">Loi n°2011-036 du 15 juillet 2011 relative aux ressources fiscales des communes, des cercles et des régions</a>)</span>.</li>
+<li>Décret n°2015-0363/P-RM du 19 mai 2015 fixant le salaire minimum interprofessionnel garanti, art. 2 <span class="citation" data-cites="mali2015smig">(<a href="#ref-mali2015smig" role="doc-biblioref">Décret n°2015-0363/P-RM du 19 mai 2015 fixant le salaire minimum interprofessionnel garanti</a>)</span>.</li>
+<li>Loi n°2016-010 du 19 avril 2016 portant modification du Code général des impôts, art. 9 et 10 nouveaux <span class="citation" data-cites="mali2016loi010">(<a href="#ref-mali2016loi010" role="doc-biblioref">Loi n°2016-010 du 19 avril 2016 portant modification de la loi n°06-067 du 29 décembre 2006, modifiée, portant Code général des impôts</a>)</span>.</li>
+<li>Ordonnance n°2026-022/PT-RM du 4 septembre 2026 déterminant les ressources fiscales des collectivités territoriales <span class="citation" data-cites="mali2026ord022">(<a href="#ref-mali2026ord022" role="doc-biblioref">Ordonnance n°2026-022/PT-RM du 4 septembre 2026 déterminant les ressources fiscales des collectivités territoriales</a>)</span>.</li>
 </ul>
-<p>L’assiette, les déductions, la retenue à la source et la réduction pour charge de famille relèvent du chapitre de l’impôt sur les traitements et salaires du Code général des impôts (articles 1 à 13).</p>
 
 
 <div id="refs" class="references csl-bib-body" role="list">
 <div id="ref-bceaoeden" class="csl-entry" role="listitem">
 BCEAO, Base de données économiques et financières (EDEN) — Comptes nationaux <a href="https://edenpub.bceao.int/">https://edenpub.bceao.int/</a>.
+</div>
+<div id="ref-mali2004smig" class="csl-entry" role="listitem">
+Décret n°04-253/P-RM du 5 juillet 2004 fixant le salaire minimum interprofessionnel garanti, Journal officiel de la République du Mali, n°20 du 20 juillet 2004, p. 792‑793 <a href="https://sgg-mali.ml/JO/2004/mali-jo-2004-20.pdf">https://sgg-mali.ml/JO/2004/mali-jo-2004-20.pdf</a>.
+</div>
+<div id="ref-mali2015smig" class="csl-entry" role="listitem">
+Décret n°2015-0363/P-RM du 19 mai 2015 fixant le salaire minimum interprofessionnel garanti, Journal officiel de la République du Mali, n°25 du 29 mai 2015, p. 972‑973 <a href="https://sgg-mali.ml/JO/2015/mali-jo-2015-25.pdf">https://sgg-mali.ml/JO/2015/mali-jo-2015-25.pdf</a>.
+</div>
+<div id="ref-mali2000loi044" class="csl-entry" role="listitem">
+Loi n°00-044 du 7 juillet 2000 déterminant les ressources fiscales des communes, des cercles et des régions, Journal officiel de la République du Mali, n°20 du 20 juillet 2000, p. 785‑786 <a href="https://sgg-mali.ml/JO/2000/mali-jo-2000-20.pdf">https://sgg-mali.ml/JO/2000/mali-jo-2000-20.pdf</a>.
+</div>
+<div id="ref-mali2006cgi" class="csl-entry" role="listitem">
+Loi n°06-067 du 29 décembre 2006 portant Code général des impôts <a href="https://www.dgi.gouv.ml/CGI/">https://www.dgi.gouv.ml/CGI/</a>.
+</div>
+<div id="ref-mali2008loi002" class="csl-entry" role="listitem">
+Loi n°08-002 du 8 février 2008 portant modification de la loi n°06-067 du 29 décembre 2006 portant Code général des impôts, Journal officiel de la République du Mali, n°09 du 29 février 2008, p. 324 <a href="https://sgg-mali.ml/JO/2008/mali-jo-2008-09.pdf">https://sgg-mali.ml/JO/2008/mali-jo-2008-09.pdf</a>.
+</div>
+<div id="ref-mali2011loi036" class="csl-entry" role="listitem">
+Loi n°2011-036 du 15 juillet 2011 relative aux ressources fiscales des communes, des cercles et des régions, Journal officiel de la République du Mali, n°35 du 2 septembre 2011, p. 1365‑1368 <a href="https://sgg-mali.ml/JO/2011/mali-jo-2011-35.pdf">https://sgg-mali.ml/JO/2011/mali-jo-2011-35.pdf</a>.
+</div>
+<div id="ref-mali2016loi010" class="csl-entry" role="listitem">
+Loi n°2016-010 du 19 avril 2016 portant modification de la loi n°06-067 du 29 décembre 2006, modifiée, portant Code général des impôts, Journal officiel de la République du Mali, n°19, p. 723 <a href="https://sgg-mali.ml/JO/2016/mali-jo-2016-19.pdf">https://sgg-mali.ml/JO/2016/mali-jo-2016-19.pdf</a>.
+</div>
+<div id="ref-mali1996loi051" class="csl-entry" role="listitem">
+Loi n°96-051 du 16 octobre 1996 déterminant les ressources fiscales des communes, Journal officiel de la République du Mali, n°2 du 31 janvier 1997, p. 44‑45 <a href="https://sgg-mali.ml/JO/1997/mali-jo-1997-02.pdf">https://sgg-mali.ml/JO/1997/mali-jo-1997-02.pdf</a>.
+</div>
+<div id="ref-mali1999loi011" class="csl-entry" role="listitem">
+Loi n°99-011 du 1er avril 1999 portant modification du Code général des impôts, Journal officiel de la République du Mali, n°10 du 10 mai 1999, p. 362‑392 <a href="https://sgg-mali.ml/JO/1999/mali-jo-1999-10.pdf">https://sgg-mali.ml/JO/1999/mali-jo-1999-10.pdf</a>.
+</div>
+<div id="ref-mali2026ord022" class="csl-entry" role="listitem">
+Ordonnance n°2026-022/PT-RM du 4 septembre 2026 déterminant les ressources fiscales des collectivités territoriales, Journal officiel de la République du Mali, n°21 du 11 septembre 2026, p. 863‑869 <a href="https://sgg-mali.ml/JO/2026/mali-jo-2026-21.pdf">https://sgg-mali.ml/JO/2026/mali-jo-2026-21.pdf</a>.
 </div>
 </div>
 </section>
@@ -725,6 +1731,528 @@ BCEAO, Base de données économiques et financières (EDEN) — Comptes nationau
     "definition": "Mécanisme qui module l'impôt sur les traitements et salaires selon la composition du foyer : au Mali, une réduction de 10 % pour le contribuable marié et de 2,5 % par enfant à charge (jusqu'au dixième), appliquée à l'impôt brut issu du barème."
   }
 }
+</script>
+<script>
+// Met en forme les légendes des tableaux et des figures (voir legendes.scss) : le numéro
+// (« Tableau 2.3 », « جدول 2.3 ») est isolé dans un <span> stylable.
+document.addEventListener("DOMContentLoaded", () => {
+  document.querySelectorAll("figure.quarto-float > figcaption.quarto-float-caption").forEach(cap => {
+    const m = cap.innerHTML.match(/^\s*([^\s<]+(?:&nbsp;|\s)[\d.]+)/);
+    if (m) cap.innerHTML = cap.innerHTML.replace(m[1], `<span class="legende-num">${m[1]}</span>`);
+  });
+});
+</script>
+
+<script>
+// Références bibliographiques repliables, repliées par défaut. La liste (#refs) est placée
+// dans un <details> ; un appel de citation ou une adresse en #ref-… la déplie avant de
+// défiler jusqu'à l'entrée. Les infobulles des citations lisent les entrées dans le DOM :
+// elles fonctionnent liste repliée.
+document.addEventListener("DOMContentLoaded", () => {
+  const refs = document.getElementById("refs");
+  if (!refs || refs.closest("details")) return;
+  // Un livre qui regroupe sa bibliographie dans une annexe « Références » (rémunérations
+  // publiques) voit Quarto masquer la liste de fin de chapitre : ne rien replier, sans quoi le
+  // bloc s'ouvrirait sur une liste invisible.
+  if (getComputedStyle(refs).display === "none") return;
+  const n = refs.querySelectorAll(".csl-entry").length;
+  if (!n) return;
+  // Une page qui n'est faite que de la bibliographie (annexe « Références ») reste dépliée.
+  const texte = [...document.querySelectorAll("main p")].filter(p => !refs.contains(p)).length;
+  if (texte < 2) return;
+  const ar = document.documentElement.dir === "rtl" || document.documentElement.lang === "ar";
+  const details = document.createElement("details");
+  details.className = "references-repliables";
+  const summary = document.createElement("summary");
+  summary.textContent = ar ? `المراجع (${n})` : `Références (${n})`;
+  details.appendChild(summary);
+  refs.parentNode.insertBefore(details, refs);
+  details.appendChild(refs);
+  const ouvrir = (id) => {
+    const cible = id && document.getElementById(id);
+    if (cible && details.contains(cible)) {
+      details.open = true;
+      cible.scrollIntoView();
+    }
+  };
+  ouvrir(decodeURIComponent(location.hash.slice(1)));
+  window.addEventListener("hashchange", () => ouvrir(decodeURIComponent(location.hash.slice(1))));
+  document.addEventListener("click", (e) => {
+    const a = e.target.closest('a[href^="#ref-"]');
+    if (a) ouvrir(decodeURIComponent(a.getAttribute("href").slice(1)));
+  });
+});
+</script>
+
+<script>
+// Chronologies repliables. Un bloc `.chronologie-repliable` (attribut `titre`) — la longue
+// liste des textes d'un dispositif, date par date — est placé dans un <details> replié ; les
+// ruptures qu'il détaille restent au premier plan, au-dessus. Un renvoi ou une adresse vers un
+// élément du bloc (#tbl-…) le déplie avant de défiler ; l'impression le déplie aussi. Sans
+// script, et en PDF, le bloc reste simplement visible.
+document.addEventListener("DOMContentLoaded", () => {
+  const blocs = [...document.querySelectorAll("div.chronologie-repliable")].map(div => {
+    const details = document.createElement("details");
+    details.className = "chronologie-repliable";
+    const summary = document.createElement("summary");
+    summary.textContent = div.dataset.titre || div.getAttribute("titre") || "…";
+    details.appendChild(summary);
+    div.parentNode.insertBefore(details, div);
+    details.appendChild(div);
+    return details;
+  });
+  if (!blocs.length) return;
+  const ouvrir = (id) => {
+    const cible = id && document.getElementById(id);
+    const details = cible && blocs.find(d => d.contains(cible));
+    if (details) {
+      details.open = true;
+      // Une ligne de registre visée (#r-…) est centrée et surlignée, pour qu'on la retrouve
+      // dans un tableau de vingt lignes.
+      const ligne = cible.closest("tr");
+      document.querySelectorAll("tr.ligne-visee").forEach(tr => tr.classList.remove("ligne-visee"));
+      if (ligne) {
+        ligne.classList.add("ligne-visee");
+        ligne.scrollIntoView({ block: "center" });
+      } else {
+        cible.scrollIntoView();
+      }
+    }
+  };
+  ouvrir(decodeURIComponent(location.hash.slice(1)));
+  window.addEventListener("hashchange", () => ouvrir(decodeURIComponent(location.hash.slice(1))));
+  document.addEventListener("click", (e) => {
+    const a = e.target.closest('a[href^="#"]');
+    if (a) ouvrir(decodeURIComponent(a.getAttribute("href").slice(1)));
+  });
+  window.addEventListener("beforeprint", () => blocs.forEach(d => { d.open = true; }));
+});
+</script>
+
+<script>
+// Renvois homogènes : une seule façon d'interagir pour tout ce qui, dans la phrase, renvoie
+// ailleurs — texte de loi (`#r-…`, ligne d'une chronologie), notion du glossaire (`#g-…`),
+// section, tableau ou figure (`a.quarto-xref`), référence bibliographique.
+//   1. le mot porte un soulignement pointillé (classe `renvoi-infobulle`, legendes.scss) ;
+//   2. au survol et au focus clavier, une infobulle donne l'essentiel ;
+//   3. l'infobulle est interactive : son pied porte un lien « Voir… » ; le clic sur le mot
+//      mène au même endroit ;
+//   4. tout saut DANS la page fait paraître un bouton « Revenir au texte » ; Échap et le
+//      bouton « précédent » du navigateur ramènent au même point.
+// Les infobulles des lois et des notions sont construites ici, avec la configuration que
+// Quarto donne aux siennes (thème « quarto ») ; celles des renvois et des citations restent
+// celles de Quarto, complétées d'une étiquette et d'un pied. Sans tippy, le mot reçoit un
+// attribut `title` ; sans la ligne de registre ou sans les données du glossaire
+// (`_glossaire.infobulles.html`, engendré par scripts/build_glossary.py), rien ne se passe.
+document.addEventListener("DOMContentLoaded", () => {
+  const principal = document.querySelector("main") || document.body;
+  const ar = document.documentElement.dir === "rtl" || document.documentElement.lang === "ar";
+  const L = ar ? {
+    loi: "نص قانوني", notion: "المعجم", tbl: "جدول", fig: "شكل", sec: "قسم", ref: "مرجع",
+    voirLoi: "انظر في التسلسل الزمني", voirNotion: "انظر في المعجم", voirTbl: "انظر الجدول",
+    voirFig: "انظر الشكل", voirSec: "انظر القسم", voirRef: "انظر المرجع", voir: "انظر",
+    source: "المصدر", retour: "↪ العودة إلى النص", fleche: " ←", deux: " : ",
+  } : {
+    loi: "Texte de loi", notion: "Glossaire", tbl: "Tableau", fig: "Figure", sec: "Section",
+    ref: "Référence", voirLoi: "Voir dans la chronologie", voirNotion: "Voir au glossaire",
+    voirTbl: "Voir le tableau", voirFig: "Voir la figure", voirSec: "Voir la section",
+    voirRef: "Voir la référence", voir: "Voir", source: "Source",
+    retour: "↩ Revenir au texte", fleche: " →", deux: " : ",
+  };
+
+  // ── Petits outils ─────────────────────────────────────────────────────────────────
+  const el = (balise, classe, texte) => {
+    const e = document.createElement(balise);
+    if (classe) e.className = classe;
+    if (texte) e.textContent = texte;
+    return e;
+  };
+  // Coupe à la fin d'un mot, sans jamais rendre plus de `n` caractères.
+  const abreger = (texte, n) => {
+    const t = (texte || "").replace(/\s+/g, " ").trim();
+    if (t.length <= n) return t;
+    const coupe = t.slice(0, n);
+    return coupe.slice(0, Math.max(coupe.lastIndexOf(" "), n - 40)).replace(/[\s,;:(«—–-]+$/, "") + "…";
+  };
+  // Un contenu cloné ne doit garder aucun `id` : l'infobulle est insérée près du mot, donc
+  // AVANT la cible dans la page, et `getElementById` rendrait la copie au lieu de l'original.
+  const sansIds = (noeud) => {
+    noeud.querySelectorAll("[id]").forEach(e => e.removeAttribute("id"));
+    noeud.querySelectorAll(".renvoi-infobulle").forEach(e => e.classList.remove("renvoi-infobulle"));
+    return noeud;
+  };
+  const pied = (href, libelle) => {
+    const p = el("div", "infobulle-pied");
+    const a = el("a", "", libelle + L.fleche);
+    a.setAttribute("href", href);
+    p.appendChild(a);
+    return p;
+  };
+  const cibleDe = (a) => {
+    const href = a.getAttribute("href") || "";
+    if (!href.startsWith("#") || href.length < 2) return null;
+    try { return document.getElementById(decodeURIComponent(href.slice(1))); } catch { return null; }
+  };
+
+  // ── Contenu des infobulles ────────────────────────────────────────────────────────
+  // Texte de loi : la ligne du registre visée — sa date (cellule de l'ancre), sa référence
+  // complète telle que rendue (première cellule qui porte une citation), et le changement
+  // (dernière cellule), abrégé.
+  const contenuLoi = (a) => {
+    const cible = cibleDe(a);
+    const ligne = cible && cible.closest("tr");
+    if (!ligne) return null;
+    const cellules = [...ligne.children];
+    const cDate = cible.closest("td, th");
+    const cRef = cellules.find(c => c.querySelector(".citation")) || null;
+    const cFin = cellules[cellules.length - 1];
+    const entetes = [...(ligne.closest("table")?.querySelectorAll("thead th") || [])];
+    const boite = el("div", "infobulle infobulle-loi");
+    boite.appendChild(el("div", "infobulle-famille", L.loi));
+    if (cRef) {
+      const titre = el("div", "infobulle-titre");
+      titre.innerHTML = cRef.innerHTML;
+      boite.appendChild(sansIds(titre));
+    }
+    if (cDate && cDate !== cRef) {
+      const entete = entetes[cellules.indexOf(cDate)]?.textContent.trim();
+      boite.appendChild(el("div", "infobulle-meta",
+        (entete ? entete + L.deux : "") + cDate.textContent.trim()));
+    }
+    if (cFin && cFin !== cRef && cFin !== cDate) {
+      boite.appendChild(el("div", "infobulle-corps", abreger(cFin.textContent, 260)));
+    }
+    boite.appendChild(pied(a.getAttribute("href"), L.voirLoi));
+    return boite;
+  };
+
+  // Notion du glossaire : terme, équivalent dans l'autre langue, définition abrégée, source.
+  let notions = {};
+  try {
+    const bloc = document.getElementById("glossaire-infobulles");
+    if (bloc) notions = JSON.parse(bloc.textContent) || {};
+  } catch { notions = {}; }
+  const notionDe = (a) => {
+    const m = (a.getAttribute("href") || "").match(/#g-([a-z0-9-]+)$/);
+    return m ? notions[m[1]] : undefined;
+  };
+  const contenuNotion = (a) => {
+    const n = notionDe(a);
+    if (!n) return null;
+    const boite = el("div", "infobulle infobulle-notion");
+    boite.appendChild(el("div", "infobulle-famille", L.notion));
+    const titre = el("div", "infobulle-titre", n.acronyme ? `${n.terme} (${n.acronyme})` : n.terme);
+    boite.appendChild(titre);
+    if (n.autre) {
+      const autre = el("div", "infobulle-meta infobulle-autre", n.autre);
+      autre.setAttribute("lang", ar ? "fr" : "ar");
+      autre.setAttribute("dir", ar ? "ltr" : "rtl");
+      boite.appendChild(autre);
+    }
+    if (n.definition) boite.appendChild(el("div", "infobulle-corps", abreger(n.definition, 340)));
+    if (n.source) boite.appendChild(el("div", "infobulle-source", L.source + L.deux + n.source));
+    boite.appendChild(pied(a.getAttribute("href"), L.voirNotion));
+    return boite;
+  };
+
+  // ── Pose des infobulles ───────────────────────────────────────────────────────────
+  // Même configuration que les infobulles de Quarto (fonction `tippyHover` de la page), au
+  // placement près : popper lit « start » comme « gauche », d'où « end » en arabe.
+  const placement = ar ? "bottom-end" : "bottom-start";
+  const armes = new WeakSet();  // écrans tactiles : liens dont l'infobulle vient d'être ouverte
+  const marquer = (a, famille) => {
+    a.classList.add("renvoi-infobulle");
+    a.dataset.famille = famille;
+  };
+  const poser = (a, famille, construire) => {
+    if (a._tippy) return;
+    marquer(a, famille);
+    if (!window.tippy) {
+      // Repli sans tippy : l'essentiel en infobulle native du navigateur.
+      const c = construire(a);
+      if (c) {
+        c.querySelector(".infobulle-pied")?.remove();
+        a.setAttribute("title", [...c.children].map(e => e.textContent.trim()).filter(Boolean).join(" — "));
+      }
+      return;
+    }
+    window.tippy(a, {
+      allowHTML: true, maxWidth: 500, delay: 100, arrow: false, interactive: true,
+      interactiveBorder: 10, theme: "quarto", placement,
+      appendTo: (r) => r.parentElement,
+      content: "",
+      onCreate: (i) => { i.popper.dataset.famille = famille; },
+      // Le contenu n'est construit qu'à la première ouverture : une page porte des centaines
+      // de liens de glossaire.
+      onShow: (i) => {
+        if (i._construit) return;
+        const c = construire(a);
+        if (!c) return false;
+        i.setContent(c);
+        i._construit = true;
+      },
+      onHidden: () => armes.delete(a),
+    });
+  };
+  const dansLeTexte = (a) => !a.classList.contains("anchorjs-link") && !a.closest("nav, .tippy-box");
+  principal.querySelectorAll('a[href^="#r-"]').forEach(a => {
+    if (dansLeTexte(a) && cibleDe(a)?.closest("tr")) poser(a, "loi", contenuLoi);
+  });
+  principal.querySelectorAll('a[href*="#g-"]').forEach(a => {
+    // Le lien de bascule vers l'autre langue (« ../../ar/… ») n'est pas un renvoi de notion.
+    if (dansLeTexte(a) && !a.getAttribute("href").startsWith("../") && notionDe(a)) {
+      poser(a, "notion", contenuNotion);
+    }
+  });
+
+  // Colonne de textes des tableaux ENGENDRÉS (bloc `.tableau-engendre`, posé par
+  // le script de tableaux du pays) : la colonne dont l'en-tête est exactement « Texte » ou
+  // « النصّ » est masquée, et son contenu rendu — citations résolues, liens compris — passe
+  // dans une infobulle « Texte de loi » portée par la première cellule non vide de la ligne,
+  // rendue focalisable. Une cellule de textes vide ou réduite à « — » ne pose aucun signal.
+  // Sans ce script, à l'impression et en PDF, la colonne reste visible. Pour les lecteurs
+  // d'écran, la référence est reprise en texte masqué à la suite de la cellule porteuse.
+  const ENTETES_TEXTES = ["Texte", "النصّ"];
+  const propre = (c) => c.textContent.replace(/\s+/g, " ").trim();
+  document.querySelectorAll(".tableau-engendre table").forEach(table => {
+    const entetes = [...table.querySelectorAll("thead tr:first-child > th")];
+    const k = entetes.findIndex(th => ENTETES_TEXTES.includes(propre(th)));
+    // Rien à faire sans colonne de textes, ni si elle est la seule ou la première utile.
+    if (k < 0 || entetes.length < 2) return;
+    // Une cellule fusionnée décalerait les colonnes : on laisse alors le tableau tel quel.
+    const lignes = [...table.querySelectorAll("tbody > tr")];
+    if ([...table.querySelectorAll("th, td")].some(c => c.colSpan > 1 || c.rowSpan > 1)) return;
+    if (lignes.some(tr => tr.cells.length !== entetes.length)) return;
+    const libelle = propre(entetes[k]);
+    lignes.forEach(tr => {
+      const source = tr.cells[k];
+      const texte = propre(source);
+      if (!texte || /^[—–-]$/.test(texte)) return;
+      const porteuse = [...tr.cells].find((c, i) => i !== k && propre(c) && !/^[—–-]$/.test(propre(c)));
+      if (!porteuse) return;
+      // Le contenu de la cellule porteuse est enveloppé (hors bascule d'arborescence) : le
+      // soulignement et l'infobulle s'attachent au texte, non à toute la case.
+      const mot = el("span");
+      mot.tabIndex = 0;
+      [...porteuse.childNodes].filter(n => !(n.classList && n.classList.contains("bascule")))
+        .forEach(n => mot.appendChild(n));
+      porteuse.appendChild(mot);
+      const lu = el("span", "visually-hidden", ` (${libelle}${L.deux}${texte})`);
+      porteuse.appendChild(lu);
+      poser(mot, "loi", () => {
+        const boite = el("div", "infobulle infobulle-loi");
+        boite.appendChild(el("div", "infobulle-famille", L.loi));
+        const titre = el("div", "infobulle-titre");
+        titre.innerHTML = source.innerHTML;
+        boite.appendChild(sansIds(titre));
+        return boite;
+      });
+    });
+    table.classList.add("colonne-textes-reportee");
+    [entetes[k], ...lignes.map(tr => tr.cells[k])].forEach(c => c.classList.add("colonne-textes"));
+    const cols = table.querySelectorAll("colgroup > col");
+    if (cols.length === entetes.length) cols[k].classList.add("colonne-textes");
+  });
+
+  // Infobulles de Quarto (renvois et citations) : posées par un script qui s'exécute APRÈS
+  // celui-ci, d'où le report. On ne touche ni à leur contenu ni à leur déclenchement : à
+  // l'ouverture, on leur ajoute l'étiquette de famille et le pied « Voir… », et l'on retire
+  // les `id` du contenu cloné. Un renvoi vers un AUTRE chapitre est lu par `fetch()`, refusé
+  // en `file://` : son infobulle se réduit alors à l'étiquette et au pied.
+  const habiller = (a, famille, etiquette, voir) => {
+    marquer(a, famille);
+    const i = a._tippy;
+    if (!i) return;
+    i.popper.dataset.famille = famille;
+    i.setProps({
+      placement,
+      onMount: (inst) => {
+        const contenu = inst.popper.querySelector(".tippy-content");
+        if (!contenu || contenu.querySelector(":scope > .infobulle-pied")) return;
+        // Renvoi vers un élément d'un AUTRE chapitre : Quarto ne sait pas en extraire la
+        // cible (il rend le début du chapitre, ou rien en `file://`). On s'en tient au nom
+        // du renvoi et au lien.
+        const href = a.getAttribute("href") || "";
+        if (!href.startsWith("#") && href.includes("#")) {
+          contenu.replaceChildren(el("div", "infobulle-titre", a.textContent.trim()));
+        }
+        sansIds(contenu);
+        contenu.classList.add("infobulle", "infobulle-native");
+        contenu.prepend(el("div", "infobulle-famille", etiquette));
+        contenu.appendChild(pied(a.getAttribute("href"), voir));
+      },
+      onHidden: () => armes.delete(a),
+    });
+  };
+  setTimeout(() => {
+    principal.querySelectorAll("a.quarto-xref").forEach(a => {
+      if (!dansLeTexte(a)) return;
+      const m = (a.getAttribute("href") || "").match(/#(tbl|fig|sec)-/);
+      const sorte = m ? m[1] : "sec";
+      habiller(a, "renvoi", L[sorte], L["voir" + sorte[0].toUpperCase() + sorte.slice(1)]);
+    });
+    principal.querySelectorAll('a[role="doc-biblioref"]').forEach(a => {
+      if (dansLeTexte(a)) habiller(a, "reference", L.ref, L.voirRef);
+    });
+  }, 0);
+
+  // ── Écrans tactiles ───────────────────────────────────────────────────────────────
+  // Le premier toucher ouvre l'infobulle sans suivre le lien ; le lien du pied, ou un second
+  // toucher sur le mot, mène à la cible. En phase de capture, pour précéder les autres écoutes.
+  let tactile = false;
+  document.addEventListener("pointerdown", (e) => { tactile = e.pointerType === "touch"; }, true);
+  document.addEventListener("click", (e) => {
+    if (!tactile || !e.target.closest) return;
+    const a = e.target.closest("a.renvoi-infobulle");
+    if (!a || !a._tippy || armes.has(a)) return;
+    e.preventDefault();
+    e.stopImmediatePropagation();
+    armes.add(a);
+    a._tippy.show();
+  }, true);
+
+  // ── Aller et revenir ──────────────────────────────────────────────────────────────
+  // Un clic sur un lien qui mène ailleurs DANS la page (ligne de registre, tableau, figure,
+  // section, référence, note) mémorise le mot d'où l'on part et sa hauteur à l'écran. Le
+  // retour passe toujours par l'historique : le bouton et Échap appellent `history.back()`,
+  // de sorte que le bouton « précédent » du navigateur fait exactement la même chose.
+  const pile = [];
+  const bouton = el("button", "retour-au-texte", L.retour);
+  bouton.type = "button";
+  bouton.hidden = true;
+  document.body.appendChild(bouton);
+  const revenir = () => { if (pile.length) history.back(); };
+  bouton.addEventListener("click", revenir);
+  document.addEventListener("keydown", (e) => {
+    if (e.key !== "Escape") return;
+    // Échap dans un champ de saisie (la recherche du livre) garde son sens habituel.
+    if (e.target.closest && e.target.closest("input, textarea, select, [contenteditable], #quarto-search, .aa-Panel")) return;
+    if (window.tippy?.hideAll) window.tippy.hideAll({ duration: 0 });
+    if (!bouton.hidden) revenir();
+  });
+  document.addEventListener("click", (e) => {
+    if (e.defaultPrevented || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+    const a = e.target.closest && e.target.closest('a[href^="#"]');
+    if (!a || !principal.contains(a) || a.closest("nav")) return;
+    if (a.classList.contains("anchorjs-link") || a.getAttribute("role") === "doc-backlink") return;
+    if (!cibleDe(a)) return;
+    // Un lien cliqué dans une infobulle : on part du mot qui la porte.
+    const racine = a.closest("[data-tippy-root]");
+    const origine = (racine && racine._tippy && racine._tippy.reference) || a;
+    if (racine && racine._tippy) racine._tippy.hide();
+    history.replaceState({ ...(history.state || {}), precisRetour: pile.length }, "");
+    pile.push({ el: origine, haut: origine.getBoundingClientRect().top });
+    // Même adresse qu'à l'instant (second clic sur le même lien) : le navigateur n'empilerait
+    // rien, et « précédent » quitterait la page.
+    if (location.hash === a.getAttribute("href")) history.pushState(null, "", location.hash);
+    bouton.hidden = false;
+  }, true);  // en capture : la hauteur se mesure AVANT que les autres écoutes ne fassent défiler
+  window.addEventListener("popstate", (e) => {
+    const n = e.state && e.state.precisRetour;
+    if (!Number.isInteger(n) || !pile[n]) return;
+    const depart = pile[n];
+    pile.length = n;
+    bouton.hidden = pile.length === 0;
+    document.querySelectorAll("tr.ligne-visee").forEach(tr => tr.classList.remove("ligne-visee"));
+    // Deux passes : le navigateur restaure lui-même un défilement, avant ou après l'événement
+    // selon les moteurs, et le dépliage d'une chronologie a pu déplacer le texte.
+    const recaler = () => {
+      window.scrollTo(window.scrollX, window.scrollY + depart.el.getBoundingClientRect().top - depart.haut);
+    };
+    recaler();
+    requestAnimationFrame(recaler);
+    setTimeout(() => {
+      recaler();
+      // Le focus revient au mot sans rouvrir son infobulle.
+      const bulle = depart.el._tippy;
+      if (bulle) bulle.disable();
+      depart.el.focus({ preventScroll: true });
+      if (bulle) setTimeout(() => bulle.enable(), 0);
+      depart.el.classList.add("retour-origine");
+      setTimeout(() => depart.el.classList.remove("retour-origine"), 1800);
+    }, 60);
+  });
+});
+</script>
+
+<script>
+// Retrouver ce qu'on cherche dans les blocs repliés. Un paramètre de la législation rangé dans
+// un détail replié doit rester trouvable sans savoir où il est :
+//  1. un bouton « Tout déplier » en tête de page ouvre d'un geste tous les blocs repliés — la
+//     recherche du navigateur (Ctrl+F) ne voit pas, selon le navigateur, un bloc fermé ;
+//  2. en arrivant par la recherche du livre (adresse en ?q=…), les blocs qui contiennent le mot
+//     cherché s'ouvrent d'eux-mêmes ;
+//  3. la recherche du navigateur elle-même ouvre les blocs là où elle le sait (événement
+//     `beforematch`), et Ctrl+F déplie tout là où elle ne le sait pas.
+// L'adresse est lue tout de suite : la recherche du livre retire `?q=…` au chargement.
+const motCherche = (new URLSearchParams(location.search).get("q") || "").trim().toLocaleLowerCase();
+document.addEventListener("DOMContentLoaded", () => {
+  // Les <details> sont créés par les scripts précédents sur ce même événement : on passe après.
+  setTimeout(() => {
+    const blocs = [...document.querySelectorAll("details.chronologie-repliable")];
+    if (!blocs.length) return;
+    const ar = document.documentElement.dir === "rtl" || document.documentElement.lang === "ar";
+    const libelles = ar
+      ? { ouvrir: `فتح كلّ التفاصيل (${blocs.length})`, fermer: "طيّ كلّ التفاصيل" }
+      : { ouvrir: `Tout déplier (${blocs.length} blocs de détail)`, fermer: "Tout replier" };
+    const bouton = document.createElement("button");
+    bouton.type = "button";
+    bouton.className = "tout-deplier";
+    const etat = () => blocs.every(d => d.open);
+    const peindre = () => { bouton.textContent = etat() ? libelles.fermer : libelles.ouvrir; };
+    bouton.addEventListener("click", () => {
+      const ouvrir = !etat();
+      blocs.forEach(d => { d.open = ouvrir; });
+      peindre();
+    });
+    blocs.forEach(d => d.addEventListener("toggle", peindre));
+    peindre();
+    const titre = document.querySelector("main header, main h1");
+    if (titre) titre.insertAdjacentElement("afterend", bouton);
+
+    // 2. Arrivée par la recherche du livre : Quarto surligne les occurrences dans des <mark>.
+    // Le mot cherché est aussi lu dans l'adresse : hors ligne, la recherche du livre ne
+    // surligne rien, et le bloc doit s'ouvrir quand même.
+    const cherche = motCherche;
+    const parRecherche = () => {
+      blocs.forEach(d => {
+        if (d.querySelector("mark") || (cherche && d.textContent.toLocaleLowerCase().includes(cherche))) d.open = true;
+      });
+      peindre();
+    };
+    if (cherche) {
+      parRecherche();
+      setTimeout(parRecherche, 600);
+    }
+
+    // 3. Recherche du navigateur.
+    blocs.forEach(d => d.addEventListener("beforematch", () => { d.open = true; }));
+    document.addEventListener("keydown", (e) => {
+      if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "f" && !etat()) {
+        blocs.forEach(d => { d.open = true; });
+        peindre();
+      }
+    });
+  }, 0);
+});
+</script>
+
+<script>
+// Retour à l'accueil du précis : le lien du pied de page est loin quand la page est longue.
+// Un bouton « maison » rejoint les outils de l'en-tête de la barre latérale (la clé `tools`
+// de Quarto n'y produit rien pour un livre).
+document.addEventListener("DOMContentLoaded", () => {
+  const outils = document.querySelector(".sidebar-tools-main");
+  if (!outils || outils.querySelector(".lien-accueil-precis")) return;
+  const titre = document.documentElement.lang === "ar" ? "الصفحة الرئيسية" : "Accueil du précis";
+  const lien = document.createElement("a");
+  lien.href = "../index.html";
+  lien.title = titre;
+  lien.className = "quarto-navigation-tool px-1 lien-accueil-precis";
+  lien.setAttribute("aria-label", titre);
+  lien.innerHTML = '<i class="bi bi-house"></i>';
+  outils.insertBefore(lien, outils.firstChild);
+});
 </script>
 <script id="quarto-html-after-body" type="application/javascript">
 window.document.addEventListener("DOMContentLoaded", function (event) {

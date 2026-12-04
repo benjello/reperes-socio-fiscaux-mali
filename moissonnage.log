@@ -37,3 +37,1424 @@ Traceback (most recent call last):
     ^
 sqlite3.OperationalError: database is locked
 [2026-12-02 13:35:44] sonder : échec (essai 2/12) — reprise dans 120s
+sondé 1500 URL ; corpus connu : 1240 fascicules, 1395.1 Mo
+[2026-12-02 14:57:03] sonder : OK
+[1/1238] https://sgg-mali.ml/JO/1997/mali-jo-1997-01.pdf -> /home/benjello/projets/jo-mali/1997/mali-jo-1997-01.pdf
+[2/1238] https://sgg-mali.ml/JO/1997/mali-jo-1997-02.pdf -> /home/benjello/projets/jo-mali/1997/mali-jo-1997-02.pdf
+[3/1238] https://sgg-mali.ml/JO/1997/mali-jo-1997-03.pdf -> /home/benjello/projets/jo-mali/1997/mali-jo-1997-03.pdf
+[4/1238] https://sgg-mali.ml/JO/1997/mali-jo-1997-04.pdf -> /home/benjello/projets/jo-mali/1997/mali-jo-1997-04.pdf
+[5/1238] https://sgg-mali.ml/JO/1997/mali-jo-1997-05.pdf -> /home/benjello/projets/jo-mali/1997/mali-jo-1997-05.pdf
+[6/1238] https://sgg-mali.ml/JO/1997/mali-jo-1997-06.pdf -> /home/benjello/projets/jo-mali/1997/mali-jo-1997-06.pdf
+[7/1238] https://sgg-mali.ml/JO/1997/mali-jo-1997-07.pdf -> /home/benjello/projets/jo-mali/1997/mali-jo-1997-07.pdf
+[8/1238] https://sgg-mali.ml/JO/1997/mali-jo-1997-08.pdf -> /home/benjello/projets/jo-mali/1997/mali-jo-1997-08.pdf
+[9/1238] https://sgg-mali.ml/JO/1997/mali-jo-1997-09.pdf -> /home/benjello/projets/jo-mali/1997/mali-jo-1997-09.pdf
+[10/1238] https://sgg-mali.ml/JO/1997/mali-jo-1997-10.pdf -> /home/benjello/projets/jo-mali/1997/mali-jo-1997-10.pdf
+[11/1238] https://sgg-mali.ml/JO/1997/mali-jo-1997-11.pdf -> /home/benjello/projets/jo-mali/1997/mali-jo-1997-11.pdf
+[12/1238] https://sgg-mali.ml/JO/1997/mali-jo-1997-12.pdf -> /home/benjello/projets/jo-mali/1997/mali-jo-1997-12.pdf
+[13/1238] https://sgg-mali.ml/JO/1997/mali-jo-1997-13.pdf -> /home/benjello/projets/jo-mali/1997/mali-jo-1997-13.pdf
+[14/1238] https://sgg-mali.ml/JO/1997/mali-jo-1997-14.pdf -> /home/benjello/projets/jo-mali/1997/mali-jo-1997-14.pdf
+[15/1238] https://sgg-mali.ml/JO/1997/mali-jo-1997-15.pdf -> /home/benjello/projets/jo-mali/1997/mali-jo-1997-15.pdf
+[16/1238] https://sgg-mali.ml/JO/1997/mali-jo-1997-16.pdf -> /home/benjello/projets/jo-mali/1997/mali-jo-1997-16.pdf
+[17/1238] https://sgg-mali.ml/JO/1997/mali-jo-1997-17.pdf -> /home/benjello/projets/jo-mali/1997/mali-jo-1997-17.pdf
+[18/1238] https://sgg-mali.ml/JO/1997/mali-jo-1997-18.pdf -> /home/benjello/projets/jo-mali/1997/mali-jo-1997-18.pdf
+[19/1238] https://sgg-mali.ml/JO/1997/mali-jo-1997-19.pdf -> /home/benjello/projets/jo-mali/1997/mali-jo-1997-19.pdf
+[20/1238] https://sgg-mali.ml/JO/1997/mali-jo-1997-20.pdf -> /home/benjello/projets/jo-mali/1997/mali-jo-1997-20.pdf
+[21/1238] https://sgg-mali.ml/JO/1997/mali-jo-1997-21.pdf -> /home/benjello/projets/jo-mali/1997/mali-jo-1997-21.pdf
+[22/1238] https://sgg-mali.ml/JO/1997/mali-jo-1997-22.pdf -> /home/benjello/projets/jo-mali/1997/mali-jo-1997-22.pdf
+[23/1238] https://sgg-mali.ml/JO/1997/mali-jo-1997-23.pdf -> /home/benjello/projets/jo-mali/1997/mali-jo-1997-23.pdf
+[24/1238] https://sgg-mali.ml/JO/1997/mali-jo-1997-24.pdf -> /home/benjello/projets/jo-mali/1997/mali-jo-1997-24.pdf
+[25/1238] https://sgg-mali.ml/JO/1998/mali-jo-1998-01.pdf -> /home/benjello/projets/jo-mali/1998/mali-jo-1998-01.pdf
+[26/1238] https://sgg-mali.ml/JO/1998/mali-jo-1998-02.pdf -> /home/benjello/projets/jo-mali/1998/mali-jo-1998-02.pdf
+[27/1238] https://sgg-mali.ml/JO/1998/mali-jo-1998-03.pdf -> /home/benjello/projets/jo-mali/1998/mali-jo-1998-03.pdf
+[28/1238] https://sgg-mali.ml/JO/1998/mali-jo-1998-04.pdf -> /home/benjello/projets/jo-mali/1998/mali-jo-1998-04.pdf
+[29/1238] https://sgg-mali.ml/JO/1998/mali-jo-1998-05.pdf -> /home/benjello/projets/jo-mali/1998/mali-jo-1998-05.pdf
+[30/1238] https://sgg-mali.ml/JO/1998/mali-jo-1998-06.pdf -> /home/benjello/projets/jo-mali/1998/mali-jo-1998-06.pdf
+[31/1238] https://sgg-mali.ml/JO/1998/mali-jo-1998-07.pdf -> /home/benjello/projets/jo-mali/1998/mali-jo-1998-07.pdf
+[32/1238] https://sgg-mali.ml/JO/1998/mali-jo-1998-08.pdf -> /home/benjello/projets/jo-mali/1998/mali-jo-1998-08.pdf
+[33/1238] https://sgg-mali.ml/JO/1998/mali-jo-1998-09.pdf -> /home/benjello/projets/jo-mali/1998/mali-jo-1998-09.pdf
+[34/1238] https://sgg-mali.ml/JO/1998/mali-jo-1998-10.pdf -> /home/benjello/projets/jo-mali/1998/mali-jo-1998-10.pdf
+[35/1238] https://sgg-mali.ml/JO/1998/mali-jo-1998-11.pdf -> /home/benjello/projets/jo-mali/1998/mali-jo-1998-11.pdf
+[36/1238] https://sgg-mali.ml/JO/1998/mali-jo-1998-12.pdf -> /home/benjello/projets/jo-mali/1998/mali-jo-1998-12.pdf
+[37/1238] https://sgg-mali.ml/JO/1998/mali-jo-1998-13.pdf -> /home/benjello/projets/jo-mali/1998/mali-jo-1998-13.pdf
+[38/1238] https://sgg-mali.ml/JO/1998/mali-jo-1998-14.pdf -> /home/benjello/projets/jo-mali/1998/mali-jo-1998-14.pdf
+[39/1238] https://sgg-mali.ml/JO/1998/mali-jo-1998-15.pdf -> /home/benjello/projets/jo-mali/1998/mali-jo-1998-15.pdf
+[40/1238] https://sgg-mali.ml/JO/1998/mali-jo-1998-16.pdf -> /home/benjello/projets/jo-mali/1998/mali-jo-1998-16.pdf
+[41/1238] https://sgg-mali.ml/JO/1998/mali-jo-1998-17.pdf -> /home/benjello/projets/jo-mali/1998/mali-jo-1998-17.pdf
+[42/1238] https://sgg-mali.ml/JO/1998/mali-jo-1998-18.pdf -> /home/benjello/projets/jo-mali/1998/mali-jo-1998-18.pdf
+[43/1238] https://sgg-mali.ml/JO/1998/mali-jo-1998-19.pdf -> /home/benjello/projets/jo-mali/1998/mali-jo-1998-19.pdf
+[44/1238] https://sgg-mali.ml/JO/1998/mali-jo-1998-20.pdf -> /home/benjello/projets/jo-mali/1998/mali-jo-1998-20.pdf
+[45/1238] https://sgg-mali.ml/JO/1998/mali-jo-1998-21.pdf -> /home/benjello/projets/jo-mali/1998/mali-jo-1998-21.pdf
+[46/1238] https://sgg-mali.ml/JO/1998/mali-jo-1998-22.pdf -> /home/benjello/projets/jo-mali/1998/mali-jo-1998-22.pdf
+[47/1238] https://sgg-mali.ml/JO/1998/mali-jo-1998-23.pdf -> /home/benjello/projets/jo-mali/1998/mali-jo-1998-23.pdf
+[48/1238] https://sgg-mali.ml/JO/1998/mali-jo-1998-24.pdf -> /home/benjello/projets/jo-mali/1998/mali-jo-1998-24.pdf
+[49/1238] https://sgg-mali.ml/JO/1999/mali-jo-1999-01.pdf -> /home/benjello/projets/jo-mali/1999/mali-jo-1999-01.pdf
+[50/1238] https://sgg-mali.ml/JO/1999/mali-jo-1999-02.pdf -> /home/benjello/projets/jo-mali/1999/mali-jo-1999-02.pdf
+[51/1238] https://sgg-mali.ml/JO/1999/mali-jo-1999-03.pdf -> /home/benjello/projets/jo-mali/1999/mali-jo-1999-03.pdf
+[52/1238] https://sgg-mali.ml/JO/1999/mali-jo-1999-04.pdf -> /home/benjello/projets/jo-mali/1999/mali-jo-1999-04.pdf
+[53/1238] https://sgg-mali.ml/JO/1999/mali-jo-1999-05.pdf -> /home/benjello/projets/jo-mali/1999/mali-jo-1999-05.pdf
+[54/1238] https://sgg-mali.ml/JO/1999/mali-jo-1999-06.pdf -> /home/benjello/projets/jo-mali/1999/mali-jo-1999-06.pdf
+[55/1238] https://sgg-mali.ml/JO/1999/mali-jo-1999-07.pdf -> /home/benjello/projets/jo-mali/1999/mali-jo-1999-07.pdf
+[56/1238] https://sgg-mali.ml/JO/1999/mali-jo-1999-08.pdf -> /home/benjello/projets/jo-mali/1999/mali-jo-1999-08.pdf
+[57/1238] https://sgg-mali.ml/JO/1999/mali-jo-1999-09.pdf -> /home/benjello/projets/jo-mali/1999/mali-jo-1999-09.pdf
+[58/1238] https://sgg-mali.ml/JO/1999/mali-jo-1999-10.pdf -> /home/benjello/projets/jo-mali/1999/mali-jo-1999-10.pdf
+[59/1238] https://sgg-mali.ml/JO/1999/mali-jo-1999-11.pdf -> /home/benjello/projets/jo-mali/1999/mali-jo-1999-11.pdf
+[60/1238] https://sgg-mali.ml/JO/1999/mali-jo-1999-12.pdf -> /home/benjello/projets/jo-mali/1999/mali-jo-1999-12.pdf
+[61/1238] https://sgg-mali.ml/JO/1999/mali-jo-1999-13.pdf -> /home/benjello/projets/jo-mali/1999/mali-jo-1999-13.pdf
+[62/1238] https://sgg-mali.ml/JO/1999/mali-jo-1999-14.pdf -> /home/benjello/projets/jo-mali/1999/mali-jo-1999-14.pdf
+[63/1238] https://sgg-mali.ml/JO/1999/mali-jo-1999-15.pdf -> /home/benjello/projets/jo-mali/1999/mali-jo-1999-15.pdf
+[64/1238] https://sgg-mali.ml/JO/1999/mali-jo-1999-16.pdf -> /home/benjello/projets/jo-mali/1999/mali-jo-1999-16.pdf
+[65/1238] https://sgg-mali.ml/JO/1999/mali-jo-1999-17.pdf -> /home/benjello/projets/jo-mali/1999/mali-jo-1999-17.pdf
+[66/1238] https://sgg-mali.ml/JO/1999/mali-jo-1999-18.pdf -> /home/benjello/projets/jo-mali/1999/mali-jo-1999-18.pdf
+[67/1238] https://sgg-mali.ml/JO/1999/mali-jo-1999-19.pdf -> /home/benjello/projets/jo-mali/1999/mali-jo-1999-19.pdf
+[68/1238] https://sgg-mali.ml/JO/1999/mali-jo-1999-20.pdf -> /home/benjello/projets/jo-mali/1999/mali-jo-1999-20.pdf
+[69/1238] https://sgg-mali.ml/JO/1999/mali-jo-1999-21.pdf -> /home/benjello/projets/jo-mali/1999/mali-jo-1999-21.pdf
+[70/1238] https://sgg-mali.ml/JO/1999/mali-jo-1999-22.pdf -> /home/benjello/projets/jo-mali/1999/mali-jo-1999-22.pdf
+[71/1238] https://sgg-mali.ml/JO/1999/mali-jo-1999-23.pdf -> /home/benjello/projets/jo-mali/1999/mali-jo-1999-23.pdf
+[72/1238] https://sgg-mali.ml/JO/1999/mali-jo-1999-24.pdf -> /home/benjello/projets/jo-mali/1999/mali-jo-1999-24.pdf
+[73/1238] https://sgg-mali.ml/JO/1999/mali-jo-1999-25.pdf -> /home/benjello/projets/jo-mali/1999/mali-jo-1999-25.pdf
+[74/1238] https://sgg-mali.ml/JO/1999/mali-jo-1999-26.pdf -> /home/benjello/projets/jo-mali/1999/mali-jo-1999-26.pdf
+[75/1238] https://sgg-mali.ml/JO/1999/mali-jo-1999-27.pdf -> /home/benjello/projets/jo-mali/1999/mali-jo-1999-27.pdf
+[76/1238] https://sgg-mali.ml/JO/1999/mali-jo-1999-28.pdf -> /home/benjello/projets/jo-mali/1999/mali-jo-1999-28.pdf
+[77/1238] https://sgg-mali.ml/JO/1999/mali-jo-1999-29.pdf -> /home/benjello/projets/jo-mali/1999/mali-jo-1999-29.pdf
+[78/1238] https://sgg-mali.ml/JO/1999/mali-jo-1999-30.pdf -> /home/benjello/projets/jo-mali/1999/mali-jo-1999-30.pdf
+[79/1238] https://sgg-mali.ml/JO/1999/mali-jo-1999-31.pdf -> /home/benjello/projets/jo-mali/1999/mali-jo-1999-31.pdf
+[80/1238] https://sgg-mali.ml/JO/1999/mali-jo-1999-32.pdf -> /home/benjello/projets/jo-mali/1999/mali-jo-1999-32.pdf
+[81/1238] https://sgg-mali.ml/JO/1999/mali-jo-1999-33.pdf -> /home/benjello/projets/jo-mali/1999/mali-jo-1999-33.pdf
+[82/1238] https://sgg-mali.ml/JO/2000/mali-jo-2000-01.pdf -> /home/benjello/projets/jo-mali/2000/mali-jo-2000-01.pdf
+[83/1238] https://sgg-mali.ml/JO/2000/mali-jo-2000-02.pdf -> /home/benjello/projets/jo-mali/2000/mali-jo-2000-02.pdf
+[84/1238] https://sgg-mali.ml/JO/2000/mali-jo-2000-03.pdf -> /home/benjello/projets/jo-mali/2000/mali-jo-2000-03.pdf
+[85/1238] https://sgg-mali.ml/JO/2000/mali-jo-2000-04.pdf -> /home/benjello/projets/jo-mali/2000/mali-jo-2000-04.pdf
+[86/1238] https://sgg-mali.ml/JO/2000/mali-jo-2000-05.pdf -> /home/benjello/projets/jo-mali/2000/mali-jo-2000-05.pdf
+[87/1238] https://sgg-mali.ml/JO/2000/mali-jo-2000-06.pdf -> /home/benjello/projets/jo-mali/2000/mali-jo-2000-06.pdf
+[88/1238] https://sgg-mali.ml/JO/2000/mali-jo-2000-07.pdf -> /home/benjello/projets/jo-mali/2000/mali-jo-2000-07.pdf
+[89/1238] https://sgg-mali.ml/JO/2000/mali-jo-2000-08.pdf -> /home/benjello/projets/jo-mali/2000/mali-jo-2000-08.pdf
+[90/1238] https://sgg-mali.ml/JO/2000/mali-jo-2000-09.pdf -> /home/benjello/projets/jo-mali/2000/mali-jo-2000-09.pdf
+[91/1238] https://sgg-mali.ml/JO/2000/mali-jo-2000-10.pdf -> /home/benjello/projets/jo-mali/2000/mali-jo-2000-10.pdf
+[92/1238] https://sgg-mali.ml/JO/2000/mali-jo-2000-11.pdf -> /home/benjello/projets/jo-mali/2000/mali-jo-2000-11.pdf
+[93/1238] https://sgg-mali.ml/JO/2000/mali-jo-2000-12.pdf -> /home/benjello/projets/jo-mali/2000/mali-jo-2000-12.pdf
+[94/1238] https://sgg-mali.ml/JO/2000/mali-jo-2000-13.pdf -> /home/benjello/projets/jo-mali/2000/mali-jo-2000-13.pdf
+[95/1238] https://sgg-mali.ml/JO/2000/mali-jo-2000-14.pdf -> /home/benjello/projets/jo-mali/2000/mali-jo-2000-14.pdf
+[96/1238] https://sgg-mali.ml/JO/2000/mali-jo-2000-15.pdf -> /home/benjello/projets/jo-mali/2000/mali-jo-2000-15.pdf
+[97/1238] https://sgg-mali.ml/JO/2000/mali-jo-2000-16.pdf -> /home/benjello/projets/jo-mali/2000/mali-jo-2000-16.pdf
+[98/1238] https://sgg-mali.ml/JO/2000/mali-jo-2000-17.pdf -> /home/benjello/projets/jo-mali/2000/mali-jo-2000-17.pdf
+[99/1238] https://sgg-mali.ml/JO/2000/mali-jo-2000-18.pdf -> /home/benjello/projets/jo-mali/2000/mali-jo-2000-18.pdf
+[100/1238] https://sgg-mali.ml/JO/2000/mali-jo-2000-19.pdf -> /home/benjello/projets/jo-mali/2000/mali-jo-2000-19.pdf
+[101/1238] https://sgg-mali.ml/JO/2000/mali-jo-2000-20.pdf -> /home/benjello/projets/jo-mali/2000/mali-jo-2000-20.pdf
+[102/1238] https://sgg-mali.ml/JO/2000/mali-jo-2000-21.pdf -> /home/benjello/projets/jo-mali/2000/mali-jo-2000-21.pdf
+[103/1238] https://sgg-mali.ml/JO/2000/mali-jo-2000-22.pdf -> /home/benjello/projets/jo-mali/2000/mali-jo-2000-22.pdf
+[104/1238] https://sgg-mali.ml/JO/2000/mali-jo-2000-23.pdf -> /home/benjello/projets/jo-mali/2000/mali-jo-2000-23.pdf
+[105/1238] https://sgg-mali.ml/JO/2000/mali-jo-2000-24.pdf -> /home/benjello/projets/jo-mali/2000/mali-jo-2000-24.pdf
+[106/1238] https://sgg-mali.ml/JO/2000/mali-jo-2000-25.pdf -> /home/benjello/projets/jo-mali/2000/mali-jo-2000-25.pdf
+[107/1238] https://sgg-mali.ml/JO/2000/mali-jo-2000-26.pdf -> /home/benjello/projets/jo-mali/2000/mali-jo-2000-26.pdf
+[108/1238] https://sgg-mali.ml/JO/2000/mali-jo-2000-27.pdf -> /home/benjello/projets/jo-mali/2000/mali-jo-2000-27.pdf
+[109/1238] https://sgg-mali.ml/JO/2000/mali-jo-2000-28.pdf -> /home/benjello/projets/jo-mali/2000/mali-jo-2000-28.pdf
+[110/1238] https://sgg-mali.ml/JO/2000/mali-jo-2000-29.pdf -> /home/benjello/projets/jo-mali/2000/mali-jo-2000-29.pdf
+[111/1238] https://sgg-mali.ml/JO/2000/mali-jo-2000-30.pdf -> /home/benjello/projets/jo-mali/2000/mali-jo-2000-30.pdf
+[112/1238] https://sgg-mali.ml/JO/2000/mali-jo-2000-31.pdf -> /home/benjello/projets/jo-mali/2000/mali-jo-2000-31.pdf
+[113/1238] https://sgg-mali.ml/JO/2000/mali-jo-2000-32.pdf -> /home/benjello/projets/jo-mali/2000/mali-jo-2000-32.pdf
+[114/1238] https://sgg-mali.ml/JO/2000/mali-jo-2000-33.pdf -> /home/benjello/projets/jo-mali/2000/mali-jo-2000-33.pdf
+[115/1238] https://sgg-mali.ml/JO/2000/mali-jo-2000-34.pdf -> /home/benjello/projets/jo-mali/2000/mali-jo-2000-34.pdf
+[116/1238] https://sgg-mali.ml/JO/2000/mali-jo-2000-35.pdf -> /home/benjello/projets/jo-mali/2000/mali-jo-2000-35.pdf
+[117/1238] https://sgg-mali.ml/JO/2000/mali-jo-2000-36.pdf -> /home/benjello/projets/jo-mali/2000/mali-jo-2000-36.pdf
+[118/1238] https://sgg-mali.ml/JO/2001/mali-jo-2001-01.pdf -> /home/benjello/projets/jo-mali/2001/mali-jo-2001-01.pdf
+[119/1238] https://sgg-mali.ml/JO/2001/mali-jo-2001-02.pdf -> /home/benjello/projets/jo-mali/2001/mali-jo-2001-02.pdf
+[120/1238] https://sgg-mali.ml/JO/2001/mali-jo-2001-03.pdf -> /home/benjello/projets/jo-mali/2001/mali-jo-2001-03.pdf
+[121/1238] https://sgg-mali.ml/JO/2001/mali-jo-2001-04.pdf -> /home/benjello/projets/jo-mali/2001/mali-jo-2001-04.pdf
+[122/1238] https://sgg-mali.ml/JO/2001/mali-jo-2001-05.pdf -> /home/benjello/projets/jo-mali/2001/mali-jo-2001-05.pdf
+[123/1238] https://sgg-mali.ml/JO/2001/mali-jo-2001-06.pdf -> /home/benjello/projets/jo-mali/2001/mali-jo-2001-06.pdf
+[124/1238] https://sgg-mali.ml/JO/2001/mali-jo-2001-07.pdf -> /home/benjello/projets/jo-mali/2001/mali-jo-2001-07.pdf
+[125/1238] https://sgg-mali.ml/JO/2001/mali-jo-2001-08.pdf -> /home/benjello/projets/jo-mali/2001/mali-jo-2001-08.pdf
+[126/1238] https://sgg-mali.ml/JO/2001/mali-jo-2001-09.pdf -> /home/benjello/projets/jo-mali/2001/mali-jo-2001-09.pdf
+[127/1238] https://sgg-mali.ml/JO/2001/mali-jo-2001-10.pdf -> /home/benjello/projets/jo-mali/2001/mali-jo-2001-10.pdf
+[128/1238] https://sgg-mali.ml/JO/2001/mali-jo-2001-11.pdf -> /home/benjello/projets/jo-mali/2001/mali-jo-2001-11.pdf
+[129/1238] https://sgg-mali.ml/JO/2001/mali-jo-2001-12.pdf -> /home/benjello/projets/jo-mali/2001/mali-jo-2001-12.pdf
+[130/1238] https://sgg-mali.ml/JO/2001/mali-jo-2001-13.pdf -> /home/benjello/projets/jo-mali/2001/mali-jo-2001-13.pdf
+[131/1238] https://sgg-mali.ml/JO/2001/mali-jo-2001-14.pdf -> /home/benjello/projets/jo-mali/2001/mali-jo-2001-14.pdf
+[132/1238] https://sgg-mali.ml/JO/2001/mali-jo-2001-15.pdf -> /home/benjello/projets/jo-mali/2001/mali-jo-2001-15.pdf
+[133/1238] https://sgg-mali.ml/JO/2001/mali-jo-2001-16.pdf -> /home/benjello/projets/jo-mali/2001/mali-jo-2001-16.pdf
+[134/1238] https://sgg-mali.ml/JO/2001/mali-jo-2001-17.pdf -> /home/benjello/projets/jo-mali/2001/mali-jo-2001-17.pdf
+[135/1238] https://sgg-mali.ml/JO/2001/mali-jo-2001-18.pdf -> /home/benjello/projets/jo-mali/2001/mali-jo-2001-18.pdf
+[136/1238] https://sgg-mali.ml/JO/2001/mali-jo-2001-19.pdf -> /home/benjello/projets/jo-mali/2001/mali-jo-2001-19.pdf
+[137/1238] https://sgg-mali.ml/JO/2001/mali-jo-2001-20.pdf -> /home/benjello/projets/jo-mali/2001/mali-jo-2001-20.pdf
+[138/1238] https://sgg-mali.ml/JO/2001/mali-jo-2001-21.pdf -> /home/benjello/projets/jo-mali/2001/mali-jo-2001-21.pdf
+[139/1238] https://sgg-mali.ml/JO/2001/mali-jo-2001-22.pdf -> /home/benjello/projets/jo-mali/2001/mali-jo-2001-22.pdf
+[140/1238] https://sgg-mali.ml/JO/2001/mali-jo-2001-23.pdf -> /home/benjello/projets/jo-mali/2001/mali-jo-2001-23.pdf
+[141/1238] https://sgg-mali.ml/JO/2001/mali-jo-2001-24.pdf -> /home/benjello/projets/jo-mali/2001/mali-jo-2001-24.pdf
+[142/1238] https://sgg-mali.ml/JO/2001/mali-jo-2001-25.pdf -> /home/benjello/projets/jo-mali/2001/mali-jo-2001-25.pdf
+[143/1238] https://sgg-mali.ml/JO/2001/mali-jo-2001-26.pdf -> /home/benjello/projets/jo-mali/2001/mali-jo-2001-26.pdf
+[144/1238] https://sgg-mali.ml/JO/2001/mali-jo-2001-27.pdf -> /home/benjello/projets/jo-mali/2001/mali-jo-2001-27.pdf
+[145/1238] https://sgg-mali.ml/JO/2001/mali-jo-2001-28.pdf -> /home/benjello/projets/jo-mali/2001/mali-jo-2001-28.pdf
+[146/1238] https://sgg-mali.ml/JO/2001/mali-jo-2001-29.pdf -> /home/benjello/projets/jo-mali/2001/mali-jo-2001-29.pdf
+[147/1238] https://sgg-mali.ml/JO/2001/mali-jo-2001-30.pdf -> /home/benjello/projets/jo-mali/2001/mali-jo-2001-30.pdf
+[148/1238] https://sgg-mali.ml/JO/2001/mali-jo-2001-31.pdf -> /home/benjello/projets/jo-mali/2001/mali-jo-2001-31.pdf
+[149/1238] https://sgg-mali.ml/JO/2001/mali-jo-2001-32.pdf -> /home/benjello/projets/jo-mali/2001/mali-jo-2001-32.pdf
+[150/1238] https://sgg-mali.ml/JO/2001/mali-jo-2001-33.pdf -> /home/benjello/projets/jo-mali/2001/mali-jo-2001-33.pdf
+[151/1238] https://sgg-mali.ml/JO/2001/mali-jo-2001-34.pdf -> /home/benjello/projets/jo-mali/2001/mali-jo-2001-34.pdf
+[152/1238] https://sgg-mali.ml/JO/2001/mali-jo-2001-35.pdf -> /home/benjello/projets/jo-mali/2001/mali-jo-2001-35.pdf
+[153/1238] https://sgg-mali.ml/JO/2001/mali-jo-2001-36.pdf -> /home/benjello/projets/jo-mali/2001/mali-jo-2001-36.pdf
+[154/1238] https://sgg-mali.ml/JO/2002/mali-jo-2002-01.pdf -> /home/benjello/projets/jo-mali/2002/mali-jo-2002-01.pdf
+[155/1238] https://sgg-mali.ml/JO/2002/mali-jo-2002-02.pdf -> /home/benjello/projets/jo-mali/2002/mali-jo-2002-02.pdf
+[156/1238] https://sgg-mali.ml/JO/2002/mali-jo-2002-03.pdf -> /home/benjello/projets/jo-mali/2002/mali-jo-2002-03.pdf
+[157/1238] https://sgg-mali.ml/JO/2002/mali-jo-2002-04.pdf -> /home/benjello/projets/jo-mali/2002/mali-jo-2002-04.pdf
+[158/1238] https://sgg-mali.ml/JO/2002/mali-jo-2002-05.pdf -> /home/benjello/projets/jo-mali/2002/mali-jo-2002-05.pdf
+[159/1238] https://sgg-mali.ml/JO/2002/mali-jo-2002-06.pdf -> /home/benjello/projets/jo-mali/2002/mali-jo-2002-06.pdf
+[160/1238] https://sgg-mali.ml/JO/2002/mali-jo-2002-07.pdf -> /home/benjello/projets/jo-mali/2002/mali-jo-2002-07.pdf
+[161/1238] https://sgg-mali.ml/JO/2002/mali-jo-2002-08.pdf -> /home/benjello/projets/jo-mali/2002/mali-jo-2002-08.pdf
+[162/1238] https://sgg-mali.ml/JO/2002/mali-jo-2002-09.pdf -> /home/benjello/projets/jo-mali/2002/mali-jo-2002-09.pdf
+[163/1238] https://sgg-mali.ml/JO/2002/mali-jo-2002-10.pdf -> /home/benjello/projets/jo-mali/2002/mali-jo-2002-10.pdf
+[164/1238] https://sgg-mali.ml/JO/2002/mali-jo-2002-11.pdf -> /home/benjello/projets/jo-mali/2002/mali-jo-2002-11.pdf
+[165/1238] https://sgg-mali.ml/JO/2002/mali-jo-2002-12.pdf -> /home/benjello/projets/jo-mali/2002/mali-jo-2002-12.pdf
+[166/1238] https://sgg-mali.ml/JO/2002/mali-jo-2002-13.pdf -> /home/benjello/projets/jo-mali/2002/mali-jo-2002-13.pdf
+[167/1238] https://sgg-mali.ml/JO/2002/mali-jo-2002-14.pdf -> /home/benjello/projets/jo-mali/2002/mali-jo-2002-14.pdf
+[168/1238] https://sgg-mali.ml/JO/2002/mali-jo-2002-15.pdf -> /home/benjello/projets/jo-mali/2002/mali-jo-2002-15.pdf
+[169/1238] https://sgg-mali.ml/JO/2002/mali-jo-2002-16.pdf -> /home/benjello/projets/jo-mali/2002/mali-jo-2002-16.pdf
+[170/1238] https://sgg-mali.ml/JO/2002/mali-jo-2002-17.pdf -> /home/benjello/projets/jo-mali/2002/mali-jo-2002-17.pdf
+[171/1238] https://sgg-mali.ml/JO/2002/mali-jo-2002-18.pdf -> /home/benjello/projets/jo-mali/2002/mali-jo-2002-18.pdf
+[172/1238] https://sgg-mali.ml/JO/2002/mali-jo-2002-19.pdf -> /home/benjello/projets/jo-mali/2002/mali-jo-2002-19.pdf
+[173/1238] https://sgg-mali.ml/JO/2002/mali-jo-2002-20.pdf -> /home/benjello/projets/jo-mali/2002/mali-jo-2002-20.pdf
+[174/1238] https://sgg-mali.ml/JO/2002/mali-jo-2002-21.pdf -> /home/benjello/projets/jo-mali/2002/mali-jo-2002-21.pdf
+[175/1238] https://sgg-mali.ml/JO/2002/mali-jo-2002-22.pdf -> /home/benjello/projets/jo-mali/2002/mali-jo-2002-22.pdf
+[176/1238] https://sgg-mali.ml/JO/2002/mali-jo-2002-23.pdf -> /home/benjello/projets/jo-mali/2002/mali-jo-2002-23.pdf
+[177/1238] https://sgg-mali.ml/JO/2002/mali-jo-2002-24.pdf -> /home/benjello/projets/jo-mali/2002/mali-jo-2002-24.pdf
+[178/1238] https://sgg-mali.ml/JO/2002/mali-jo-2002-25.pdf -> /home/benjello/projets/jo-mali/2002/mali-jo-2002-25.pdf
+[179/1238] https://sgg-mali.ml/JO/2002/mali-jo-2002-26.pdf -> /home/benjello/projets/jo-mali/2002/mali-jo-2002-26.pdf
+[180/1238] https://sgg-mali.ml/JO/2002/mali-jo-2002-27.pdf -> /home/benjello/projets/jo-mali/2002/mali-jo-2002-27.pdf
+[181/1238] https://sgg-mali.ml/JO/2002/mali-jo-2002-28.pdf -> /home/benjello/projets/jo-mali/2002/mali-jo-2002-28.pdf
+[182/1238] https://sgg-mali.ml/JO/2002/mali-jo-2002-29.pdf -> /home/benjello/projets/jo-mali/2002/mali-jo-2002-29.pdf
+[183/1238] https://sgg-mali.ml/JO/2002/mali-jo-2002-30.pdf -> /home/benjello/projets/jo-mali/2002/mali-jo-2002-30.pdf
+[184/1238] https://sgg-mali.ml/JO/2002/mali-jo-2002-31.pdf -> /home/benjello/projets/jo-mali/2002/mali-jo-2002-31.pdf
+[185/1238] https://sgg-mali.ml/JO/2002/mali-jo-2002-32.pdf -> /home/benjello/projets/jo-mali/2002/mali-jo-2002-32.pdf
+[186/1238] https://sgg-mali.ml/JO/2002/mali-jo-2002-33.pdf -> /home/benjello/projets/jo-mali/2002/mali-jo-2002-33.pdf
+[187/1238] https://sgg-mali.ml/JO/2002/mali-jo-2002-34.pdf -> /home/benjello/projets/jo-mali/2002/mali-jo-2002-34.pdf
+[188/1238] https://sgg-mali.ml/JO/2002/mali-jo-2002-35.pdf -> /home/benjello/projets/jo-mali/2002/mali-jo-2002-35.pdf
+[189/1238] https://sgg-mali.ml/JO/2002/mali-jo-2002-36.pdf -> /home/benjello/projets/jo-mali/2002/mali-jo-2002-36.pdf
+[190/1238] https://sgg-mali.ml/JO/2003/mali-jo-2003-01.pdf -> /home/benjello/projets/jo-mali/2003/mali-jo-2003-01.pdf
+[191/1238] https://sgg-mali.ml/JO/2003/mali-jo-2003-02.pdf -> /home/benjello/projets/jo-mali/2003/mali-jo-2003-02.pdf
+[192/1238] https://sgg-mali.ml/JO/2003/mali-jo-2003-03.pdf -> /home/benjello/projets/jo-mali/2003/mali-jo-2003-03.pdf
+[193/1238] https://sgg-mali.ml/JO/2003/mali-jo-2003-04.pdf -> /home/benjello/projets/jo-mali/2003/mali-jo-2003-04.pdf
+[194/1238] https://sgg-mali.ml/JO/2003/mali-jo-2003-05.pdf -> /home/benjello/projets/jo-mali/2003/mali-jo-2003-05.pdf
+[195/1238] https://sgg-mali.ml/JO/2003/mali-jo-2003-06.pdf -> /home/benjello/projets/jo-mali/2003/mali-jo-2003-06.pdf
+[196/1238] https://sgg-mali.ml/JO/2003/mali-jo-2003-07.pdf -> /home/benjello/projets/jo-mali/2003/mali-jo-2003-07.pdf
+[197/1238] https://sgg-mali.ml/JO/2003/mali-jo-2003-08.pdf -> /home/benjello/projets/jo-mali/2003/mali-jo-2003-08.pdf
+[198/1238] https://sgg-mali.ml/JO/2003/mali-jo-2003-09.pdf -> /home/benjello/projets/jo-mali/2003/mali-jo-2003-09.pdf
+[199/1238] https://sgg-mali.ml/JO/2003/mali-jo-2003-10.pdf -> /home/benjello/projets/jo-mali/2003/mali-jo-2003-10.pdf
+[200/1238] https://sgg-mali.ml/JO/2003/mali-jo-2003-11.pdf -> /home/benjello/projets/jo-mali/2003/mali-jo-2003-11.pdf
+[201/1238] https://sgg-mali.ml/JO/2003/mali-jo-2003-12.pdf -> /home/benjello/projets/jo-mali/2003/mali-jo-2003-12.pdf
+[202/1238] https://sgg-mali.ml/JO/2003/mali-jo-2003-13.pdf -> /home/benjello/projets/jo-mali/2003/mali-jo-2003-13.pdf
+[203/1238] https://sgg-mali.ml/JO/2003/mali-jo-2003-14.pdf -> /home/benjello/projets/jo-mali/2003/mali-jo-2003-14.pdf
+[204/1238] https://sgg-mali.ml/JO/2003/mali-jo-2003-15.pdf -> /home/benjello/projets/jo-mali/2003/mali-jo-2003-15.pdf
+[205/1238] https://sgg-mali.ml/JO/2003/mali-jo-2003-16.pdf -> /home/benjello/projets/jo-mali/2003/mali-jo-2003-16.pdf
+[206/1238] https://sgg-mali.ml/JO/2003/mali-jo-2003-17.pdf -> /home/benjello/projets/jo-mali/2003/mali-jo-2003-17.pdf
+[207/1238] https://sgg-mali.ml/JO/2003/mali-jo-2003-18.pdf -> /home/benjello/projets/jo-mali/2003/mali-jo-2003-18.pdf
+[208/1238] https://sgg-mali.ml/JO/2003/mali-jo-2003-19.pdf -> /home/benjello/projets/jo-mali/2003/mali-jo-2003-19.pdf
+[209/1238] https://sgg-mali.ml/JO/2003/mali-jo-2003-20.pdf -> /home/benjello/projets/jo-mali/2003/mali-jo-2003-20.pdf
+[210/1238] https://sgg-mali.ml/JO/2003/mali-jo-2003-21.pdf -> /home/benjello/projets/jo-mali/2003/mali-jo-2003-21.pdf
+[211/1238] https://sgg-mali.ml/JO/2003/mali-jo-2003-22.pdf -> /home/benjello/projets/jo-mali/2003/mali-jo-2003-22.pdf
+[212/1238] https://sgg-mali.ml/JO/2003/mali-jo-2003-23.pdf -> /home/benjello/projets/jo-mali/2003/mali-jo-2003-23.pdf
+[213/1238] https://sgg-mali.ml/JO/2003/mali-jo-2003-24.pdf -> /home/benjello/projets/jo-mali/2003/mali-jo-2003-24.pdf
+[214/1238] https://sgg-mali.ml/JO/2003/mali-jo-2003-25.pdf -> /home/benjello/projets/jo-mali/2003/mali-jo-2003-25.pdf
+[215/1238] https://sgg-mali.ml/JO/2003/mali-jo-2003-26.pdf -> /home/benjello/projets/jo-mali/2003/mali-jo-2003-26.pdf
+[216/1238] https://sgg-mali.ml/JO/2003/mali-jo-2003-27.pdf -> /home/benjello/projets/jo-mali/2003/mali-jo-2003-27.pdf
+[217/1238] https://sgg-mali.ml/JO/2003/mali-jo-2003-28.pdf -> /home/benjello/projets/jo-mali/2003/mali-jo-2003-28.pdf
+[218/1238] https://sgg-mali.ml/JO/2003/mali-jo-2003-29.pdf -> /home/benjello/projets/jo-mali/2003/mali-jo-2003-29.pdf
+[219/1238] https://sgg-mali.ml/JO/2003/mali-jo-2003-30.pdf -> /home/benjello/projets/jo-mali/2003/mali-jo-2003-30.pdf
+[220/1238] https://sgg-mali.ml/JO/2003/mali-jo-2003-31.pdf -> /home/benjello/projets/jo-mali/2003/mali-jo-2003-31.pdf
+[221/1238] https://sgg-mali.ml/JO/2003/mali-jo-2003-32.pdf -> /home/benjello/projets/jo-mali/2003/mali-jo-2003-32.pdf
+[222/1238] https://sgg-mali.ml/JO/2003/mali-jo-2003-33.pdf -> /home/benjello/projets/jo-mali/2003/mali-jo-2003-33.pdf
+[223/1238] https://sgg-mali.ml/JO/2003/mali-jo-2003-34.pdf -> /home/benjello/projets/jo-mali/2003/mali-jo-2003-34.pdf
+[224/1238] https://sgg-mali.ml/JO/2003/mali-jo-2003-35.pdf -> /home/benjello/projets/jo-mali/2003/mali-jo-2003-35.pdf
+[225/1238] https://sgg-mali.ml/JO/2003/mali-jo-2003-36.pdf -> /home/benjello/projets/jo-mali/2003/mali-jo-2003-36.pdf
+[226/1238] https://sgg-mali.ml/JO/2004/mali-jo-2004-01.pdf -> /home/benjello/projets/jo-mali/2004/mali-jo-2004-01.pdf
+[227/1238] https://sgg-mali.ml/JO/2004/mali-jo-2004-02.pdf -> /home/benjello/projets/jo-mali/2004/mali-jo-2004-02.pdf
+[228/1238] https://sgg-mali.ml/JO/2004/mali-jo-2004-03.pdf -> /home/benjello/projets/jo-mali/2004/mali-jo-2004-03.pdf
+[229/1238] https://sgg-mali.ml/JO/2004/mali-jo-2004-04.pdf -> /home/benjello/projets/jo-mali/2004/mali-jo-2004-04.pdf
+[230/1238] https://sgg-mali.ml/JO/2004/mali-jo-2004-05.pdf -> /home/benjello/projets/jo-mali/2004/mali-jo-2004-05.pdf
+[231/1238] https://sgg-mali.ml/JO/2004/mali-jo-2004-06.pdf -> /home/benjello/projets/jo-mali/2004/mali-jo-2004-06.pdf
+[232/1238] https://sgg-mali.ml/JO/2004/mali-jo-2004-07.pdf -> /home/benjello/projets/jo-mali/2004/mali-jo-2004-07.pdf
+[233/1238] https://sgg-mali.ml/JO/2004/mali-jo-2004-08.pdf -> /home/benjello/projets/jo-mali/2004/mali-jo-2004-08.pdf
+[234/1238] https://sgg-mali.ml/JO/2004/mali-jo-2004-09.pdf -> /home/benjello/projets/jo-mali/2004/mali-jo-2004-09.pdf
+[235/1238] https://sgg-mali.ml/JO/2004/mali-jo-2004-10.pdf -> /home/benjello/projets/jo-mali/2004/mali-jo-2004-10.pdf
+[236/1238] https://sgg-mali.ml/JO/2004/mali-jo-2004-11.pdf -> /home/benjello/projets/jo-mali/2004/mali-jo-2004-11.pdf
+[237/1238] https://sgg-mali.ml/JO/2004/mali-jo-2004-12.pdf -> /home/benjello/projets/jo-mali/2004/mali-jo-2004-12.pdf
+[238/1238] https://sgg-mali.ml/JO/2004/mali-jo-2004-13.pdf -> /home/benjello/projets/jo-mali/2004/mali-jo-2004-13.pdf
+[239/1238] https://sgg-mali.ml/JO/2004/mali-jo-2004-14.pdf -> /home/benjello/projets/jo-mali/2004/mali-jo-2004-14.pdf
+[240/1238] https://sgg-mali.ml/JO/2004/mali-jo-2004-15.pdf -> /home/benjello/projets/jo-mali/2004/mali-jo-2004-15.pdf
+[241/1238] https://sgg-mali.ml/JO/2004/mali-jo-2004-16.pdf -> /home/benjello/projets/jo-mali/2004/mali-jo-2004-16.pdf
+[242/1238] https://sgg-mali.ml/JO/2004/mali-jo-2004-17.pdf -> /home/benjello/projets/jo-mali/2004/mali-jo-2004-17.pdf
+[243/1238] https://sgg-mali.ml/JO/2004/mali-jo-2004-18.pdf -> /home/benjello/projets/jo-mali/2004/mali-jo-2004-18.pdf
+[244/1238] https://sgg-mali.ml/JO/2004/mali-jo-2004-19.pdf -> /home/benjello/projets/jo-mali/2004/mali-jo-2004-19.pdf
+[245/1238] https://sgg-mali.ml/JO/2004/mali-jo-2004-20.pdf -> /home/benjello/projets/jo-mali/2004/mali-jo-2004-20.pdf
+[246/1238] https://sgg-mali.ml/JO/2004/mali-jo-2004-21.pdf -> /home/benjello/projets/jo-mali/2004/mali-jo-2004-21.pdf
+[247/1238] https://sgg-mali.ml/JO/2004/mali-jo-2004-22.pdf -> /home/benjello/projets/jo-mali/2004/mali-jo-2004-22.pdf
+[248/1238] https://sgg-mali.ml/JO/2004/mali-jo-2004-23.pdf -> /home/benjello/projets/jo-mali/2004/mali-jo-2004-23.pdf
+[249/1238] https://sgg-mali.ml/JO/2004/mali-jo-2004-24.pdf -> /home/benjello/projets/jo-mali/2004/mali-jo-2004-24.pdf
+[250/1238] https://sgg-mali.ml/JO/2004/mali-jo-2004-25.pdf -> /home/benjello/projets/jo-mali/2004/mali-jo-2004-25.pdf
+[251/1238] https://sgg-mali.ml/JO/2004/mali-jo-2004-26.pdf -> /home/benjello/projets/jo-mali/2004/mali-jo-2004-26.pdf
+[252/1238] https://sgg-mali.ml/JO/2004/mali-jo-2004-27.pdf -> /home/benjello/projets/jo-mali/2004/mali-jo-2004-27.pdf
+[253/1238] https://sgg-mali.ml/JO/2004/mali-jo-2004-28.pdf -> /home/benjello/projets/jo-mali/2004/mali-jo-2004-28.pdf
+[254/1238] https://sgg-mali.ml/JO/2004/mali-jo-2004-29.pdf -> /home/benjello/projets/jo-mali/2004/mali-jo-2004-29.pdf
+[255/1238] https://sgg-mali.ml/JO/2004/mali-jo-2004-30.pdf -> /home/benjello/projets/jo-mali/2004/mali-jo-2004-30.pdf
+[256/1238] https://sgg-mali.ml/JO/2004/mali-jo-2004-31.pdf -> /home/benjello/projets/jo-mali/2004/mali-jo-2004-31.pdf
+[257/1238] https://sgg-mali.ml/JO/2004/mali-jo-2004-32.pdf -> /home/benjello/projets/jo-mali/2004/mali-jo-2004-32.pdf
+[258/1238] https://sgg-mali.ml/JO/2004/mali-jo-2004-33.pdf -> /home/benjello/projets/jo-mali/2004/mali-jo-2004-33.pdf
+[259/1238] https://sgg-mali.ml/JO/2004/mali-jo-2004-34.pdf -> /home/benjello/projets/jo-mali/2004/mali-jo-2004-34.pdf
+[260/1238] https://sgg-mali.ml/JO/2004/mali-jo-2004-35.pdf -> /home/benjello/projets/jo-mali/2004/mali-jo-2004-35.pdf
+[261/1238] https://sgg-mali.ml/JO/2004/mali-jo-2004-36.pdf -> /home/benjello/projets/jo-mali/2004/mali-jo-2004-36.pdf
+[262/1238] https://sgg-mali.ml/JO/2005/mali-jo-2005-01.pdf -> /home/benjello/projets/jo-mali/2005/mali-jo-2005-01.pdf
+[263/1238] https://sgg-mali.ml/JO/2005/mali-jo-2005-02.pdf -> /home/benjello/projets/jo-mali/2005/mali-jo-2005-02.pdf
+[264/1238] https://sgg-mali.ml/JO/2005/mali-jo-2005-03.pdf -> /home/benjello/projets/jo-mali/2005/mali-jo-2005-03.pdf
+[265/1238] https://sgg-mali.ml/JO/2005/mali-jo-2005-04.pdf -> /home/benjello/projets/jo-mali/2005/mali-jo-2005-04.pdf
+[266/1238] https://sgg-mali.ml/JO/2005/mali-jo-2005-05.pdf -> /home/benjello/projets/jo-mali/2005/mali-jo-2005-05.pdf
+[267/1238] https://sgg-mali.ml/JO/2005/mali-jo-2005-06.pdf -> /home/benjello/projets/jo-mali/2005/mali-jo-2005-06.pdf
+[268/1238] https://sgg-mali.ml/JO/2005/mali-jo-2005-07.pdf -> /home/benjello/projets/jo-mali/2005/mali-jo-2005-07.pdf
+[269/1238] https://sgg-mali.ml/JO/2005/mali-jo-2005-08.pdf -> /home/benjello/projets/jo-mali/2005/mali-jo-2005-08.pdf
+[270/1238] https://sgg-mali.ml/JO/2005/mali-jo-2005-09.pdf -> /home/benjello/projets/jo-mali/2005/mali-jo-2005-09.pdf
+[271/1238] https://sgg-mali.ml/JO/2005/mali-jo-2005-10.pdf -> /home/benjello/projets/jo-mali/2005/mali-jo-2005-10.pdf
+[272/1238] https://sgg-mali.ml/JO/2005/mali-jo-2005-11.pdf -> /home/benjello/projets/jo-mali/2005/mali-jo-2005-11.pdf
+[273/1238] https://sgg-mali.ml/JO/2005/mali-jo-2005-12.pdf -> /home/benjello/projets/jo-mali/2005/mali-jo-2005-12.pdf
+[274/1238] https://sgg-mali.ml/JO/2005/mali-jo-2005-13.pdf -> /home/benjello/projets/jo-mali/2005/mali-jo-2005-13.pdf
+[275/1238] https://sgg-mali.ml/JO/2005/mali-jo-2005-14.pdf -> /home/benjello/projets/jo-mali/2005/mali-jo-2005-14.pdf
+[276/1238] https://sgg-mali.ml/JO/2005/mali-jo-2005-15.pdf -> /home/benjello/projets/jo-mali/2005/mali-jo-2005-15.pdf
+[277/1238] https://sgg-mali.ml/JO/2005/mali-jo-2005-16.pdf -> /home/benjello/projets/jo-mali/2005/mali-jo-2005-16.pdf
+[278/1238] https://sgg-mali.ml/JO/2005/mali-jo-2005-17.pdf -> /home/benjello/projets/jo-mali/2005/mali-jo-2005-17.pdf
+[279/1238] https://sgg-mali.ml/JO/2005/mali-jo-2005-18.pdf -> /home/benjello/projets/jo-mali/2005/mali-jo-2005-18.pdf
+[280/1238] https://sgg-mali.ml/JO/2005/mali-jo-2005-19.pdf -> /home/benjello/projets/jo-mali/2005/mali-jo-2005-19.pdf
+[281/1238] https://sgg-mali.ml/JO/2005/mali-jo-2005-20.pdf -> /home/benjello/projets/jo-mali/2005/mali-jo-2005-20.pdf
+[282/1238] https://sgg-mali.ml/JO/2005/mali-jo-2005-21.pdf -> /home/benjello/projets/jo-mali/2005/mali-jo-2005-21.pdf
+[283/1238] https://sgg-mali.ml/JO/2005/mali-jo-2005-22.pdf -> /home/benjello/projets/jo-mali/2005/mali-jo-2005-22.pdf
+[284/1238] https://sgg-mali.ml/JO/2005/mali-jo-2005-23.pdf -> /home/benjello/projets/jo-mali/2005/mali-jo-2005-23.pdf
+[285/1238] https://sgg-mali.ml/JO/2005/mali-jo-2005-24.pdf -> /home/benjello/projets/jo-mali/2005/mali-jo-2005-24.pdf
+[286/1238] https://sgg-mali.ml/JO/2005/mali-jo-2005-25.pdf -> /home/benjello/projets/jo-mali/2005/mali-jo-2005-25.pdf
+[287/1238] https://sgg-mali.ml/JO/2005/mali-jo-2005-26.pdf -> /home/benjello/projets/jo-mali/2005/mali-jo-2005-26.pdf
+[288/1238] https://sgg-mali.ml/JO/2005/mali-jo-2005-27.pdf -> /home/benjello/projets/jo-mali/2005/mali-jo-2005-27.pdf
+[289/1238] https://sgg-mali.ml/JO/2005/mali-jo-2005-28.pdf -> /home/benjello/projets/jo-mali/2005/mali-jo-2005-28.pdf
+[290/1238] https://sgg-mali.ml/JO/2005/mali-jo-2005-29.pdf -> /home/benjello/projets/jo-mali/2005/mali-jo-2005-29.pdf
+[291/1238] https://sgg-mali.ml/JO/2005/mali-jo-2005-30.pdf -> /home/benjello/projets/jo-mali/2005/mali-jo-2005-30.pdf
+[292/1238] https://sgg-mali.ml/JO/2005/mali-jo-2005-31.pdf -> /home/benjello/projets/jo-mali/2005/mali-jo-2005-31.pdf
+[293/1238] https://sgg-mali.ml/JO/2005/mali-jo-2005-32.pdf -> /home/benjello/projets/jo-mali/2005/mali-jo-2005-32.pdf
+[294/1238] https://sgg-mali.ml/JO/2005/mali-jo-2005-33.pdf -> /home/benjello/projets/jo-mali/2005/mali-jo-2005-33.pdf
+[295/1238] https://sgg-mali.ml/JO/2005/mali-jo-2005-34.pdf -> /home/benjello/projets/jo-mali/2005/mali-jo-2005-34.pdf
+[296/1238] https://sgg-mali.ml/JO/2005/mali-jo-2005-35.pdf -> /home/benjello/projets/jo-mali/2005/mali-jo-2005-35.pdf
+[297/1238] https://sgg-mali.ml/JO/2005/mali-jo-2005-36.pdf -> /home/benjello/projets/jo-mali/2005/mali-jo-2005-36.pdf
+[298/1238] https://sgg-mali.ml/JO/2006/mali-jo-2006-01.pdf -> /home/benjello/projets/jo-mali/2006/mali-jo-2006-01.pdf
+[299/1238] https://sgg-mali.ml/JO/2006/mali-jo-2006-02.pdf -> /home/benjello/projets/jo-mali/2006/mali-jo-2006-02.pdf
+[300/1238] https://sgg-mali.ml/JO/2006/mali-jo-2006-03.pdf -> /home/benjello/projets/jo-mali/2006/mali-jo-2006-03.pdf
+[301/1238] https://sgg-mali.ml/JO/2006/mali-jo-2006-04.pdf -> /home/benjello/projets/jo-mali/2006/mali-jo-2006-04.pdf
+[302/1238] https://sgg-mali.ml/JO/2006/mali-jo-2006-05.pdf -> /home/benjello/projets/jo-mali/2006/mali-jo-2006-05.pdf
+[303/1238] https://sgg-mali.ml/JO/2006/mali-jo-2006-06.pdf -> /home/benjello/projets/jo-mali/2006/mali-jo-2006-06.pdf
+[304/1238] https://sgg-mali.ml/JO/2006/mali-jo-2006-07.pdf -> /home/benjello/projets/jo-mali/2006/mali-jo-2006-07.pdf
+[305/1238] https://sgg-mali.ml/JO/2006/mali-jo-2006-08.pdf -> /home/benjello/projets/jo-mali/2006/mali-jo-2006-08.pdf
+[306/1238] https://sgg-mali.ml/JO/2006/mali-jo-2006-09.pdf -> /home/benjello/projets/jo-mali/2006/mali-jo-2006-09.pdf
+[307/1238] https://sgg-mali.ml/JO/2006/mali-jo-2006-10.pdf -> /home/benjello/projets/jo-mali/2006/mali-jo-2006-10.pdf
+[308/1238] https://sgg-mali.ml/JO/2006/mali-jo-2006-11.pdf -> /home/benjello/projets/jo-mali/2006/mali-jo-2006-11.pdf
+[309/1238] https://sgg-mali.ml/JO/2006/mali-jo-2006-12.pdf -> /home/benjello/projets/jo-mali/2006/mali-jo-2006-12.pdf
+[310/1238] https://sgg-mali.ml/JO/2006/mali-jo-2006-13.pdf -> /home/benjello/projets/jo-mali/2006/mali-jo-2006-13.pdf
+[311/1238] https://sgg-mali.ml/JO/2006/mali-jo-2006-14.pdf -> /home/benjello/projets/jo-mali/2006/mali-jo-2006-14.pdf
+[312/1238] https://sgg-mali.ml/JO/2006/mali-jo-2006-15.pdf -> /home/benjello/projets/jo-mali/2006/mali-jo-2006-15.pdf
+[313/1238] https://sgg-mali.ml/JO/2006/mali-jo-2006-16.pdf -> /home/benjello/projets/jo-mali/2006/mali-jo-2006-16.pdf
+[314/1238] https://sgg-mali.ml/JO/2006/mali-jo-2006-17.pdf -> /home/benjello/projets/jo-mali/2006/mali-jo-2006-17.pdf
+[315/1238] https://sgg-mali.ml/JO/2006/mali-jo-2006-18.pdf -> /home/benjello/projets/jo-mali/2006/mali-jo-2006-18.pdf
+[316/1238] https://sgg-mali.ml/JO/2006/mali-jo-2006-19.pdf -> /home/benjello/projets/jo-mali/2006/mali-jo-2006-19.pdf
+[317/1238] https://sgg-mali.ml/JO/2006/mali-jo-2006-20.pdf -> /home/benjello/projets/jo-mali/2006/mali-jo-2006-20.pdf
+[318/1238] https://sgg-mali.ml/JO/2006/mali-jo-2006-21.pdf -> /home/benjello/projets/jo-mali/2006/mali-jo-2006-21.pdf
+[319/1238] https://sgg-mali.ml/JO/2006/mali-jo-2006-22.pdf -> /home/benjello/projets/jo-mali/2006/mali-jo-2006-22.pdf
+[320/1238] https://sgg-mali.ml/JO/2006/mali-jo-2006-23.pdf -> /home/benjello/projets/jo-mali/2006/mali-jo-2006-23.pdf
+[321/1238] https://sgg-mali.ml/JO/2006/mali-jo-2006-24.pdf -> /home/benjello/projets/jo-mali/2006/mali-jo-2006-24.pdf
+[322/1238] https://sgg-mali.ml/JO/2006/mali-jo-2006-25.pdf -> /home/benjello/projets/jo-mali/2006/mali-jo-2006-25.pdf
+[323/1238] https://sgg-mali.ml/JO/2006/mali-jo-2006-26.pdf -> /home/benjello/projets/jo-mali/2006/mali-jo-2006-26.pdf
+[324/1238] https://sgg-mali.ml/JO/2006/mali-jo-2006-27.pdf -> /home/benjello/projets/jo-mali/2006/mali-jo-2006-27.pdf
+[325/1238] https://sgg-mali.ml/JO/2006/mali-jo-2006-28.pdf -> /home/benjello/projets/jo-mali/2006/mali-jo-2006-28.pdf
+[326/1238] https://sgg-mali.ml/JO/2006/mali-jo-2006-29.pdf -> /home/benjello/projets/jo-mali/2006/mali-jo-2006-29.pdf
+[327/1238] https://sgg-mali.ml/JO/2006/mali-jo-2006-30.pdf -> /home/benjello/projets/jo-mali/2006/mali-jo-2006-30.pdf
+[328/1238] https://sgg-mali.ml/JO/2006/mali-jo-2006-31.pdf -> /home/benjello/projets/jo-mali/2006/mali-jo-2006-31.pdf
+[329/1238] https://sgg-mali.ml/JO/2006/mali-jo-2006-32.pdf -> /home/benjello/projets/jo-mali/2006/mali-jo-2006-32.pdf
+[330/1238] https://sgg-mali.ml/JO/2006/mali-jo-2006-33.pdf -> /home/benjello/projets/jo-mali/2006/mali-jo-2006-33.pdf
+[331/1238] https://sgg-mali.ml/JO/2006/mali-jo-2006-34.pdf -> /home/benjello/projets/jo-mali/2006/mali-jo-2006-34.pdf
+[332/1238] https://sgg-mali.ml/JO/2006/mali-jo-2006-35.pdf -> /home/benjello/projets/jo-mali/2006/mali-jo-2006-35.pdf
+[333/1238] https://sgg-mali.ml/JO/2006/mali-jo-2006-36.pdf -> /home/benjello/projets/jo-mali/2006/mali-jo-2006-36.pdf
+[334/1238] https://sgg-mali.ml/JO/2007/mali-jo-2007-01.pdf -> /home/benjello/projets/jo-mali/2007/mali-jo-2007-01.pdf
+[335/1238] https://sgg-mali.ml/JO/2007/mali-jo-2007-02.pdf -> /home/benjello/projets/jo-mali/2007/mali-jo-2007-02.pdf
+[336/1238] https://sgg-mali.ml/JO/2007/mali-jo-2007-03.pdf -> /home/benjello/projets/jo-mali/2007/mali-jo-2007-03.pdf
+[337/1238] https://sgg-mali.ml/JO/2007/mali-jo-2007-04.pdf -> /home/benjello/projets/jo-mali/2007/mali-jo-2007-04.pdf
+[338/1238] https://sgg-mali.ml/JO/2007/mali-jo-2007-05.pdf -> /home/benjello/projets/jo-mali/2007/mali-jo-2007-05.pdf
+[339/1238] https://sgg-mali.ml/JO/2007/mali-jo-2007-06.pdf -> /home/benjello/projets/jo-mali/2007/mali-jo-2007-06.pdf
+[340/1238] https://sgg-mali.ml/JO/2007/mali-jo-2007-07.pdf -> /home/benjello/projets/jo-mali/2007/mali-jo-2007-07.pdf
+[341/1238] https://sgg-mali.ml/JO/2007/mali-jo-2007-08.pdf -> /home/benjello/projets/jo-mali/2007/mali-jo-2007-08.pdf
+[342/1238] https://sgg-mali.ml/JO/2007/mali-jo-2007-09.pdf -> /home/benjello/projets/jo-mali/2007/mali-jo-2007-09.pdf
+[343/1238] https://sgg-mali.ml/JO/2007/mali-jo-2007-10.pdf -> /home/benjello/projets/jo-mali/2007/mali-jo-2007-10.pdf
+[344/1238] https://sgg-mali.ml/JO/2007/mali-jo-2007-11.pdf -> /home/benjello/projets/jo-mali/2007/mali-jo-2007-11.pdf
+[345/1238] https://sgg-mali.ml/JO/2007/mali-jo-2007-12.pdf -> /home/benjello/projets/jo-mali/2007/mali-jo-2007-12.pdf
+[346/1238] https://sgg-mali.ml/JO/2007/mali-jo-2007-13.pdf -> /home/benjello/projets/jo-mali/2007/mali-jo-2007-13.pdf
+[347/1238] https://sgg-mali.ml/JO/2007/mali-jo-2007-14.pdf -> /home/benjello/projets/jo-mali/2007/mali-jo-2007-14.pdf
+[348/1238] https://sgg-mali.ml/JO/2007/mali-jo-2007-15.pdf -> /home/benjello/projets/jo-mali/2007/mali-jo-2007-15.pdf
+[349/1238] https://sgg-mali.ml/JO/2007/mali-jo-2007-16.pdf -> /home/benjello/projets/jo-mali/2007/mali-jo-2007-16.pdf
+[350/1238] https://sgg-mali.ml/JO/2007/mali-jo-2007-17.pdf -> /home/benjello/projets/jo-mali/2007/mali-jo-2007-17.pdf
+[351/1238] https://sgg-mali.ml/JO/2007/mali-jo-2007-18.pdf -> /home/benjello/projets/jo-mali/2007/mali-jo-2007-18.pdf
+[352/1238] https://sgg-mali.ml/JO/2007/mali-jo-2007-19.pdf -> /home/benjello/projets/jo-mali/2007/mali-jo-2007-19.pdf
+[353/1238] https://sgg-mali.ml/JO/2007/mali-jo-2007-20.pdf -> /home/benjello/projets/jo-mali/2007/mali-jo-2007-20.pdf
+[354/1238] https://sgg-mali.ml/JO/2007/mali-jo-2007-21.pdf -> /home/benjello/projets/jo-mali/2007/mali-jo-2007-21.pdf
+[355/1238] https://sgg-mali.ml/JO/2007/mali-jo-2007-22.pdf -> /home/benjello/projets/jo-mali/2007/mali-jo-2007-22.pdf
+[356/1238] https://sgg-mali.ml/JO/2007/mali-jo-2007-23.pdf -> /home/benjello/projets/jo-mali/2007/mali-jo-2007-23.pdf
+[357/1238] https://sgg-mali.ml/JO/2007/mali-jo-2007-24.pdf -> /home/benjello/projets/jo-mali/2007/mali-jo-2007-24.pdf
+[358/1238] https://sgg-mali.ml/JO/2007/mali-jo-2007-25.pdf -> /home/benjello/projets/jo-mali/2007/mali-jo-2007-25.pdf
+[359/1238] https://sgg-mali.ml/JO/2007/mali-jo-2007-26.pdf -> /home/benjello/projets/jo-mali/2007/mali-jo-2007-26.pdf
+[360/1238] https://sgg-mali.ml/JO/2007/mali-jo-2007-27.pdf -> /home/benjello/projets/jo-mali/2007/mali-jo-2007-27.pdf
+[361/1238] https://sgg-mali.ml/JO/2007/mali-jo-2007-28.pdf -> /home/benjello/projets/jo-mali/2007/mali-jo-2007-28.pdf
+[362/1238] https://sgg-mali.ml/JO/2007/mali-jo-2007-29.pdf -> /home/benjello/projets/jo-mali/2007/mali-jo-2007-29.pdf
+[363/1238] https://sgg-mali.ml/JO/2007/mali-jo-2007-30.pdf -> /home/benjello/projets/jo-mali/2007/mali-jo-2007-30.pdf
+[364/1238] https://sgg-mali.ml/JO/2007/mali-jo-2007-31.pdf -> /home/benjello/projets/jo-mali/2007/mali-jo-2007-31.pdf
+[365/1238] https://sgg-mali.ml/JO/2007/mali-jo-2007-32.pdf -> /home/benjello/projets/jo-mali/2007/mali-jo-2007-32.pdf
+[366/1238] https://sgg-mali.ml/JO/2007/mali-jo-2007-33.pdf -> /home/benjello/projets/jo-mali/2007/mali-jo-2007-33.pdf
+[367/1238] https://sgg-mali.ml/JO/2007/mali-jo-2007-34.pdf -> /home/benjello/projets/jo-mali/2007/mali-jo-2007-34.pdf
+[368/1238] https://sgg-mali.ml/JO/2007/mali-jo-2007-35.pdf -> /home/benjello/projets/jo-mali/2007/mali-jo-2007-35.pdf
+[369/1238] https://sgg-mali.ml/JO/2007/mali-jo-2007-36.pdf -> /home/benjello/projets/jo-mali/2007/mali-jo-2007-36.pdf
+[370/1238] https://sgg-mali.ml/JO/2008/mali-jo-2008-01.pdf -> /home/benjello/projets/jo-mali/2008/mali-jo-2008-01.pdf
+[371/1238] https://sgg-mali.ml/JO/2008/mali-jo-2008-02.pdf -> /home/benjello/projets/jo-mali/2008/mali-jo-2008-02.pdf
+[372/1238] https://sgg-mali.ml/JO/2008/mali-jo-2008-03.pdf -> /home/benjello/projets/jo-mali/2008/mali-jo-2008-03.pdf
+[373/1238] https://sgg-mali.ml/JO/2008/mali-jo-2008-04.pdf -> /home/benjello/projets/jo-mali/2008/mali-jo-2008-04.pdf
+[374/1238] https://sgg-mali.ml/JO/2008/mali-jo-2008-05.pdf -> /home/benjello/projets/jo-mali/2008/mali-jo-2008-05.pdf
+[375/1238] https://sgg-mali.ml/JO/2008/mali-jo-2008-06.pdf -> /home/benjello/projets/jo-mali/2008/mali-jo-2008-06.pdf
+[376/1238] https://sgg-mali.ml/JO/2008/mali-jo-2008-07.pdf -> /home/benjello/projets/jo-mali/2008/mali-jo-2008-07.pdf
+[377/1238] https://sgg-mali.ml/JO/2008/mali-jo-2008-08.pdf -> /home/benjello/projets/jo-mali/2008/mali-jo-2008-08.pdf
+[378/1238] https://sgg-mali.ml/JO/2008/mali-jo-2008-09.pdf -> /home/benjello/projets/jo-mali/2008/mali-jo-2008-09.pdf
+[379/1238] https://sgg-mali.ml/JO/2008/mali-jo-2008-10.pdf -> /home/benjello/projets/jo-mali/2008/mali-jo-2008-10.pdf
+[380/1238] https://sgg-mali.ml/JO/2008/mali-jo-2008-11.pdf -> /home/benjello/projets/jo-mali/2008/mali-jo-2008-11.pdf
+[381/1238] https://sgg-mali.ml/JO/2008/mali-jo-2008-12.pdf -> /home/benjello/projets/jo-mali/2008/mali-jo-2008-12.pdf
+[382/1238] https://sgg-mali.ml/JO/2008/mali-jo-2008-13.pdf -> /home/benjello/projets/jo-mali/2008/mali-jo-2008-13.pdf
+[383/1238] https://sgg-mali.ml/JO/2008/mali-jo-2008-14.pdf -> /home/benjello/projets/jo-mali/2008/mali-jo-2008-14.pdf
+[384/1238] https://sgg-mali.ml/JO/2008/mali-jo-2008-15.pdf -> /home/benjello/projets/jo-mali/2008/mali-jo-2008-15.pdf
+[385/1238] https://sgg-mali.ml/JO/2008/mali-jo-2008-16.pdf -> /home/benjello/projets/jo-mali/2008/mali-jo-2008-16.pdf
+[386/1238] https://sgg-mali.ml/JO/2008/mali-jo-2008-17.pdf -> /home/benjello/projets/jo-mali/2008/mali-jo-2008-17.pdf
+[387/1238] https://sgg-mali.ml/JO/2008/mali-jo-2008-18.pdf -> /home/benjello/projets/jo-mali/2008/mali-jo-2008-18.pdf
+[388/1238] https://sgg-mali.ml/JO/2008/mali-jo-2008-19.pdf -> /home/benjello/projets/jo-mali/2008/mali-jo-2008-19.pdf
+[389/1238] https://sgg-mali.ml/JO/2008/mali-jo-2008-20.pdf -> /home/benjello/projets/jo-mali/2008/mali-jo-2008-20.pdf
+[390/1238] https://sgg-mali.ml/JO/2008/mali-jo-2008-21.pdf -> /home/benjello/projets/jo-mali/2008/mali-jo-2008-21.pdf
+[391/1238] https://sgg-mali.ml/JO/2008/mali-jo-2008-22.pdf -> /home/benjello/projets/jo-mali/2008/mali-jo-2008-22.pdf
+[392/1238] https://sgg-mali.ml/JO/2008/mali-jo-2008-23.pdf -> /home/benjello/projets/jo-mali/2008/mali-jo-2008-23.pdf
+[393/1238] https://sgg-mali.ml/JO/2008/mali-jo-2008-24.pdf -> /home/benjello/projets/jo-mali/2008/mali-jo-2008-24.pdf
+[394/1238] https://sgg-mali.ml/JO/2008/mali-jo-2008-25.pdf -> /home/benjello/projets/jo-mali/2008/mali-jo-2008-25.pdf
+[395/1238] https://sgg-mali.ml/JO/2008/mali-jo-2008-26.pdf -> /home/benjello/projets/jo-mali/2008/mali-jo-2008-26.pdf
+[396/1238] https://sgg-mali.ml/JO/2008/mali-jo-2008-27.pdf -> /home/benjello/projets/jo-mali/2008/mali-jo-2008-27.pdf
+[397/1238] https://sgg-mali.ml/JO/2008/mali-jo-2008-28.pdf -> /home/benjello/projets/jo-mali/2008/mali-jo-2008-28.pdf
+[398/1238] https://sgg-mali.ml/JO/2008/mali-jo-2008-29.pdf -> /home/benjello/projets/jo-mali/2008/mali-jo-2008-29.pdf
+[399/1238] https://sgg-mali.ml/JO/2008/mali-jo-2008-30.pdf -> /home/benjello/projets/jo-mali/2008/mali-jo-2008-30.pdf
+[400/1238] https://sgg-mali.ml/JO/2008/mali-jo-2008-31.pdf -> /home/benjello/projets/jo-mali/2008/mali-jo-2008-31.pdf
+[401/1238] https://sgg-mali.ml/JO/2008/mali-jo-2008-32.pdf -> /home/benjello/projets/jo-mali/2008/mali-jo-2008-32.pdf
+[402/1238] https://sgg-mali.ml/JO/2008/mali-jo-2008-33.pdf -> /home/benjello/projets/jo-mali/2008/mali-jo-2008-33.pdf
+[403/1238] https://sgg-mali.ml/JO/2008/mali-jo-2008-34.pdf -> /home/benjello/projets/jo-mali/2008/mali-jo-2008-34.pdf
+[404/1238] https://sgg-mali.ml/JO/2008/mali-jo-2008-35.pdf -> /home/benjello/projets/jo-mali/2008/mali-jo-2008-35.pdf
+[405/1238] https://sgg-mali.ml/JO/2008/mali-jo-2008-36.pdf -> /home/benjello/projets/jo-mali/2008/mali-jo-2008-36.pdf
+[406/1238] https://sgg-mali.ml/JO/2008/mali-jo-2008-37.pdf -> /home/benjello/projets/jo-mali/2008/mali-jo-2008-37.pdf
+[407/1238] https://sgg-mali.ml/JO/2008/mali-jo-2008-38.pdf -> /home/benjello/projets/jo-mali/2008/mali-jo-2008-38.pdf
+[408/1238] https://sgg-mali.ml/JO/2008/mali-jo-2008-39.pdf -> /home/benjello/projets/jo-mali/2008/mali-jo-2008-39.pdf
+[409/1238] https://sgg-mali.ml/JO/2008/mali-jo-2008-40.pdf -> /home/benjello/projets/jo-mali/2008/mali-jo-2008-40.pdf
+[410/1238] https://sgg-mali.ml/JO/2008/mali-jo-2008-41.pdf -> /home/benjello/projets/jo-mali/2008/mali-jo-2008-41.pdf
+[411/1238] https://sgg-mali.ml/JO/2008/mali-jo-2008-42.pdf -> /home/benjello/projets/jo-mali/2008/mali-jo-2008-42.pdf
+[412/1238] https://sgg-mali.ml/JO/2008/mali-jo-2008-43.pdf -> /home/benjello/projets/jo-mali/2008/mali-jo-2008-43.pdf
+[413/1238] https://sgg-mali.ml/JO/2008/mali-jo-2008-44.pdf -> /home/benjello/projets/jo-mali/2008/mali-jo-2008-44.pdf
+[414/1238] https://sgg-mali.ml/JO/2008/mali-jo-2008-45.pdf -> /home/benjello/projets/jo-mali/2008/mali-jo-2008-45.pdf
+[415/1238] https://sgg-mali.ml/JO/2008/mali-jo-2008-46.pdf -> /home/benjello/projets/jo-mali/2008/mali-jo-2008-46.pdf
+[416/1238] https://sgg-mali.ml/JO/2008/mali-jo-2008-47.pdf -> /home/benjello/projets/jo-mali/2008/mali-jo-2008-47.pdf
+[417/1238] https://sgg-mali.ml/JO/2008/mali-jo-2008-48.pdf -> /home/benjello/projets/jo-mali/2008/mali-jo-2008-48.pdf
+[418/1238] https://sgg-mali.ml/JO/2008/mali-jo-2008-49.pdf -> /home/benjello/projets/jo-mali/2008/mali-jo-2008-49.pdf
+[419/1238] https://sgg-mali.ml/JO/2008/mali-jo-2008-50.pdf -> /home/benjello/projets/jo-mali/2008/mali-jo-2008-50.pdf
+[420/1238] https://sgg-mali.ml/JO/2008/mali-jo-2008-51.pdf -> /home/benjello/projets/jo-mali/2008/mali-jo-2008-51.pdf
+[421/1238] https://sgg-mali.ml/JO/2008/mali-jo-2008-52.pdf -> /home/benjello/projets/jo-mali/2008/mali-jo-2008-52.pdf
+[422/1238] https://sgg-mali.ml/JO/2009/mali-jo-2009-01.pdf -> /home/benjello/projets/jo-mali/2009/mali-jo-2009-01.pdf
+[423/1238] https://sgg-mali.ml/JO/2009/mali-jo-2009-02.pdf -> /home/benjello/projets/jo-mali/2009/mali-jo-2009-02.pdf
+[424/1238] https://sgg-mali.ml/JO/2009/mali-jo-2009-03.pdf -> /home/benjello/projets/jo-mali/2009/mali-jo-2009-03.pdf
+[425/1238] https://sgg-mali.ml/JO/2009/mali-jo-2009-04.pdf -> /home/benjello/projets/jo-mali/2009/mali-jo-2009-04.pdf
+[426/1238] https://sgg-mali.ml/JO/2009/mali-jo-2009-05.pdf -> /home/benjello/projets/jo-mali/2009/mali-jo-2009-05.pdf
+[427/1238] https://sgg-mali.ml/JO/2009/mali-jo-2009-06.pdf -> /home/benjello/projets/jo-mali/2009/mali-jo-2009-06.pdf
+[428/1238] https://sgg-mali.ml/JO/2009/mali-jo-2009-07.pdf -> /home/benjello/projets/jo-mali/2009/mali-jo-2009-07.pdf
+[429/1238] https://sgg-mali.ml/JO/2009/mali-jo-2009-08.pdf -> /home/benjello/projets/jo-mali/2009/mali-jo-2009-08.pdf
+[430/1238] https://sgg-mali.ml/JO/2009/mali-jo-2009-09.pdf -> /home/benjello/projets/jo-mali/2009/mali-jo-2009-09.pdf
+[431/1238] https://sgg-mali.ml/JO/2009/mali-jo-2009-10.pdf -> /home/benjello/projets/jo-mali/2009/mali-jo-2009-10.pdf
+[432/1238] https://sgg-mali.ml/JO/2009/mali-jo-2009-11.pdf -> /home/benjello/projets/jo-mali/2009/mali-jo-2009-11.pdf
+[433/1238] https://sgg-mali.ml/JO/2009/mali-jo-2009-12.pdf -> /home/benjello/projets/jo-mali/2009/mali-jo-2009-12.pdf
+[434/1238] https://sgg-mali.ml/JO/2009/mali-jo-2009-13.pdf -> /home/benjello/projets/jo-mali/2009/mali-jo-2009-13.pdf
+[435/1238] https://sgg-mali.ml/JO/2009/mali-jo-2009-14.pdf -> /home/benjello/projets/jo-mali/2009/mali-jo-2009-14.pdf
+[436/1238] https://sgg-mali.ml/JO/2009/mali-jo-2009-15.pdf -> /home/benjello/projets/jo-mali/2009/mali-jo-2009-15.pdf
+[437/1238] https://sgg-mali.ml/JO/2009/mali-jo-2009-16.pdf -> /home/benjello/projets/jo-mali/2009/mali-jo-2009-16.pdf
+[438/1238] https://sgg-mali.ml/JO/2009/mali-jo-2009-17.pdf -> /home/benjello/projets/jo-mali/2009/mali-jo-2009-17.pdf
+[439/1238] https://sgg-mali.ml/JO/2009/mali-jo-2009-18.pdf -> /home/benjello/projets/jo-mali/2009/mali-jo-2009-18.pdf
+[440/1238] https://sgg-mali.ml/JO/2009/mali-jo-2009-19.pdf -> /home/benjello/projets/jo-mali/2009/mali-jo-2009-19.pdf
+[441/1238] https://sgg-mali.ml/JO/2009/mali-jo-2009-20.pdf -> /home/benjello/projets/jo-mali/2009/mali-jo-2009-20.pdf
+[442/1238] https://sgg-mali.ml/JO/2009/mali-jo-2009-21.pdf -> /home/benjello/projets/jo-mali/2009/mali-jo-2009-21.pdf
+[443/1238] https://sgg-mali.ml/JO/2009/mali-jo-2009-22.pdf -> /home/benjello/projets/jo-mali/2009/mali-jo-2009-22.pdf
+[444/1238] https://sgg-mali.ml/JO/2009/mali-jo-2009-23.pdf -> /home/benjello/projets/jo-mali/2009/mali-jo-2009-23.pdf
+[445/1238] https://sgg-mali.ml/JO/2009/mali-jo-2009-24.pdf -> /home/benjello/projets/jo-mali/2009/mali-jo-2009-24.pdf
+[446/1238] https://sgg-mali.ml/JO/2009/mali-jo-2009-25.pdf -> /home/benjello/projets/jo-mali/2009/mali-jo-2009-25.pdf
+[447/1238] https://sgg-mali.ml/JO/2009/mali-jo-2009-26.pdf -> /home/benjello/projets/jo-mali/2009/mali-jo-2009-26.pdf
+[448/1238] https://sgg-mali.ml/JO/2009/mali-jo-2009-27.pdf -> /home/benjello/projets/jo-mali/2009/mali-jo-2009-27.pdf
+[449/1238] https://sgg-mali.ml/JO/2009/mali-jo-2009-28.pdf -> /home/benjello/projets/jo-mali/2009/mali-jo-2009-28.pdf
+[450/1238] https://sgg-mali.ml/JO/2009/mali-jo-2009-29.pdf -> /home/benjello/projets/jo-mali/2009/mali-jo-2009-29.pdf
+[451/1238] https://sgg-mali.ml/JO/2009/mali-jo-2009-30.pdf -> /home/benjello/projets/jo-mali/2009/mali-jo-2009-30.pdf
+[452/1238] https://sgg-mali.ml/JO/2009/mali-jo-2009-31.pdf -> /home/benjello/projets/jo-mali/2009/mali-jo-2009-31.pdf
+[453/1238] https://sgg-mali.ml/JO/2009/mali-jo-2009-32.pdf -> /home/benjello/projets/jo-mali/2009/mali-jo-2009-32.pdf
+[454/1238] https://sgg-mali.ml/JO/2009/mali-jo-2009-33.pdf -> /home/benjello/projets/jo-mali/2009/mali-jo-2009-33.pdf
+[455/1238] https://sgg-mali.ml/JO/2009/mali-jo-2009-34.pdf -> /home/benjello/projets/jo-mali/2009/mali-jo-2009-34.pdf
+[456/1238] https://sgg-mali.ml/JO/2009/mali-jo-2009-35.pdf -> /home/benjello/projets/jo-mali/2009/mali-jo-2009-35.pdf
+[457/1238] https://sgg-mali.ml/JO/2009/mali-jo-2009-36.pdf -> /home/benjello/projets/jo-mali/2009/mali-jo-2009-36.pdf
+[458/1238] https://sgg-mali.ml/JO/2009/mali-jo-2009-37.pdf -> /home/benjello/projets/jo-mali/2009/mali-jo-2009-37.pdf
+[459/1238] https://sgg-mali.ml/JO/2009/mali-jo-2009-38.pdf -> /home/benjello/projets/jo-mali/2009/mali-jo-2009-38.pdf
+[460/1238] https://sgg-mali.ml/JO/2009/mali-jo-2009-39.pdf -> /home/benjello/projets/jo-mali/2009/mali-jo-2009-39.pdf
+[461/1238] https://sgg-mali.ml/JO/2009/mali-jo-2009-40.pdf -> /home/benjello/projets/jo-mali/2009/mali-jo-2009-40.pdf
+[462/1238] https://sgg-mali.ml/JO/2009/mali-jo-2009-41.pdf -> /home/benjello/projets/jo-mali/2009/mali-jo-2009-41.pdf
+[463/1238] https://sgg-mali.ml/JO/2009/mali-jo-2009-42.pdf -> /home/benjello/projets/jo-mali/2009/mali-jo-2009-42.pdf
+[464/1238] https://sgg-mali.ml/JO/2009/mali-jo-2009-43.pdf -> /home/benjello/projets/jo-mali/2009/mali-jo-2009-43.pdf
+[465/1238] https://sgg-mali.ml/JO/2009/mali-jo-2009-44.pdf -> /home/benjello/projets/jo-mali/2009/mali-jo-2009-44.pdf
+[466/1238] https://sgg-mali.ml/JO/2009/mali-jo-2009-45.pdf -> /home/benjello/projets/jo-mali/2009/mali-jo-2009-45.pdf
+[467/1238] https://sgg-mali.ml/JO/2009/mali-jo-2009-46.pdf -> /home/benjello/projets/jo-mali/2009/mali-jo-2009-46.pdf
+[468/1238] https://sgg-mali.ml/JO/2009/mali-jo-2009-47.pdf -> /home/benjello/projets/jo-mali/2009/mali-jo-2009-47.pdf
+[469/1238] https://sgg-mali.ml/JO/2009/mali-jo-2009-48.pdf -> /home/benjello/projets/jo-mali/2009/mali-jo-2009-48.pdf
+[470/1238] https://sgg-mali.ml/JO/2009/mali-jo-2009-49.pdf -> /home/benjello/projets/jo-mali/2009/mali-jo-2009-49.pdf
+[471/1238] https://sgg-mali.ml/JO/2009/mali-jo-2009-50.pdf -> /home/benjello/projets/jo-mali/2009/mali-jo-2009-50.pdf
+[472/1238] https://sgg-mali.ml/JO/2009/mali-jo-2009-51.pdf -> /home/benjello/projets/jo-mali/2009/mali-jo-2009-51.pdf
+[473/1238] https://sgg-mali.ml/JO/2009/mali-jo-2009-52.pdf -> /home/benjello/projets/jo-mali/2009/mali-jo-2009-52.pdf
+[474/1238] https://sgg-mali.ml/JO/2010/mali-jo-2010-01.pdf -> /home/benjello/projets/jo-mali/2010/mali-jo-2010-01.pdf
+[475/1238] https://sgg-mali.ml/JO/2010/mali-jo-2010-02.pdf -> /home/benjello/projets/jo-mali/2010/mali-jo-2010-02.pdf
+[476/1238] https://sgg-mali.ml/JO/2010/mali-jo-2010-03.pdf -> /home/benjello/projets/jo-mali/2010/mali-jo-2010-03.pdf
+[477/1238] https://sgg-mali.ml/JO/2010/mali-jo-2010-04.pdf -> /home/benjello/projets/jo-mali/2010/mali-jo-2010-04.pdf
+[478/1238] https://sgg-mali.ml/JO/2010/mali-jo-2010-05.pdf -> /home/benjello/projets/jo-mali/2010/mali-jo-2010-05.pdf
+[479/1238] https://sgg-mali.ml/JO/2010/mali-jo-2010-06.pdf -> /home/benjello/projets/jo-mali/2010/mali-jo-2010-06.pdf
+[480/1238] https://sgg-mali.ml/JO/2010/mali-jo-2010-07.pdf -> /home/benjello/projets/jo-mali/2010/mali-jo-2010-07.pdf
+[481/1238] https://sgg-mali.ml/JO/2010/mali-jo-2010-08.pdf -> /home/benjello/projets/jo-mali/2010/mali-jo-2010-08.pdf
+[482/1238] https://sgg-mali.ml/JO/2010/mali-jo-2010-09.pdf -> /home/benjello/projets/jo-mali/2010/mali-jo-2010-09.pdf
+[483/1238] https://sgg-mali.ml/JO/2010/mali-jo-2010-10.pdf -> /home/benjello/projets/jo-mali/2010/mali-jo-2010-10.pdf
+[484/1238] https://sgg-mali.ml/JO/2010/mali-jo-2010-11.pdf -> /home/benjello/projets/jo-mali/2010/mali-jo-2010-11.pdf
+[485/1238] https://sgg-mali.ml/JO/2010/mali-jo-2010-12.pdf -> /home/benjello/projets/jo-mali/2010/mali-jo-2010-12.pdf
+[486/1238] https://sgg-mali.ml/JO/2010/mali-jo-2010-13.pdf -> /home/benjello/projets/jo-mali/2010/mali-jo-2010-13.pdf
+[487/1238] https://sgg-mali.ml/JO/2010/mali-jo-2010-14.pdf -> /home/benjello/projets/jo-mali/2010/mali-jo-2010-14.pdf
+[488/1238] https://sgg-mali.ml/JO/2010/mali-jo-2010-15.pdf -> /home/benjello/projets/jo-mali/2010/mali-jo-2010-15.pdf
+[489/1238] https://sgg-mali.ml/JO/2010/mali-jo-2010-16.pdf -> /home/benjello/projets/jo-mali/2010/mali-jo-2010-16.pdf
+[490/1238] https://sgg-mali.ml/JO/2010/mali-jo-2010-17.pdf -> /home/benjello/projets/jo-mali/2010/mali-jo-2010-17.pdf
+[491/1238] https://sgg-mali.ml/JO/2010/mali-jo-2010-18.pdf -> /home/benjello/projets/jo-mali/2010/mali-jo-2010-18.pdf
+[492/1238] https://sgg-mali.ml/JO/2010/mali-jo-2010-19.pdf -> /home/benjello/projets/jo-mali/2010/mali-jo-2010-19.pdf
+[493/1238] https://sgg-mali.ml/JO/2010/mali-jo-2010-20.pdf -> /home/benjello/projets/jo-mali/2010/mali-jo-2010-20.pdf
+[494/1238] https://sgg-mali.ml/JO/2010/mali-jo-2010-21.pdf -> /home/benjello/projets/jo-mali/2010/mali-jo-2010-21.pdf
+[495/1238] https://sgg-mali.ml/JO/2010/mali-jo-2010-22.pdf -> /home/benjello/projets/jo-mali/2010/mali-jo-2010-22.pdf
+[496/1238] https://sgg-mali.ml/JO/2010/mali-jo-2010-23.pdf -> /home/benjello/projets/jo-mali/2010/mali-jo-2010-23.pdf
+[497/1238] https://sgg-mali.ml/JO/2010/mali-jo-2010-24.pdf -> /home/benjello/projets/jo-mali/2010/mali-jo-2010-24.pdf
+[498/1238] https://sgg-mali.ml/JO/2010/mali-jo-2010-25.pdf -> /home/benjello/projets/jo-mali/2010/mali-jo-2010-25.pdf
+[499/1238] https://sgg-mali.ml/JO/2010/mali-jo-2010-26.pdf -> /home/benjello/projets/jo-mali/2010/mali-jo-2010-26.pdf
+[500/1238] https://sgg-mali.ml/JO/2010/mali-jo-2010-27.pdf -> /home/benjello/projets/jo-mali/2010/mali-jo-2010-27.pdf
+[501/1238] https://sgg-mali.ml/JO/2010/mali-jo-2010-28.pdf -> /home/benjello/projets/jo-mali/2010/mali-jo-2010-28.pdf
+[502/1238] https://sgg-mali.ml/JO/2010/mali-jo-2010-29.pdf -> /home/benjello/projets/jo-mali/2010/mali-jo-2010-29.pdf
+[503/1238] https://sgg-mali.ml/JO/2010/mali-jo-2010-30.pdf -> /home/benjello/projets/jo-mali/2010/mali-jo-2010-30.pdf
+[504/1238] https://sgg-mali.ml/JO/2010/mali-jo-2010-31.pdf -> /home/benjello/projets/jo-mali/2010/mali-jo-2010-31.pdf
+[505/1238] https://sgg-mali.ml/JO/2010/mali-jo-2010-32.pdf -> /home/benjello/projets/jo-mali/2010/mali-jo-2010-32.pdf
+[506/1238] https://sgg-mali.ml/JO/2010/mali-jo-2010-33.pdf -> /home/benjello/projets/jo-mali/2010/mali-jo-2010-33.pdf
+[507/1238] https://sgg-mali.ml/JO/2010/mali-jo-2010-34.pdf -> /home/benjello/projets/jo-mali/2010/mali-jo-2010-34.pdf
+[508/1238] https://sgg-mali.ml/JO/2010/mali-jo-2010-35.pdf -> /home/benjello/projets/jo-mali/2010/mali-jo-2010-35.pdf
+[509/1238] https://sgg-mali.ml/JO/2010/mali-jo-2010-36.pdf -> /home/benjello/projets/jo-mali/2010/mali-jo-2010-36.pdf
+[510/1238] https://sgg-mali.ml/JO/2010/mali-jo-2010-37.pdf -> /home/benjello/projets/jo-mali/2010/mali-jo-2010-37.pdf
+[511/1238] https://sgg-mali.ml/JO/2010/mali-jo-2010-38.pdf -> /home/benjello/projets/jo-mali/2010/mali-jo-2010-38.pdf
+[512/1238] https://sgg-mali.ml/JO/2010/mali-jo-2010-39.pdf -> /home/benjello/projets/jo-mali/2010/mali-jo-2010-39.pdf
+[513/1238] https://sgg-mali.ml/JO/2010/mali-jo-2010-40.pdf -> /home/benjello/projets/jo-mali/2010/mali-jo-2010-40.pdf
+[514/1238] https://sgg-mali.ml/JO/2010/mali-jo-2010-41.pdf -> /home/benjello/projets/jo-mali/2010/mali-jo-2010-41.pdf
+[515/1238] https://sgg-mali.ml/JO/2010/mali-jo-2010-42.pdf -> /home/benjello/projets/jo-mali/2010/mali-jo-2010-42.pdf
+[516/1238] https://sgg-mali.ml/JO/2010/mali-jo-2010-43.pdf -> /home/benjello/projets/jo-mali/2010/mali-jo-2010-43.pdf
+[517/1238] https://sgg-mali.ml/JO/2010/mali-jo-2010-44.pdf -> /home/benjello/projets/jo-mali/2010/mali-jo-2010-44.pdf
+[518/1238] https://sgg-mali.ml/JO/2010/mali-jo-2010-45.pdf -> /home/benjello/projets/jo-mali/2010/mali-jo-2010-45.pdf
+[519/1238] https://sgg-mali.ml/JO/2010/mali-jo-2010-46.pdf -> /home/benjello/projets/jo-mali/2010/mali-jo-2010-46.pdf
+[520/1238] https://sgg-mali.ml/JO/2010/mali-jo-2010-47.pdf -> /home/benjello/projets/jo-mali/2010/mali-jo-2010-47.pdf
+[521/1238] https://sgg-mali.ml/JO/2010/mali-jo-2010-48.pdf -> /home/benjello/projets/jo-mali/2010/mali-jo-2010-48.pdf
+[522/1238] https://sgg-mali.ml/JO/2010/mali-jo-2010-49.pdf -> /home/benjello/projets/jo-mali/2010/mali-jo-2010-49.pdf
+[523/1238] https://sgg-mali.ml/JO/2010/mali-jo-2010-50.pdf -> /home/benjello/projets/jo-mali/2010/mali-jo-2010-50.pdf
+[524/1238] https://sgg-mali.ml/JO/2010/mali-jo-2010-51.pdf -> /home/benjello/projets/jo-mali/2010/mali-jo-2010-51.pdf
+[525/1238] https://sgg-mali.ml/JO/2010/mali-jo-2010-52.pdf -> /home/benjello/projets/jo-mali/2010/mali-jo-2010-52.pdf
+[526/1238] https://sgg-mali.ml/JO/2010/mali-jo-2010-53.pdf -> /home/benjello/projets/jo-mali/2010/mali-jo-2010-53.pdf
+[527/1238] https://sgg-mali.ml/JO/2011/mali-jo-2011-01.pdf -> /home/benjello/projets/jo-mali/2011/mali-jo-2011-01.pdf
+[528/1238] https://sgg-mali.ml/JO/2011/mali-jo-2011-02.pdf -> /home/benjello/projets/jo-mali/2011/mali-jo-2011-02.pdf
+[529/1238] https://sgg-mali.ml/JO/2011/mali-jo-2011-03.pdf -> /home/benjello/projets/jo-mali/2011/mali-jo-2011-03.pdf
+[530/1238] https://sgg-mali.ml/JO/2011/mali-jo-2011-04.pdf -> /home/benjello/projets/jo-mali/2011/mali-jo-2011-04.pdf
+[531/1238] https://sgg-mali.ml/JO/2011/mali-jo-2011-05.pdf -> /home/benjello/projets/jo-mali/2011/mali-jo-2011-05.pdf
+[532/1238] https://sgg-mali.ml/JO/2011/mali-jo-2011-06.pdf -> /home/benjello/projets/jo-mali/2011/mali-jo-2011-06.pdf
+[533/1238] https://sgg-mali.ml/JO/2011/mali-jo-2011-07.pdf -> /home/benjello/projets/jo-mali/2011/mali-jo-2011-07.pdf
+[534/1238] https://sgg-mali.ml/JO/2011/mali-jo-2011-08.pdf -> /home/benjello/projets/jo-mali/2011/mali-jo-2011-08.pdf
+[535/1238] https://sgg-mali.ml/JO/2011/mali-jo-2011-09.pdf -> /home/benjello/projets/jo-mali/2011/mali-jo-2011-09.pdf
+[536/1238] https://sgg-mali.ml/JO/2011/mali-jo-2011-10.pdf -> /home/benjello/projets/jo-mali/2011/mali-jo-2011-10.pdf
+[537/1238] https://sgg-mali.ml/JO/2011/mali-jo-2011-11.pdf -> /home/benjello/projets/jo-mali/2011/mali-jo-2011-11.pdf
+[538/1238] https://sgg-mali.ml/JO/2011/mali-jo-2011-12.pdf -> /home/benjello/projets/jo-mali/2011/mali-jo-2011-12.pdf
+[539/1238] https://sgg-mali.ml/JO/2011/mali-jo-2011-13.pdf -> /home/benjello/projets/jo-mali/2011/mali-jo-2011-13.pdf
+[540/1238] https://sgg-mali.ml/JO/2011/mali-jo-2011-14.pdf -> /home/benjello/projets/jo-mali/2011/mali-jo-2011-14.pdf
+[541/1238] https://sgg-mali.ml/JO/2011/mali-jo-2011-15.pdf -> /home/benjello/projets/jo-mali/2011/mali-jo-2011-15.pdf
+[542/1238] https://sgg-mali.ml/JO/2011/mali-jo-2011-16.pdf -> /home/benjello/projets/jo-mali/2011/mali-jo-2011-16.pdf
+[543/1238] https://sgg-mali.ml/JO/2011/mali-jo-2011-17.pdf -> /home/benjello/projets/jo-mali/2011/mali-jo-2011-17.pdf
+[544/1238] https://sgg-mali.ml/JO/2011/mali-jo-2011-18.pdf -> /home/benjello/projets/jo-mali/2011/mali-jo-2011-18.pdf
+[545/1238] https://sgg-mali.ml/JO/2011/mali-jo-2011-19.pdf -> /home/benjello/projets/jo-mali/2011/mali-jo-2011-19.pdf
+[546/1238] https://sgg-mali.ml/JO/2011/mali-jo-2011-20.pdf -> /home/benjello/projets/jo-mali/2011/mali-jo-2011-20.pdf
+[547/1238] https://sgg-mali.ml/JO/2011/mali-jo-2011-21.pdf -> /home/benjello/projets/jo-mali/2011/mali-jo-2011-21.pdf
+[548/1238] https://sgg-mali.ml/JO/2011/mali-jo-2011-22.pdf -> /home/benjello/projets/jo-mali/2011/mali-jo-2011-22.pdf
+[549/1238] https://sgg-mali.ml/JO/2011/mali-jo-2011-23.pdf -> /home/benjello/projets/jo-mali/2011/mali-jo-2011-23.pdf
+[550/1238] https://sgg-mali.ml/JO/2011/mali-jo-2011-24.pdf -> /home/benjello/projets/jo-mali/2011/mali-jo-2011-24.pdf
+[551/1238] https://sgg-mali.ml/JO/2011/mali-jo-2011-25.pdf -> /home/benjello/projets/jo-mali/2011/mali-jo-2011-25.pdf
+[552/1238] https://sgg-mali.ml/JO/2011/mali-jo-2011-26.pdf -> /home/benjello/projets/jo-mali/2011/mali-jo-2011-26.pdf
+[553/1238] https://sgg-mali.ml/JO/2011/mali-jo-2011-27.pdf -> /home/benjello/projets/jo-mali/2011/mali-jo-2011-27.pdf
+[554/1238] https://sgg-mali.ml/JO/2011/mali-jo-2011-28.pdf -> /home/benjello/projets/jo-mali/2011/mali-jo-2011-28.pdf
+[555/1238] https://sgg-mali.ml/JO/2011/mali-jo-2011-29.pdf -> /home/benjello/projets/jo-mali/2011/mali-jo-2011-29.pdf
+[556/1238] https://sgg-mali.ml/JO/2011/mali-jo-2011-30.pdf -> /home/benjello/projets/jo-mali/2011/mali-jo-2011-30.pdf
+[557/1238] https://sgg-mali.ml/JO/2011/mali-jo-2011-31.pdf -> /home/benjello/projets/jo-mali/2011/mali-jo-2011-31.pdf
+[558/1238] https://sgg-mali.ml/JO/2011/mali-jo-2011-32.pdf -> /home/benjello/projets/jo-mali/2011/mali-jo-2011-32.pdf
+[559/1238] https://sgg-mali.ml/JO/2011/mali-jo-2011-33.pdf -> /home/benjello/projets/jo-mali/2011/mali-jo-2011-33.pdf
+[560/1238] https://sgg-mali.ml/JO/2011/mali-jo-2011-34.pdf -> /home/benjello/projets/jo-mali/2011/mali-jo-2011-34.pdf
+[561/1238] https://sgg-mali.ml/JO/2011/mali-jo-2011-35.pdf -> /home/benjello/projets/jo-mali/2011/mali-jo-2011-35.pdf
+[562/1238] https://sgg-mali.ml/JO/2011/mali-jo-2011-36.pdf -> /home/benjello/projets/jo-mali/2011/mali-jo-2011-36.pdf
+[563/1238] https://sgg-mali.ml/JO/2011/mali-jo-2011-37.pdf -> /home/benjello/projets/jo-mali/2011/mali-jo-2011-37.pdf
+[564/1238] https://sgg-mali.ml/JO/2011/mali-jo-2011-38.pdf -> /home/benjello/projets/jo-mali/2011/mali-jo-2011-38.pdf
+[565/1238] https://sgg-mali.ml/JO/2011/mali-jo-2011-39.pdf -> /home/benjello/projets/jo-mali/2011/mali-jo-2011-39.pdf
+[566/1238] https://sgg-mali.ml/JO/2011/mali-jo-2011-40.pdf -> /home/benjello/projets/jo-mali/2011/mali-jo-2011-40.pdf
+[567/1238] https://sgg-mali.ml/JO/2011/mali-jo-2011-41.pdf -> /home/benjello/projets/jo-mali/2011/mali-jo-2011-41.pdf
+[568/1238] https://sgg-mali.ml/JO/2011/mali-jo-2011-42.pdf -> /home/benjello/projets/jo-mali/2011/mali-jo-2011-42.pdf
+[569/1238] https://sgg-mali.ml/JO/2011/mali-jo-2011-43.pdf -> /home/benjello/projets/jo-mali/2011/mali-jo-2011-43.pdf
+[570/1238] https://sgg-mali.ml/JO/2011/mali-jo-2011-44.pdf -> /home/benjello/projets/jo-mali/2011/mali-jo-2011-44.pdf
+[571/1238] https://sgg-mali.ml/JO/2011/mali-jo-2011-45.pdf -> /home/benjello/projets/jo-mali/2011/mali-jo-2011-45.pdf
+[572/1238] https://sgg-mali.ml/JO/2011/mali-jo-2011-46.pdf -> /home/benjello/projets/jo-mali/2011/mali-jo-2011-46.pdf
+[573/1238] https://sgg-mali.ml/JO/2011/mali-jo-2011-47.pdf -> /home/benjello/projets/jo-mali/2011/mali-jo-2011-47.pdf
+[574/1238] https://sgg-mali.ml/JO/2011/mali-jo-2011-48.pdf -> /home/benjello/projets/jo-mali/2011/mali-jo-2011-48.pdf
+[575/1238] https://sgg-mali.ml/JO/2011/mali-jo-2011-49.pdf -> /home/benjello/projets/jo-mali/2011/mali-jo-2011-49.pdf
+[576/1238] https://sgg-mali.ml/JO/2011/mali-jo-2011-50.pdf -> /home/benjello/projets/jo-mali/2011/mali-jo-2011-50.pdf
+[577/1238] https://sgg-mali.ml/JO/2011/mali-jo-2011-51.pdf -> /home/benjello/projets/jo-mali/2011/mali-jo-2011-51.pdf
+[578/1238] https://sgg-mali.ml/JO/2011/mali-jo-2011-52.pdf -> /home/benjello/projets/jo-mali/2011/mali-jo-2011-52.pdf
+[579/1238] https://sgg-mali.ml/JO/2012/mali-jo-2012-01.pdf -> /home/benjello/projets/jo-mali/2012/mali-jo-2012-01.pdf
+[580/1238] https://sgg-mali.ml/JO/2012/mali-jo-2012-02.pdf -> /home/benjello/projets/jo-mali/2012/mali-jo-2012-02.pdf
+[581/1238] https://sgg-mali.ml/JO/2012/mali-jo-2012-03.pdf -> /home/benjello/projets/jo-mali/2012/mali-jo-2012-03.pdf
+[582/1238] https://sgg-mali.ml/JO/2012/mali-jo-2012-04.pdf -> /home/benjello/projets/jo-mali/2012/mali-jo-2012-04.pdf
+[583/1238] https://sgg-mali.ml/JO/2012/mali-jo-2012-05.pdf -> /home/benjello/projets/jo-mali/2012/mali-jo-2012-05.pdf
+[584/1238] https://sgg-mali.ml/JO/2012/mali-jo-2012-06.pdf -> /home/benjello/projets/jo-mali/2012/mali-jo-2012-06.pdf
+[585/1238] https://sgg-mali.ml/JO/2012/mali-jo-2012-07.pdf -> /home/benjello/projets/jo-mali/2012/mali-jo-2012-07.pdf
+[586/1238] https://sgg-mali.ml/JO/2012/mali-jo-2012-08.pdf -> /home/benjello/projets/jo-mali/2012/mali-jo-2012-08.pdf
+[587/1238] https://sgg-mali.ml/JO/2012/mali-jo-2012-09.pdf -> /home/benjello/projets/jo-mali/2012/mali-jo-2012-09.pdf
+[588/1238] https://sgg-mali.ml/JO/2012/mali-jo-2012-10.pdf -> /home/benjello/projets/jo-mali/2012/mali-jo-2012-10.pdf
+[589/1238] https://sgg-mali.ml/JO/2012/mali-jo-2012-11.pdf -> /home/benjello/projets/jo-mali/2012/mali-jo-2012-11.pdf
+[590/1238] https://sgg-mali.ml/JO/2012/mali-jo-2012-12.pdf -> /home/benjello/projets/jo-mali/2012/mali-jo-2012-12.pdf
+[591/1238] https://sgg-mali.ml/JO/2012/mali-jo-2012-13.pdf -> /home/benjello/projets/jo-mali/2012/mali-jo-2012-13.pdf
+[592/1238] https://sgg-mali.ml/JO/2012/mali-jo-2012-14.pdf -> /home/benjello/projets/jo-mali/2012/mali-jo-2012-14.pdf
+[593/1238] https://sgg-mali.ml/JO/2012/mali-jo-2012-15.pdf -> /home/benjello/projets/jo-mali/2012/mali-jo-2012-15.pdf
+[594/1238] https://sgg-mali.ml/JO/2012/mali-jo-2012-16.pdf -> /home/benjello/projets/jo-mali/2012/mali-jo-2012-16.pdf
+[595/1238] https://sgg-mali.ml/JO/2012/mali-jo-2012-17.pdf -> /home/benjello/projets/jo-mali/2012/mali-jo-2012-17.pdf
+[596/1238] https://sgg-mali.ml/JO/2012/mali-jo-2012-18.pdf -> /home/benjello/projets/jo-mali/2012/mali-jo-2012-18.pdf
+[597/1238] https://sgg-mali.ml/JO/2012/mali-jo-2012-19.pdf -> /home/benjello/projets/jo-mali/2012/mali-jo-2012-19.pdf
+[598/1238] https://sgg-mali.ml/JO/2012/mali-jo-2012-20.pdf -> /home/benjello/projets/jo-mali/2012/mali-jo-2012-20.pdf
+[599/1238] https://sgg-mali.ml/JO/2012/mali-jo-2012-21.pdf -> /home/benjello/projets/jo-mali/2012/mali-jo-2012-21.pdf
+[600/1238] https://sgg-mali.ml/JO/2012/mali-jo-2012-22.pdf -> /home/benjello/projets/jo-mali/2012/mali-jo-2012-22.pdf
+[601/1238] https://sgg-mali.ml/JO/2012/mali-jo-2012-23.pdf -> /home/benjello/projets/jo-mali/2012/mali-jo-2012-23.pdf
+[602/1238] https://sgg-mali.ml/JO/2012/mali-jo-2012-24.pdf -> /home/benjello/projets/jo-mali/2012/mali-jo-2012-24.pdf
+[603/1238] https://sgg-mali.ml/JO/2012/mali-jo-2012-25.pdf -> /home/benjello/projets/jo-mali/2012/mali-jo-2012-25.pdf
+[604/1238] https://sgg-mali.ml/JO/2012/mali-jo-2012-26.pdf -> /home/benjello/projets/jo-mali/2012/mali-jo-2012-26.pdf
+[605/1238] https://sgg-mali.ml/JO/2012/mali-jo-2012-27.pdf -> /home/benjello/projets/jo-mali/2012/mali-jo-2012-27.pdf
+[606/1238] https://sgg-mali.ml/JO/2012/mali-jo-2012-28.pdf -> /home/benjello/projets/jo-mali/2012/mali-jo-2012-28.pdf
+[607/1238] https://sgg-mali.ml/JO/2012/mali-jo-2012-29.pdf -> /home/benjello/projets/jo-mali/2012/mali-jo-2012-29.pdf
+[608/1238] https://sgg-mali.ml/JO/2012/mali-jo-2012-30.pdf -> /home/benjello/projets/jo-mali/2012/mali-jo-2012-30.pdf
+[609/1238] https://sgg-mali.ml/JO/2012/mali-jo-2012-31.pdf -> /home/benjello/projets/jo-mali/2012/mali-jo-2012-31.pdf
+[610/1238] https://sgg-mali.ml/JO/2012/mali-jo-2012-32.pdf -> /home/benjello/projets/jo-mali/2012/mali-jo-2012-32.pdf
+[611/1238] https://sgg-mali.ml/JO/2012/mali-jo-2012-33.pdf -> /home/benjello/projets/jo-mali/2012/mali-jo-2012-33.pdf
+[612/1238] https://sgg-mali.ml/JO/2012/mali-jo-2012-34.pdf -> /home/benjello/projets/jo-mali/2012/mali-jo-2012-34.pdf
+[613/1238] https://sgg-mali.ml/JO/2012/mali-jo-2012-35.pdf -> /home/benjello/projets/jo-mali/2012/mali-jo-2012-35.pdf
+[614/1238] https://sgg-mali.ml/JO/2012/mali-jo-2012-36.pdf -> /home/benjello/projets/jo-mali/2012/mali-jo-2012-36.pdf
+[615/1238] https://sgg-mali.ml/JO/2012/mali-jo-2012-37.pdf -> /home/benjello/projets/jo-mali/2012/mali-jo-2012-37.pdf
+[616/1238] https://sgg-mali.ml/JO/2012/mali-jo-2012-38.pdf -> /home/benjello/projets/jo-mali/2012/mali-jo-2012-38.pdf
+[617/1238] https://sgg-mali.ml/JO/2012/mali-jo-2012-39.pdf -> /home/benjello/projets/jo-mali/2012/mali-jo-2012-39.pdf
+[618/1238] https://sgg-mali.ml/JO/2012/mali-jo-2012-40.pdf -> /home/benjello/projets/jo-mali/2012/mali-jo-2012-40.pdf
+[619/1238] https://sgg-mali.ml/JO/2012/mali-jo-2012-41.pdf -> /home/benjello/projets/jo-mali/2012/mali-jo-2012-41.pdf
+[620/1238] https://sgg-mali.ml/JO/2012/mali-jo-2012-42.pdf -> /home/benjello/projets/jo-mali/2012/mali-jo-2012-42.pdf
+[621/1238] https://sgg-mali.ml/JO/2012/mali-jo-2012-43.pdf -> /home/benjello/projets/jo-mali/2012/mali-jo-2012-43.pdf
+[622/1238] https://sgg-mali.ml/JO/2012/mali-jo-2012-44.pdf -> /home/benjello/projets/jo-mali/2012/mali-jo-2012-44.pdf
+[623/1238] https://sgg-mali.ml/JO/2012/mali-jo-2012-45.pdf -> /home/benjello/projets/jo-mali/2012/mali-jo-2012-45.pdf
+[624/1238] https://sgg-mali.ml/JO/2012/mali-jo-2012-46.pdf -> /home/benjello/projets/jo-mali/2012/mali-jo-2012-46.pdf
+[625/1238] https://sgg-mali.ml/JO/2012/mali-jo-2012-47.pdf -> /home/benjello/projets/jo-mali/2012/mali-jo-2012-47.pdf
+[626/1238] https://sgg-mali.ml/JO/2012/mali-jo-2012-48.pdf -> /home/benjello/projets/jo-mali/2012/mali-jo-2012-48.pdf
+[627/1238] https://sgg-mali.ml/JO/2012/mali-jo-2012-49.pdf -> /home/benjello/projets/jo-mali/2012/mali-jo-2012-49.pdf
+[628/1238] https://sgg-mali.ml/JO/2012/mali-jo-2012-50.pdf -> /home/benjello/projets/jo-mali/2012/mali-jo-2012-50.pdf
+[629/1238] https://sgg-mali.ml/JO/2012/mali-jo-2012-51.pdf -> /home/benjello/projets/jo-mali/2012/mali-jo-2012-51.pdf
+[630/1238] https://sgg-mali.ml/JO/2012/mali-jo-2012-52.pdf -> /home/benjello/projets/jo-mali/2012/mali-jo-2012-52.pdf
+[631/1238] https://sgg-mali.ml/JO/2013/mali-jo-2013-01.pdf -> /home/benjello/projets/jo-mali/2013/mali-jo-2013-01.pdf
+[632/1238] https://sgg-mali.ml/JO/2013/mali-jo-2013-02.pdf -> /home/benjello/projets/jo-mali/2013/mali-jo-2013-02.pdf
+[633/1238] https://sgg-mali.ml/JO/2013/mali-jo-2013-03.pdf -> /home/benjello/projets/jo-mali/2013/mali-jo-2013-03.pdf
+[634/1238] https://sgg-mali.ml/JO/2013/mali-jo-2013-04.pdf -> /home/benjello/projets/jo-mali/2013/mali-jo-2013-04.pdf
+[635/1238] https://sgg-mali.ml/JO/2013/mali-jo-2013-05.pdf -> /home/benjello/projets/jo-mali/2013/mali-jo-2013-05.pdf
+[636/1238] https://sgg-mali.ml/JO/2013/mali-jo-2013-06.pdf -> /home/benjello/projets/jo-mali/2013/mali-jo-2013-06.pdf
+[637/1238] https://sgg-mali.ml/JO/2013/mali-jo-2013-07.pdf -> /home/benjello/projets/jo-mali/2013/mali-jo-2013-07.pdf
+[638/1238] https://sgg-mali.ml/JO/2013/mali-jo-2013-08.pdf -> /home/benjello/projets/jo-mali/2013/mali-jo-2013-08.pdf
+[639/1238] https://sgg-mali.ml/JO/2013/mali-jo-2013-09.pdf -> /home/benjello/projets/jo-mali/2013/mali-jo-2013-09.pdf
+[640/1238] https://sgg-mali.ml/JO/2013/mali-jo-2013-10.pdf -> /home/benjello/projets/jo-mali/2013/mali-jo-2013-10.pdf
+[641/1238] https://sgg-mali.ml/JO/2013/mali-jo-2013-11.pdf -> /home/benjello/projets/jo-mali/2013/mali-jo-2013-11.pdf
+[642/1238] https://sgg-mali.ml/JO/2013/mali-jo-2013-12.pdf -> /home/benjello/projets/jo-mali/2013/mali-jo-2013-12.pdf
+[643/1238] https://sgg-mali.ml/JO/2013/mali-jo-2013-13.pdf -> /home/benjello/projets/jo-mali/2013/mali-jo-2013-13.pdf
+[644/1238] https://sgg-mali.ml/JO/2013/mali-jo-2013-14.pdf -> /home/benjello/projets/jo-mali/2013/mali-jo-2013-14.pdf
+[645/1238] https://sgg-mali.ml/JO/2013/mali-jo-2013-15.pdf -> /home/benjello/projets/jo-mali/2013/mali-jo-2013-15.pdf
+[646/1238] https://sgg-mali.ml/JO/2013/mali-jo-2013-16.pdf -> /home/benjello/projets/jo-mali/2013/mali-jo-2013-16.pdf
+[647/1238] https://sgg-mali.ml/JO/2013/mali-jo-2013-17.pdf -> /home/benjello/projets/jo-mali/2013/mali-jo-2013-17.pdf
+[648/1238] https://sgg-mali.ml/JO/2013/mali-jo-2013-18.pdf -> /home/benjello/projets/jo-mali/2013/mali-jo-2013-18.pdf
+[649/1238] https://sgg-mali.ml/JO/2013/mali-jo-2013-19.pdf -> /home/benjello/projets/jo-mali/2013/mali-jo-2013-19.pdf
+[650/1238] https://sgg-mali.ml/JO/2013/mali-jo-2013-20.pdf -> /home/benjello/projets/jo-mali/2013/mali-jo-2013-20.pdf
+[651/1238] https://sgg-mali.ml/JO/2013/mali-jo-2013-21.pdf -> /home/benjello/projets/jo-mali/2013/mali-jo-2013-21.pdf
+[652/1238] https://sgg-mali.ml/JO/2013/mali-jo-2013-22.pdf -> /home/benjello/projets/jo-mali/2013/mali-jo-2013-22.pdf
+[653/1238] https://sgg-mali.ml/JO/2013/mali-jo-2013-23.pdf -> /home/benjello/projets/jo-mali/2013/mali-jo-2013-23.pdf
+[654/1238] https://sgg-mali.ml/JO/2013/mali-jo-2013-24.pdf -> /home/benjello/projets/jo-mali/2013/mali-jo-2013-24.pdf
+[655/1238] https://sgg-mali.ml/JO/2013/mali-jo-2013-25.pdf -> /home/benjello/projets/jo-mali/2013/mali-jo-2013-25.pdf
+[656/1238] https://sgg-mali.ml/JO/2013/mali-jo-2013-26.pdf -> /home/benjello/projets/jo-mali/2013/mali-jo-2013-26.pdf
+[657/1238] https://sgg-mali.ml/JO/2013/mali-jo-2013-27.pdf -> /home/benjello/projets/jo-mali/2013/mali-jo-2013-27.pdf
+[658/1238] https://sgg-mali.ml/JO/2013/mali-jo-2013-28.pdf -> /home/benjello/projets/jo-mali/2013/mali-jo-2013-28.pdf
+[659/1238] https://sgg-mali.ml/JO/2013/mali-jo-2013-29.pdf -> /home/benjello/projets/jo-mali/2013/mali-jo-2013-29.pdf
+[660/1238] https://sgg-mali.ml/JO/2013/mali-jo-2013-30.pdf -> /home/benjello/projets/jo-mali/2013/mali-jo-2013-30.pdf
+[661/1238] https://sgg-mali.ml/JO/2013/mali-jo-2013-31.pdf -> /home/benjello/projets/jo-mali/2013/mali-jo-2013-31.pdf
+[662/1238] https://sgg-mali.ml/JO/2013/mali-jo-2013-32.pdf -> /home/benjello/projets/jo-mali/2013/mali-jo-2013-32.pdf
+[663/1238] https://sgg-mali.ml/JO/2013/mali-jo-2013-33.pdf -> /home/benjello/projets/jo-mali/2013/mali-jo-2013-33.pdf
+[664/1238] https://sgg-mali.ml/JO/2013/mali-jo-2013-34.pdf -> /home/benjello/projets/jo-mali/2013/mali-jo-2013-34.pdf
+[665/1238] https://sgg-mali.ml/JO/2013/mali-jo-2013-35.pdf -> /home/benjello/projets/jo-mali/2013/mali-jo-2013-35.pdf
+[666/1238] https://sgg-mali.ml/JO/2013/mali-jo-2013-36.pdf -> /home/benjello/projets/jo-mali/2013/mali-jo-2013-36.pdf
+[667/1238] https://sgg-mali.ml/JO/2013/mali-jo-2013-37.pdf -> /home/benjello/projets/jo-mali/2013/mali-jo-2013-37.pdf
+[668/1238] https://sgg-mali.ml/JO/2013/mali-jo-2013-38.pdf -> /home/benjello/projets/jo-mali/2013/mali-jo-2013-38.pdf
+[669/1238] https://sgg-mali.ml/JO/2013/mali-jo-2013-39.pdf -> /home/benjello/projets/jo-mali/2013/mali-jo-2013-39.pdf
+[670/1238] https://sgg-mali.ml/JO/2013/mali-jo-2013-40.pdf -> /home/benjello/projets/jo-mali/2013/mali-jo-2013-40.pdf
+[671/1238] https://sgg-mali.ml/JO/2013/mali-jo-2013-41.pdf -> /home/benjello/projets/jo-mali/2013/mali-jo-2013-41.pdf
+[672/1238] https://sgg-mali.ml/JO/2013/mali-jo-2013-42.pdf -> /home/benjello/projets/jo-mali/2013/mali-jo-2013-42.pdf
+[673/1238] https://sgg-mali.ml/JO/2013/mali-jo-2013-43.pdf -> /home/benjello/projets/jo-mali/2013/mali-jo-2013-43.pdf
+[674/1238] https://sgg-mali.ml/JO/2013/mali-jo-2013-44.pdf -> /home/benjello/projets/jo-mali/2013/mali-jo-2013-44.pdf
+[675/1238] https://sgg-mali.ml/JO/2013/mali-jo-2013-45.pdf -> /home/benjello/projets/jo-mali/2013/mali-jo-2013-45.pdf
+[676/1238] https://sgg-mali.ml/JO/2013/mali-jo-2013-46.pdf -> /home/benjello/projets/jo-mali/2013/mali-jo-2013-46.pdf
+[677/1238] https://sgg-mali.ml/JO/2013/mali-jo-2013-47.pdf -> /home/benjello/projets/jo-mali/2013/mali-jo-2013-47.pdf
+[678/1238] https://sgg-mali.ml/JO/2013/mali-jo-2013-48.pdf -> /home/benjello/projets/jo-mali/2013/mali-jo-2013-48.pdf
+[679/1238] https://sgg-mali.ml/JO/2013/mali-jo-2013-49.pdf -> /home/benjello/projets/jo-mali/2013/mali-jo-2013-49.pdf
+[680/1238] https://sgg-mali.ml/JO/2013/mali-jo-2013-50.pdf -> /home/benjello/projets/jo-mali/2013/mali-jo-2013-50.pdf
+[681/1238] https://sgg-mali.ml/JO/2013/mali-jo-2013-51.pdf -> /home/benjello/projets/jo-mali/2013/mali-jo-2013-51.pdf
+[682/1238] https://sgg-mali.ml/JO/2013/mali-jo-2013-52.pdf -> /home/benjello/projets/jo-mali/2013/mali-jo-2013-52.pdf
+[683/1238] https://sgg-mali.ml/JO/2014/mali-jo-2014-01.pdf -> /home/benjello/projets/jo-mali/2014/mali-jo-2014-01.pdf
+[684/1238] https://sgg-mali.ml/JO/2014/mali-jo-2014-02.pdf -> /home/benjello/projets/jo-mali/2014/mali-jo-2014-02.pdf
+[685/1238] https://sgg-mali.ml/JO/2014/mali-jo-2014-03.pdf -> /home/benjello/projets/jo-mali/2014/mali-jo-2014-03.pdf
+[686/1238] https://sgg-mali.ml/JO/2014/mali-jo-2014-04.pdf -> /home/benjello/projets/jo-mali/2014/mali-jo-2014-04.pdf
+[687/1238] https://sgg-mali.ml/JO/2014/mali-jo-2014-05.pdf -> /home/benjello/projets/jo-mali/2014/mali-jo-2014-05.pdf
+[688/1238] https://sgg-mali.ml/JO/2014/mali-jo-2014-06.pdf -> /home/benjello/projets/jo-mali/2014/mali-jo-2014-06.pdf
+[689/1238] https://sgg-mali.ml/JO/2014/mali-jo-2014-07.pdf -> /home/benjello/projets/jo-mali/2014/mali-jo-2014-07.pdf
+[690/1238] https://sgg-mali.ml/JO/2014/mali-jo-2014-08.pdf -> /home/benjello/projets/jo-mali/2014/mali-jo-2014-08.pdf
+[691/1238] https://sgg-mali.ml/JO/2014/mali-jo-2014-09.pdf -> /home/benjello/projets/jo-mali/2014/mali-jo-2014-09.pdf
+[692/1238] https://sgg-mali.ml/JO/2014/mali-jo-2014-10.pdf -> /home/benjello/projets/jo-mali/2014/mali-jo-2014-10.pdf
+[693/1238] https://sgg-mali.ml/JO/2014/mali-jo-2014-11.pdf -> /home/benjello/projets/jo-mali/2014/mali-jo-2014-11.pdf
+[694/1238] https://sgg-mali.ml/JO/2014/mali-jo-2014-12.pdf -> /home/benjello/projets/jo-mali/2014/mali-jo-2014-12.pdf
+[695/1238] https://sgg-mali.ml/JO/2014/mali-jo-2014-13.pdf -> /home/benjello/projets/jo-mali/2014/mali-jo-2014-13.pdf
+[696/1238] https://sgg-mali.ml/JO/2014/mali-jo-2014-14.pdf -> /home/benjello/projets/jo-mali/2014/mali-jo-2014-14.pdf
+[697/1238] https://sgg-mali.ml/JO/2014/mali-jo-2014-15.pdf -> /home/benjello/projets/jo-mali/2014/mali-jo-2014-15.pdf
+[698/1238] https://sgg-mali.ml/JO/2014/mali-jo-2014-16.pdf -> /home/benjello/projets/jo-mali/2014/mali-jo-2014-16.pdf
+[699/1238] https://sgg-mali.ml/JO/2014/mali-jo-2014-17.pdf -> /home/benjello/projets/jo-mali/2014/mali-jo-2014-17.pdf
+[700/1238] https://sgg-mali.ml/JO/2014/mali-jo-2014-18.pdf -> /home/benjello/projets/jo-mali/2014/mali-jo-2014-18.pdf
+[701/1238] https://sgg-mali.ml/JO/2014/mali-jo-2014-19.pdf -> /home/benjello/projets/jo-mali/2014/mali-jo-2014-19.pdf
+[702/1238] https://sgg-mali.ml/JO/2014/mali-jo-2014-20.pdf -> /home/benjello/projets/jo-mali/2014/mali-jo-2014-20.pdf
+[703/1238] https://sgg-mali.ml/JO/2014/mali-jo-2014-21.pdf -> /home/benjello/projets/jo-mali/2014/mali-jo-2014-21.pdf
+[704/1238] https://sgg-mali.ml/JO/2014/mali-jo-2014-22.pdf -> /home/benjello/projets/jo-mali/2014/mali-jo-2014-22.pdf
+[705/1238] https://sgg-mali.ml/JO/2014/mali-jo-2014-23.pdf -> /home/benjello/projets/jo-mali/2014/mali-jo-2014-23.pdf
+[706/1238] https://sgg-mali.ml/JO/2014/mali-jo-2014-24.pdf -> /home/benjello/projets/jo-mali/2014/mali-jo-2014-24.pdf
+[707/1238] https://sgg-mali.ml/JO/2014/mali-jo-2014-25.pdf -> /home/benjello/projets/jo-mali/2014/mali-jo-2014-25.pdf
+[708/1238] https://sgg-mali.ml/JO/2014/mali-jo-2014-26.pdf -> /home/benjello/projets/jo-mali/2014/mali-jo-2014-26.pdf
+[709/1238] https://sgg-mali.ml/JO/2014/mali-jo-2014-27.pdf -> /home/benjello/projets/jo-mali/2014/mali-jo-2014-27.pdf
+[710/1238] https://sgg-mali.ml/JO/2014/mali-jo-2014-28.pdf -> /home/benjello/projets/jo-mali/2014/mali-jo-2014-28.pdf
+[711/1238] https://sgg-mali.ml/JO/2014/mali-jo-2014-29.pdf -> /home/benjello/projets/jo-mali/2014/mali-jo-2014-29.pdf
+[712/1238] https://sgg-mali.ml/JO/2014/mali-jo-2014-30.pdf -> /home/benjello/projets/jo-mali/2014/mali-jo-2014-30.pdf
+[713/1238] https://sgg-mali.ml/JO/2014/mali-jo-2014-31.pdf -> /home/benjello/projets/jo-mali/2014/mali-jo-2014-31.pdf
+[714/1238] https://sgg-mali.ml/JO/2014/mali-jo-2014-32.pdf -> /home/benjello/projets/jo-mali/2014/mali-jo-2014-32.pdf
+[715/1238] https://sgg-mali.ml/JO/2014/mali-jo-2014-33.pdf -> /home/benjello/projets/jo-mali/2014/mali-jo-2014-33.pdf
+[716/1238] https://sgg-mali.ml/JO/2014/mali-jo-2014-34.pdf -> /home/benjello/projets/jo-mali/2014/mali-jo-2014-34.pdf
+[717/1238] https://sgg-mali.ml/JO/2014/mali-jo-2014-35.pdf -> /home/benjello/projets/jo-mali/2014/mali-jo-2014-35.pdf
+[718/1238] https://sgg-mali.ml/JO/2014/mali-jo-2014-36.pdf -> /home/benjello/projets/jo-mali/2014/mali-jo-2014-36.pdf
+[719/1238] https://sgg-mali.ml/JO/2014/mali-jo-2014-37.pdf -> /home/benjello/projets/jo-mali/2014/mali-jo-2014-37.pdf
+[720/1238] https://sgg-mali.ml/JO/2014/mali-jo-2014-38.pdf -> /home/benjello/projets/jo-mali/2014/mali-jo-2014-38.pdf
+[721/1238] https://sgg-mali.ml/JO/2014/mali-jo-2014-39.pdf -> /home/benjello/projets/jo-mali/2014/mali-jo-2014-39.pdf
+[722/1238] https://sgg-mali.ml/JO/2014/mali-jo-2014-40.pdf -> /home/benjello/projets/jo-mali/2014/mali-jo-2014-40.pdf
+[723/1238] https://sgg-mali.ml/JO/2014/mali-jo-2014-41.pdf -> /home/benjello/projets/jo-mali/2014/mali-jo-2014-41.pdf
+[724/1238] https://sgg-mali.ml/JO/2014/mali-jo-2014-42.pdf -> /home/benjello/projets/jo-mali/2014/mali-jo-2014-42.pdf
+[725/1238] https://sgg-mali.ml/JO/2014/mali-jo-2014-43.pdf -> /home/benjello/projets/jo-mali/2014/mali-jo-2014-43.pdf
+[726/1238] https://sgg-mali.ml/JO/2014/mali-jo-2014-44.pdf -> /home/benjello/projets/jo-mali/2014/mali-jo-2014-44.pdf
+[727/1238] https://sgg-mali.ml/JO/2014/mali-jo-2014-45.pdf -> /home/benjello/projets/jo-mali/2014/mali-jo-2014-45.pdf
+[728/1238] https://sgg-mali.ml/JO/2014/mali-jo-2014-46.pdf -> /home/benjello/projets/jo-mali/2014/mali-jo-2014-46.pdf
+[729/1238] https://sgg-mali.ml/JO/2014/mali-jo-2014-47.pdf -> /home/benjello/projets/jo-mali/2014/mali-jo-2014-47.pdf
+[730/1238] https://sgg-mali.ml/JO/2014/mali-jo-2014-48.pdf -> /home/benjello/projets/jo-mali/2014/mali-jo-2014-48.pdf
+[731/1238] https://sgg-mali.ml/JO/2014/mali-jo-2014-49.pdf -> /home/benjello/projets/jo-mali/2014/mali-jo-2014-49.pdf
+[732/1238] https://sgg-mali.ml/JO/2014/mali-jo-2014-50.pdf -> /home/benjello/projets/jo-mali/2014/mali-jo-2014-50.pdf
+[733/1238] https://sgg-mali.ml/JO/2014/mali-jo-2014-51.pdf -> /home/benjello/projets/jo-mali/2014/mali-jo-2014-51.pdf
+[734/1238] https://sgg-mali.ml/JO/2014/mali-jo-2014-52.pdf -> /home/benjello/projets/jo-mali/2014/mali-jo-2014-52.pdf
+[735/1238] https://sgg-mali.ml/JO/2015/mali-jo-2015-01.pdf -> /home/benjello/projets/jo-mali/2015/mali-jo-2015-01.pdf
+[736/1238] https://sgg-mali.ml/JO/2015/mali-jo-2015-02.pdf -> /home/benjello/projets/jo-mali/2015/mali-jo-2015-02.pdf
+[737/1238] https://sgg-mali.ml/JO/2015/mali-jo-2015-03.pdf -> /home/benjello/projets/jo-mali/2015/mali-jo-2015-03.pdf
+[738/1238] https://sgg-mali.ml/JO/2015/mali-jo-2015-04.pdf -> /home/benjello/projets/jo-mali/2015/mali-jo-2015-04.pdf
+[739/1238] https://sgg-mali.ml/JO/2015/mali-jo-2015-05.pdf -> /home/benjello/projets/jo-mali/2015/mali-jo-2015-05.pdf
+[740/1238] https://sgg-mali.ml/JO/2015/mali-jo-2015-06.pdf -> /home/benjello/projets/jo-mali/2015/mali-jo-2015-06.pdf
+[741/1238] https://sgg-mali.ml/JO/2015/mali-jo-2015-07.pdf -> /home/benjello/projets/jo-mali/2015/mali-jo-2015-07.pdf
+[742/1238] https://sgg-mali.ml/JO/2015/mali-jo-2015-08.pdf -> /home/benjello/projets/jo-mali/2015/mali-jo-2015-08.pdf
+[743/1238] https://sgg-mali.ml/JO/2015/mali-jo-2015-09.pdf -> /home/benjello/projets/jo-mali/2015/mali-jo-2015-09.pdf
+[744/1238] https://sgg-mali.ml/JO/2015/mali-jo-2015-10.pdf -> /home/benjello/projets/jo-mali/2015/mali-jo-2015-10.pdf
+[745/1238] https://sgg-mali.ml/JO/2015/mali-jo-2015-11.pdf -> /home/benjello/projets/jo-mali/2015/mali-jo-2015-11.pdf
+[746/1238] https://sgg-mali.ml/JO/2015/mali-jo-2015-12.pdf -> /home/benjello/projets/jo-mali/2015/mali-jo-2015-12.pdf
+[747/1238] https://sgg-mali.ml/JO/2015/mali-jo-2015-13.pdf -> /home/benjello/projets/jo-mali/2015/mali-jo-2015-13.pdf
+[748/1238] https://sgg-mali.ml/JO/2015/mali-jo-2015-14.pdf -> /home/benjello/projets/jo-mali/2015/mali-jo-2015-14.pdf
+[749/1238] https://sgg-mali.ml/JO/2015/mali-jo-2015-15.pdf -> /home/benjello/projets/jo-mali/2015/mali-jo-2015-15.pdf
+[750/1238] https://sgg-mali.ml/JO/2015/mali-jo-2015-16.pdf -> /home/benjello/projets/jo-mali/2015/mali-jo-2015-16.pdf
+[751/1238] https://sgg-mali.ml/JO/2015/mali-jo-2015-17.pdf -> /home/benjello/projets/jo-mali/2015/mali-jo-2015-17.pdf
+[752/1238] https://sgg-mali.ml/JO/2015/mali-jo-2015-18.pdf -> /home/benjello/projets/jo-mali/2015/mali-jo-2015-18.pdf
+[753/1238] https://sgg-mali.ml/JO/2015/mali-jo-2015-19.pdf -> /home/benjello/projets/jo-mali/2015/mali-jo-2015-19.pdf
+[754/1238] https://sgg-mali.ml/JO/2015/mali-jo-2015-20.pdf -> /home/benjello/projets/jo-mali/2015/mali-jo-2015-20.pdf
+[755/1238] https://sgg-mali.ml/JO/2015/mali-jo-2015-21.pdf -> /home/benjello/projets/jo-mali/2015/mali-jo-2015-21.pdf
+[756/1238] https://sgg-mali.ml/JO/2015/mali-jo-2015-22.pdf -> /home/benjello/projets/jo-mali/2015/mali-jo-2015-22.pdf
+[757/1238] https://sgg-mali.ml/JO/2015/mali-jo-2015-23.pdf -> /home/benjello/projets/jo-mali/2015/mali-jo-2015-23.pdf
+[758/1238] https://sgg-mali.ml/JO/2015/mali-jo-2015-24.pdf -> /home/benjello/projets/jo-mali/2015/mali-jo-2015-24.pdf
+[759/1238] https://sgg-mali.ml/JO/2015/mali-jo-2015-25.pdf -> /home/benjello/projets/jo-mali/2015/mali-jo-2015-25.pdf
+[760/1238] https://sgg-mali.ml/JO/2015/mali-jo-2015-26.pdf -> /home/benjello/projets/jo-mali/2015/mali-jo-2015-26.pdf
+[761/1238] https://sgg-mali.ml/JO/2015/mali-jo-2015-27.pdf -> /home/benjello/projets/jo-mali/2015/mali-jo-2015-27.pdf
+[762/1238] https://sgg-mali.ml/JO/2015/mali-jo-2015-28.pdf -> /home/benjello/projets/jo-mali/2015/mali-jo-2015-28.pdf
+[763/1238] https://sgg-mali.ml/JO/2015/mali-jo-2015-29.pdf -> /home/benjello/projets/jo-mali/2015/mali-jo-2015-29.pdf
+[764/1238] https://sgg-mali.ml/JO/2015/mali-jo-2015-30.pdf -> /home/benjello/projets/jo-mali/2015/mali-jo-2015-30.pdf
+[765/1238] https://sgg-mali.ml/JO/2015/mali-jo-2015-31.pdf -> /home/benjello/projets/jo-mali/2015/mali-jo-2015-31.pdf
+[766/1238] https://sgg-mali.ml/JO/2015/mali-jo-2015-32.pdf -> /home/benjello/projets/jo-mali/2015/mali-jo-2015-32.pdf
+[767/1238] https://sgg-mali.ml/JO/2015/mali-jo-2015-33.pdf -> /home/benjello/projets/jo-mali/2015/mali-jo-2015-33.pdf
+[768/1238] https://sgg-mali.ml/JO/2015/mali-jo-2015-34.pdf -> /home/benjello/projets/jo-mali/2015/mali-jo-2015-34.pdf
+[769/1238] https://sgg-mali.ml/JO/2015/mali-jo-2015-35.pdf -> /home/benjello/projets/jo-mali/2015/mali-jo-2015-35.pdf
+[770/1238] https://sgg-mali.ml/JO/2015/mali-jo-2015-36.pdf -> /home/benjello/projets/jo-mali/2015/mali-jo-2015-36.pdf
+[771/1238] https://sgg-mali.ml/JO/2015/mali-jo-2015-37.pdf -> /home/benjello/projets/jo-mali/2015/mali-jo-2015-37.pdf
+[772/1238] https://sgg-mali.ml/JO/2015/mali-jo-2015-38.pdf -> /home/benjello/projets/jo-mali/2015/mali-jo-2015-38.pdf
+[773/1238] https://sgg-mali.ml/JO/2015/mali-jo-2015-39.pdf -> /home/benjello/projets/jo-mali/2015/mali-jo-2015-39.pdf
+[774/1238] https://sgg-mali.ml/JO/2015/mali-jo-2015-40.pdf -> /home/benjello/projets/jo-mali/2015/mali-jo-2015-40.pdf
+[775/1238] https://sgg-mali.ml/JO/2015/mali-jo-2015-41.pdf -> /home/benjello/projets/jo-mali/2015/mali-jo-2015-41.pdf
+[776/1238] https://sgg-mali.ml/JO/2015/mali-jo-2015-42.pdf -> /home/benjello/projets/jo-mali/2015/mali-jo-2015-42.pdf
+[777/1238] https://sgg-mali.ml/JO/2015/mali-jo-2015-43.pdf -> /home/benjello/projets/jo-mali/2015/mali-jo-2015-43.pdf
+[778/1238] https://sgg-mali.ml/JO/2015/mali-jo-2015-44.pdf -> /home/benjello/projets/jo-mali/2015/mali-jo-2015-44.pdf
+[779/1238] https://sgg-mali.ml/JO/2015/mali-jo-2015-45.pdf -> /home/benjello/projets/jo-mali/2015/mali-jo-2015-45.pdf
+[780/1238] https://sgg-mali.ml/JO/2015/mali-jo-2015-46.pdf -> /home/benjello/projets/jo-mali/2015/mali-jo-2015-46.pdf
+[781/1238] https://sgg-mali.ml/JO/2015/mali-jo-2015-47.pdf -> /home/benjello/projets/jo-mali/2015/mali-jo-2015-47.pdf
+[782/1238] https://sgg-mali.ml/JO/2015/mali-jo-2015-48.pdf -> /home/benjello/projets/jo-mali/2015/mali-jo-2015-48.pdf
+[783/1238] https://sgg-mali.ml/JO/2015/mali-jo-2015-49.pdf -> /home/benjello/projets/jo-mali/2015/mali-jo-2015-49.pdf
+[784/1238] https://sgg-mali.ml/JO/2015/mali-jo-2015-50.pdf -> /home/benjello/projets/jo-mali/2015/mali-jo-2015-50.pdf
+[785/1238] https://sgg-mali.ml/JO/2015/mali-jo-2015-51.pdf -> /home/benjello/projets/jo-mali/2015/mali-jo-2015-51.pdf
+[786/1238] https://sgg-mali.ml/JO/2015/mali-jo-2015-52.pdf -> /home/benjello/projets/jo-mali/2015/mali-jo-2015-52.pdf
+[787/1238] https://sgg-mali.ml/JO/2015/mali-jo-2015-53.pdf -> /home/benjello/projets/jo-mali/2015/mali-jo-2015-53.pdf
+[788/1238] https://sgg-mali.ml/JO/2015/mali-jo-2015-54.pdf -> /home/benjello/projets/jo-mali/2015/mali-jo-2015-54.pdf
+[789/1238] https://sgg-mali.ml/JO/2015/mali-jo-2015-55.pdf -> /home/benjello/projets/jo-mali/2015/mali-jo-2015-55.pdf
+[790/1238] https://sgg-mali.ml/JO/2015/mali-jo-2015-56.pdf -> /home/benjello/projets/jo-mali/2015/mali-jo-2015-56.pdf
+[791/1238] https://sgg-mali.ml/JO/2016/mali-jo-2016-01.pdf -> /home/benjello/projets/jo-mali/2016/mali-jo-2016-01.pdf
+[792/1238] https://sgg-mali.ml/JO/2016/mali-jo-2016-02.pdf -> /home/benjello/projets/jo-mali/2016/mali-jo-2016-02.pdf
+[793/1238] https://sgg-mali.ml/JO/2016/mali-jo-2016-03.pdf -> /home/benjello/projets/jo-mali/2016/mali-jo-2016-03.pdf
+[794/1238] https://sgg-mali.ml/JO/2016/mali-jo-2016-04.pdf -> /home/benjello/projets/jo-mali/2016/mali-jo-2016-04.pdf
+[795/1238] https://sgg-mali.ml/JO/2016/mali-jo-2016-05.pdf -> /home/benjello/projets/jo-mali/2016/mali-jo-2016-05.pdf
+[796/1238] https://sgg-mali.ml/JO/2016/mali-jo-2016-06.pdf -> /home/benjello/projets/jo-mali/2016/mali-jo-2016-06.pdf
+[797/1238] https://sgg-mali.ml/JO/2016/mali-jo-2016-07.pdf -> /home/benjello/projets/jo-mali/2016/mali-jo-2016-07.pdf
+[798/1238] https://sgg-mali.ml/JO/2016/mali-jo-2016-08.pdf -> /home/benjello/projets/jo-mali/2016/mali-jo-2016-08.pdf
+[799/1238] https://sgg-mali.ml/JO/2016/mali-jo-2016-09.pdf -> /home/benjello/projets/jo-mali/2016/mali-jo-2016-09.pdf
+[800/1238] https://sgg-mali.ml/JO/2016/mali-jo-2016-10.pdf -> /home/benjello/projets/jo-mali/2016/mali-jo-2016-10.pdf
+[801/1238] https://sgg-mali.ml/JO/2016/mali-jo-2016-11.pdf -> /home/benjello/projets/jo-mali/2016/mali-jo-2016-11.pdf
+[802/1238] https://sgg-mali.ml/JO/2016/mali-jo-2016-12.pdf -> /home/benjello/projets/jo-mali/2016/mali-jo-2016-12.pdf
+[803/1238] https://sgg-mali.ml/JO/2016/mali-jo-2016-13.pdf -> /home/benjello/projets/jo-mali/2016/mali-jo-2016-13.pdf
+[804/1238] https://sgg-mali.ml/JO/2016/mali-jo-2016-14.pdf -> /home/benjello/projets/jo-mali/2016/mali-jo-2016-14.pdf
+[805/1238] https://sgg-mali.ml/JO/2016/mali-jo-2016-15.pdf -> /home/benjello/projets/jo-mali/2016/mali-jo-2016-15.pdf
+[806/1238] https://sgg-mali.ml/JO/2016/mali-jo-2016-16.pdf -> /home/benjello/projets/jo-mali/2016/mali-jo-2016-16.pdf
+[807/1238] https://sgg-mali.ml/JO/2016/mali-jo-2016-17.pdf -> /home/benjello/projets/jo-mali/2016/mali-jo-2016-17.pdf
+[808/1238] https://sgg-mali.ml/JO/2016/mali-jo-2016-18.pdf -> /home/benjello/projets/jo-mali/2016/mali-jo-2016-18.pdf
+[809/1238] https://sgg-mali.ml/JO/2016/mali-jo-2016-20.pdf -> /home/benjello/projets/jo-mali/2016/mali-jo-2016-20.pdf
+[810/1238] https://sgg-mali.ml/JO/2016/mali-jo-2016-21.pdf -> /home/benjello/projets/jo-mali/2016/mali-jo-2016-21.pdf
+[811/1238] https://sgg-mali.ml/JO/2016/mali-jo-2016-22.pdf -> /home/benjello/projets/jo-mali/2016/mali-jo-2016-22.pdf
+[812/1238] https://sgg-mali.ml/JO/2016/mali-jo-2016-23.pdf -> /home/benjello/projets/jo-mali/2016/mali-jo-2016-23.pdf
+[813/1238] https://sgg-mali.ml/JO/2016/mali-jo-2016-24.pdf -> /home/benjello/projets/jo-mali/2016/mali-jo-2016-24.pdf
+[814/1238] https://sgg-mali.ml/JO/2016/mali-jo-2016-25.pdf -> /home/benjello/projets/jo-mali/2016/mali-jo-2016-25.pdf
+[815/1238] https://sgg-mali.ml/JO/2016/mali-jo-2016-26.pdf -> /home/benjello/projets/jo-mali/2016/mali-jo-2016-26.pdf
+[816/1238] https://sgg-mali.ml/JO/2016/mali-jo-2016-27.pdf -> /home/benjello/projets/jo-mali/2016/mali-jo-2016-27.pdf
+[817/1238] https://sgg-mali.ml/JO/2016/mali-jo-2016-28.pdf -> /home/benjello/projets/jo-mali/2016/mali-jo-2016-28.pdf
+[818/1238] https://sgg-mali.ml/JO/2016/mali-jo-2016-29.pdf -> /home/benjello/projets/jo-mali/2016/mali-jo-2016-29.pdf
+[819/1238] https://sgg-mali.ml/JO/2016/mali-jo-2016-30.pdf -> /home/benjello/projets/jo-mali/2016/mali-jo-2016-30.pdf
+[820/1238] https://sgg-mali.ml/JO/2016/mali-jo-2016-31.pdf -> /home/benjello/projets/jo-mali/2016/mali-jo-2016-31.pdf
+[821/1238] https://sgg-mali.ml/JO/2016/mali-jo-2016-32.pdf -> /home/benjello/projets/jo-mali/2016/mali-jo-2016-32.pdf
+[822/1238] https://sgg-mali.ml/JO/2016/mali-jo-2016-33.pdf -> /home/benjello/projets/jo-mali/2016/mali-jo-2016-33.pdf
+[823/1238] https://sgg-mali.ml/JO/2016/mali-jo-2016-34.pdf -> /home/benjello/projets/jo-mali/2016/mali-jo-2016-34.pdf
+[824/1238] https://sgg-mali.ml/JO/2016/mali-jo-2016-35.pdf -> /home/benjello/projets/jo-mali/2016/mali-jo-2016-35.pdf
+[825/1238] https://sgg-mali.ml/JO/2016/mali-jo-2016-36.pdf -> /home/benjello/projets/jo-mali/2016/mali-jo-2016-36.pdf
+[826/1238] https://sgg-mali.ml/JO/2016/mali-jo-2016-37.pdf -> /home/benjello/projets/jo-mali/2016/mali-jo-2016-37.pdf
+[827/1238] https://sgg-mali.ml/JO/2016/mali-jo-2016-38.pdf -> /home/benjello/projets/jo-mali/2016/mali-jo-2016-38.pdf
+[828/1238] https://sgg-mali.ml/JO/2016/mali-jo-2016-39.pdf -> /home/benjello/projets/jo-mali/2016/mali-jo-2016-39.pdf
+[829/1238] https://sgg-mali.ml/JO/2016/mali-jo-2016-40.pdf -> /home/benjello/projets/jo-mali/2016/mali-jo-2016-40.pdf
+[830/1238] https://sgg-mali.ml/JO/2016/mali-jo-2016-41.pdf -> /home/benjello/projets/jo-mali/2016/mali-jo-2016-41.pdf
+[831/1238] https://sgg-mali.ml/JO/2016/mali-jo-2016-42.pdf -> /home/benjello/projets/jo-mali/2016/mali-jo-2016-42.pdf
+[832/1238] https://sgg-mali.ml/JO/2016/mali-jo-2016-43.pdf -> /home/benjello/projets/jo-mali/2016/mali-jo-2016-43.pdf
+[833/1238] https://sgg-mali.ml/JO/2016/mali-jo-2016-44.pdf -> /home/benjello/projets/jo-mali/2016/mali-jo-2016-44.pdf
+[834/1238] https://sgg-mali.ml/JO/2016/mali-jo-2016-45.pdf -> /home/benjello/projets/jo-mali/2016/mali-jo-2016-45.pdf
+[835/1238] https://sgg-mali.ml/JO/2016/mali-jo-2016-46.pdf -> /home/benjello/projets/jo-mali/2016/mali-jo-2016-46.pdf
+[836/1238] https://sgg-mali.ml/JO/2016/mali-jo-2016-47.pdf -> /home/benjello/projets/jo-mali/2016/mali-jo-2016-47.pdf
+[837/1238] https://sgg-mali.ml/JO/2016/mali-jo-2016-48.pdf -> /home/benjello/projets/jo-mali/2016/mali-jo-2016-48.pdf
+[838/1238] https://sgg-mali.ml/JO/2016/mali-jo-2016-49.pdf -> /home/benjello/projets/jo-mali/2016/mali-jo-2016-49.pdf
+[839/1238] https://sgg-mali.ml/JO/2016/mali-jo-2016-50.pdf -> /home/benjello/projets/jo-mali/2016/mali-jo-2016-50.pdf
+[840/1238] https://sgg-mali.ml/JO/2016/mali-jo-2016-51.pdf -> /home/benjello/projets/jo-mali/2016/mali-jo-2016-51.pdf
+[841/1238] https://sgg-mali.ml/JO/2016/mali-jo-2016-52.pdf -> /home/benjello/projets/jo-mali/2016/mali-jo-2016-52.pdf
+[842/1238] https://sgg-mali.ml/JO/2016/mali-jo-2016-53.pdf -> /home/benjello/projets/jo-mali/2016/mali-jo-2016-53.pdf
+[843/1238] https://sgg-mali.ml/JO/2017/mali-jo-2017-01.pdf -> /home/benjello/projets/jo-mali/2017/mali-jo-2017-01.pdf
+[844/1238] https://sgg-mali.ml/JO/2017/mali-jo-2017-02.pdf -> /home/benjello/projets/jo-mali/2017/mali-jo-2017-02.pdf
+[845/1238] https://sgg-mali.ml/JO/2017/mali-jo-2017-03.pdf -> /home/benjello/projets/jo-mali/2017/mali-jo-2017-03.pdf
+[846/1238] https://sgg-mali.ml/JO/2017/mali-jo-2017-04.pdf -> /home/benjello/projets/jo-mali/2017/mali-jo-2017-04.pdf
+[847/1238] https://sgg-mali.ml/JO/2017/mali-jo-2017-05.pdf -> /home/benjello/projets/jo-mali/2017/mali-jo-2017-05.pdf
+[848/1238] https://sgg-mali.ml/JO/2017/mali-jo-2017-06.pdf -> /home/benjello/projets/jo-mali/2017/mali-jo-2017-06.pdf
+[849/1238] https://sgg-mali.ml/JO/2017/mali-jo-2017-07.pdf -> /home/benjello/projets/jo-mali/2017/mali-jo-2017-07.pdf
+[850/1238] https://sgg-mali.ml/JO/2017/mali-jo-2017-08.pdf -> /home/benjello/projets/jo-mali/2017/mali-jo-2017-08.pdf
+[851/1238] https://sgg-mali.ml/JO/2017/mali-jo-2017-09.pdf -> /home/benjello/projets/jo-mali/2017/mali-jo-2017-09.pdf
+[852/1238] https://sgg-mali.ml/JO/2017/mali-jo-2017-10.pdf -> /home/benjello/projets/jo-mali/2017/mali-jo-2017-10.pdf
+[853/1238] https://sgg-mali.ml/JO/2017/mali-jo-2017-11.pdf -> /home/benjello/projets/jo-mali/2017/mali-jo-2017-11.pdf
+[854/1238] https://sgg-mali.ml/JO/2017/mali-jo-2017-12.pdf -> /home/benjello/projets/jo-mali/2017/mali-jo-2017-12.pdf
+[855/1238] https://sgg-mali.ml/JO/2017/mali-jo-2017-13.pdf -> /home/benjello/projets/jo-mali/2017/mali-jo-2017-13.pdf
+[856/1238] https://sgg-mali.ml/JO/2017/mali-jo-2017-14.pdf -> /home/benjello/projets/jo-mali/2017/mali-jo-2017-14.pdf
+[857/1238] https://sgg-mali.ml/JO/2017/mali-jo-2017-15.pdf -> /home/benjello/projets/jo-mali/2017/mali-jo-2017-15.pdf
+[858/1238] https://sgg-mali.ml/JO/2017/mali-jo-2017-16.pdf -> /home/benjello/projets/jo-mali/2017/mali-jo-2017-16.pdf
+[859/1238] https://sgg-mali.ml/JO/2017/mali-jo-2017-17.pdf -> /home/benjello/projets/jo-mali/2017/mali-jo-2017-17.pdf
+[860/1238] https://sgg-mali.ml/JO/2017/mali-jo-2017-18.pdf -> /home/benjello/projets/jo-mali/2017/mali-jo-2017-18.pdf
+[861/1238] https://sgg-mali.ml/JO/2017/mali-jo-2017-19.pdf -> /home/benjello/projets/jo-mali/2017/mali-jo-2017-19.pdf
+[862/1238] https://sgg-mali.ml/JO/2017/mali-jo-2017-20.pdf -> /home/benjello/projets/jo-mali/2017/mali-jo-2017-20.pdf
+[863/1238] https://sgg-mali.ml/JO/2017/mali-jo-2017-21.pdf -> /home/benjello/projets/jo-mali/2017/mali-jo-2017-21.pdf
+[864/1238] https://sgg-mali.ml/JO/2017/mali-jo-2017-22.pdf -> /home/benjello/projets/jo-mali/2017/mali-jo-2017-22.pdf
+[865/1238] https://sgg-mali.ml/JO/2017/mali-jo-2017-23.pdf -> /home/benjello/projets/jo-mali/2017/mali-jo-2017-23.pdf
+[866/1238] https://sgg-mali.ml/JO/2017/mali-jo-2017-24.pdf -> /home/benjello/projets/jo-mali/2017/mali-jo-2017-24.pdf
+[867/1238] https://sgg-mali.ml/JO/2017/mali-jo-2017-25.pdf -> /home/benjello/projets/jo-mali/2017/mali-jo-2017-25.pdf
+[868/1238] https://sgg-mali.ml/JO/2017/mali-jo-2017-26.pdf -> /home/benjello/projets/jo-mali/2017/mali-jo-2017-26.pdf
+[869/1238] https://sgg-mali.ml/JO/2017/mali-jo-2017-27.pdf -> /home/benjello/projets/jo-mali/2017/mali-jo-2017-27.pdf
+[870/1238] https://sgg-mali.ml/JO/2017/mali-jo-2017-28.pdf -> /home/benjello/projets/jo-mali/2017/mali-jo-2017-28.pdf
+[871/1238] https://sgg-mali.ml/JO/2017/mali-jo-2017-29.pdf -> /home/benjello/projets/jo-mali/2017/mali-jo-2017-29.pdf
+[872/1238] https://sgg-mali.ml/JO/2017/mali-jo-2017-30.pdf -> /home/benjello/projets/jo-mali/2017/mali-jo-2017-30.pdf
+[873/1238] https://sgg-mali.ml/JO/2017/mali-jo-2017-31.pdf -> /home/benjello/projets/jo-mali/2017/mali-jo-2017-31.pdf
+[874/1238] https://sgg-mali.ml/JO/2017/mali-jo-2017-32.pdf -> /home/benjello/projets/jo-mali/2017/mali-jo-2017-32.pdf
+[875/1238] https://sgg-mali.ml/JO/2017/mali-jo-2017-33.pdf -> /home/benjello/projets/jo-mali/2017/mali-jo-2017-33.pdf
+[876/1238] https://sgg-mali.ml/JO/2017/mali-jo-2017-34.pdf -> /home/benjello/projets/jo-mali/2017/mali-jo-2017-34.pdf
+[877/1238] https://sgg-mali.ml/JO/2017/mali-jo-2017-35.pdf -> /home/benjello/projets/jo-mali/2017/mali-jo-2017-35.pdf
+[878/1238] https://sgg-mali.ml/JO/2017/mali-jo-2017-36.pdf -> /home/benjello/projets/jo-mali/2017/mali-jo-2017-36.pdf
+[879/1238] https://sgg-mali.ml/JO/2017/mali-jo-2017-37.pdf -> /home/benjello/projets/jo-mali/2017/mali-jo-2017-37.pdf
+[880/1238] https://sgg-mali.ml/JO/2017/mali-jo-2017-38.pdf -> /home/benjello/projets/jo-mali/2017/mali-jo-2017-38.pdf
+[881/1238] https://sgg-mali.ml/JO/2017/mali-jo-2017-39.pdf -> /home/benjello/projets/jo-mali/2017/mali-jo-2017-39.pdf
+[882/1238] https://sgg-mali.ml/JO/2017/mali-jo-2017-40.pdf -> /home/benjello/projets/jo-mali/2017/mali-jo-2017-40.pdf
+[883/1238] https://sgg-mali.ml/JO/2017/mali-jo-2017-41.pdf -> /home/benjello/projets/jo-mali/2017/mali-jo-2017-41.pdf
+[884/1238] https://sgg-mali.ml/JO/2017/mali-jo-2017-42.pdf -> /home/benjello/projets/jo-mali/2017/mali-jo-2017-42.pdf
+[885/1238] https://sgg-mali.ml/JO/2017/mali-jo-2017-43.pdf -> /home/benjello/projets/jo-mali/2017/mali-jo-2017-43.pdf
+[886/1238] https://sgg-mali.ml/JO/2017/mali-jo-2017-44.pdf -> /home/benjello/projets/jo-mali/2017/mali-jo-2017-44.pdf
+[887/1238] https://sgg-mali.ml/JO/2017/mali-jo-2017-45.pdf -> /home/benjello/projets/jo-mali/2017/mali-jo-2017-45.pdf
+[888/1238] https://sgg-mali.ml/JO/2017/mali-jo-2017-46.pdf -> /home/benjello/projets/jo-mali/2017/mali-jo-2017-46.pdf
+[889/1238] https://sgg-mali.ml/JO/2017/mali-jo-2017-47.pdf -> /home/benjello/projets/jo-mali/2017/mali-jo-2017-47.pdf
+[890/1238] https://sgg-mali.ml/JO/2017/mali-jo-2017-48.pdf -> /home/benjello/projets/jo-mali/2017/mali-jo-2017-48.pdf
+[891/1238] https://sgg-mali.ml/JO/2017/mali-jo-2017-49.pdf -> /home/benjello/projets/jo-mali/2017/mali-jo-2017-49.pdf
+[892/1238] https://sgg-mali.ml/JO/2017/mali-jo-2017-50.pdf -> /home/benjello/projets/jo-mali/2017/mali-jo-2017-50.pdf
+[893/1238] https://sgg-mali.ml/JO/2017/mali-jo-2017-51.pdf -> /home/benjello/projets/jo-mali/2017/mali-jo-2017-51.pdf
+[894/1238] https://sgg-mali.ml/JO/2017/mali-jo-2017-52.pdf -> /home/benjello/projets/jo-mali/2017/mali-jo-2017-52.pdf
+[895/1238] https://sgg-mali.ml/JO/2017/mali-jo-2017-53.pdf -> /home/benjello/projets/jo-mali/2017/mali-jo-2017-53.pdf
+[896/1238] https://sgg-mali.ml/JO/2018/mali-jo-2018-01.pdf -> /home/benjello/projets/jo-mali/2018/mali-jo-2018-01.pdf
+[897/1238] https://sgg-mali.ml/JO/2018/mali-jo-2018-02.pdf -> /home/benjello/projets/jo-mali/2018/mali-jo-2018-02.pdf
+[898/1238] https://sgg-mali.ml/JO/2018/mali-jo-2018-04.pdf -> /home/benjello/projets/jo-mali/2018/mali-jo-2018-04.pdf
+[899/1238] https://sgg-mali.ml/JO/2018/mali-jo-2018-05.pdf -> /home/benjello/projets/jo-mali/2018/mali-jo-2018-05.pdf
+[900/1238] https://sgg-mali.ml/JO/2018/mali-jo-2018-06.pdf -> /home/benjello/projets/jo-mali/2018/mali-jo-2018-06.pdf
+[901/1238] https://sgg-mali.ml/JO/2018/mali-jo-2018-07.pdf -> /home/benjello/projets/jo-mali/2018/mali-jo-2018-07.pdf
+[902/1238] https://sgg-mali.ml/JO/2018/mali-jo-2018-08.pdf -> /home/benjello/projets/jo-mali/2018/mali-jo-2018-08.pdf
+[903/1238] https://sgg-mali.ml/JO/2018/mali-jo-2018-09.pdf -> /home/benjello/projets/jo-mali/2018/mali-jo-2018-09.pdf
+[904/1238] https://sgg-mali.ml/JO/2018/mali-jo-2018-10.pdf -> /home/benjello/projets/jo-mali/2018/mali-jo-2018-10.pdf
+[905/1238] https://sgg-mali.ml/JO/2018/mali-jo-2018-11.pdf -> /home/benjello/projets/jo-mali/2018/mali-jo-2018-11.pdf
+[906/1238] https://sgg-mali.ml/JO/2018/mali-jo-2018-12.pdf -> /home/benjello/projets/jo-mali/2018/mali-jo-2018-12.pdf
+[907/1238] https://sgg-mali.ml/JO/2018/mali-jo-2018-13.pdf -> /home/benjello/projets/jo-mali/2018/mali-jo-2018-13.pdf
+[908/1238] https://sgg-mali.ml/JO/2018/mali-jo-2018-14.pdf -> /home/benjello/projets/jo-mali/2018/mali-jo-2018-14.pdf
+[909/1238] https://sgg-mali.ml/JO/2018/mali-jo-2018-15.pdf -> /home/benjello/projets/jo-mali/2018/mali-jo-2018-15.pdf
+[910/1238] https://sgg-mali.ml/JO/2018/mali-jo-2018-16.pdf -> /home/benjello/projets/jo-mali/2018/mali-jo-2018-16.pdf
+[911/1238] https://sgg-mali.ml/JO/2018/mali-jo-2018-17.pdf -> /home/benjello/projets/jo-mali/2018/mali-jo-2018-17.pdf  ✗ échec du téléchargement de https://sgg-mali.ml/JO/2019/mali-jo-2019-15.pdf : [Errno -3] Temporary failure in name resolution
+  ✗ échec du téléchargement de https://sgg-mali.ml/JO/2019/mali-jo-2019-16.pdf : [Errno -3] Temporary failure in name resolution
+  ✗ échec du téléchargement de https://sgg-mali.ml/JO/2019/mali-jo-2019-17.pdf : [Errno -3] Temporary failure in name resolution
+  ✗ échec du téléchargement de https://sgg-mali.ml/JO/2019/mali-jo-2019-18.pdf : [Errno -3] Temporary failure in name resolution
+  ✗ échec du téléchargement de https://sgg-mali.ml/JO/2019/mali-jo-2019-19.pdf : [Errno -3] Temporary failure in name resolution
+  ✗ échec du téléchargement de https://sgg-mali.ml/JO/2019/mali-jo-2019-20.pdf : [Errno -3] Temporary failure in name resolution
+  ✗ échec du téléchargement de https://sgg-mali.ml/JO/2019/mali-jo-2019-21.pdf : [Errno -3] Temporary failure in name resolution
+
+[912/1238] https://sgg-mali.ml/JO/2018/mali-jo-2018-18.pdf -> /home/benjello/projets/jo-mali/2018/mali-jo-2018-18.pdf
+[913/1238] https://sgg-mali.ml/JO/2018/mali-jo-2018-19.pdf -> /home/benjello/projets/jo-mali/2018/mali-jo-2018-19.pdf
+[914/1238] https://sgg-mali.ml/JO/2018/mali-jo-2018-20.pdf -> /home/benjello/projets/jo-mali/2018/mali-jo-2018-20.pdf
+[915/1238] https://sgg-mali.ml/JO/2018/mali-jo-2018-21.pdf -> /home/benjello/projets/jo-mali/2018/mali-jo-2018-21.pdf
+[916/1238] https://sgg-mali.ml/JO/2018/mali-jo-2018-22.pdf -> /home/benjello/projets/jo-mali/2018/mali-jo-2018-22.pdf
+[917/1238] https://sgg-mali.ml/JO/2018/mali-jo-2018-23.pdf -> /home/benjello/projets/jo-mali/2018/mali-jo-2018-23.pdf
+[918/1238] https://sgg-mali.ml/JO/2018/mali-jo-2018-24.pdf -> /home/benjello/projets/jo-mali/2018/mali-jo-2018-24.pdf
+[919/1238] https://sgg-mali.ml/JO/2018/mali-jo-2018-25.pdf -> /home/benjello/projets/jo-mali/2018/mali-jo-2018-25.pdf
+[920/1238] https://sgg-mali.ml/JO/2018/mali-jo-2018-26.pdf -> /home/benjello/projets/jo-mali/2018/mali-jo-2018-26.pdf
+[921/1238] https://sgg-mali.ml/JO/2018/mali-jo-2018-27.pdf -> /home/benjello/projets/jo-mali/2018/mali-jo-2018-27.pdf
+[922/1238] https://sgg-mali.ml/JO/2018/mali-jo-2018-28.pdf -> /home/benjello/projets/jo-mali/2018/mali-jo-2018-28.pdf
+[923/1238] https://sgg-mali.ml/JO/2018/mali-jo-2018-29.pdf -> /home/benjello/projets/jo-mali/2018/mali-jo-2018-29.pdf
+[924/1238] https://sgg-mali.ml/JO/2018/mali-jo-2018-30.pdf -> /home/benjello/projets/jo-mali/2018/mali-jo-2018-30.pdf
+[925/1238] https://sgg-mali.ml/JO/2018/mali-jo-2018-31.pdf -> /home/benjello/projets/jo-mali/2018/mali-jo-2018-31.pdf
+[926/1238] https://sgg-mali.ml/JO/2018/mali-jo-2018-32.pdf -> /home/benjello/projets/jo-mali/2018/mali-jo-2018-32.pdf
+[927/1238] https://sgg-mali.ml/JO/2018/mali-jo-2018-33.pdf -> /home/benjello/projets/jo-mali/2018/mali-jo-2018-33.pdf
+[928/1238] https://sgg-mali.ml/JO/2018/mali-jo-2018-34.pdf -> /home/benjello/projets/jo-mali/2018/mali-jo-2018-34.pdf
+[929/1238] https://sgg-mali.ml/JO/2018/mali-jo-2018-35.pdf -> /home/benjello/projets/jo-mali/2018/mali-jo-2018-35.pdf
+[930/1238] https://sgg-mali.ml/JO/2018/mali-jo-2018-36.pdf -> /home/benjello/projets/jo-mali/2018/mali-jo-2018-36.pdf
+[931/1238] https://sgg-mali.ml/JO/2018/mali-jo-2018-37.pdf -> /home/benjello/projets/jo-mali/2018/mali-jo-2018-37.pdf
+[932/1238] https://sgg-mali.ml/JO/2018/mali-jo-2018-38.pdf -> /home/benjello/projets/jo-mali/2018/mali-jo-2018-38.pdf
+[933/1238] https://sgg-mali.ml/JO/2018/mali-jo-2018-39.pdf -> /home/benjello/projets/jo-mali/2018/mali-jo-2018-39.pdf
+[934/1238] https://sgg-mali.ml/JO/2018/mali-jo-2018-40.pdf -> /home/benjello/projets/jo-mali/2018/mali-jo-2018-40.pdf
+[935/1238] https://sgg-mali.ml/JO/2018/mali-jo-2018-41.pdf -> /home/benjello/projets/jo-mali/2018/mali-jo-2018-41.pdf
+[936/1238] https://sgg-mali.ml/JO/2018/mali-jo-2018-42.pdf -> /home/benjello/projets/jo-mali/2018/mali-jo-2018-42.pdf
+[937/1238] https://sgg-mali.ml/JO/2018/mali-jo-2018-43.pdf -> /home/benjello/projets/jo-mali/2018/mali-jo-2018-43.pdf
+[938/1238] https://sgg-mali.ml/JO/2018/mali-jo-2018-44.pdf -> /home/benjello/projets/jo-mali/2018/mali-jo-2018-44.pdf
+[939/1238] https://sgg-mali.ml/JO/2018/mali-jo-2018-45.pdf -> /home/benjello/projets/jo-mali/2018/mali-jo-2018-45.pdf
+[940/1238] https://sgg-mali.ml/JO/2018/mali-jo-2018-46.pdf -> /home/benjello/projets/jo-mali/2018/mali-jo-2018-46.pdf
+[941/1238] https://sgg-mali.ml/JO/2018/mali-jo-2018-47.pdf -> /home/benjello/projets/jo-mali/2018/mali-jo-2018-47.pdf
+[942/1238] https://sgg-mali.ml/JO/2018/mali-jo-2018-48.pdf -> /home/benjello/projets/jo-mali/2018/mali-jo-2018-48.pdf
+[943/1238] https://sgg-mali.ml/JO/2018/mali-jo-2018-49.pdf -> /home/benjello/projets/jo-mali/2018/mali-jo-2018-49.pdf
+[944/1238] https://sgg-mali.ml/JO/2018/mali-jo-2018-50.pdf -> /home/benjello/projets/jo-mali/2018/mali-jo-2018-50.pdf
+[945/1238] https://sgg-mali.ml/JO/2018/mali-jo-2018-51.pdf -> /home/benjello/projets/jo-mali/2018/mali-jo-2018-51.pdf
+[946/1238] https://sgg-mali.ml/JO/2019/mali-jo-2019-01.pdf -> /home/benjello/projets/jo-mali/2019/mali-jo-2019-01.pdf
+[947/1238] https://sgg-mali.ml/JO/2019/mali-jo-2019-02.pdf -> /home/benjello/projets/jo-mali/2019/mali-jo-2019-02.pdf
+[948/1238] https://sgg-mali.ml/JO/2019/mali-jo-2019-03.pdf -> /home/benjello/projets/jo-mali/2019/mali-jo-2019-03.pdf
+[949/1238] https://sgg-mali.ml/JO/2019/mali-jo-2019-04.pdf -> /home/benjello/projets/jo-mali/2019/mali-jo-2019-04.pdf
+[950/1238] https://sgg-mali.ml/JO/2019/mali-jo-2019-05.pdf -> /home/benjello/projets/jo-mali/2019/mali-jo-2019-05.pdf
+[951/1238] https://sgg-mali.ml/JO/2019/mali-jo-2019-06.pdf -> /home/benjello/projets/jo-mali/2019/mali-jo-2019-06.pdf
+[952/1238] https://sgg-mali.ml/JO/2019/mali-jo-2019-07.pdf -> /home/benjello/projets/jo-mali/2019/mali-jo-2019-07.pdf
+[953/1238] https://sgg-mali.ml/JO/2019/mali-jo-2019-08.pdf -> /home/benjello/projets/jo-mali/2019/mali-jo-2019-08.pdf
+[954/1238] https://sgg-mali.ml/JO/2019/mali-jo-2019-09.pdf -> /home/benjello/projets/jo-mali/2019/mali-jo-2019-09.pdf
+[955/1238] https://sgg-mali.ml/JO/2019/mali-jo-2019-10.pdf -> /home/benjello/projets/jo-mali/2019/mali-jo-2019-10.pdf
+[956/1238] https://sgg-mali.ml/JO/2019/mali-jo-2019-11.pdf -> /home/benjello/projets/jo-mali/2019/mali-jo-2019-11.pdf
+[957/1238] https://sgg-mali.ml/JO/2019/mali-jo-2019-12.pdf -> /home/benjello/projets/jo-mali/2019/mali-jo-2019-12.pdf
+[958/1238] https://sgg-mali.ml/JO/2019/mali-jo-2019-13.pdf -> /home/benjello/projets/jo-mali/2019/mali-jo-2019-13.pdf
+[959/1238] https://sgg-mali.ml/JO/2019/mali-jo-2019-14.pdf -> /home/benjello/projets/jo-mali/2019/mali-jo-2019-14.pdf
+[960/1238] https://sgg-mali.ml/JO/2019/mali-jo-2019-15.pdf -> /home/benjello/projets/jo-mali/2019/mali-jo-2019-15.pdf
+[961/1238] https://sgg-mali.ml/JO/2019/mali-jo-2019-16.pdf -> /home/benjello/projets/jo-mali/2019/mali-jo-2019-16.pdf
+[962/1238] https://sgg-mali.ml/JO/2019/mali-jo-2019-17.pdf -> /home/benjello/projets/jo-mali/2019/mali-jo-2019-17.pdf
+[963/1238] https://sgg-mali.ml/JO/2019/mali-jo-2019-18.pdf -> /home/benjello/projets/jo-mali/2019/mali-jo-2019-18.pdf
+[964/1238] https://sgg-mali.ml/JO/2019/mali-jo-2019-19.pdf -> /home/benjello/projets/jo-mali/2019/mali-jo-2019-19.pdf
+[965/1238] https://sgg-mali.ml/JO/2019/mali-jo-2019-20.pdf -> /home/benjello/projets/jo-mali/2019/mali-jo-2019-20.pdf
+[966/1238] https://sgg-mali.ml/JO/2019/mali-jo-2019-21.pdf -> /home/benjello/projets/jo-mali/2019/mali-jo-2019-21.pdf
+[967/1238] https://sgg-mali.ml/JO/2019/mali-jo-2019-22.pdf -> /home/benjello/projets/jo-mali/2019/mali-jo-2019-22.pdf
+[968/1238] https://sgg-mali.ml/JO/2019/mali-jo-2019-23.pdf -> /home/benjello/projets/jo-mali/2019/mali-jo-2019-23.pdf
+[969/1238] https://sgg-mali.ml/JO/2019/mali-jo-2019-24.pdf -> /home/benjello/projets/jo-mali/2019/mali-jo-2019-24.pdf
+[970/1238] https://sgg-mali.ml/JO/2019/mali-jo-2019-25.pdf -> /home/benjello/projets/jo-mali/2019/mali-jo-2019-25.pdf
+[971/1238] https://sgg-mali.ml/JO/2019/mali-jo-2019-26.pdf -> /home/benjello/projets/jo-mali/2019/mali-jo-2019-26.pdf
+[972/1238] https://sgg-mali.ml/JO/2019/mali-jo-2019-27.pdf -> /home/benjello/projets/jo-mali/2019/mali-jo-2019-27.pdf
+[973/1238] https://sgg-mali.ml/JO/2019/mali-jo-2019-28.pdf -> /home/benjello/projets/jo-mali/2019/mali-jo-2019-28.pdf
+[974/1238] https://sgg-mali.ml/JO/2019/mali-jo-2019-29.pdf -> /home/benjello/projets/jo-mali/2019/mali-jo-2019-29.pdf
+[975/1238] https://sgg-mali.ml/JO/2019/mali-jo-2019-30.pdf -> /home/benjello/projets/jo-mali/2019/mali-jo-2019-30.pdf
+[976/1238] https://sgg-mali.ml/JO/2019/mali-jo-2019-31.pdf -> /home/benjello/projets/jo-mali/2019/mali-jo-2019-31.pdf
+[977/1238] https://sgg-mali.ml/JO/2019/mali-jo-2019-32.pdf -> /home/benjello/projets/jo-mali/2019/mali-jo-2019-32.pdf
+[978/1238] https://sgg-mali.ml/JO/2019/mali-jo-2019-33.pdf -> /home/benjello/projets/jo-mali/2019/mali-jo-2019-33.pdf
+[979/1238] https://sgg-mali.ml/JO/2019/mali-jo-2019-34.pdf -> /home/benjello/projets/jo-mali/2019/mali-jo-2019-34.pdf
+[980/1238] https://sgg-mali.ml/JO/2019/mali-jo-2019-35.pdf -> /home/benjello/projets/jo-mali/2019/mali-jo-2019-35.pdf
+[981/1238] https://sgg-mali.ml/JO/2019/mali-jo-2019-36.pdf -> /home/benjello/projets/jo-mali/2019/mali-jo-2019-36.pdf
+[982/1238] https://sgg-mali.ml/JO/2019/mali-jo-2019-37.pdf -> /home/benjello/projets/jo-mali/2019/mali-jo-2019-37.pdf
+[983/1238] https://sgg-mali.ml/JO/2019/mali-jo-2019-38.pdf -> /home/benjello/projets/jo-mali/2019/mali-jo-2019-38.pdf
+[984/1238] https://sgg-mali.ml/JO/2019/mali-jo-2019-39.pdf -> /home/benjello/projets/jo-mali/2019/mali-jo-2019-39.pdf
+[985/1238] https://sgg-mali.ml/JO/2019/mali-jo-2019-40.pdf -> /home/benjello/projets/jo-mali/2019/mali-jo-2019-40.pdf
+[986/1238] https://sgg-mali.ml/JO/2019/mali-jo-2019-41.pdf -> /home/benjello/projets/jo-mali/2019/mali-jo-2019-41.pdf
+[987/1238] https://sgg-mali.ml/JO/2019/mali-jo-2019-42.pdf -> /home/benjello/projets/jo-mali/2019/mali-jo-2019-42.pdf
+[988/1238] https://sgg-mali.ml/JO/2019/mali-jo-2019-43.pdf -> /home/benjello/projets/jo-mali/2019/mali-jo-2019-43.pdf
+[989/1238] https://sgg-mali.ml/JO/2019/mali-jo-2019-44.pdf -> /home/benjello/projets/jo-mali/2019/mali-jo-2019-44.pdf
+[990/1238] https://sgg-mali.ml/JO/2019/mali-jo-2019-45.pdf -> /home/benjello/projets/jo-mali/2019/mali-jo-2019-45.pdf
+[991/1238] https://sgg-mali.ml/JO/2019/mali-jo-2019-46.pdf -> /home/benjello/projets/jo-mali/2019/mali-jo-2019-46.pdf
+[992/1238] https://sgg-mali.ml/JO/2019/mali-jo-2019-47.pdf -> /home/benjello/projets/jo-mali/2019/mali-jo-2019-47.pdf
+[993/1238] https://sgg-mali.ml/JO/2020/mali-jo-2020-01.pdf -> /home/benjello/projets/jo-mali/2020/mali-jo-2020-01.pdf
+[994/1238] https://sgg-mali.ml/JO/2020/mali-jo-2020-02.pdf -> /home/benjello/projets/jo-mali/2020/mali-jo-2020-02.pdf
+[995/1238] https://sgg-mali.ml/JO/2020/mali-jo-2020-03.pdf -> /home/benjello/projets/jo-mali/2020/mali-jo-2020-03.pdf
+[996/1238] https://sgg-mali.ml/JO/2020/mali-jo-2020-04.pdf -> /home/benjello/projets/jo-mali/2020/mali-jo-2020-04.pdf
+[997/1238] https://sgg-mali.ml/JO/2020/mali-jo-2020-05.pdf -> /home/benjello/projets/jo-mali/2020/mali-jo-2020-05.pdf
+[998/1238] https://sgg-mali.ml/JO/2020/mali-jo-2020-06.pdf -> /home/benjello/projets/jo-mali/2020/mali-jo-2020-06.pdf
+[999/1238] https://sgg-mali.ml/JO/2020/mali-jo-2020-07.pdf -> /home/benjello/projets/jo-mali/2020/mali-jo-2020-07.pdf
+[1000/1238] https://sgg-mali.ml/JO/2020/mali-jo-2020-08.pdf -> /home/benjello/projets/jo-mali/2020/mali-jo-2020-08.pdf
+[1001/1238] https://sgg-mali.ml/JO/2020/mali-jo-2020-09.pdf -> /home/benjello/projets/jo-mali/2020/mali-jo-2020-09.pdf
+[1002/1238] https://sgg-mali.ml/JO/2020/mali-jo-2020-10.pdf -> /home/benjello/projets/jo-mali/2020/mali-jo-2020-10.pdf
+[1003/1238] https://sgg-mali.ml/JO/2020/mali-jo-2020-11.pdf -> /home/benjello/projets/jo-mali/2020/mali-jo-2020-11.pdf
+[1004/1238] https://sgg-mali.ml/JO/2020/mali-jo-2020-12.pdf -> /home/benjello/projets/jo-mali/2020/mali-jo-2020-12.pdf
+[1005/1238] https://sgg-mali.ml/JO/2020/mali-jo-2020-13.pdf -> /home/benjello/projets/jo-mali/2020/mali-jo-2020-13.pdf
+[1006/1238] https://sgg-mali.ml/JO/2020/mali-jo-2020-14.pdf -> /home/benjello/projets/jo-mali/2020/mali-jo-2020-14.pdf
+[1007/1238] https://sgg-mali.ml/JO/2020/mali-jo-2020-15.pdf -> /home/benjello/projets/jo-mali/2020/mali-jo-2020-15.pdf
+[1008/1238] https://sgg-mali.ml/JO/2020/mali-jo-2020-16.pdf -> /home/benjello/projets/jo-mali/2020/mali-jo-2020-16.pdf
+[1009/1238] https://sgg-mali.ml/JO/2020/mali-jo-2020-17.pdf -> /home/benjello/projets/jo-mali/2020/mali-jo-2020-17.pdf
+[1010/1238] https://sgg-mali.ml/JO/2020/mali-jo-2020-18.pdf -> /home/benjello/projets/jo-mali/2020/mali-jo-2020-18.pdf
+[1011/1238] https://sgg-mali.ml/JO/2020/mali-jo-2020-19.pdf -> /home/benjello/projets/jo-mali/2020/mali-jo-2020-19.pdf
+[1012/1238] https://sgg-mali.ml/JO/2020/mali-jo-2020-20.pdf -> /home/benjello/projets/jo-mali/2020/mali-jo-2020-20.pdf
+[1013/1238] https://sgg-mali.ml/JO/2020/mali-jo-2020-21.pdf -> /home/benjello/projets/jo-mali/2020/mali-jo-2020-21.pdf
+[1014/1238] https://sgg-mali.ml/JO/2020/mali-jo-2020-22.pdf -> /home/benjello/projets/jo-mali/2020/mali-jo-2020-22.pdf
+[1015/1238] https://sgg-mali.ml/JO/2020/mali-jo-2020-24.pdf -> /home/benjello/projets/jo-mali/2020/mali-jo-2020-24.pdf
+[1016/1238] https://sgg-mali.ml/JO/2020/mali-jo-2020-25.pdf -> /home/benjello/projets/jo-mali/2020/mali-jo-2020-25.pdf
+[1017/1238] https://sgg-mali.ml/JO/2020/mali-jo-2020-26.pdf -> /home/benjello/projets/jo-mali/2020/mali-jo-2020-26.pdf
+[1018/1238] https://sgg-mali.ml/JO/2020/mali-jo-2020-27.pdf -> /home/benjello/projets/jo-mali/2020/mali-jo-2020-27.pdf
+[1019/1238] https://sgg-mali.ml/JO/2020/mali-jo-2020-28.pdf -> /home/benjello/projets/jo-mali/2020/mali-jo-2020-28.pdf
+[1020/1238] https://sgg-mali.ml/JO/2020/mali-jo-2020-29.pdf -> /home/benjello/projets/jo-mali/2020/mali-jo-2020-29.pdf
+[1021/1238] https://sgg-mali.ml/JO/2020/mali-jo-2020-30.pdf -> /home/benjello/projets/jo-mali/2020/mali-jo-2020-30.pdf
+[1022/1238] https://sgg-mali.ml/JO/2020/mali-jo-2020-31.pdf -> /home/benjello/projets/jo-mali/2020/mali-jo-2020-31.pdf
+[1023/1238] https://sgg-mali.ml/JO/2020/mali-jo-2020-32.pdf -> /home/benjello/projets/jo-mali/2020/mali-jo-2020-32.pdf
+[1024/1238] https://sgg-mali.ml/JO/2020/mali-jo-2020-33.pdf -> /home/benjello/projets/jo-mali/2020/mali-jo-2020-33.pdf
+[1025/1238] https://sgg-mali.ml/JO/2020/mali-jo-2020-34.pdf -> /home/benjello/projets/jo-mali/2020/mali-jo-2020-34.pdf
+[1026/1238] https://sgg-mali.ml/JO/2020/mali-jo-2020-35.pdf -> /home/benjello/projets/jo-mali/2020/mali-jo-2020-35.pdf
+[1027/1238] https://sgg-mali.ml/JO/2021/mali-jo-2021-01.pdf -> /home/benjello/projets/jo-mali/2021/mali-jo-2021-01.pdf
+[1028/1238] https://sgg-mali.ml/JO/2021/mali-jo-2021-02.pdf -> /home/benjello/projets/jo-mali/2021/mali-jo-2021-02.pdf
+[1029/1238] https://sgg-mali.ml/JO/2021/mali-jo-2021-03.pdf -> /home/benjello/projets/jo-mali/2021/mali-jo-2021-03.pdf
+[1030/1238] https://sgg-mali.ml/JO/2021/mali-jo-2021-05.pdf -> /home/benjello/projets/jo-mali/2021/mali-jo-2021-05.pdf
+[1031/1238] https://sgg-mali.ml/JO/2021/mali-jo-2021-06.pdf -> /home/benjello/projets/jo-mali/2021/mali-jo-2021-06.pdf
+[1032/1238] https://sgg-mali.ml/JO/2021/mali-jo-2021-07.pdf -> /home/benjello/projets/jo-mali/2021/mali-jo-2021-07.pdf
+[1033/1238] https://sgg-mali.ml/JO/2021/mali-jo-2021-08.pdf -> /home/benjello/projets/jo-mali/2021/mali-jo-2021-08.pdf
+[1034/1238] https://sgg-mali.ml/JO/2021/mali-jo-2021-09.pdf -> /home/benjello/projets/jo-mali/2021/mali-jo-2021-09.pdf
+[1035/1238] https://sgg-mali.ml/JO/2021/mali-jo-2021-10.pdf -> /home/benjello/projets/jo-mali/2021/mali-jo-2021-10.pdf
+[1036/1238] https://sgg-mali.ml/JO/2021/mali-jo-2021-11.pdf -> /home/benjello/projets/jo-mali/2021/mali-jo-2021-11.pdf
+[1037/1238] https://sgg-mali.ml/JO/2021/mali-jo-2021-12.pdf -> /home/benjello/projets/jo-mali/2021/mali-jo-2021-12.pdf
+[1038/1238] https://sgg-mali.ml/JO/2021/mali-jo-2021-13.pdf -> /home/benjello/projets/jo-mali/2021/mali-jo-2021-13.pdf
+[1039/1238] https://sgg-mali.ml/JO/2021/mali-jo-2021-14.pdf -> /home/benjello/projets/jo-mali/2021/mali-jo-2021-14.pdf
+[1040/1238] https://sgg-mali.ml/JO/2021/mali-jo-2021-15.pdf -> /home/benjello/projets/jo-mali/2021/mali-jo-2021-15.pdf
+[1041/1238] https://sgg-mali.ml/JO/2021/mali-jo-2021-16.pdf -> /home/benjello/projets/jo-mali/2021/mali-jo-2021-16.pdf
+[1042/1238] https://sgg-mali.ml/JO/2021/mali-jo-2021-17.pdf -> /home/benjello/projets/jo-mali/2021/mali-jo-2021-17.pdf
+[1043/1238] https://sgg-mali.ml/JO/2021/mali-jo-2021-18.pdf -> /home/benjello/projets/jo-mali/2021/mali-jo-2021-18.pdf
+[1044/1238] https://sgg-mali.ml/JO/2021/mali-jo-2021-19.pdf -> /home/benjello/projets/jo-mali/2021/mali-jo-2021-19.pdf
+[1045/1238] https://sgg-mali.ml/JO/2021/mali-jo-2021-20.pdf -> /home/benjello/projets/jo-mali/2021/mali-jo-2021-20.pdf
+[1046/1238] https://sgg-mali.ml/JO/2021/mali-jo-2021-21.pdf -> /home/benjello/projets/jo-mali/2021/mali-jo-2021-21.pdf
+[1047/1238] https://sgg-mali.ml/JO/2021/mali-jo-2021-22.pdf -> /home/benjello/projets/jo-mali/2021/mali-jo-2021-22.pdf
+[1048/1238] https://sgg-mali.ml/JO/2021/mali-jo-2021-23.pdf -> /home/benjello/projets/jo-mali/2021/mali-jo-2021-23.pdf
+[1049/1238] https://sgg-mali.ml/JO/2021/mali-jo-2021-24.pdf -> /home/benjello/projets/jo-mali/2021/mali-jo-2021-24.pdf
+[1050/1238] https://sgg-mali.ml/JO/2021/mali-jo-2021-25.pdf -> /home/benjello/projets/jo-mali/2021/mali-jo-2021-25.pdf[2026-12-02 19:18:26] === moissonnage (reprise idempotente) ===
+sondé 0 URL ; corpus connu : 1240 fascicules, 1395.1 Mo
+[2026-12-02 19:18:26] sonder : OK
+[1/193] https://sgg-mali.ml/JO/2019/mali-jo-2019-15.pdf -> /home/benjello/projets/jo-mali/2019/mali-jo-2019-15.pdf
+[2/193] https://sgg-mali.ml/JO/2019/mali-jo-2019-16.pdf -> /home/benjello/projets/jo-mali/2019/mali-jo-2019-16.pdf
+[3/193] https://sgg-mali.ml/JO/2019/mali-jo-2019-17.pdf -> /home/benjello/projets/jo-mali/2019/mali-jo-2019-17.pdf
+[4/193] https://sgg-mali.ml/JO/2019/mali-jo-2019-18.pdf -> /home/benjello/projets/jo-mali/2019/mali-jo-2019-18.pdf
+[5/193] https://sgg-mali.ml/JO/2019/mali-jo-2019-19.pdf -> /home/benjello/projets/jo-mali/2019/mali-jo-2019-19.pdf
+[6/193] https://sgg-mali.ml/JO/2019/mali-jo-2019-20.pdf -> /home/benjello/projets/jo-mali/2019/mali-jo-2019-20.pdf
+[7/193] https://sgg-mali.ml/JO/2019/mali-jo-2019-21.pdf -> /home/benjello/projets/jo-mali/2019/mali-jo-2019-21.pdf
+[8/193] https://sgg-mali.ml/JO/2021/mali-jo-2021-28.pdf -> /home/benjello/projets/jo-mali/2021/mali-jo-2021-28.pdf
+[9/193] https://sgg-mali.ml/JO/2021/mali-jo-2021-29.pdf -> /home/benjello/projets/jo-mali/2021/mali-jo-2021-29.pdf
+[10/193] https://sgg-mali.ml/JO/2021/mali-jo-2021-30.pdf -> /home/benjello/projets/jo-mali/2021/mali-jo-2021-30.pdf
+[11/193] https://sgg-mali.ml/JO/2021/mali-jo-2021-31.pdf -> /home/benjello/projets/jo-mali/2021/mali-jo-2021-31.pdf
+[12/193] https://sgg-mali.ml/JO/2021/mali-jo-2021-32.pdf -> /home/benjello/projets/jo-mali/2021/mali-jo-2021-32.pdf
+[13/193] https://sgg-mali.ml/JO/2021/mali-jo-2021-33.pdf -> /home/benjello/projets/jo-mali/2021/mali-jo-2021-33.pdf
+[14/193] https://sgg-mali.ml/JO/2021/mali-jo-2021-34.pdf -> /home/benjello/projets/jo-mali/2021/mali-jo-2021-34.pdf
+[15/193] https://sgg-mali.ml/JO/2021/mali-jo-2021-35.pdf -> /home/benjello/projets/jo-mali/2021/mali-jo-2021-35.pdf
+[16/193] https://sgg-mali.ml/JO/2021/mali-jo-2021-36.pdf -> /home/benjello/projets/jo-mali/2021/mali-jo-2021-36.pdf
+[17/193] https://sgg-mali.ml/JO/2021/mali-jo-2021-37.pdf -> /home/benjello/projets/jo-mali/2021/mali-jo-2021-37.pdf
+[18/193] https://sgg-mali.ml/JO/2021/mali-jo-2021-38.pdf -> /home/benjello/projets/jo-mali/2021/mali-jo-2021-38.pdf
+[19/193] https://sgg-mali.ml/JO/2021/mali-jo-2021-39.pdf -> /home/benjello/projets/jo-mali/2021/mali-jo-2021-39.pdf
+[20/193] https://sgg-mali.ml/JO/2021/mali-jo-2021-40.pdf -> /home/benjello/projets/jo-mali/2021/mali-jo-2021-40.pdf
+[21/193] https://sgg-mali.ml/JO/2021/mali-jo-2021-41.pdf -> /home/benjello/projets/jo-mali/2021/mali-jo-2021-41.pdf
+[22/193] https://sgg-mali.ml/JO/2022/mali-jo-2022-01.pdf -> /home/benjello/projets/jo-mali/2022/mali-jo-2022-01.pdf
+[23/193] https://sgg-mali.ml/JO/2022/mali-jo-2022-02.pdf -> /home/benjello/projets/jo-mali/2022/mali-jo-2022-02.pdf
+[24/193] https://sgg-mali.ml/JO/2022/mali-jo-2022-03.pdf -> /home/benjello/projets/jo-mali/2022/mali-jo-2022-03.pdf
+[25/193] https://sgg-mali.ml/JO/2022/mali-jo-2022-04.pdf -> /home/benjello/projets/jo-mali/2022/mali-jo-2022-04.pdf
+[26/193] https://sgg-mali.ml/JO/2022/mali-jo-2022-05.pdf -> /home/benjello/projets/jo-mali/2022/mali-jo-2022-05.pdf
+[27/193] https://sgg-mali.ml/JO/2022/mali-jo-2022-06.pdf -> /home/benjello/projets/jo-mali/2022/mali-jo-2022-06.pdf
+[28/193] https://sgg-mali.ml/JO/2022/mali-jo-2022-07.pdf -> /home/benjello/projets/jo-mali/2022/mali-jo-2022-07.pdf
+[29/193] https://sgg-mali.ml/JO/2022/mali-jo-2022-08.pdf -> /home/benjello/projets/jo-mali/2022/mali-jo-2022-08.pdf
+[30/193] https://sgg-mali.ml/JO/2022/mali-jo-2022-09.pdf -> /home/benjello/projets/jo-mali/2022/mali-jo-2022-09.pdf
+[31/193] https://sgg-mali.ml/JO/2022/mali-jo-2022-10.pdf -> /home/benjello/projets/jo-mali/2022/mali-jo-2022-10.pdf
+[32/193] https://sgg-mali.ml/JO/2022/mali-jo-2022-11.pdf -> /home/benjello/projets/jo-mali/2022/mali-jo-2022-11.pdf
+[33/193] https://sgg-mali.ml/JO/2022/mali-jo-2022-12.pdf -> /home/benjello/projets/jo-mali/2022/mali-jo-2022-12.pdf
+[34/193] https://sgg-mali.ml/JO/2022/mali-jo-2022-13.pdf -> /home/benjello/projets/jo-mali/2022/mali-jo-2022-13.pdf
+[35/193] https://sgg-mali.ml/JO/2022/mali-jo-2022-14.pdf -> /home/benjello/projets/jo-mali/2022/mali-jo-2022-14.pdf
+[36/193] https://sgg-mali.ml/JO/2022/mali-jo-2022-15.pdf -> /home/benjello/projets/jo-mali/2022/mali-jo-2022-15.pdf
+[37/193] https://sgg-mali.ml/JO/2022/mali-jo-2022-16.pdf -> /home/benjello/projets/jo-mali/2022/mali-jo-2022-16.pdf
+[38/193] https://sgg-mali.ml/JO/2022/mali-jo-2022-17.pdf -> /home/benjello/projets/jo-mali/2022/mali-jo-2022-17.pdf
+[39/193] https://sgg-mali.ml/JO/2022/mali-jo-2022-18.pdf -> /home/benjello/projets/jo-mali/2022/mali-jo-2022-18.pdf
+[40/193] https://sgg-mali.ml/JO/2022/mali-jo-2022-19.pdf -> /home/benjello/projets/jo-mali/2022/mali-jo-2022-19.pdf
+[41/193] https://sgg-mali.ml/JO/2022/mali-jo-2022-20.pdf -> /home/benjello/projets/jo-mali/2022/mali-jo-2022-20.pdf
+[42/193] https://sgg-mali.ml/JO/2022/mali-jo-2022-21.pdf -> /home/benjello/projets/jo-mali/2022/mali-jo-2022-21.pdf
+[43/193] https://sgg-mali.ml/JO/2022/mali-jo-2022-22.pdf -> /home/benjello/projets/jo-mali/2022/mali-jo-2022-22.pdf
+[44/193] https://sgg-mali.ml/JO/2022/mali-jo-2022-23.pdf -> /home/benjello/projets/jo-mali/2022/mali-jo-2022-23.pdf
+[45/193] https://sgg-mali.ml/JO/2022/mali-jo-2022-24.pdf -> /home/benjello/projets/jo-mali/2022/mali-jo-2022-24.pdf
+[46/193] https://sgg-mali.ml/JO/2022/mali-jo-2022-25.pdf -> /home/benjello/projets/jo-mali/2022/mali-jo-2022-25.pdf
+[47/193] https://sgg-mali.ml/JO/2022/mali-jo-2022-26.pdf -> /home/benjello/projets/jo-mali/2022/mali-jo-2022-26.pdf
+[48/193] https://sgg-mali.ml/JO/2022/mali-jo-2022-27.pdf -> /home/benjello/projets/jo-mali/2022/mali-jo-2022-27.pdf
+[49/193] https://sgg-mali.ml/JO/2022/mali-jo-2022-28.pdf -> /home/benjello/projets/jo-mali/2022/mali-jo-2022-28.pdf
+[50/193] https://sgg-mali.ml/JO/2022/mali-jo-2022-29.pdf -> /home/benjello/projets/jo-mali/2022/mali-jo-2022-29.pdf
+[51/193] https://sgg-mali.ml/JO/2022/mali-jo-2022-30.pdf -> /home/benjello/projets/jo-mali/2022/mali-jo-2022-30.pdf
+[52/193] https://sgg-mali.ml/JO/2022/mali-jo-2022-31.pdf -> /home/benjello/projets/jo-mali/2022/mali-jo-2022-31.pdf
+[53/193] https://sgg-mali.ml/JO/2022/mali-jo-2022-32.pdf -> /home/benjello/projets/jo-mali/2022/mali-jo-2022-32.pdf
+[54/193] https://sgg-mali.ml/JO/2022/mali-jo-2022-33.pdf -> /home/benjello/projets/jo-mali/2022/mali-jo-2022-33.pdf
+[55/193] https://sgg-mali.ml/JO/2022/mali-jo-2022-34.pdf -> /home/benjello/projets/jo-mali/2022/mali-jo-2022-34.pdf
+[56/193] https://sgg-mali.ml/JO/2022/mali-jo-2022-35.pdf -> /home/benjello/projets/jo-mali/2022/mali-jo-2022-35.pdf
+[57/193] https://sgg-mali.ml/JO/2022/mali-jo-2022-36.pdf -> /home/benjello/projets/jo-mali/2022/mali-jo-2022-36.pdf
+[58/193] https://sgg-mali.ml/JO/2022/mali-jo-2022-37.pdf -> /home/benjello/projets/jo-mali/2022/mali-jo-2022-37.pdf
+[59/193] https://sgg-mali.ml/JO/2022/mali-jo-2022-38.pdf -> /home/benjello/projets/jo-mali/2022/mali-jo-2022-38.pdf
+[60/193] https://sgg-mali.ml/JO/2022/mali-jo-2022-39.pdf -> /home/benjello/projets/jo-mali/2022/mali-jo-2022-39.pdf
+[61/193] https://sgg-mali.ml/JO/2022/mali-jo-2022-40.pdf -> /home/benjello/projets/jo-mali/2022/mali-jo-2022-40.pdf
+[62/193] https://sgg-mali.ml/JO/2022/mali-jo-2022-41.pdf -> /home/benjello/projets/jo-mali/2022/mali-jo-2022-41.pdf
+[63/193] https://sgg-mali.ml/JO/2023/mali-jo-2023-01.pdf -> /home/benjello/projets/jo-mali/2023/mali-jo-2023-01.pdf
+[64/193] https://sgg-mali.ml/JO/2023/mali-jo-2023-02.pdf -> /home/benjello/projets/jo-mali/2023/mali-jo-2023-02.pdf
+[65/193] https://sgg-mali.ml/JO/2023/mali-jo-2023-03.pdf -> /home/benjello/projets/jo-mali/2023/mali-jo-2023-03.pdf
+[66/193] https://sgg-mali.ml/JO/2023/mali-jo-2023-04.pdf -> /home/benjello/projets/jo-mali/2023/mali-jo-2023-04.pdf
+[67/193] https://sgg-mali.ml/JO/2023/mali-jo-2023-05.pdf -> /home/benjello/projets/jo-mali/2023/mali-jo-2023-05.pdf
+[68/193] https://sgg-mali.ml/JO/2023/mali-jo-2023-06.pdf -> /home/benjello/projets/jo-mali/2023/mali-jo-2023-06.pdf
+[69/193] https://sgg-mali.ml/JO/2023/mali-jo-2023-07.pdf -> /home/benjello/projets/jo-mali/2023/mali-jo-2023-07.pdf
+[70/193] https://sgg-mali.ml/JO/2023/mali-jo-2023-08.pdf -> /home/benjello/projets/jo-mali/2023/mali-jo-2023-08.pdf
+[71/193] https://sgg-mali.ml/JO/2023/mali-jo-2023-09.pdf -> /home/benjello/projets/jo-mali/2023/mali-jo-2023-09.pdf  ✗ échec du téléchargement de https://sgg-mali.ml/JO/2024/mali-jo-2024-32.pdf : contenu non-PDF pour https://sgg-mali.ml/JO/2024/mali-jo-2024-32.pdf
+
+[72/193] https://sgg-mali.ml/JO/2023/mali-jo-2023-10.pdf -> /home/benjello/projets/jo-mali/2023/mali-jo-2023-10.pdf
+[73/193] https://sgg-mali.ml/JO/2023/mali-jo-2023-11.pdf -> /home/benjello/projets/jo-mali/2023/mali-jo-2023-11.pdf
+[74/193] https://sgg-mali.ml/JO/2023/mali-jo-2023-12.pdf -> /home/benjello/projets/jo-mali/2023/mali-jo-2023-12.pdf
+[75/193] https://sgg-mali.ml/JO/2023/mali-jo-2023-13.pdf -> /home/benjello/projets/jo-mali/2023/mali-jo-2023-13.pdf
+[76/193] https://sgg-mali.ml/JO/2023/mali-jo-2023-14.pdf -> /home/benjello/projets/jo-mali/2023/mali-jo-2023-14.pdf
+[77/193] https://sgg-mali.ml/JO/2023/mali-jo-2023-15.pdf -> /home/benjello/projets/jo-mali/2023/mali-jo-2023-15.pdf
+[78/193] https://sgg-mali.ml/JO/2023/mali-jo-2023-16.pdf -> /home/benjello/projets/jo-mali/2023/mali-jo-2023-16.pdf
+[79/193] https://sgg-mali.ml/JO/2023/mali-jo-2023-18.pdf -> /home/benjello/projets/jo-mali/2023/mali-jo-2023-18.pdf
+[80/193] https://sgg-mali.ml/JO/2023/mali-jo-2023-19.pdf -> /home/benjello/projets/jo-mali/2023/mali-jo-2023-19.pdf
+[81/193] https://sgg-mali.ml/JO/2023/mali-jo-2023-20.pdf -> /home/benjello/projets/jo-mali/2023/mali-jo-2023-20.pdf
+[82/193] https://sgg-mali.ml/JO/2023/mali-jo-2023-21.pdf -> /home/benjello/projets/jo-mali/2023/mali-jo-2023-21.pdf
+[83/193] https://sgg-mali.ml/JO/2023/mali-jo-2023-22.pdf -> /home/benjello/projets/jo-mali/2023/mali-jo-2023-22.pdf
+[84/193] https://sgg-mali.ml/JO/2023/mali-jo-2023-23.pdf -> /home/benjello/projets/jo-mali/2023/mali-jo-2023-23.pdf
+[85/193] https://sgg-mali.ml/JO/2023/mali-jo-2023-24.pdf -> /home/benjello/projets/jo-mali/2023/mali-jo-2023-24.pdf
+[86/193] https://sgg-mali.ml/JO/2023/mali-jo-2023-25.pdf -> /home/benjello/projets/jo-mali/2023/mali-jo-2023-25.pdf
+[87/193] https://sgg-mali.ml/JO/2023/mali-jo-2023-26.pdf -> /home/benjello/projets/jo-mali/2023/mali-jo-2023-26.pdf
+[88/193] https://sgg-mali.ml/JO/2023/mali-jo-2023-27.pdf -> /home/benjello/projets/jo-mali/2023/mali-jo-2023-27.pdf
+[89/193] https://sgg-mali.ml/JO/2023/mali-jo-2023-28.pdf -> /home/benjello/projets/jo-mali/2023/mali-jo-2023-28.pdf
+[90/193] https://sgg-mali.ml/JO/2023/mali-jo-2023-29.pdf -> /home/benjello/projets/jo-mali/2023/mali-jo-2023-29.pdf
+[91/193] https://sgg-mali.ml/JO/2023/mali-jo-2023-30.pdf -> /home/benjello/projets/jo-mali/2023/mali-jo-2023-30.pdf
+[92/193] https://sgg-mali.ml/JO/2023/mali-jo-2023-31.pdf -> /home/benjello/projets/jo-mali/2023/mali-jo-2023-31.pdf
+[93/193] https://sgg-mali.ml/JO/2023/mali-jo-2023-32.pdf -> /home/benjello/projets/jo-mali/2023/mali-jo-2023-32.pdf
+[94/193] https://sgg-mali.ml/JO/2023/mali-jo-2023-33.pdf -> /home/benjello/projets/jo-mali/2023/mali-jo-2023-33.pdf
+[95/193] https://sgg-mali.ml/JO/2023/mali-jo-2023-34.pdf -> /home/benjello/projets/jo-mali/2023/mali-jo-2023-34.pdf
+[96/193] https://sgg-mali.ml/JO/2023/mali-jo-2023-35.pdf -> /home/benjello/projets/jo-mali/2023/mali-jo-2023-35.pdf
+[97/193] https://sgg-mali.ml/JO/2023/mali-jo-2023-36.pdf -> /home/benjello/projets/jo-mali/2023/mali-jo-2023-36.pdf
+[98/193] https://sgg-mali.ml/JO/2023/mali-jo-2023-37.pdf -> /home/benjello/projets/jo-mali/2023/mali-jo-2023-37.pdf
+[99/193] https://sgg-mali.ml/JO/2023/mali-jo-2023-38.pdf -> /home/benjello/projets/jo-mali/2023/mali-jo-2023-38.pdf
+[100/193] https://sgg-mali.ml/JO/2023/mali-jo-2023-39.pdf -> /home/benjello/projets/jo-mali/2023/mali-jo-2023-39.pdf
+[101/193] https://sgg-mali.ml/JO/2024/mali-jo-2024-01.pdf -> /home/benjello/projets/jo-mali/2024/mali-jo-2024-01.pdf
+[102/193] https://sgg-mali.ml/JO/2024/mali-jo-2024-02.pdf -> /home/benjello/projets/jo-mali/2024/mali-jo-2024-02.pdf
+[103/193] https://sgg-mali.ml/JO/2024/mali-jo-2024-03.pdf -> /home/benjello/projets/jo-mali/2024/mali-jo-2024-03.pdf
+[104/193] https://sgg-mali.ml/JO/2024/mali-jo-2024-04.pdf -> /home/benjello/projets/jo-mali/2024/mali-jo-2024-04.pdf
+[105/193] https://sgg-mali.ml/JO/2024/mali-jo-2024-05.pdf -> /home/benjello/projets/jo-mali/2024/mali-jo-2024-05.pdf
+[106/193] https://sgg-mali.ml/JO/2024/mali-jo-2024-06.pdf -> /home/benjello/projets/jo-mali/2024/mali-jo-2024-06.pdf
+[107/193] https://sgg-mali.ml/JO/2024/mali-jo-2024-07.pdf -> /home/benjello/projets/jo-mali/2024/mali-jo-2024-07.pdf
+[108/193] https://sgg-mali.ml/JO/2024/mali-jo-2024-08.pdf -> /home/benjello/projets/jo-mali/2024/mali-jo-2024-08.pdf
+[109/193] https://sgg-mali.ml/JO/2024/mali-jo-2024-09.pdf -> /home/benjello/projets/jo-mali/2024/mali-jo-2024-09.pdf
+[110/193] https://sgg-mali.ml/JO/2024/mali-jo-2024-10.pdf -> /home/benjello/projets/jo-mali/2024/mali-jo-2024-10.pdf
+[111/193] https://sgg-mali.ml/JO/2024/mali-jo-2024-11.pdf -> /home/benjello/projets/jo-mali/2024/mali-jo-2024-11.pdf
+[112/193] https://sgg-mali.ml/JO/2024/mali-jo-2024-12.pdf -> /home/benjello/projets/jo-mali/2024/mali-jo-2024-12.pdf
+[113/193] https://sgg-mali.ml/JO/2024/mali-jo-2024-13.pdf -> /home/benjello/projets/jo-mali/2024/mali-jo-2024-13.pdf
+[114/193] https://sgg-mali.ml/JO/2024/mali-jo-2024-14.pdf -> /home/benjello/projets/jo-mali/2024/mali-jo-2024-14.pdf
+[115/193] https://sgg-mali.ml/JO/2024/mali-jo-2024-15.pdf -> /home/benjello/projets/jo-mali/2024/mali-jo-2024-15.pdf
+[116/193] https://sgg-mali.ml/JO/2024/mali-jo-2024-16.pdf -> /home/benjello/projets/jo-mali/2024/mali-jo-2024-16.pdf
+[117/193] https://sgg-mali.ml/JO/2024/mali-jo-2024-17.pdf -> /home/benjello/projets/jo-mali/2024/mali-jo-2024-17.pdf
+[118/193] https://sgg-mali.ml/JO/2024/mali-jo-2024-18.pdf -> /home/benjello/projets/jo-mali/2024/mali-jo-2024-18.pdf
+[119/193] https://sgg-mali.ml/JO/2024/mali-jo-2024-19.pdf -> /home/benjello/projets/jo-mali/2024/mali-jo-2024-19.pdf
+[120/193] https://sgg-mali.ml/JO/2024/mali-jo-2024-20.pdf -> /home/benjello/projets/jo-mali/2024/mali-jo-2024-20.pdf
+[121/193] https://sgg-mali.ml/JO/2024/mali-jo-2024-21.pdf -> /home/benjello/projets/jo-mali/2024/mali-jo-2024-21.pdf
+[122/193] https://sgg-mali.ml/JO/2024/mali-jo-2024-22.pdf -> /home/benjello/projets/jo-mali/2024/mali-jo-2024-22.pdf
+[123/193] https://sgg-mali.ml/JO/2024/mali-jo-2024-23.pdf -> /home/benjello/projets/jo-mali/2024/mali-jo-2024-23.pdf
+[124/193] https://sgg-mali.ml/JO/2024/mali-jo-2024-24.pdf -> /home/benjello/projets/jo-mali/2024/mali-jo-2024-24.pdf
+[125/193] https://sgg-mali.ml/JO/2024/mali-jo-2024-25.pdf -> /home/benjello/projets/jo-mali/2024/mali-jo-2024-25.pdf
+[126/193] https://sgg-mali.ml/JO/2024/mali-jo-2024-26.pdf -> /home/benjello/projets/jo-mali/2024/mali-jo-2024-26.pdf
+[127/193] https://sgg-mali.ml/JO/2024/mali-jo-2024-27.pdf -> /home/benjello/projets/jo-mali/2024/mali-jo-2024-27.pdf
+[128/193] https://sgg-mali.ml/JO/2024/mali-jo-2024-28.pdf -> /home/benjello/projets/jo-mali/2024/mali-jo-2024-28.pdf
+[129/193] https://sgg-mali.ml/JO/2024/mali-jo-2024-29.pdf -> /home/benjello/projets/jo-mali/2024/mali-jo-2024-29.pdf
+[130/193] https://sgg-mali.ml/JO/2024/mali-jo-2024-30.pdf -> /home/benjello/projets/jo-mali/2024/mali-jo-2024-30.pdf
+[131/193] https://sgg-mali.ml/JO/2024/mali-jo-2024-31.pdf -> /home/benjello/projets/jo-mali/2024/mali-jo-2024-31.pdf
+[132/193] https://sgg-mali.ml/JO/2024/mali-jo-2024-32.pdf -> /home/benjello/projets/jo-mali/2024/mali-jo-2024-32.pdf
+[133/193] https://sgg-mali.ml/JO/2025/mali-jo-2025-01.pdf -> /home/benjello/projets/jo-mali/2025/mali-jo-2025-01.pdf
+[134/193] https://sgg-mali.ml/JO/2025/mali-jo-2025-02.pdf -> /home/benjello/projets/jo-mali/2025/mali-jo-2025-02.pdf
+[135/193] https://sgg-mali.ml/JO/2025/mali-jo-2025-03.pdf -> /home/benjello/projets/jo-mali/2025/mali-jo-2025-03.pdf
+[136/193] https://sgg-mali.ml/JO/2025/mali-jo-2025-04.pdf -> /home/benjello/projets/jo-mali/2025/mali-jo-2025-04.pdf
+[137/193] https://sgg-mali.ml/JO/2025/mali-jo-2025-05.pdf -> /home/benjello/projets/jo-mali/2025/mali-jo-2025-05.pdf
+[138/193] https://sgg-mali.ml/JO/2025/mali-jo-2025-06.pdf -> /home/benjello/projets/jo-mali/2025/mali-jo-2025-06.pdf
+[139/193] https://sgg-mali.ml/JO/2025/mali-jo-2025-07.pdf -> /home/benjello/projets/jo-mali/2025/mali-jo-2025-07.pdf
+[140/193] https://sgg-mali.ml/JO/2025/mali-jo-2025-08.pdf -> /home/benjello/projets/jo-mali/2025/mali-jo-2025-08.pdf
+[141/193] https://sgg-mali.ml/JO/2025/mali-jo-2025-09.pdf -> /home/benjello/projets/jo-mali/2025/mali-jo-2025-09.pdf
+[142/193] https://sgg-mali.ml/JO/2025/mali-jo-2025-10.pdf -> /home/benjello/projets/jo-mali/2025/mali-jo-2025-10.pdf
+[143/193] https://sgg-mali.ml/JO/2025/mali-jo-2025-11.pdf -> /home/benjello/projets/jo-mali/2025/mali-jo-2025-11.pdf
+[144/193] https://sgg-mali.ml/JO/2025/mali-jo-2025-12.pdf -> /home/benjello/projets/jo-mali/2025/mali-jo-2025-12.pdf
+[145/193] https://sgg-mali.ml/JO/2025/mali-jo-2025-13.pdf -> /home/benjello/projets/jo-mali/2025/mali-jo-2025-13.pdf
+[146/193] https://sgg-mali.ml/JO/2025/mali-jo-2025-14.pdf -> /home/benjello/projets/jo-mali/2025/mali-jo-2025-14.pdf
+[147/193] https://sgg-mali.ml/JO/2025/mali-jo-2025-15.pdf -> /home/benjello/projets/jo-mali/2025/mali-jo-2025-15.pdf
+[148/193] https://sgg-mali.ml/JO/2025/mali-jo-2025-16.pdf -> /home/benjello/projets/jo-mali/2025/mali-jo-2025-16.pdf
+[149/193] https://sgg-mali.ml/JO/2025/mali-jo-2025-17.pdf -> /home/benjello/projets/jo-mali/2025/mali-jo-2025-17.pdf
+[150/193] https://sgg-mali.ml/JO/2025/mali-jo-2025-18.pdf -> /home/benjello/projets/jo-mali/2025/mali-jo-2025-18.pdf
+[151/193] https://sgg-mali.ml/JO/2025/mali-jo-2025-19.pdf -> /home/benjello/projets/jo-mali/2025/mali-jo-2025-19.pdf
+[152/193] https://sgg-mali.ml/JO/2025/mali-jo-2025-20.pdf -> /home/benjello/projets/jo-mali/2025/mali-jo-2025-20.pdf
+[153/193] https://sgg-mali.ml/JO/2025/mali-jo-2025-21.pdf -> /home/benjello/projets/jo-mali/2025/mali-jo-2025-21.pdf
+[154/193] https://sgg-mali.ml/JO/2025/mali-jo-2025-22.pdf -> /home/benjello/projets/jo-mali/2025/mali-jo-2025-22.pdf
+[155/193] https://sgg-mali.ml/JO/2025/mali-jo-2025-23.pdf -> /home/benjello/projets/jo-mali/2025/mali-jo-2025-23.pdf
+[156/193] https://sgg-mali.ml/JO/2025/mali-jo-2025-24.pdf -> /home/benjello/projets/jo-mali/2025/mali-jo-2025-24.pdf
+[157/193] https://sgg-mali.ml/JO/2025/mali-jo-2025-25.pdf -> /home/benjello/projets/jo-mali/2025/mali-jo-2025-25.pdf
+[158/193] https://sgg-mali.ml/JO/2025/mali-jo-2025-26.pdf -> /home/benjello/projets/jo-mali/2025/mali-jo-2025-26.pdf
+[159/193] https://sgg-mali.ml/JO/2025/mali-jo-2025-27.pdf -> /home/benjello/projets/jo-mali/2025/mali-jo-2025-27.pdf
+[160/193] https://sgg-mali.ml/JO/2025/mali-jo-2025-28.pdf -> /home/benjello/projets/jo-mali/2025/mali-jo-2025-28.pdf
+[161/193] https://sgg-mali.ml/JO/2025/mali-jo-2025-29.pdf -> /home/benjello/projets/jo-mali/2025/mali-jo-2025-29.pdf
+[162/193] https://sgg-mali.ml/JO/2025/mali-jo-2025-30.pdf -> /home/benjello/projets/jo-mali/2025/mali-jo-2025-30.pdf
+[163/193] https://sgg-mali.ml/JO/2025/mali-jo-2025-31.pdf -> /home/benjello/projets/jo-mali/2025/mali-jo-2025-31.pdf
+[164/193] https://sgg-mali.ml/JO/2025/mali-jo-2025-32.pdf -> /home/benjello/projets/jo-mali/2025/mali-jo-2025-32.pdf
+[165/193] https://sgg-mali.ml/JO/2025/mali-jo-2025-33.pdf -> /home/benjello/projets/jo-mali/2025/mali-jo-2025-33.pdf
+[166/193] https://sgg-mali.ml/JO/2025/mali-jo-2025-34.pdf -> /home/benjello/projets/jo-mali/2025/mali-jo-2025-34.pdf
+[167/193] https://sgg-mali.ml/JO/2025/mali-jo-2025-35.pdf -> /home/benjello/projets/jo-mali/2025/mali-jo-2025-35.pdf
+[168/193] https://sgg-mali.ml/JO/2026/mali-jo-2026-01.pdf -> /home/benjello/projets/jo-mali/2026/mali-jo-2026-01.pdf
+[169/193] https://sgg-mali.ml/JO/2026/mali-jo-2026-02.pdf -> /home/benjello/projets/jo-mali/2026/mali-jo-2026-02.pdf
+[170/193] https://sgg-mali.ml/JO/2026/mali-jo-2026-03.pdf -> /home/benjello/projets/jo-mali/2026/mali-jo-2026-03.pdf
+[171/193] https://sgg-mali.ml/JO/2026/mali-jo-2026-04.pdf -> /home/benjello/projets/jo-mali/2026/mali-jo-2026-04.pdf
+[172/193] https://sgg-mali.ml/JO/2026/mali-jo-2026-05.pdf -> /home/benjello/projets/jo-mali/2026/mali-jo-2026-05.pdf
+[173/193] https://sgg-mali.ml/JO/2026/mali-jo-2026-06.pdf -> /home/benjello/projets/jo-mali/2026/mali-jo-2026-06.pdf
+[174/193] https://sgg-mali.ml/JO/2026/mali-jo-2026-07.pdf -> /home/benjello/projets/jo-mali/2026/mali-jo-2026-07.pdf
+[175/193] https://sgg-mali.ml/JO/2026/mali-jo-2026-08.pdf -> /home/benjello/projets/jo-mali/2026/mali-jo-2026-08.pdf
+[176/193] https://sgg-mali.ml/JO/2026/mali-jo-2026-09.pdf -> /home/benjello/projets/jo-mali/2026/mali-jo-2026-09.pdf
+[177/193] https://sgg-mali.ml/JO/2026/mali-jo-2026-10.pdf -> /home/benjello/projets/jo-mali/2026/mali-jo-2026-10.pdf
+[178/193] https://sgg-mali.ml/JO/2026/mali-jo-2026-11.pdf -> /home/benjello/projets/jo-mali/2026/mali-jo-2026-11.pdf
+[179/193] https://sgg-mali.ml/JO/2026/mali-jo-2026-12.pdf -> /home/benjello/projets/jo-mali/2026/mali-jo-2026-12.pdf
+[180/193] https://sgg-mali.ml/JO/2026/mali-jo-2026-13.pdf -> /home/benjello/projets/jo-mali/2026/mali-jo-2026-13.pdf
+[181/193] https://sgg-mali.ml/JO/2026/mali-jo-2026-14.pdf -> /home/benjello/projets/jo-mali/2026/mali-jo-2026-14.pdf
+[182/193] https://sgg-mali.ml/JO/2026/mali-jo-2026-15.pdf -> /home/benjello/projets/jo-mali/2026/mali-jo-2026-15.pdf
+[183/193] https://sgg-mali.ml/JO/2026/mali-jo-2026-16.pdf -> /home/benjello/projets/jo-mali/2026/mali-jo-2026-16.pdf
+[184/193] https://sgg-mali.ml/JO/2026/mali-jo-2026-17.pdf -> /home/benjello/projets/jo-mali/2026/mali-jo-2026-17.pdf
+[185/193] https://sgg-mali.ml/JO/2026/mali-jo-2026-18.pdf -> /home/benjello/projets/jo-mali/2026/mali-jo-2026-18.pdf
+[186/193] https://sgg-mali.ml/JO/2026/mali-jo-2026-19.pdf -> /home/benjello/projets/jo-mali/2026/mali-jo-2026-19.pdf
+[187/193] https://sgg-mali.ml/JO/2026/mali-jo-2026-20.pdf -> /home/benjello/projets/jo-mali/2026/mali-jo-2026-20.pdf
+[188/193] https://sgg-mali.ml/JO/2026/mali-jo-2026-21.pdf -> /home/benjello/projets/jo-mali/2026/mali-jo-2026-21.pdf
+[189/193] https://sgg-mali.ml/JO/2026/mali-jo-2026-22.pdf -> /home/benjello/projets/jo-mali/2026/mali-jo-2026-22.pdf
+[190/193] https://sgg-mali.ml/JO/2026/mali-jo-2026-23.pdf -> /home/benjello/projets/jo-mali/2026/mali-jo-2026-23.pdf
+[191/193] https://sgg-mali.ml/JO/2026/mali-jo-2026-24.pdf -> /home/benjello/projets/jo-mali/2026/mali-jo-2026-24.pdf
+[192/193] https://sgg-mali.ml/JO/2026/mali-jo-2026-25.pdf -> /home/benjello/projets/jo-mali/2026/mali-jo-2026-25.pdf
+[193/193] https://sgg-mali.ml/JO/2026/mali-jo-2026-26.pdf -> /home/benjello/projets/jo-mali/2026/mali-jo-2026-26.pdf
+téléchargé 192/193 (déjà là : 1047, échecs : 1)
+[2026-12-02 19:41:01] telecharger : OK
+indexé 192, scans sans texte 0 (sur 192 à traiter)
+[2026-12-02 19:41:43] indexer : OK
+         verifie  Loi n°2016-010 du 19 avril 2016 (barème ITS, modification du CGI)
+         verifie  Loi n°2022-013 du 23 juin 2022 portant Code des douanes (TEC CEDEAO, a
+   a_telecharger  Loi n°96-051 du 16 octobre 1996 déterminant les ressources fiscales de
+   a_telecharger  Arrêté de régime fiscal et douanier (projet PAIB) exonérant « à l'exce
+         verifie  Loi n°06-067 du 29 décembre 2006 portant Code général des impôts (art.
+         verifie  Loi n°08-002 du 8 février 2008 portant modification de la loi n°06-067
+   a_telecharger  Loi n°2018-009 du 12 février 2018 portant modification de la loi n°06-
+         verifie  Décret n°97-178/P-RM du 26 mai 1997 (acompte sur divers impôts et taxe
+         verifie  Arrêté n°01-0659/MEF-SG du 6 avril 2001 (valeurs mercuriales des hydro
+         verifie  Arrêté interministériel n°01-1474/MMEE-MICT-MEF du 28 juin 2001 (tarif
+         verifie  Décret n°02-026/P-RM du 30 janvier 2002 : suspension pour cinq ans de 
+         verifie  Décret n°02-483/P-RM du 7 octobre 2002 : suspension de la perception d
+         verifie  Loi n°04-009 du 14 janvier 2004 portant modification du CGI : art. 497
+         verifie  Loi n°05-046 du 18 août 2005 portant modification du CGI : liste des p
+         verifie  Loi n°05-048 du 18 août 2005 portant modification du CGI : mode du rée
+         verifie  Arrêté n°08-2288/MF-SG du 11 août 2008 : suspension de la perception d
+         verifie  Décret n°09-503/P-RM du 23 septembre 2009 : suspension de la perceptio
+   absent_corpus  Grille des tarifs d'électricité : « la TVA au taux de 18 % est facturé
+         verifie  Décret n°2014-0816/P-RM du 27 octobre 2014 : suspension pour cinq ans 
+         verifie  Loi n°2018-010 du 12 février 2018 portant institution de taxes et prél
+         verifie  Décret n°2019-0032/P-RM du 28 janvier 2019 : suspension de la percepti
+   absent_corpus  Grille des tarifs d'électricité : « la TVA au taux de 18% est facturée
+         verifie  Ordonnance n°2020-012/P-RM du 23 mars 2020 portant exonération des équ
+         verifie  Décret n°2021-0409/PT-RM du 31 décembre 2020 (numéro et date tels que 
+         verifie  Arrêté n°2021-0563/MEF-SG : exonération de la TVA sur les importations
+ scan_sans_texte  Arrêtés de régime fiscal de projets (Mopti-Tombouctou ; Séno-Gondo) : 
+[2026-12-02 19:41:44] verifier : échec (essai 1/12) — reprise dans 60s
+         verifie  Loi n°2016-010 du 19 avril 2016 (barème ITS, modification du CGI)
+         verifie  Loi n°2022-013 du 23 juin 2022 portant Code des douanes (TEC CEDEAO, a
+   a_telecharger  Loi n°96-051 du 16 octobre 1996 déterminant les ressources fiscales de
+   a_telecharger  Arrêté de régime fiscal et douanier (projet PAIB) exonérant « à l'exce
+         verifie  Loi n°06-067 du 29 décembre 2006 portant Code général des impôts (art.
+         verifie  Loi n°08-002 du 8 février 2008 portant modification de la loi n°06-067
+   a_telecharger  Loi n°2018-009 du 12 février 2018 portant modification de la loi n°06-
+         verifie  Décret n°97-178/P-RM du 26 mai 1997 (acompte sur divers impôts et taxe
+         verifie  Arrêté n°01-0659/MEF-SG du 6 avril 2001 (valeurs mercuriales des hydro
+         verifie  Arrêté interministériel n°01-1474/MMEE-MICT-MEF du 28 juin 2001 (tarif
+         verifie  Décret n°02-026/P-RM du 30 janvier 2002 : suspension pour cinq ans de 
+         verifie  Décret n°02-483/P-RM du 7 octobre 2002 : suspension de la perception d
+         verifie  Loi n°04-009 du 14 janvier 2004 portant modification du CGI : art. 497
+         verifie  Loi n°05-046 du 18 août 2005 portant modification du CGI : liste des p
+         verifie  Loi n°05-048 du 18 août 2005 portant modification du CGI : mode du rée
+         verifie  Arrêté n°08-2288/MF-SG du 11 août 2008 : suspension de la perception d
+         verifie  Décret n°09-503/P-RM du 23 septembre 2009 : suspension de la perceptio
+   absent_corpus  Grille des tarifs d'électricité : « la TVA au taux de 18 % est facturé
+         verifie  Décret n°2014-0816/P-RM du 27 octobre 2014 : suspension pour cinq ans 
+         verifie  Loi n°2018-010 du 12 février 2018 portant institution de taxes et prél
+         verifie  Décret n°2019-0032/P-RM du 28 janvier 2019 : suspension de la percepti
+   absent_corpus  Grille des tarifs d'électricité : « la TVA au taux de 18% est facturée
+         verifie  Ordonnance n°2020-012/P-RM du 23 mars 2020 portant exonération des équ
+         verifie  Décret n°2021-0409/PT-RM du 31 décembre 2020 (numéro et date tels que 
+         verifie  Arrêté n°2021-0563/MEF-SG : exonération de la TVA sur les importations
+ scan_sans_texte  Arrêtés de régime fiscal de projets (Mopti-Tombouctou ; Séno-Gondo) : 
+[2026-12-02 19:42:45] verifier : échec (essai 2/12) — reprise dans 120s
+         verifie  Loi n°2016-010 du 19 avril 2016 (barème ITS, modification du CGI)
+         verifie  Loi n°2022-013 du 23 juin 2022 portant Code des douanes (TEC CEDEAO, a
+   a_telecharger  Loi n°96-051 du 16 octobre 1996 déterminant les ressources fiscales de
+   a_telecharger  Arrêté de régime fiscal et douanier (projet PAIB) exonérant « à l'exce
+         verifie  Loi n°06-067 du 29 décembre 2006 portant Code général des impôts (art.
+         verifie  Loi n°08-002 du 8 février 2008 portant modification de la loi n°06-067
+   a_telecharger  Loi n°2018-009 du 12 février 2018 portant modification de la loi n°06-
+         verifie  Décret n°97-178/P-RM du 26 mai 1997 (acompte sur divers impôts et taxe
+         verifie  Arrêté n°01-0659/MEF-SG du 6 avril 2001 (valeurs mercuriales des hydro
+         verifie  Arrêté interministériel n°01-1474/MMEE-MICT-MEF du 28 juin 2001 (tarif
+         verifie  Décret n°02-026/P-RM du 30 janvier 2002 : suspension pour cinq ans de 
+         verifie  Décret n°02-483/P-RM du 7 octobre 2002 : suspension de la perception d
+         verifie  Loi n°04-009 du 14 janvier 2004 portant modification du CGI : art. 497
+         verifie  Loi n°05-046 du 18 août 2005 portant modification du CGI : liste des p
+         verifie  Loi n°05-048 du 18 août 2005 portant modification du CGI : mode du rée
+         verifie  Arrêté n°08-2288/MF-SG du 11 août 2008 : suspension de la perception d
+         verifie  Décret n°09-503/P-RM du 23 septembre 2009 : suspension de la perceptio
+   absent_corpus  Grille des tarifs d'électricité : « la TVA au taux de 18 % est facturé
+         verifie  Décret n°2014-0816/P-RM du 27 octobre 2014 : suspension pour cinq ans 
+         verifie  Loi n°2018-010 du 12 février 2018 portant institution de taxes et prél
+         verifie  Décret n°2019-0032/P-RM du 28 janvier 2019 : suspension de la percepti
+   absent_corpus  Grille des tarifs d'électricité : « la TVA au taux de 18% est facturée
+         verifie  Ordonnance n°2020-012/P-RM du 23 mars 2020 portant exonération des équ
+         verifie  Décret n°2021-0409/PT-RM du 31 décembre 2020 (numéro et date tels que 
+         verifie  Arrêté n°2021-0563/MEF-SG : exonération de la TVA sur les importations
+ scan_sans_texte  Arrêtés de régime fiscal de projets (Mopti-Tombouctou ; Séno-Gondo) : 
+[2026-12-02 19:44:46] verifier : échec (essai 3/12) — reprise dans 240s
+         verifie  Loi n°2016-010 du 19 avril 2016 (barème ITS, modification du CGI)
+         verifie  Loi n°2022-013 du 23 juin 2022 portant Code des douanes (TEC CEDEAO, a
+   a_telecharger  Loi n°96-051 du 16 octobre 1996 déterminant les ressources fiscales de
+   a_telecharger  Arrêté de régime fiscal et douanier (projet PAIB) exonérant « à l'exce
+         verifie  Loi n°06-067 du 29 décembre 2006 portant Code général des impôts (art.
+         verifie  Loi n°08-002 du 8 février 2008 portant modification de la loi n°06-067
+   a_telecharger  Loi n°2018-009 du 12 février 2018 portant modification de la loi n°06-
+         verifie  Décret n°97-178/P-RM du 26 mai 1997 (acompte sur divers impôts et taxe
+         verifie  Arrêté n°01-0659/MEF-SG du 6 avril 2001 (valeurs mercuriales des hydro
+         verifie  Arrêté interministériel n°01-1474/MMEE-MICT-MEF du 28 juin 2001 (tarif
+         verifie  Décret n°02-026/P-RM du 30 janvier 2002 : suspension pour cinq ans de 
+         verifie  Décret n°02-483/P-RM du 7 octobre 2002 : suspension de la perception d
+         verifie  Loi n°04-009 du 14 janvier 2004 portant modification du CGI : art. 497
+         verifie  Loi n°05-046 du 18 août 2005 portant modification du CGI : liste des p
+         verifie  Loi n°05-048 du 18 août 2005 portant modification du CGI : mode du rée
+         verifie  Arrêté n°08-2288/MF-SG du 11 août 2008 : suspension de la perception d
+         verifie  Décret n°09-503/P-RM du 23 septembre 2009 : suspension de la perceptio
+   absent_corpus  Grille des tarifs d'électricité : « la TVA au taux de 18 % est facturé
+         verifie  Décret n°2014-0816/P-RM du 27 octobre 2014 : suspension pour cinq ans 
+         verifie  Loi n°2018-010 du 12 février 2018 portant institution de taxes et prél
+         verifie  Décret n°2019-0032/P-RM du 28 janvier 2019 : suspension de la percepti
+   absent_corpus  Grille des tarifs d'électricité : « la TVA au taux de 18% est facturée
+         verifie  Ordonnance n°2020-012/P-RM du 23 mars 2020 portant exonération des équ
+         verifie  Décret n°2021-0409/PT-RM du 31 décembre 2020 (numéro et date tels que 
+         verifie  Arrêté n°2021-0563/MEF-SG : exonération de la TVA sur les importations
+ scan_sans_texte  Arrêtés de régime fiscal de projets (Mopti-Tombouctou ; Séno-Gondo) : 
+[2026-12-02 19:48:47] verifier : échec (essai 4/12) — reprise dans 480s
+         verifie  Loi n°2016-010 du 19 avril 2016 (barème ITS, modification du CGI)
+         verifie  Loi n°2022-013 du 23 juin 2022 portant Code des douanes (TEC CEDEAO, a
+   a_telecharger  Loi n°96-051 du 16 octobre 1996 déterminant les ressources fiscales de
+   a_telecharger  Arrêté de régime fiscal et douanier (projet PAIB) exonérant « à l'exce
+         verifie  Loi n°06-067 du 29 décembre 2006 portant Code général des impôts (art.
+         verifie  Loi n°08-002 du 8 février 2008 portant modification de la loi n°06-067
+   a_telecharger  Loi n°2018-009 du 12 février 2018 portant modification de la loi n°06-
+         verifie  Décret n°97-178/P-RM du 26 mai 1997 (acompte sur divers impôts et taxe
+         verifie  Arrêté n°01-0659/MEF-SG du 6 avril 2001 (valeurs mercuriales des hydro
+         verifie  Arrêté interministériel n°01-1474/MMEE-MICT-MEF du 28 juin 2001 (tarif
+         verifie  Décret n°02-026/P-RM du 30 janvier 2002 : suspension pour cinq ans de 
+         verifie  Décret n°02-483/P-RM du 7 octobre 2002 : suspension de la perception d
+         verifie  Loi n°04-009 du 14 janvier 2004 portant modification du CGI : art. 497
+         verifie  Loi n°05-046 du 18 août 2005 portant modification du CGI : liste des p
+         verifie  Loi n°05-048 du 18 août 2005 portant modification du CGI : mode du rée
+         verifie  Arrêté n°08-2288/MF-SG du 11 août 2008 : suspension de la perception d
+         verifie  Décret n°09-503/P-RM du 23 septembre 2009 : suspension de la perceptio
+   absent_corpus  Grille des tarifs d'électricité : « la TVA au taux de 18 % est facturé
+         verifie  Décret n°2014-0816/P-RM du 27 octobre 2014 : suspension pour cinq ans 
+         verifie  Loi n°2018-010 du 12 février 2018 portant institution de taxes et prél
+         verifie  Décret n°2019-0032/P-RM du 28 janvier 2019 : suspension de la percepti
+   absent_corpus  Grille des tarifs d'électricité : « la TVA au taux de 18% est facturée
+         verifie  Ordonnance n°2020-012/P-RM du 23 mars 2020 portant exonération des équ
+         verifie  Décret n°2021-0409/PT-RM du 31 décembre 2020 (numéro et date tels que 
+         verifie  Arrêté n°2021-0563/MEF-SG : exonération de la TVA sur les importations
+ scan_sans_texte  Arrêtés de régime fiscal de projets (Mopti-Tombouctou ; Séno-Gondo) : 
+[2026-12-02 19:56:48] verifier : échec (essai 5/12) — reprise dans 960s
+         verifie  Loi n°2016-010 du 19 avril 2016 (barème ITS, modification du CGI)
+         verifie  Loi n°2022-013 du 23 juin 2022 portant Code des douanes (TEC CEDEAO, a
+   a_telecharger  Loi n°96-051 du 16 octobre 1996 déterminant les ressources fiscales de
+   a_telecharger  Arrêté de régime fiscal et douanier (projet PAIB) exonérant « à l'exce
+         verifie  Loi n°06-067 du 29 décembre 2006 portant Code général des impôts (art.
+         verifie  Loi n°08-002 du 8 février 2008 portant modification de la loi n°06-067
+   a_telecharger  Loi n°2018-009 du 12 février 2018 portant modification de la loi n°06-
+         verifie  Décret n°97-178/P-RM du 26 mai 1997 (acompte sur divers impôts et taxe
+         verifie  Arrêté n°01-0659/MEF-SG du 6 avril 2001 (valeurs mercuriales des hydro
+         verifie  Arrêté interministériel n°01-1474/MMEE-MICT-MEF du 28 juin 2001 (tarif
+         verifie  Décret n°02-026/P-RM du 30 janvier 2002 : suspension pour cinq ans de 
+         verifie  Décret n°02-483/P-RM du 7 octobre 2002 : suspension de la perception d
+         verifie  Loi n°04-009 du 14 janvier 2004 portant modification du CGI : art. 497
+         verifie  Loi n°05-046 du 18 août 2005 portant modification du CGI : liste des p
+         verifie  Loi n°05-048 du 18 août 2005 portant modification du CGI : mode du rée
+         verifie  Arrêté n°08-2288/MF-SG du 11 août 2008 : suspension de la perception d
+         verifie  Décret n°09-503/P-RM du 23 septembre 2009 : suspension de la perceptio
+   absent_corpus  Grille des tarifs d'électricité : « la TVA au taux de 18 % est facturé
+         verifie  Décret n°2014-0816/P-RM du 27 octobre 2014 : suspension pour cinq ans 
+         verifie  Loi n°2018-010 du 12 février 2018 portant institution de taxes et prél
+         verifie  Décret n°2019-0032/P-RM du 28 janvier 2019 : suspension de la percepti
+   absent_corpus  Grille des tarifs d'électricité : « la TVA au taux de 18% est facturée
+         verifie  Ordonnance n°2020-012/P-RM du 23 mars 2020 portant exonération des équ
+         verifie  Décret n°2021-0409/PT-RM du 31 décembre 2020 (numéro et date tels que 
+         verifie  Arrêté n°2021-0563/MEF-SG : exonération de la TVA sur les importations
+ scan_sans_texte  Arrêtés de régime fiscal de projets (Mopti-Tombouctou ; Séno-Gondo) : 
+[2026-12-02 20:12:50] verifier : échec (essai 6/12) — reprise dans 960s

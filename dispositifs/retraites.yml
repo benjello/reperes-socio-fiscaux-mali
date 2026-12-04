@@ -12,6 +12,7 @@ titre: Pensions de retraite — régime général INPS et régime des fonctionna
 etapes:
   # ---------------------------------------------------------------- Régime général INPS (salariés)
   - periode: INPS, avant 2003 (Code de prévoyance sociale de 1999 et régime antérieur)
+    regime: salariés du secteur privé
     nature: >
       Le Code de prévoyance sociale (loi n°99-041 du 12 août 1999) n'est pas publié dans le corpus
       (seuls des visas le citent). Rédaction initiale des articles 143 à 158 (âge, durée d'assurance,
@@ -22,6 +23,7 @@ etapes:
         note: Hors corpus (fascicule de publication inconnu ; voir le backlog des cotisations).
 
   - periode: INPS, à partir de la loi n°03-036 (fin 2003)
+    regime: salariés du secteur privé
     nature: >
       La loi n°03-036 réécrit les articles 143 à 157 du Code de prévoyance sociale. Droit à pension :
       assuré âgé de 53 ans comptant au moins 13 années d'activité salariée cotisée (art. 143) ; âge de
@@ -55,6 +57,7 @@ etapes:
         url: https://sgg-mali.ml/JO/2004/mali-jo-2004-01.pdf
 
   - periode: INPS, loi n°06-008 (anticipation ; effet rétroactif au 1er janvier 2003)
+    regime: salariés du secteur privé
     nature: >
       L'article 144 est réécrit : âge de liquidation 58 ans ; liquidation anticipée demandée entre 53 et
       55 ans avec abattement de 5 % par année d'anticipation ; à 55 ans révolus, liquidation anticipée
@@ -70,6 +73,7 @@ etapes:
         url: https://sgg-mali.ml/JO/2006/mali-jo-2006-06.pdf
 
   - periode: Salariés du privé — âge de la retraite du Code du travail (2012 et 2019)
+    regime: salariés du secteur privé
     nature: >
       Loi n°2011-079 (effet au 1er janvier 2012) : 60 ans pour la catégorie A, 58 ans pour les
       catégories B à E (poursuite possible jusqu'à 62 ans pour la catégorie A) ; liquidation possible
@@ -93,6 +97,7 @@ etapes:
         url: https://sgg-mali.ml/JO/2019/mali-jo-2019-21.pdf
 
   - periode: INPS, revalorisation au 1er octobre 2005
+    regime: salariés du secteur privé
     nature: >
       Revalorisation des pensions servies par l'INPS par tranches d'arrérages trimestriels : 13 % pour
       les arrérages de 44 397 F CFA, 15 % de 44 398 à 150 000 F, 6 % de 150 001 à 350 000 F, 3,5 % de
@@ -109,6 +114,7 @@ etapes:
         note: Le premier palier « Arrérages trimestriels de 44 397 F CFA » semble viser la pension minimale trimestrielle, sans que le décret le dise.
 
   - periode: INPS, revalorisations de 2008, 2015 et 2019-2021
+    regime: salariés du secteur privé
     nature: >
       +5 % au 1er janvier 2008 (y compris les travailleurs atteints par la limite d'âge au 31 décembre
       2007) ; +5 % au 1er avril 2015 (pensions en service et droits consolidés au 31 décembre 2014) ;
@@ -136,6 +142,7 @@ etapes:
 
   # ---------------------------------------------------------------- Agents publics (CRM puis CMSS)
   - periode: Fonctionnaires et militaires, régime CRM (ordonnances de 1971 et 1979) jusqu'en 2018
+    regime: agents publics
     nature: >
       Les textes de base (ordonnance n°79-7/CMLN du 18 janvier 1979, pensions des fonctionnaires ;
       ordonnance n°33/CMLN du 30 septembre 1971, pensions militaires) ne sont pas au corpus : durée de
@@ -158,6 +165,7 @@ etapes:
         url: https://sgg-mali.ml/JO/2004/mali-jo-2004-23.pdf
 
   - periode: Fonctionnaires, militaires et parlementaires — Code des pensions CMSS (depuis le 1er janvier 2019)
+    regime: agents publics
     nature: >
       Le Code des pensions (loi n°2018-053) confie les régimes à la CMSS et abroge les ordonnances
       79-7 et 33/CMLN et la loi n°95-071 (retraite parlementaire). Fonctionnaires : pension
@@ -189,6 +197,7 @@ etapes:
         url: https://sgg-mali.ml/JO/2018/mali-jo-2018-39.pdf
 
   - periode: Fonctionnaires — limite d'âge relevée (loi n°2019-024)
+    regime: agents publics
     nature: >
       Limite d'âge portée à 58, 61, 62 ou 65 ans selon la catégorie C, B1, B2 ou A (art. 111
       nouveau) ; retraite sur demande dès 55, 58, 59 ou 62 ans (art. 112 nouveau). La loi ne
@@ -205,6 +214,7 @@ etapes:
         url: https://sgg-mali.ml/JO/2019/mali-jo-2019-21.pdf
 
   - periode: Retraite complémentaire par capitalisation des agents publics (CMSS)
+    regime: agents publics
     nature: >
       Régime institué par la loi n°2018-053 (art. 135-137), organisé par le décret n°2021-0768 :
       part obligatoire de 1 % de la rémunération brute à la charge de l'assuré, part facultative ;
@@ -220,6 +230,7 @@ etapes:
         url: https://sgg-mali.ml/JO/2021/mali-jo-2021-35.pdf
 
   - periode: Pensions minimales et revalorisations des pensions CRM/CMSS ; militaires (limites d'âge par grade)
+    regime: agents publics
     nature: >
       Aucun texte du corpus ne fixe de pension minimale ni de revalorisation des pensions des agents
       publics (CRM ou CMSS) ; les limites d'âge des militaires par grade (statut général des
