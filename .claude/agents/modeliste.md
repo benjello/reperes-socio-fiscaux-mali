@@ -65,7 +65,7 @@ variables/tests, CHANGELOG + version. JAMAIS de scripts d'outillage ni de dossie
 ni de README de travail — l'outillage est dans `socle.contribution`, les explications dans le corps
 de la PR. Voir `docs/conventions/modele-openfisca.md` § « Contribuer à un dépôt de modèle ».
 
-## Propre à ce dépôt (complète ce qui précède et prime en cas de conflit)
+## Propre à reperes-socio-fiscaux-mali (complète ce qui précède et prime en cas de conflit)
 
 Modèle : `~/projets/openfisca-mali` (il existe : la condition du générique est remplie, même si le
 `README.md` du dépôt-pays dit le contraire). Chemins et test :

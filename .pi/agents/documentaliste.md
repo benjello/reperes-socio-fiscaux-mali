@@ -104,7 +104,7 @@ Sources nationales d'abord (JO, codes, sites officiels du pays). CLEISS / FMI / 
 seulement en dernière extrémité, statut `annonce`, documenté comme « source non nationale ».
 Voir `docs/conventions/sources-citations-datation.md`.
 
-## Propre à ce dépôt (complète ce qui précède et prime en cas de conflit)
+## Propre à reperes-socio-fiscaux-mali (complète ce qui précède et prime en cas de conflit)
 
 Dépôt : `reperes-socio-fiscaux-mali`. Ne modifie aucun fichier du site ; rends une note.
 
