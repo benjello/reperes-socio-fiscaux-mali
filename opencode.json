@@ -1,0 +1,162 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "agent": {
+    "analyste-openfisca": {
+      "description": "Analyste générique d'un modèle OpenFisca pays. Cartographie les variables, les paramètres et les barèmes (barème progressif, abattements, parts, réductions) et vérifie par le calcul. Sert à alimenter les pages du site en PARAMÈTRES et RÉFÉRENCES (pas à recalculer l'impôt dans le build). Lecture seule, économe. Surchargeable par le dépôt-pays.",
+      "mode": "subagent",
+      "model": "anthropic/claude-haiku-4-5",
+      "tools": {
+        "read": true,
+        "grep": true,
+        "glob": true,
+        "list": true,
+        "bash": true,
+        "write": false,
+        "edit": false
+      },
+      "prompt": "{file:../socle-socio-fiscal/.pi/agents/analyste-openfisca.md}"
+    },
+    "analyste-sources": {
+      "description": "Analyste générique des sources d'un dépôt-pays « repères ». Cartographie le registre (sources/registre.yml), vérifie les statuts et les piliers, repère les incohérences entre le registre, le catalogue et les documents. Lecture seule, économe en tokens. Surchargeable : un dépôt-pays peut fournir sa propre version dans son .pi/agents/analyste-sources.md.",
+      "mode": "subagent",
+      "model": "anthropic/claude-haiku-4-5",
+      "tools": {
+        "read": true,
+        "grep": true,
+        "glob": true,
+        "list": true,
+        "bash": true,
+        "write": false,
+        "edit": false
+      },
+      "prompt": "{file:../socle-socio-fiscal/.pi/agents/analyste-sources.md}"
+    },
+    "architecte": {
+      "description": "Donne le PLAN d'un chapitre d'un dépôt « repères » avant sa rédaction : classe les textes en ruptures, étapes et ajustements, fixe la frontière entre le cœur du dispositif et ses dispositifs secondaires, décide de ce qui est au premier plan et de ce qui est replié, liste les figures attendues. N'écrit aucun .qmd et n'ajoute aucun fait. Surchargeable par le pays.",
+      "mode": "subagent",
+      "model": "anthropic/claude-opus-5-5",
+      "tools": {
+        "read": true,
+        "write": true,
+        "grep": true,
+        "glob": true,
+        "list": true,
+        "bash": true,
+        "edit": false
+      },
+      "prompt": "{file:../socle-socio-fiscal/.pi/agents/architecte.md}"
+    },
+    "cartographe-libelles": {
+      "description": "Générique (socle : tous pays, toutes sources). Complète la table de correspondance libellé → variable d'une chaîne d'extraction de tableaux, d'après la fiche de chaîne du dépôt (docs/chaines/<source>.md) ; relance la chaîne jusqu'à zéro libellé non mappé. Économe (haiku). Surchargeable : un dépôt peut fournir sa propre version dans son .pi/agents/.",
+      "mode": "subagent",
+      "model": "anthropic/claude-haiku-4-5",
+      "tools": {
+        "read": true,
+        "bash": true,
+        "edit": true,
+        "write": false
+      },
+      "prompt": "{file:../socle-socio-fiscal/.pi/agents/cartographe-libelles.md}"
+    },
+    "chercheur-sources": {
+      "description": "Générique (socle : tous pays, tous projets). Recherche documentaire sur des sources statistiques, budgétaires ou juridiques — trouver, télécharger ponctuellement, lire et chiffrer, avec statut de vérification de chaque affirmation. Aucun savoir propre à un pays : pour un pays, préférer l'agent spécifique du dépôt (ex. sources-mali), qui applique cette méthode. Surchargeable : un dépôt peut fournir sa propre version dans son .pi/agents/.",
+      "mode": "subagent",
+      "model": "anthropic/claude-sonnet-4-5",
+      "tools": {
+        "read": true,
+        "grep": true,
+        "glob": true,
+        "list": true,
+        "bash": true,
+        "webfetch": true,
+        "write": false,
+        "edit": false
+      },
+      "prompt": "{file:../socle-socio-fiscal/.pi/agents/chercheur-sources.md}"
+    },
+    "controleur-tableaux": {
+      "description": "Générique (socle : tous pays, toutes sources). Trie les anomalies de séries extraites de PDF (contrôles comptables en écart, conflits, sauts, raccords) en relisant les seules pages en cause ; classe chaque cas (extraction, libellé, document, révision) dans un CSV de diagnostic. Suit la fiche de chaîne du dépôt (docs/chaines/<source>.md). Économe (haiku). Surchargeable : un dépôt peut fournir sa propre version dans son .pi/agents/.",
+      "mode": "subagent",
+      "model": "anthropic/claude-haiku-4-5",
+      "tools": {
+        "read": true,
+        "bash": true,
+        "write": false,
+        "edit": false
+      },
+      "prompt": "{file:../socle-socio-fiscal/.pi/agents/controleur-tableaux.md}"
+    },
+    "developpeur-socle": {
+      "description": "Développe et maintient le cœur `socle-socio-fiscal`. Principe directeur : SCRIPTER AU MAXIMUM — tout geste répété devient une commande/fonction du socle, jamais une suite d'opérations ad hoc. Objectif : économiser les tokens et rendre les dépôts-pays reproductibles. Code générique, robuste, testé, surchargeable par le pays.",
+      "mode": "subagent",
+      "model": "anthropic/claude-sonnet-4-5",
+      "tools": {
+        "read": true,
+        "write": true,
+        "edit": true,
+        "grep": true,
+        "glob": true,
+        "bash": true
+      },
+      "prompt": "{file:../socle-socio-fiscal/.pi/agents/developpeur-socle.md}"
+    },
+    "documentaliste": {
+      "description": "Rassemble la matière sourcée d'UNE section d'un dépôt-pays « repères » (textes de loi, sources académiques, presse) et rend une note documentaire. Version générique, simplifiée du documentaliste du précis tunisien ; surchargeable par le dépôt-pays. Ne rédige pas le contenu, ne modifie aucun fichier du site.",
+      "mode": "subagent",
+      "model": "anthropic/claude-sonnet-4-5",
+      "tools": {
+        "read": true,
+        "grep": true,
+        "glob": true,
+        "webfetch": true,
+        "bash": true,
+        "write": false,
+        "edit": false
+      },
+      "prompt": "{file:../socle-socio-fiscal/.pi/agents/documentaliste.md}"
+    },
+    "juriste": {
+      "description": "Juriste fiscal/social générique d'un dépôt-pays « repères ». Trouve et identifie les textes de loi (code des impôts, lois de finances, décrets) et leurs références de Journal officiel (numéro, date, article), reconstitue la lignée d'un dispositif (continuités/ruptures) et fournit les liens vers la législation. Appuie le modèle « dispositif → textes » (socle.dispositif). Tranche aussi un écart de calcul par le droit (mode arbitrage). Lecture seule + web ; surchargeable par le dépôt-pays.",
+      "mode": "subagent",
+      "model": "anthropic/claude-sonnet-4-5",
+      "tools": {
+        "read": true,
+        "grep": true,
+        "glob": true,
+        "webfetch": true,
+        "bash": true,
+        "write": false,
+        "edit": false
+      },
+      "prompt": "{file:../socle-socio-fiscal/.pi/agents/juriste.md}"
+    },
+    "modeliste": {
+      "description": "Prépare les corrections du modèle OpenFisca d'un pays (`openfisca-<pays>`) : paramètres datés et sourcés sur le Journal officiel, formules, tests YAML, PR ciblées. CONDITIONNEL : n'agit que si un modèle OpenFisca existe pour le pays ; sinon il le signale. Générique, surchargeable par le pays.",
+      "mode": "subagent",
+      "model": "anthropic/claude-sonnet-4-5",
+      "tools": {
+        "read": true,
+        "write": true,
+        "edit": true,
+        "grep": true,
+        "glob": true,
+        "bash": true
+      },
+      "prompt": "{file:../socle-socio-fiscal/.pi/agents/modeliste.md}"
+    },
+    "redacteur": {
+      "description": "Rédige le contenu français (.qmd) d'une section d'un dépôt « repères », à partir d'une note documentaire sourcée. Écrit une prose DÉVELOPPÉE (histoire, contexte, notions, économie), pas un squelette de tables. Documente la loi, jamais le modèle OpenFisca. Surchargeable par le pays.",
+      "mode": "subagent",
+      "model": "anthropic/claude-opus-5-5",
+      "tools": {
+        "read": true,
+        "write": true,
+        "edit": true,
+        "grep": true,
+        "glob": true,
+        "bash": true
+      },
+      "prompt": "{file:../socle-socio-fiscal/.pi/agents/redacteur.md}"
+    }
+  }
+}

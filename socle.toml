@@ -1,0 +1,6 @@
+# Déclaration des socles suivis par ce dépôt (lue par `socle-agents --configurer`).
+# Les agents génériques viennent du socle, sans copie ni lien ; ce dépôt ajoute ou surcharge
+# les siens dans .pi/agents/. Voir socle-socio-fiscal/docs/conventions/socle-et-surcharges.md.
+[agents]
+socles = ["../socle-socio-fiscal"]   # du plus général au plus particulier
+ecartes = []                          # agents du socle à ne pas charger ici
