@@ -143,6 +143,20 @@
       },
       "prompt": "{file:.pi/agents/documentaliste.md}"
     },
+    "extracteur-tableaux": {
+      "description": "Générique (socle : tous pays, toutes sources). Lit un tableau imprimé dans un PDF (comptes nationaux, finances publiques, rapports de caisses, annuaires) et en fait une série sûre : pages repérées par leur titre, défauts de la couche texte corrigés et marqués, libellés normalisés par une table, contrôles arithmétiques à l'arrondi de la publication, sondage contre les pages, tests figés. Valeurs lues, jamais calculées. Écrit le script d'extraction ; les agents cartographe-libelles et controleur-tableaux prennent ensuite la table et les anomalies. Surchargeable : le dépôt donne ses sources, ses dossiers et ses outils dans son héritage.",
+      "mode": "subagent",
+      "model": "anthropic/claude-sonnet-4-5",
+      "tools": {
+        "read": true,
+        "write": true,
+        "edit": true,
+        "grep": true,
+        "glob": true,
+        "bash": true
+      },
+      "prompt": "{file:../socle-socio-fiscal/.pi/agents/extracteur-tableaux.md}"
+    },
     "juriste": {
       "description": "SPÉCIFIQUE MALI. Juriste fiscal et social du dépôt reperes-socio-fiscaux-mali : méthode générique du socle plus le savoir malien (corpus JO sgg-mali.ml et son index, ruptures de régime, antécédent colonial du Soudan français, pièges de dépouillement). Lecture seule + web.",
       "mode": "subagent",
