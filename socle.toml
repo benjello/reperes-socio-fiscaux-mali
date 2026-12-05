@@ -4,3 +4,10 @@
 [agents]
 socles = ["../socle-socio-fiscal", "../socle-uemoa"]   # du plus général au plus particulier
 ecartes = []                          # agents du socle à ne pas charger ici
+
+# Démarrage de session (lu par `socle-session demarrer`).
+[session]
+voisins = ["../socle-socio-fiscal", "../socle-uemoa", "../sources-afrique-ouest"]
+relais = "docs/notes/backlog-*.md"   # pas de relais en-attente-* ici : les backlogs les plus récents
+nb_relais = 3
+nb_fichiers = 10
