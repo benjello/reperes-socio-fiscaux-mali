@@ -20,8 +20,8 @@
  },
  "_impots_indirects.qmd": {
   "data/seriescache/ml-recettes-fiscales.csv": "7255087d57491722fddc94f3f0f899199012f9a4",
-  "dispositifs/droits-douane.yml": "b07f854def75645b4589c156b2baccfd37496869",
-  "dispositifs/tva.yml": "ee9bc98e46078883b3736fc18dc80e1a81bd2ba8"
+  "dispositifs/droits-douane.yml": "f08e4a7eea0598cf791a3305dfa12e5fc56a1902",
+  "dispositifs/tva.yml": "0033ab6c2387737fe4d162342575c8c10817ab50"
  },
  "_taxe_fonciere.qmd": {
   "dispositifs/taxe-fonciere.yml": "4c7f36c813e45ca7b68441b96d547bcded752842"

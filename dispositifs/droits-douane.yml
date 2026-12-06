@@ -46,3 +46,27 @@ etapes:
     statut: annonce
     textes:
       - titre: Prélèvement confédéral de solidarité de l'AES (PC-AES, 0,5 %)
+
+# Paramètres chiffrés (socle.repere). Bandes du TEC CEDEAO saisies d'après l'étape 2015 (elles font
+# foi). Redevance statistique, prélèvements communautaires et PC-AES non saisis : leurs quotités
+# restent à confirmer sur les textes douaniers maliens.
+parametres:
+  - id: bandes
+    type: ensemble
+    libelle: Droit de douane
+    champ: Catégorie de marchandises
+    unite: "%"
+    chemin: prelevements_obligatoires.impots_indirects.droits_douane
+    valeurs:
+      "2015-01-01":
+        exonere: 0
+        equipements: 0.05
+        consommation_intermediaire: 0.10
+        consommation_finale: 0.20
+        biens_specifiques: 0.35
+    libelles:
+      exonere: Biens sociaux essentiels (médicaments, produits de première nécessité)
+      equipements: Matières premières de base, biens d'équipement, intrants spécifiques
+      consommation_intermediaire: Intrants et produits intermédiaires
+      consommation_finale: Biens de consommation finale
+      biens_specifiques: Biens spécifiques pour le développement économique

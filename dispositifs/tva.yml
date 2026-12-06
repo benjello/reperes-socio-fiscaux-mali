@@ -297,3 +297,26 @@ lignee_taux:
     page: null
     statut: annonce
     motif: corpus 2022 réduit à un fascicule, rien de 2023 à 2026
+
+# Paramètres chiffrés (socle.repere) : valeurs saisies d'après les textes des étapes (elles font
+# foi), chacune datée par la date_effet de l'étape qui l'atteste ; le chemin désigne le paramètre
+# du modèle, pour une capture éventuelle et le repérage des écarts (non capturé à ce jour).
+# 18 % : attesté dès 2001 par des textes d'application (étape 2001), reconduit par le CGI de 2006
+# (étape annoncée). 5 % : CGI de 2006, art. 229 (annoncé), champ étendu par la LF 2022 (annoncée).
+parametres:
+  - id: taux_normal
+    libelle: Taux normal
+    champ: cas général
+    unite: "%"
+    chemin: prelevements_obligatoires.impots_indirects.tva.taux_normal
+    valeurs: {"2001-04-06": 0.18, "2006-12-29": 0.18}
+  - id: taux_reduit
+    libelle: Taux réduit
+    glossaire: taux-reduit
+    champ: >-
+      liste limitative : matériel informatique (position 84.71), équipements d'énergie solaire,
+      éolienne et de bioénergie, matériel agricole, prestations d'hôtels, restaurants et
+      voyagistes agréés
+    unite: "%"
+    chemin: prelevements_obligatoires.impots_indirects.tva.taux_reduit
+    valeurs: {"2006-12-29": 0.05, "2022-01-01": 0.05}

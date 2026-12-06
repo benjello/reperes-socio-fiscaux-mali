@@ -11,6 +11,7 @@ import sys; sys.path.insert(0, ".")
 import pandas as pd
 import matplotlib.pyplot as plt
 from socle import dispositif
+from socle import repere
 from socle import figtools_riche as fr
 from socle.quarto import racine
 from IPython.display import Markdown
@@ -18,17 +19,17 @@ from IPython.display import Markdown
 fr.set_cache_dir(".figcache")  # cache local des vues riches (figdata, liens de base législative)
 R = racine() / "dispositifs"
 
-# Taux en vigueur, fixés par la loi (valeurs tracées depuis les textes cités sur cette page).
-TVA_NORMAL = 0.18   # art. 229 du CGI (cas général)
-TVA_REDUIT = 0.05   # art. 229 du CGI (liste limitative de positions tarifaires)
+# Taux en vigueur : saisis d'après la loi dans dispositifs/*.yml (parametres:), datés par les
+# étapes ; aucun modèle de calcul au rendu.
+tva = dispositif.charger(R / "tva.yml")
+douane = dispositif.charger(R / "droits-douane.yml")
+DATE = "2026-01-01"
+TVA_NORMAL = repere.en_vigueur(tva, "taux_normal", None, DATE).valeur
+TVA_REDUIT = repere.en_vigueur(tva, "taux_reduit", None, DATE).valeur
 # Tarif extérieur commun de la CEDEAO : cinq bandes selon la catégorie de marchandises.
-TEC_BANDES = [
-    (0.00, "Biens sociaux essentiels (médicaments, produits de première nécessité)"),
-    (0.05, "Matières premières de base, biens d'équipement, intrants spécifiques"),
-    (0.10, "Intrants et produits intermédiaires"),
-    (0.20, "Biens de consommation finale"),
-    (0.35, "Biens spécifiques pour le développement économique"),
-]
+_bandes = douane.parametre("bandes")
+TEC_BANDES = [(v, _bandes.libelles[b]) for b, v in
+              repere.en_vigueur(douane, _bandes, None, DATE).valeur.items()]
 ```
 
 ## La taxe sur la valeur ajoutée
@@ -47,9 +48,7 @@ interactive, triable et filtrable, avec le champ d'application de chaque taux) e
 df_tva = pd.DataFrame([
     {"Taux": "Taux normal", "Niveau (%)": round(TVA_NORMAL * 100, 1), "Champ": "cas général"},
     {"Taux": "Taux réduit", "Niveau (%)": round(TVA_REDUIT * 100, 1),
-     "Champ": ("liste limitative : matériel informatique (position 84.71), équipements "
-               "d'énergie solaire, éolienne et de bioénergie, matériel agricole, prestations "
-               "d'hôtels, restaurants et voyagistes agréés")},
+     "Champ": tva.parametre("taux_reduit").champ},
 ])
 
 fig_tva, ax = plt.subplots(figsize=(7, 2.6))
@@ -83,11 +82,10 @@ synthétique et ne peut facturer de TVA.
 Depuis 2025 s'y ajoute une **contribution spéciale de solidarité** de 0,5 % du chiffre d'affaires
 hors taxes, distincte de la TVA mais déclarée et payée avec elle.
 
-### Continuités et ruptures
-
 ```{python}
 #| output: asis
-Markdown(dispositif.chronologie_md(dispositif.charger(R / "tva.yml")))
+# Valeurs déjà montrées par la figure à onglets : historique replié puis continuités et ruptures.
+Markdown(repere.section_md(tva, date=DATE, valeurs=False, niveau=3, base=False))
 ```
 
 ::: {.callout-note title="Ce que prouve le Journal officiel, et ce qui reste à reconstituer"}
@@ -149,7 +147,7 @@ communautaire de la CEDEAO au même taux.
 
 ```{python}
 #| output: asis
-Markdown(dispositif.chronologie_md(dispositif.charger(R / "droits-douane.yml")))
+Markdown(dispositif.chronologie_md(douane))
 ```
 
 ::: {.callout-note title="À confirmer"}
