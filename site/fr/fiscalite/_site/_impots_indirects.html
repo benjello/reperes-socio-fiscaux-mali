@@ -221,6 +221,66 @@ div.csl-indent {
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content">
+<!-- Engendré par socle-structurer (socle.structure) — ne pas éditer à la main. -->
+<style>
+/* Fil d'Ariane du socle (« Accueil › Partie › Volume »), injecté en tête de chaque page de volume
+   et de chaque page générale. Propriétés logiques : se retourne d'elle-même en RTL. */
+.socle-fil {
+  font-size: 0.85rem;
+  line-height: 1.4;
+  padding-block: 0.35rem;
+  padding-inline: 1rem;
+  border-block-end: 1px solid rgba(0, 0, 0, 0.08);
+  background: var(--bs-body-bg, #fff);
+}
+.socle-fil ol {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 0.4rem;
+}
+.socle-fil li {
+  margin: 0;
+  max-inline-size: 40ch;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.socle-fil li + li::before {
+  content: "›";
+  margin-inline-end: 0.4rem;
+  color: var(--bs-secondary-color, #6c757d);
+}
+[dir="rtl"] .socle-fil li + li::before {
+  content: "‹";
+}
+.socle-fil a {
+  text-decoration: none;
+}
+.socle-fil a:hover,
+.socle-fil a:focus-visible {
+  text-decoration: underline;
+}
+.socle-fil [aria-current] {
+  color: var(--bs-secondary-color, #6c757d);
+}
+@media print {
+  .socle-fil { display: none; }
+}
+</style>
+<nav class="socle-fil" aria-label="Vous êtes ici"><ol><li><a href="../index.html" data-socle-href="../index.html">Repères socio-fiscaux — Mali</a></li><li><a href="../index.html#partie-1" data-socle-href="../index.html#partie-1">I. Les prélèvements</a></li><li><a href="index.html" data-socle-href="index.html">Fiscalité</a></li></ol></nav>
+<script>
+(function () {
+  var m = document.querySelector('meta[name="quarto:offset"]');
+  if (!m) return;
+  var o = m.getAttribute("content") || "./";
+  document.querySelectorAll(".socle-fil a[data-socle-href]").forEach(function (a) {
+    a.setAttribute("href", o + a.getAttribute("data-socle-href"));
+  });
+})();
+</script>
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
@@ -277,85 +337,85 @@ Comment lire cette figure
 <div id="tabset-1-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-2-tab">
 <p><a href="figdata/tva-taux.csv" download="">⬇️ Télécharger les données (sourcées)</a></p>
 <!--| quarto-html-table-processing: none -->
-<table id="itables_61382af4_02c3_45f5_a3e0_e22339383fae" hidden="hidden">
-<tbody>
-<tr>
-<td style="vertical-align:middle; text-align:left">
-<p><a href="https://itables.org/"><svg class="main-svg" xmlns="http://www.w3.org/2000/svg" xlink="http://www.w3.org/1999/xlink" width="64" viewbox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;"> <g style="fill:var(--itables-logo-paper,#d9d7fc)"> <path d="M100,400H500V357H100Z"></path> <path d="M100,300H400V257H100Z"></path> <path d="M0,200H400V157H0Z"></path> <path d="M100,100H500V57H100Z"></path> <path d="M100,350H500V307H100Z"></path> <path d="M100,250H400V207H100Z"></path> <path d="M0,150H400V107H0Z"></path> <path d="M100,50H500V7H100Z"></path> </g> <g style="fill:var(--itables-logo-ink,#1a1366);stroke:var(--itables-logo-ink,#1a1366);"> <rect x="100" y="7" width="400" height="43"> <animate attributename="width" values="0;400;0" dur="5s" repeatcount="indefinite"></animate> <animate attributename="x" values="100;100;500" dur="5s" repeatcount="indefinite"></animate> </rect> <rect x="0" y="107" width="400" height="43"> <animate attributename="width" values="0;400;0" dur="3.5s" repeatcount="indefinite"></animate> <animate attributename="x" values="0;0;400" dur="3.5s" repeatcount="indefinite"></animate> </rect> <rect x="100" y="207" width="300" height="43"> <animate attributename="width" values="0;300;0" dur="3s" repeatcount="indefinite"></animate> <animate attributename="x" values="100;100;400" dur="3s" repeatcount="indefinite"></animate> </rect> <rect x="100" y="307" width="400" height="43"> <animate attributename="width" values="0;400;0" dur="4s" repeatcount="indefinite"></animate> <animate attributename="x" values="100;100;500" dur="4s" repeatcount="indefinite"></animate> </rect> <g style="fill:transparent;stroke-width:8; stroke-linejoin:round" rx="5"> <g transform="translate(45 50) rotate(-45)"> <circle r="33" cx="0" cy="0"></circle> <rect x="-8" y="32" width="16" height="30"></rect> </g></g></g></svg></a></p><a href="https://itables.org/">
-<pre><code>        &lt;g transform="translate(450 152)"&gt;
-            &lt;polyline points="-15,-20 -35,-20 -35,40 25,40 25,20" /&gt;
-            &lt;rect x="-15" y="-40" width="60" height="60" /&gt;
-        &lt;/g&gt;
+<table id="itables_c77d42aa_781d_447b_8759_07f6ceab98b1" hidden="hidden">
+  <tbody>
+    <tr>
+      <td style="vertical-align:middle; text-align:left"><a href="https://itables.org/"><svg class="main-svg" xmlns="http://www.w3.org/2000/svg" xlink="http://www.w3.org/1999/xlink" width="64" viewbox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
+    <g style="fill:var(--itables-logo-paper,#d9d7fc)">
+        <path d="M100,400H500V357H100Z"></path>
+        <path d="M100,300H400V257H100Z"></path>
+        <path d="M0,200H400V157H0Z"></path>
+        <path d="M100,100H500V57H100Z"></path>
+        <path d="M100,350H500V307H100Z"></path>
+        <path d="M100,250H400V207H100Z"></path>
+        <path d="M0,150H400V107H0Z"></path>
+        <path d="M100,50H500V7H100Z"></path>
+    </g>
+    <g style="fill:var(--itables-logo-ink,#1a1366);stroke:var(--itables-logo-ink,#1a1366);">
+   <rect x="100" y="7" width="400" height="43">
+    <animate attributename="width" values="0;400;0" dur="5s" repeatcount="indefinite"></animate>
+      <animate attributename="x" values="100;100;500" dur="5s" repeatcount="indefinite"></animate>
+  </rect>
+        <rect x="0" y="107" width="400" height="43">
+    <animate attributename="width" values="0;400;0" dur="3.5s" repeatcount="indefinite"></animate>
+    <animate attributename="x" values="0;0;400" dur="3.5s" repeatcount="indefinite"></animate>
+  </rect>
+        <rect x="100" y="207" width="300" height="43">
+    <animate attributename="width" values="0;300;0" dur="3s" repeatcount="indefinite"></animate>
+    <animate attributename="x" values="100;100;400" dur="3s" repeatcount="indefinite"></animate>
+  </rect>
+        <rect x="100" y="307" width="400" height="43">
+    <animate attributename="width" values="0;400;0" dur="4s" repeatcount="indefinite"></animate>
+      <animate attributename="x" values="100;100;500" dur="4s" repeatcount="indefinite"></animate>
+  </rect>
+        <g style="fill:transparent;stroke-width:8; stroke-linejoin:round" rx="5">
+            <g transform="translate(45 50) rotate(-45)">
+                <circle r="33" cx="0" cy="0"></circle>
+                <rect x="-8" y="32" width="16" height="30"></rect>
+            </g>
 
-        &lt;g transform="translate(50 352)"&gt;
-            &lt;polygon points="-35,-5 0,-40 35,-5" /&gt;
-            &lt;polygon points="-35,10 0,45 35,10" /&gt;
-        &lt;/g&gt;
+            <g transform="translate(450 152)">
+                <polyline points="-15,-20 -35,-20 -35,40 25,40 25,20"></polyline>
+                <rect x="-15" y="-40" width="60" height="60"></rect>
+            </g>
 
-        &lt;g transform="translate(75 250)"&gt;
-            &lt;polyline points="-30,30 -60,0 -30,-30" /&gt;
-            &lt;polyline points="0,30 -30,0 0,-30" /&gt;
-        &lt;/g&gt;
+            <g transform="translate(50 352)">
+                <polygon points="-35,-5 0,-40 35,-5"></polygon>
+                <polygon points="-35,10 0,45 35,10"></polygon>
+            </g>
 
-        &lt;g transform="translate(425 250) rotate(180)"&gt;
-            &lt;polyline points="-30,30 -60,0 -30,-30" /&gt;
-            &lt;polyline points="0,30 -30,0 0,-30" /&gt;
-        &lt;/g&gt;
-    &lt;/g&gt;
-&lt;/g&gt;</code></pre>
+            <g transform="translate(75 250)">
+                <polyline points="-30,30 -60,0 -30,-30"></polyline>
+                <polyline points="0,30 -30,0 0,-30"></polyline>
+            </g>
 
-</a> Loading ITables v2.9.2 from the internet… (need <a href="https://itables.org/troubleshooting.html">help</a>?)
-</td>
-</tr>
-</tbody>
+            <g transform="translate(425 250) rotate(180)">
+                <polyline points="-30,30 -60,0 -30,-30"></polyline>
+                <polyline points="0,30 -30,0 0,-30"></polyline>
+            </g>
+        </g>
+    </g>
+</svg>
+</a>
+        Loading ITables v2.9.2 from the internet...
+        (need <a href="https://itables.org/troubleshooting.html">help</a>?)
+      </td>
+    </tr>
+  </tbody>
 </table>
-<div id="itables_61382af4_02c3_45f5_a3e0_e22339383fae_fallback">
-<table style="border-collapse:collapse">
-<thead>
-<tr style="text-align: right;">
-<th style="border:1px solid #ddd;padding:8px">
-<sup><noscript><span title="JavaScript not allowed. Please trust this notebook to get interactive tables.">🔒</span></noscript><a href="https://itables.org/fallbacks/static_preview.html" title="ITables v2.9.2 static preview">ⓘ</a></sup>Taux
-</th>
-<th style="border:1px solid #ddd;padding:8px">
-Niveau (%)
-</th>
-<th style="border:1px solid #ddd;padding:8px">
-Champ
-</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-Taux normal
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-18.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-cas général
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-Taux réduit
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-5.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-liste limitative : matériel informatique (position 84.71), équipements d’énergie solaire, éolienne et de bioénergie, matériel agricole, prestations d’hôtels, restaurants et voyagistes agréés
-</td>
-</tr>
-</tbody>
-</table>
-</div>
-<script>document.getElementById("itables_61382af4_02c3_45f5_a3e0_e22339383fae")?.removeAttribute("hidden");document.getElementById("itables_61382af4_02c3_45f5_a3e0_e22339383fae_fallback")?.setAttribute("hidden", "hidden");</script>
+<div id="itables_c77d42aa_781d_447b_8759_07f6ceab98b1_fallback"><table style="border-collapse:collapse"><thead>    <tr style="text-align: right;">
+      <th style="border:1px solid #ddd;padding:8px"><sup><noscript><span title="JavaScript not allowed. Please trust this notebook to get interactive tables.">🔒</span></noscript><a href="https://itables.org/fallbacks/static_preview.html" title="ITables v2.9.2 static preview">ⓘ</a></sup>Taux</th>
+      <th style="border:1px solid #ddd;padding:8px">Niveau (%)</th>
+      <th style="border:1px solid #ddd;padding:8px">Champ</th>
+    </tr></thead><tbody>
+<tr><td style="border:1px solid #ddd;padding:8px">Taux normal</td><td style="border:1px solid #ddd;padding:8px">18.0</td><td style="border:1px solid #ddd;padding:8px">cas général</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">Taux réduit</td><td style="border:1px solid #ddd;padding:8px">5.0</td><td style="border:1px solid #ddd;padding:8px">liste limitative : matériel informatique (position 84.71), équipements d'énergie solaire, éolienne et de bioénergie, matériel agricole, prestations d'hôtels, restaurants et voyagistes agréés</td></tr>
+</tbody></table></div><script>document.getElementById("itables_c77d42aa_781d_447b_8759_07f6ceab98b1")?.removeAttribute("hidden");document.getElementById("itables_c77d42aa_781d_447b_8759_07f6ceab98b1_fallback")?.setAttribute("hidden", "hidden");</script>
 <link href="https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.css" rel="stylesheet">
 <script type="module">
     import { ITable, jQuery as $ } from 'https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.js';
 
-    document.querySelectorAll("#itables_61382af4_02c3_45f5_a3e0_e22339383fae:not(.dataTable)").forEach(table => {
+    document.querySelectorAll("#itables_c77d42aa_781d_447b_8759_07f6ceab98b1:not(.dataTable)").forEach(table => {
         if (!(table instanceof HTMLTableElement))
             return;
 
@@ -378,6 +438,7 @@ liste limitative : matériel informatique (position 84.71), équipements d’én
         new ITable(table, dt_args);
     });
 </script>
+
 </div>
 <div id="tabset-1-3" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-3-tab">
 <div class="figure-sources-detail">
@@ -472,7 +533,7 @@ Ce que prouve le Journal officiel, et ce qui reste à reconstituer
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>Le dépouillement du Journal officiel (1997-2021) date la lignée ci-dessus, avec une nuance importante : <strong>aucune loi fixant un taux de TVA n’y est lisible</strong>. Le taux de <strong>18 %</strong> est attesté de façon continue de 2001 à 2021, mais par des <strong>textes d’application</strong> (prix des produits pétroliers, tarifs d’électricité) qui l’appliquent, non par le texte qui l’institue. Restent <strong>à reconstituer</strong> : les taux de 1991 à 2000 et le texte fixant 18 % (fascicules 1998-2001 en cours d’océrisation) ; l’article 229 du Code de 2006 et la liste du <strong>taux réduit de 5 %</strong>, absents du Journal officiel publié par extrait ; les textes de 2022 à 2026.</p>
+<p>Le Journal officiel (1997-2021) date la lignée ci-dessus, avec une nuance importante : <strong>aucune loi fixant un taux de TVA n’y est lisible</strong>. Le taux de <strong>18 %</strong> est attesté de façon continue de 2001 à 2021, mais par des <strong>textes d’application</strong> (prix des produits pétroliers, tarifs d’électricité) qui l’appliquent, non par le texte qui l’institue. Restent <strong>à reconstituer</strong> : les taux de 1991 à 2000 et le texte fixant 18 % ; l’article 229 du Code de 2006 et la liste du <strong>taux réduit de 5 %</strong>, absents du Journal officiel publié par extrait ; les textes de 2022 à 2026.</p>
 </div>
 </div>
 </section>
@@ -511,118 +572,88 @@ Comment lire cette figure
 <div id="tabset-2-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-2-2-tab">
 <p><a href="figdata/tec-bandes.csv" download="">⬇️ Télécharger les données (sourcées)</a></p>
 <!--| quarto-html-table-processing: none -->
-<table id="itables_91ea6ec6_d009_448a_8abd_0aa4ac1f2f94" hidden="hidden">
-<tbody>
-<tr>
-<td style="vertical-align:middle; text-align:left">
-<p><a href="https://itables.org/"><svg class="main-svg" xmlns="http://www.w3.org/2000/svg" xlink="http://www.w3.org/1999/xlink" width="64" viewbox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;"> <g style="fill:var(--itables-logo-paper,#d9d7fc)"> <path d="M100,400H500V357H100Z"></path> <path d="M100,300H400V257H100Z"></path> <path d="M0,200H400V157H0Z"></path> <path d="M100,100H500V57H100Z"></path> <path d="M100,350H500V307H100Z"></path> <path d="M100,250H400V207H100Z"></path> <path d="M0,150H400V107H0Z"></path> <path d="M100,50H500V7H100Z"></path> </g> <g style="fill:var(--itables-logo-ink,#1a1366);stroke:var(--itables-logo-ink,#1a1366);"> <rect x="100" y="7" width="400" height="43"> <animate attributename="width" values="0;400;0" dur="5s" repeatcount="indefinite"></animate> <animate attributename="x" values="100;100;500" dur="5s" repeatcount="indefinite"></animate> </rect> <rect x="0" y="107" width="400" height="43"> <animate attributename="width" values="0;400;0" dur="3.5s" repeatcount="indefinite"></animate> <animate attributename="x" values="0;0;400" dur="3.5s" repeatcount="indefinite"></animate> </rect> <rect x="100" y="207" width="300" height="43"> <animate attributename="width" values="0;300;0" dur="3s" repeatcount="indefinite"></animate> <animate attributename="x" values="100;100;400" dur="3s" repeatcount="indefinite"></animate> </rect> <rect x="100" y="307" width="400" height="43"> <animate attributename="width" values="0;400;0" dur="4s" repeatcount="indefinite"></animate> <animate attributename="x" values="100;100;500" dur="4s" repeatcount="indefinite"></animate> </rect> <g style="fill:transparent;stroke-width:8; stroke-linejoin:round" rx="5"> <g transform="translate(45 50) rotate(-45)"> <circle r="33" cx="0" cy="0"></circle> <rect x="-8" y="32" width="16" height="30"></rect> </g></g></g></svg></a></p><a href="https://itables.org/">
-<pre><code>        &lt;g transform="translate(450 152)"&gt;
-            &lt;polyline points="-15,-20 -35,-20 -35,40 25,40 25,20" /&gt;
-            &lt;rect x="-15" y="-40" width="60" height="60" /&gt;
-        &lt;/g&gt;
+<table id="itables_4b0675ec_59c9_4a5a_b69d_5e3003cdc103" hidden="hidden">
+  <tbody>
+    <tr>
+      <td style="vertical-align:middle; text-align:left"><a href="https://itables.org/"><svg class="main-svg" xmlns="http://www.w3.org/2000/svg" xlink="http://www.w3.org/1999/xlink" width="64" viewbox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
+    <g style="fill:var(--itables-logo-paper,#d9d7fc)">
+        <path d="M100,400H500V357H100Z"></path>
+        <path d="M100,300H400V257H100Z"></path>
+        <path d="M0,200H400V157H0Z"></path>
+        <path d="M100,100H500V57H100Z"></path>
+        <path d="M100,350H500V307H100Z"></path>
+        <path d="M100,250H400V207H100Z"></path>
+        <path d="M0,150H400V107H0Z"></path>
+        <path d="M100,50H500V7H100Z"></path>
+    </g>
+    <g style="fill:var(--itables-logo-ink,#1a1366);stroke:var(--itables-logo-ink,#1a1366);">
+   <rect x="100" y="7" width="400" height="43">
+    <animate attributename="width" values="0;400;0" dur="5s" repeatcount="indefinite"></animate>
+      <animate attributename="x" values="100;100;500" dur="5s" repeatcount="indefinite"></animate>
+  </rect>
+        <rect x="0" y="107" width="400" height="43">
+    <animate attributename="width" values="0;400;0" dur="3.5s" repeatcount="indefinite"></animate>
+    <animate attributename="x" values="0;0;400" dur="3.5s" repeatcount="indefinite"></animate>
+  </rect>
+        <rect x="100" y="207" width="300" height="43">
+    <animate attributename="width" values="0;300;0" dur="3s" repeatcount="indefinite"></animate>
+    <animate attributename="x" values="100;100;400" dur="3s" repeatcount="indefinite"></animate>
+  </rect>
+        <rect x="100" y="307" width="400" height="43">
+    <animate attributename="width" values="0;400;0" dur="4s" repeatcount="indefinite"></animate>
+      <animate attributename="x" values="100;100;500" dur="4s" repeatcount="indefinite"></animate>
+  </rect>
+        <g style="fill:transparent;stroke-width:8; stroke-linejoin:round" rx="5">
+            <g transform="translate(45 50) rotate(-45)">
+                <circle r="33" cx="0" cy="0"></circle>
+                <rect x="-8" y="32" width="16" height="30"></rect>
+            </g>
 
-        &lt;g transform="translate(50 352)"&gt;
-            &lt;polygon points="-35,-5 0,-40 35,-5" /&gt;
-            &lt;polygon points="-35,10 0,45 35,10" /&gt;
-        &lt;/g&gt;
+            <g transform="translate(450 152)">
+                <polyline points="-15,-20 -35,-20 -35,40 25,40 25,20"></polyline>
+                <rect x="-15" y="-40" width="60" height="60"></rect>
+            </g>
 
-        &lt;g transform="translate(75 250)"&gt;
-            &lt;polyline points="-30,30 -60,0 -30,-30" /&gt;
-            &lt;polyline points="0,30 -30,0 0,-30" /&gt;
-        &lt;/g&gt;
+            <g transform="translate(50 352)">
+                <polygon points="-35,-5 0,-40 35,-5"></polygon>
+                <polygon points="-35,10 0,45 35,10"></polygon>
+            </g>
 
-        &lt;g transform="translate(425 250) rotate(180)"&gt;
-            &lt;polyline points="-30,30 -60,0 -30,-30" /&gt;
-            &lt;polyline points="0,30 -30,0 0,-30" /&gt;
-        &lt;/g&gt;
-    &lt;/g&gt;
-&lt;/g&gt;</code></pre>
+            <g transform="translate(75 250)">
+                <polyline points="-30,30 -60,0 -30,-30"></polyline>
+                <polyline points="0,30 -30,0 0,-30"></polyline>
+            </g>
 
-</a> Loading ITables v2.9.2 from the internet… (need <a href="https://itables.org/troubleshooting.html">help</a>?)
-</td>
-</tr>
-</tbody>
+            <g transform="translate(425 250) rotate(180)">
+                <polyline points="-30,30 -60,0 -30,-30"></polyline>
+                <polyline points="0,30 -30,0 0,-30"></polyline>
+            </g>
+        </g>
+    </g>
+</svg>
+</a>
+        Loading ITables v2.9.2 from the internet...
+        (need <a href="https://itables.org/troubleshooting.html">help</a>?)
+      </td>
+    </tr>
+  </tbody>
 </table>
-<div id="itables_91ea6ec6_d009_448a_8abd_0aa4ac1f2f94_fallback">
-<table style="border-collapse:collapse">
-<thead>
-<tr style="text-align: right;">
-<th style="border:1px solid #ddd;padding:8px">
-<sup><noscript><span title="JavaScript not allowed. Please trust this notebook to get interactive tables.">🔒</span></noscript><a href="https://itables.org/fallbacks/static_preview.html" title="ITables v2.9.2 static preview">ⓘ</a></sup>Bande
-</th>
-<th style="border:1px solid #ddd;padding:8px">
-Taux (%)
-</th>
-<th style="border:1px solid #ddd;padding:8px">
-Catégorie de marchandises
-</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-0%
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-0.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-Biens sociaux essentiels (médicaments, produits de première nécessité)
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-5%
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-5.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-Matières premières de base, biens d’équipement, intrants spécifiques
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-10%
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-10.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-Intrants et produits intermédiaires
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-20%
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-20.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-Biens de consommation finale
-</td>
-</tr>
-<tr>
-<td style="border:1px solid #ddd;padding:8px">
-35%
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-35.0
-</td>
-<td style="border:1px solid #ddd;padding:8px">
-Biens spécifiques pour le développement économique
-</td>
-</tr>
-</tbody>
-</table>
-</div>
-<script>document.getElementById("itables_91ea6ec6_d009_448a_8abd_0aa4ac1f2f94")?.removeAttribute("hidden");document.getElementById("itables_91ea6ec6_d009_448a_8abd_0aa4ac1f2f94_fallback")?.setAttribute("hidden", "hidden");</script>
+<div id="itables_4b0675ec_59c9_4a5a_b69d_5e3003cdc103_fallback"><table style="border-collapse:collapse"><thead>    <tr style="text-align: right;">
+      <th style="border:1px solid #ddd;padding:8px"><sup><noscript><span title="JavaScript not allowed. Please trust this notebook to get interactive tables.">🔒</span></noscript><a href="https://itables.org/fallbacks/static_preview.html" title="ITables v2.9.2 static preview">ⓘ</a></sup>Bande</th>
+      <th style="border:1px solid #ddd;padding:8px">Taux (%)</th>
+      <th style="border:1px solid #ddd;padding:8px">Catégorie de marchandises</th>
+    </tr></thead><tbody>
+<tr><td style="border:1px solid #ddd;padding:8px">0%</td><td style="border:1px solid #ddd;padding:8px">0.0</td><td style="border:1px solid #ddd;padding:8px">Biens sociaux essentiels (médicaments, produits de première nécessité)</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">5%</td><td style="border:1px solid #ddd;padding:8px">5.0</td><td style="border:1px solid #ddd;padding:8px">Matières premières de base, biens d'équipement, intrants spécifiques</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">10%</td><td style="border:1px solid #ddd;padding:8px">10.0</td><td style="border:1px solid #ddd;padding:8px">Intrants et produits intermédiaires</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">20%</td><td style="border:1px solid #ddd;padding:8px">20.0</td><td style="border:1px solid #ddd;padding:8px">Biens de consommation finale</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">35%</td><td style="border:1px solid #ddd;padding:8px">35.0</td><td style="border:1px solid #ddd;padding:8px">Biens spécifiques pour le développement économique</td></tr>
+</tbody></table></div><script>document.getElementById("itables_4b0675ec_59c9_4a5a_b69d_5e3003cdc103")?.removeAttribute("hidden");document.getElementById("itables_4b0675ec_59c9_4a5a_b69d_5e3003cdc103_fallback")?.setAttribute("hidden", "hidden");</script>
 <link href="https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.css" rel="stylesheet">
 <script type="module">
     import { ITable, jQuery as $ } from 'https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.js';
 
-    document.querySelectorAll("#itables_91ea6ec6_d009_448a_8abd_0aa4ac1f2f94:not(.dataTable)").forEach(table => {
+    document.querySelectorAll("#itables_4b0675ec_59c9_4a5a_b69d_5e3003cdc103:not(.dataTable)").forEach(table => {
         if (!(table instanceof HTMLTableElement))
             return;
 
@@ -645,6 +676,7 @@ Biens spécifiques pour le développement économique
         new ITable(table, dt_args);
     });
 </script>
+
 </div>
 <div id="tabset-2-3" class="tab-pane" role="tabpanel" aria-labelledby="tabset-2-3-tab">
 <div class="figure-sources-detail">
@@ -904,6 +936,15 @@ Ministère de l’Économie et des Finances du Mali (2026), Projet de loi de fin
 }
 </script>
 <script>
+// Langue de la page, pour les libellés posés par ces scripts : « ar », « en » ou « fr » (défaut).
+// Une langue nouvelle s'ajoute en complétant chaque dictionnaire de libellés ci-dessous.
+function socleLangue() {
+  const h = document.documentElement;
+  if (h.dir === "rtl" || h.lang.startsWith("ar")) return "ar";
+  if (h.lang.startsWith("en")) return "en";
+  return "fr";
+}
+
 // Met en forme les légendes des tableaux et des figures (voir legendes.scss) : le numéro
 // (« Tableau 2.3 », « جدول 2.3 ») est isolé dans un <span> stylable.
 document.addEventListener("DOMContentLoaded", () => {
@@ -931,11 +972,11 @@ document.addEventListener("DOMContentLoaded", () => {
   // Une page qui n'est faite que de la bibliographie (annexe « Références ») reste dépliée.
   const texte = [...document.querySelectorAll("main p")].filter(p => !refs.contains(p)).length;
   if (texte < 2) return;
-  const ar = document.documentElement.dir === "rtl" || document.documentElement.lang === "ar";
+  const langue = socleLangue();
   const details = document.createElement("details");
   details.className = "references-repliables";
   const summary = document.createElement("summary");
-  summary.textContent = ar ? `المراجع (${n})` : `Références (${n})`;
+  summary.textContent = { ar: `المراجع (${n})`, en: `References (${n})` }[langue] || `Références (${n})`;
   details.appendChild(summary);
   refs.parentNode.insertBefore(details, refs);
   details.appendChild(refs);
@@ -1017,7 +1058,8 @@ document.addEventListener("DOMContentLoaded", () => {
 // (`_glossaire.infobulles.html`, engendré par scripts/build_glossary.py), rien ne se passe.
 document.addEventListener("DOMContentLoaded", () => {
   const principal = document.querySelector("main") || document.body;
-  const ar = document.documentElement.dir === "rtl" || document.documentElement.lang === "ar";
+  const langue = socleLangue();
+  const ar = langue === "ar";
   const L = ar ? {
     loi: "نص قانوني", notion: "المعجم", tbl: "جدول", fig: "شكل", sec: "قسم", ref: "مرجع",
     voirLoi: "انظر في التسلسل الزمني", voirNotion: "انظر في المعجم", voirTbl: "انظر الجدول",
@@ -1030,6 +1072,13 @@ document.addEventListener("DOMContentLoaded", () => {
     voirRef: "Voir la référence", voir: "Voir", source: "Source",
     retour: "↩ Revenir au texte", fleche: " →", deux: " : ",
   };
+  if (langue === "en") Object.assign(L, {
+    loi: "Legal text", notion: "Glossary", tbl: "Table", fig: "Figure", sec: "Section",
+    ref: "Reference", voirLoi: "See in the timeline", voirNotion: "See in the glossary",
+    voirTbl: "See the table", voirFig: "See the figure", voirSec: "See the section",
+    voirRef: "See the reference", voir: "See", source: "Source",
+    retour: "↩ Back to the text", deux: ": ",
+  });
 
   // ── Petits outils ─────────────────────────────────────────────────────────────────
   const el = (balise, classe, texte) => {
@@ -1183,7 +1232,7 @@ document.addEventListener("DOMContentLoaded", () => {
   // rendue focalisable. Une cellule de textes vide ou réduite à « — » ne pose aucun signal.
   // Sans ce script, à l'impression et en PDF, la colonne reste visible. Pour les lecteurs
   // d'écran, la référence est reprise en texte masqué à la suite de la cellule porteuse.
-  const ENTETES_TEXTES = ["Texte", "النصّ"];
+  const ENTETES_TEXTES = ["Texte", "النصّ", "Text"];
   const propre = (c) => c.textContent.replace(/\s+/g, " ").trim();
   document.querySelectorAll(".tableau-engendre table").forEach(table => {
     const entetes = [...table.querySelectorAll("thead tr:first-child > th")];
@@ -1362,10 +1411,10 @@ document.addEventListener("DOMContentLoaded", () => {
   setTimeout(() => {
     const blocs = [...document.querySelectorAll("details.chronologie-repliable")];
     if (!blocs.length) return;
-    const ar = document.documentElement.dir === "rtl" || document.documentElement.lang === "ar";
-    const libelles = ar
-      ? { ouvrir: `فتح كلّ التفاصيل (${blocs.length})`, fermer: "طيّ كلّ التفاصيل" }
-      : { ouvrir: `Tout déplier (${blocs.length} blocs de détail)`, fermer: "Tout replier" };
+    const libelles = {
+      ar: { ouvrir: `فتح كلّ التفاصيل (${blocs.length})`, fermer: "طيّ كلّ التفاصيل" },
+      en: { ouvrir: `Expand all (${blocs.length} detail blocks)`, fermer: "Collapse all" },
+    }[socleLangue()] || { ouvrir: `Tout déplier (${blocs.length} blocs de détail)`, fermer: "Tout replier" };
     const bouton = document.createElement("button");
     bouton.type = "button";
     bouton.className = "tout-deplier";
@@ -1411,13 +1460,18 @@ document.addEventListener("DOMContentLoaded", () => {
 <script>
 // Retour à l'accueil du précis : le lien du pied de page est loin quand la page est longue.
 // Un bouton « maison » rejoint les outils de l'en-tête de la barre latérale (la clé `tools`
-// de Quarto n'y produit rien pour un livre).
+// de Quarto n'y produit rien pour un livre). Quarto ne crée `.sidebar-tools-main` que si le livre
+// a des outils (téléchargements, dépôt) : sinon le bouton se range dans l'en-tête de la barre
+// latérale. Inutile quand le fil d'Ariane du socle (`.socle-fil`) est déjà là.
 document.addEventListener("DOMContentLoaded", () => {
-  const outils = document.querySelector(".sidebar-tools-main");
-  if (!outils || outils.querySelector(".lien-accueil-precis")) return;
-  const titre = document.documentElement.lang === "ar" ? "الصفحة الرئيسية" : "Accueil du précis";
+  if (document.querySelector(".socle-fil, .lien-accueil-precis")) return;
+  const outils = document.querySelector(".sidebar-tools-main")
+    || document.querySelector("#quarto-sidebar .sidebar-header");
+  if (!outils) return;
+  const titre = { ar: "الصفحة الرئيسية", en: "Home" }[socleLangue()] || "Accueil du précis";
+  const decalage = document.querySelector('meta[name="quarto:offset"]');
   const lien = document.createElement("a");
-  lien.href = "../index.html";
+  lien.href = (decalage ? decalage.getAttribute("content") : "./") + "../index.html";
   lien.title = titre;
   lien.className = "quarto-navigation-tool px-1 lien-accueil-precis";
   lien.setAttribute("aria-label", titre);

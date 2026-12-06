@@ -11,3 +11,8 @@ voisins = ["../socle-socio-fiscal", "../socle-uemoa", "../sources-afrique-ouest"
 relais = "docs/notes/backlog-*.md"   # pas de relais en-attente-* ici : les backlogs les plus récents
 nb_relais = 3
 nb_fichiers = 10
+
+# Vérification groupée (lue par `socle-verifier-tout`) : écarts éditoriaux résorbés le 2026-12-07,
+# le contrôle editorial (socle.editorial) devient bloquant.
+[verifier]
+editorial_bloquant = true

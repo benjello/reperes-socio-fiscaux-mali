@@ -187,6 +187,66 @@ ul.task-list li input[type="checkbox"] {
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content">
+<!-- Engendré par socle-structurer (socle.structure) — ne pas éditer à la main. -->
+<style>
+/* Fil d'Ariane du socle (« Accueil › Partie › Volume »), injecté en tête de chaque page de volume
+   et de chaque page générale. Propriétés logiques : se retourne d'elle-même en RTL. */
+.socle-fil {
+  font-size: 0.85rem;
+  line-height: 1.4;
+  padding-block: 0.35rem;
+  padding-inline: 1rem;
+  border-block-end: 1px solid rgba(0, 0, 0, 0.08);
+  background: var(--bs-body-bg, #fff);
+}
+.socle-fil ol {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 0.4rem;
+}
+.socle-fil li {
+  margin: 0;
+  max-inline-size: 40ch;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.socle-fil li + li::before {
+  content: "›";
+  margin-inline-end: 0.4rem;
+  color: var(--bs-secondary-color, #6c757d);
+}
+[dir="rtl"] .socle-fil li + li::before {
+  content: "‹";
+}
+.socle-fil a {
+  text-decoration: none;
+}
+.socle-fil a:hover,
+.socle-fil a:focus-visible {
+  text-decoration: underline;
+}
+.socle-fil [aria-current] {
+  color: var(--bs-secondary-color, #6c757d);
+}
+@media print {
+  .socle-fil { display: none; }
+}
+</style>
+<nav class="socle-fil" aria-label="Vous êtes ici"><ol><li><a href="../index.html" data-socle-href="../index.html">Repères socio-fiscaux — Mali</a></li><li><a href="../index.html#partie-1" data-socle-href="../index.html#partie-1">I. Les prélèvements</a></li><li><a href="index.html" data-socle-href="index.html">Fiscalité</a></li></ol></nav>
+<script>
+(function () {
+  var m = document.querySelector('meta[name="quarto:offset"]');
+  if (!m) return;
+  var o = m.getAttribute("content") || "./";
+  document.querySelectorAll(".socle-fil a[data-socle-href]").forEach(function (a) {
+    a.setAttribute("href", o + a.getAttribute("data-socle-href"));
+  });
+})();
+</script>
 
 <header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./_annexe_comptes_nation.html">Annexes</a></li><li class="breadcrumb-item"><a href="./_annexe_lois_finances.html"><span class="chapter-number">B</span>&nbsp; <span class="chapter-title">Annexe — Les lois de finances, 1997-2026</span></a></li></ol></nav>
 <div class="quarto-title">
@@ -207,7 +267,7 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<p>Cette annexe dresse la chronologie des <strong>lois de finances</strong> du Mali : la loi de finances initiale de chaque année, les lois de finances rectificatives, et les lois de règlement qui arrêtent l’exécution du budget. Elle est établie par le dépouillement du <em>Journal officiel de la République du Mali</em>, et chaque ligne renvoie au numéro et à la page où la loi est publiée — ou, à défaut, au texte qui la vise.</p>
+<p>Cette annexe dresse la chronologie des <strong>lois de finances</strong> du Mali : la loi de finances initiale de chaque année, les lois de finances rectificatives, et les lois de règlement qui arrêtent l’exécution du budget. Elle est établie à partir du <em>Journal officiel de la République du Mali</em>, et chaque ligne renvoie au numéro et à la page où la loi est publiée — ou, à défaut, au texte qui la vise.</p>
 <div class="callout callout-style-default callout-note callout-titled" title="Comment lire ce tableau">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -870,7 +930,7 @@ Ce qui reste à reconstituer
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>Cinq lois de finances rectificatives (2014, 2017, 2019, 2021, 2025) et onze lois de règlement (2008, 2010-2015, 2020-2022, 2024) sont attestées ou attendues sans que leur texte figure dans le corpus. Pour quatre de ces lois de règlement (2010, 2011, 2012, 2014), comme pour celles de 2020 à 2022, le Journal officiel atteste seulement l’inscription du projet de loi à l’ordre du jour d’une session extraordinaire. Les numéros dépourvus de couche texte ont été océrisés et relus : ces lois ne sont pas publiées dans les numéros disponibles et restent à chercher dans d’autres sources (Assemblée nationale, direction générale du budget).</p>
+<p>Cinq lois de finances rectificatives (2014, 2017, 2019, 2021, 2025) et onze lois de règlement (2008, 2010-2015, 2020-2022, 2024) sont attestées ou attendues sans que leur texte figure dans les numéros disponibles du Journal officiel. Pour quatre de ces lois de règlement (2010, 2011, 2012, 2014), comme pour celles de 2020 à 2022, le Journal officiel atteste seulement l’inscription du projet de loi à l’ordre du jour d’une session extraordinaire. Ces lois restent à chercher dans d’autres sources (Assemblée nationale, direction générale du budget).</p>
 </div>
 </div>
 
@@ -946,6 +1006,15 @@ Ce qui reste à reconstituer
 }
 </script>
 <script>
+// Langue de la page, pour les libellés posés par ces scripts : « ar », « en » ou « fr » (défaut).
+// Une langue nouvelle s'ajoute en complétant chaque dictionnaire de libellés ci-dessous.
+function socleLangue() {
+  const h = document.documentElement;
+  if (h.dir === "rtl" || h.lang.startsWith("ar")) return "ar";
+  if (h.lang.startsWith("en")) return "en";
+  return "fr";
+}
+
 // Met en forme les légendes des tableaux et des figures (voir legendes.scss) : le numéro
 // (« Tableau 2.3 », « جدول 2.3 ») est isolé dans un <span> stylable.
 document.addEventListener("DOMContentLoaded", () => {
@@ -973,11 +1042,11 @@ document.addEventListener("DOMContentLoaded", () => {
   // Une page qui n'est faite que de la bibliographie (annexe « Références ») reste dépliée.
   const texte = [...document.querySelectorAll("main p")].filter(p => !refs.contains(p)).length;
   if (texte < 2) return;
-  const ar = document.documentElement.dir === "rtl" || document.documentElement.lang === "ar";
+  const langue = socleLangue();
   const details = document.createElement("details");
   details.className = "references-repliables";
   const summary = document.createElement("summary");
-  summary.textContent = ar ? `المراجع (${n})` : `Références (${n})`;
+  summary.textContent = { ar: `المراجع (${n})`, en: `References (${n})` }[langue] || `Références (${n})`;
   details.appendChild(summary);
   refs.parentNode.insertBefore(details, refs);
   details.appendChild(refs);
@@ -1059,7 +1128,8 @@ document.addEventListener("DOMContentLoaded", () => {
 // (`_glossaire.infobulles.html`, engendré par scripts/build_glossary.py), rien ne se passe.
 document.addEventListener("DOMContentLoaded", () => {
   const principal = document.querySelector("main") || document.body;
-  const ar = document.documentElement.dir === "rtl" || document.documentElement.lang === "ar";
+  const langue = socleLangue();
+  const ar = langue === "ar";
   const L = ar ? {
     loi: "نص قانوني", notion: "المعجم", tbl: "جدول", fig: "شكل", sec: "قسم", ref: "مرجع",
     voirLoi: "انظر في التسلسل الزمني", voirNotion: "انظر في المعجم", voirTbl: "انظر الجدول",
@@ -1072,6 +1142,13 @@ document.addEventListener("DOMContentLoaded", () => {
     voirRef: "Voir la référence", voir: "Voir", source: "Source",
     retour: "↩ Revenir au texte", fleche: " →", deux: " : ",
   };
+  if (langue === "en") Object.assign(L, {
+    loi: "Legal text", notion: "Glossary", tbl: "Table", fig: "Figure", sec: "Section",
+    ref: "Reference", voirLoi: "See in the timeline", voirNotion: "See in the glossary",
+    voirTbl: "See the table", voirFig: "See the figure", voirSec: "See the section",
+    voirRef: "See the reference", voir: "See", source: "Source",
+    retour: "↩ Back to the text", deux: ": ",
+  });
 
   // ── Petits outils ─────────────────────────────────────────────────────────────────
   const el = (balise, classe, texte) => {
@@ -1225,7 +1302,7 @@ document.addEventListener("DOMContentLoaded", () => {
   // rendue focalisable. Une cellule de textes vide ou réduite à « — » ne pose aucun signal.
   // Sans ce script, à l'impression et en PDF, la colonne reste visible. Pour les lecteurs
   // d'écran, la référence est reprise en texte masqué à la suite de la cellule porteuse.
-  const ENTETES_TEXTES = ["Texte", "النصّ"];
+  const ENTETES_TEXTES = ["Texte", "النصّ", "Text"];
   const propre = (c) => c.textContent.replace(/\s+/g, " ").trim();
   document.querySelectorAll(".tableau-engendre table").forEach(table => {
     const entetes = [...table.querySelectorAll("thead tr:first-child > th")];
@@ -1404,10 +1481,10 @@ document.addEventListener("DOMContentLoaded", () => {
   setTimeout(() => {
     const blocs = [...document.querySelectorAll("details.chronologie-repliable")];
     if (!blocs.length) return;
-    const ar = document.documentElement.dir === "rtl" || document.documentElement.lang === "ar";
-    const libelles = ar
-      ? { ouvrir: `فتح كلّ التفاصيل (${blocs.length})`, fermer: "طيّ كلّ التفاصيل" }
-      : { ouvrir: `Tout déplier (${blocs.length} blocs de détail)`, fermer: "Tout replier" };
+    const libelles = {
+      ar: { ouvrir: `فتح كلّ التفاصيل (${blocs.length})`, fermer: "طيّ كلّ التفاصيل" },
+      en: { ouvrir: `Expand all (${blocs.length} detail blocks)`, fermer: "Collapse all" },
+    }[socleLangue()] || { ouvrir: `Tout déplier (${blocs.length} blocs de détail)`, fermer: "Tout replier" };
     const bouton = document.createElement("button");
     bouton.type = "button";
     bouton.className = "tout-deplier";
@@ -1453,13 +1530,18 @@ document.addEventListener("DOMContentLoaded", () => {
 <script>
 // Retour à l'accueil du précis : le lien du pied de page est loin quand la page est longue.
 // Un bouton « maison » rejoint les outils de l'en-tête de la barre latérale (la clé `tools`
-// de Quarto n'y produit rien pour un livre).
+// de Quarto n'y produit rien pour un livre). Quarto ne crée `.sidebar-tools-main` que si le livre
+// a des outils (téléchargements, dépôt) : sinon le bouton se range dans l'en-tête de la barre
+// latérale. Inutile quand le fil d'Ariane du socle (`.socle-fil`) est déjà là.
 document.addEventListener("DOMContentLoaded", () => {
-  const outils = document.querySelector(".sidebar-tools-main");
-  if (!outils || outils.querySelector(".lien-accueil-precis")) return;
-  const titre = document.documentElement.lang === "ar" ? "الصفحة الرئيسية" : "Accueil du précis";
+  if (document.querySelector(".socle-fil, .lien-accueil-precis")) return;
+  const outils = document.querySelector(".sidebar-tools-main")
+    || document.querySelector("#quarto-sidebar .sidebar-header");
+  if (!outils) return;
+  const titre = { ar: "الصفحة الرئيسية", en: "Home" }[socleLangue()] || "Accueil du précis";
+  const decalage = document.querySelector('meta[name="quarto:offset"]');
   const lien = document.createElement("a");
-  lien.href = "../index.html";
+  lien.href = (decalage ? decalage.getAttribute("content") : "./") + "../index.html";
   lien.title = titre;
   lien.className = "quarto-navigation-tool px-1 lien-accueil-precis";
   lien.setAttribute("aria-label", titre);

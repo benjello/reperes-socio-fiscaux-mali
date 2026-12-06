@@ -2,7 +2,7 @@
 
 Cette annexe dresse la chronologie des **lois de finances** du Mali : la loi de finances initiale
 de chaque année, les lois de finances rectificatives, et les lois de règlement qui arrêtent
-l'exécution du budget. Elle est établie par le dépouillement du *Journal officiel de la République
+l'exécution du budget. Elle est établie à partir du *Journal officiel de la République
 du Mali*, et chaque ligne renvoie au numéro et à la page où la loi est publiée — ou, à défaut, au
 texte qui la vise.
 
@@ -46,10 +46,9 @@ Markdown("\n".join(md) + "\n\n: Les lois de finances du Mali, 1997-2026. Source 
 
 ::: {.callout-important title="Ce qui reste à reconstituer"}
 Cinq lois de finances rectificatives (2014, 2017, 2019, 2021, 2025) et onze lois de règlement
-(2008, 2010-2015, 2020-2022, 2024) sont attestées ou attendues sans que leur texte figure dans le
-corpus. Pour quatre de ces lois de règlement (2010, 2011, 2012, 2014), comme pour celles de
+(2008, 2010-2015, 2020-2022, 2024) sont attestées ou attendues sans que leur texte figure dans les
+numéros disponibles du Journal officiel. Pour quatre de ces lois de règlement (2010, 2011, 2012, 2014), comme pour celles de
 2020 à 2022, le Journal officiel atteste seulement l'inscription du projet de loi à l'ordre du
-jour d'une session extraordinaire. Les numéros dépourvus de couche texte ont été océrisés et
-relus : ces lois ne sont pas publiées dans les numéros disponibles et restent à chercher dans d'autres sources (Assemblée nationale, direction
+jour d'une session extraordinaire. Ces lois restent à chercher dans d'autres sources (Assemblée nationale, direction
 générale du budget).
 :::

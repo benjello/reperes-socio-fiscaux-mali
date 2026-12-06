@@ -91,12 +91,11 @@ Markdown(dispositif.chronologie_md(dispositif.charger(R / "tva.yml")))
 ```
 
 ::: {.callout-note title="Ce que prouve le Journal officiel, et ce qui reste à reconstituer"}
-Le dépouillement du Journal officiel (1997-2021) date la lignée ci-dessus, avec une nuance
+Le Journal officiel (1997-2021) date la lignée ci-dessus, avec une nuance
 importante : **aucune loi fixant un taux de TVA n'y est lisible**. Le taux de **18 %** est attesté
 de façon continue de 2001 à 2021, mais par des **textes d'application** (prix des produits
 pétroliers, tarifs d'électricité) qui l'appliquent, non par le texte qui l'institue. Restent **à
-reconstituer** : les taux de 1991 à 2000 et le texte fixant 18 % (fascicules 1998-2001 en cours
-d'océrisation) ; l'article 229 du Code de 2006 et la liste du **taux réduit de 5 %**, absents du
+reconstituer** : les taux de 1991 à 2000 et le texte fixant 18 % ; l'article 229 du Code de 2006 et la liste du **taux réduit de 5 %**, absents du
 Journal officiel publié par extrait ; les textes de 2022 à 2026.
 :::
 
