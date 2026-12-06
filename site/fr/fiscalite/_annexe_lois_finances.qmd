@@ -41,7 +41,7 @@ for r in lignes:
     md.append(f"| {r['annee_budgetaire']} | {TYPES[r['type']]} | {r['numero_loi']} | {jo} | "
               f"{_mds(r['recettes_totales'])} | {_mds(r['depenses_totales'])} |")
 Markdown("\n".join(md) + "\n\n: Les lois de finances du Mali, 1997-2026. Source : *Journal "
-         "officiel de la République du Mali*, dépouillement du corpus. {#tbl-lois-finances}")
+         "officiel de la République du Mali*. {#tbl-lois-finances}")
 ```
 
 ::: {.callout-important title="Ce qui reste à reconstituer"}

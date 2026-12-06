@@ -22,7 +22,7 @@ etapes:
     textes:
       - loi: Loi n°90-115/AN-RM du 12 décembre 1990 (instauration de la TVA)
         note: >
-          Hors corpus local (couche texte à partir de 1997) ; aucun fascicule indexé 1997-2022 ne
+          Hors corpus local (Journaux officiels lisibles à partir de 1997) ; aucun fascicule indexé 1997-2022 ne
           cite « 90-115 » dans ses visas (requête FTS du 2026-12-02). Reste annoncé.
 
   - periode: 1997 - début 1998 (sous le Code général des impôts de 1970 modifié)
@@ -33,7 +33,7 @@ etapes:
       qu'ils soient « assujetti[s] à la Taxe sur la Valeur Ajoutée et/ou à la Taxe sur les prestations
       de Services ». Les arrêtés d'exonération de 1997, et encore ceux publiés fin janvier 1998,
       énumèrent de même TVA et TPS côte à côte. Le ou les taux de l'époque ne figurent dans aucun
-      fascicule 1997 indexé ni dans les fascicules 1998 déjà océrisés.
+      Journal officiel de 1997 ni dans les premiers numéros de 1998.
     statut: verifie
     taux: a_reconstituer
     textes:
@@ -44,22 +44,23 @@ etapes:
         page: 560
       - titre: Arrêtés de régime fiscal de projets (Mopti-Tombouctou ; Séno-Gondo) publiés en janvier 1998
         article: exonération de la « Taxe sur la Valeur Ajoutée (TVA) » et de la « Taxe sur les Prestations de Services (TPS) »
-        jo: J.O. de la République du Mali n°2 du 31 janvier 1998, p. 64 et 66 (lu sur l'OCR local ocr/mali-1998-02.txt)
+        jo: J.O. de la République du Mali n°2 du 31 janvier 1998, p. 64 et 66
+        lecture: OCR local ocr/mali-1998-02.txt
         fascicule: mali-1998-02
         page: 64, 66
 
   - periode: 1998-2000 (fenêtre non lisible)
     nature: >
       Disparition de la TPS en tant que taxe distincte, éventuelle refonte des taux et alignement sur
-      la directive TVA de l'UEMOA : rien de prouvable sur le corpus local, les fascicules 1998-2001
-      étant des scans sans couche texte (OCR en cours ; les trois premiers fascicules 1998 océrisés
-      ne contiennent que des exonérations, la TPS y figurant encore fin janvier 1998). La loi n°01-064 du 9 juillet 2001 portant modification
+      la directive TVA de l'UEMOA : rien n'est encore établi, les Journaux officiels de 1998 à 2001
+      restant à reconstituer (les trois premiers numéros de 1998 ne contiennent que des
+      exonérations, la TPS y figurant encore fin janvier 1998). La loi n°01-064 du 9 juillet 2001 portant modification
       du Code général des impôts, citée dans les visas d'arrêtés fixant la fiscalité pétrolière
       (p. ex. J.O. n°09 de 2004), est publiée dans un fascicule 2001 non lisible.
     statut: a_reconstituer
     taux: a_reconstituer
     textes:
-      - loi: Textes 1998-2001 sur la TVA (fusion TVA/TPS, taux) — à reconstituer sur les scans 1998-2001 après OCR
+      - loi: Textes 1998-2001 sur la TVA (fusion TVA/TPS, taux) — à reconstituer sur les Journaux officiels 1998-2001
       - loi: Loi n°01-064 du 9 juillet 2001 portant modification du Code général des impôts — fascicule 2001 non lisible
 
   - periode: à partir de 2001 (taux de 18 % attesté)
@@ -254,11 +255,11 @@ lignee_taux:
     fascicule: null
     page: null
     statut: a_reconstituer
-    motif: antérieur au corpus local (couche texte à partir de 1997)
+    motif: antérieur au corpus local (Journaux officiels lisibles à partir de 1997)
   - periode: 1997 - janvier 1998
     taux: a_reconstituer (TVA et TPS coexistent)
     texte: Décret n°97-178/P-RM du 26 mai 1997
-    fascicule: mali-1997-13 ; mali-1998-02 (OCR)
+    fascicule: mali-1997-13 ; mali-1998-02
     page: 560 ; 64, 66
     statut: verifie
     motif: existence de la TVA et de la TPS vérifiée ; aucun taux publié dans les fascicules 1997 indexés
@@ -268,7 +269,7 @@ lignee_taux:
     fascicule: null
     page: null
     statut: a_reconstituer
-    motif: scans sans couche texte, OCR en cours (mali-1998-01 à -03 océrisés au 2026-12-02, sans disposition de taux)
+    motif: Journaux officiels 1998-2001 à reconstituer (mali-1998-01 à -03 sans disposition de taux)
   - periode: 2001-2006
     taux: 18 %
     texte: Arrêté n°01-0659/MEF-SG du 6 avril 2001 ; arrêté interministériel n°01-1474 du 28 juin 2001
