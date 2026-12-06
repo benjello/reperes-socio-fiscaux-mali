@@ -2,13 +2,23 @@
 
 ```{python}
 #| echo: false
-from socle import dispositif
+from socle import dispositif, repere
 from socle.quarto import racine
 from IPython.display import Markdown
 disp = dispositif.charger(racine() / "dispositifs" / "impot-societes.yml")
+DATE = "2026-12-01"
 ```
 
 L'impôt sur les sociétés frappe les bénéfices des personnes morales ; un **impôt minimum forfaitaire**, assis sur le chiffre d'affaires, en garantit un plancher. Taux, minimum et régimes dérogatoires sont rattachés aux textes qui les fixent.
+
+## Les taux et le minimum en vigueur {#sec-is-taux}
+
+La table donne le taux de l'impôt et le minimum forfaitaire fixés par le dernier texte publié qui les établit. Le Code général des impôts de 2006 n'étant publié que par extrait, leur reprise dans ce code reste à établir (voir la chronologie).
+
+```{python}
+#| output: asis
+Markdown(repere.section_md(disp, None, date=DATE, chronologie=False, base=False))
+```
 
 ## Continuités et ruptures
 

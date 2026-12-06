@@ -2,13 +2,23 @@
 
 ```{python}
 #| echo: false
-from socle import dispositif
+from socle import dispositif, repere
 from socle.quarto import racine
 from IPython.display import Markdown
 disp = dispositif.charger(racine() / "dispositifs" / "droits-accises.yml")
+DATE = "2026-12-01"
 ```
 
 Les **droits d'accises** sont des taxes spécifiques qui frappent certains produits : tabacs, boissons, produits pétroliers et d'autres biens désignés par la loi. Taux et produits visés sont rattachés aux textes qui les fixent.
+
+## Les derniers taux publiés {#sec-accises-taux}
+
+La table donne les taux de l'impôt spécial sur certains produits fixés par le décret n°2022-0555. Le décret n°2025-0732 les a remplacés, mais son annexe n'est pas publiée : les taux qu'il fixe restent à reconstituer. Les taux de la taxe intérieure sur les produits pétroliers, fixés par arrêté, ne sont pas repris ici.
+
+```{python}
+#| output: asis
+Markdown(repere.section_md(disp, None, date=DATE, chronologie=False, base=False))
+```
 
 ## Continuités et ruptures
 

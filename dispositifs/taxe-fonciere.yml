@@ -128,3 +128,31 @@ etapes:
       prouvée au-delà de 2018.
     statut: a_reconstituer
     textes: []
+
+# Paramètres chiffrés (socle.repere) : valeurs saisies d'après les textes des étapes (elles font
+# foi), chacune datée par la date_effet de l'étape qui l'atteste. Taux : art. 185-L (2011), qu'aucun
+# texte du corpus ne modifie (continuité non prouvée au-delà de 2018). Répartition du produit hors
+# District de Bamako : loi n°2011-036, art. 11, puis ordonnance n°2026-022, art. 12 (le cercle
+# disparaît de la clé). Non saisi : impôt sur les revenus fonciers (impôt voisin, 1998).
+# Aucun paramètre correspondant dans le modèle : pas de chemin.
+parametres:
+  - id: taux
+    libelle: Taux de la taxe foncière
+    champ: valeur locative annuelle des immeubles bâtis et des terrains nus imposables
+    unite: "%"
+    valeurs: {"2011-07-15": 0.03}
+  - id: part_commune
+    libelle: Part du produit revenant à la commune
+    champ: hors District de Bamako
+    unite: "%"
+    valeurs: {"2011-07-15": 0.60, "2026-09-04": 0.75}
+  - id: part_cercle
+    libelle: Part du produit revenant au cercle
+    champ: hors District de Bamako
+    unite: "%"
+    valeurs: {"2011-07-15": 0.25, "2026-09-04": null}
+  - id: part_region
+    libelle: Part du produit revenant à la région
+    champ: hors District de Bamako
+    unite: "%"
+    valeurs: {"2011-07-15": 0.15, "2026-09-04": 0.25}

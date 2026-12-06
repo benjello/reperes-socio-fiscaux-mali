@@ -289,3 +289,80 @@ etapes:
         jo: J.O. de la République du Mali n°19 du 28 juillet 2020, p. 776
         fascicule: mali-2020-19
         url: https://sgg-mali.ml/JO/2020/mali-jo-2020-19.pdf
+
+# Paramètres chiffrés (socle.repere) : taux de l'ISCP saisis d'après les textes des étapes (ils
+# font foi), chacun daté par la date_effet de l'étape qui l'atteste. Un point par changement, plus
+# le décret n°2022-0555 qui refixe tous les taux (dernier barème publié). Le décret n°2025-0732 l'a
+# abrogé mais son annexe n'est pas publiée : taux 2025 à reconstituer, la page le dit.
+# Non saisis : TIPP (étape à reconstituer) ; véhicules à 0 % (décret 00-330 du 14 juillet 2000,
+# étape datée au 3 mai) et à 10 % en 2018 (décret 2018-0738 du 21 septembre, étape datée au
+# 30 mars) : dates qu'aucune étape ne porte ; sel, semences, huiles, parfumerie et produits miniers
+# (sortis de la liste ou absents du décret de 2022).
+# Le chemin désigne le paramètre du modèle (non capturé à ce jour).
+parametres:
+  - id: cola
+    libelle: Noix de cola
+    unite: "%"
+    valeurs: {"1999-04-01": 0.20, "2022-09-20": 0.20}
+  - id: jus_sirops
+    libelle: Jus de fruits et sirops
+    unite: "%"
+    valeurs: {"2015-08-06": 0.12, "2022-09-20": 0.12}
+  - id: eaux_sucrees
+    libelle: Eaux sucrées ou aromatisées
+    unite: "%"
+    valeurs: {"2001-07-09": 0.10, "2018-03-30": 0.12, "2022-09-20": 0.10}
+  - id: boissons_non_alcoolisees
+    libelle: Boissons énergisantes et autres boissons non alcoolisées
+    unite: "%"
+    chemin: prelevements_obligatoires.impots_indirects.iscp.boissons_non_alcoolisees
+    valeurs: {"2015-08-06": 0.12, "2022-09-20": 0.15}
+  - id: boissons_alcoolisees
+    libelle: Boissons alcoolisées
+    unite: "%"
+    chemin: prelevements_obligatoires.impots_indirects.iscp.boissons_alcoolisees
+    valeurs: {"1999-04-01": 0.50, "2002-06-05": 0.45, "2015-03-18": 0.50, "2022-09-20": 0.50}
+  - id: tabacs
+    libelle: Tabacs
+    champ: cigares, cigarillos, cigarettes (hors gamme 3) et autres tabacs
+    unite: "%"
+    chemin: prelevements_obligatoires.impots_indirects.iscp.tabacs
+    valeurs: {"1999-04-01": 0.20, "2002-06-05": 0.25, "2015-03-18": 0.32, "2022-09-20": 0.37}
+  - id: cigarettes_gamme_3
+    libelle: Cigarettes de gamme 3
+    unite: "%"
+    chemin: prelevements_obligatoires.impots_indirects.iscp.tabacs_cigarettes_gammes_3
+    valeurs: {"2005-01-27": 0.15, "2015-03-18": 0.22, "2022-09-20": 0.27}
+  - id: armes_munitions
+    libelle: Armes et munitions
+    unite: "%"
+    chemin: prelevements_obligatoires.impots_indirects.iscp.armes
+    valeurs: {"1999-04-01": 0.20, "2002-06-05": 0.45, "2005-01-27": 0.40, "2022-09-20": 0.40}
+  - id: sachets_plastiques
+    libelle: Sachets en matière plastique
+    unite: "%"
+    chemin: prelevements_obligatoires.impots_indirects.iscp.sachets_plastiques
+    valeurs: {"2012-06-13": 0.05, "2015-03-18": 0.10, "2022-09-20": 0.10}
+  - id: marbres_or
+    libelle: Marbres et lingots d'or
+    unite: "%"
+    chemin: prelevements_obligatoires.impots_indirects.iscp.produits_miniers
+    valeurs: {"2012-06-13": 0.05, "2022-09-20": 0.05}
+  - id: vehicules_tourisme
+    libelle: Véhicules de tourisme
+    champ: position tarifaire 87.03
+    unite: "%"
+    chemin: prelevements_obligatoires.impots_indirects.iscp.vehicules
+    valeurs: {"2022-09-20": 0.10}
+  - id: bouillons
+    libelle: Bouillons alimentaires
+    unite: "%"
+    valeurs: {"2022-09-20": 0.10}
+  - id: cafe
+    libelle: Café
+    unite: "%"
+    valeurs: {"2022-09-20": 0.10}
+  - id: produits_beaute
+    libelle: Produits de beauté, préparations capillaires et de toilette
+    unite: "%"
+    valeurs: {"2022-09-20": 0.10}

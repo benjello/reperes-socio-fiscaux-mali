@@ -170,3 +170,64 @@ etapes:
         jo: J.O. de la République du Mali n°09 du 21 mars 2025, p. 339-340
         fascicule: mali-2025-09
         url: https://sgg-mali.ml/JO/2025/mali-jo-2025-09.pdf
+
+# Paramètres chiffrés (socle.repere) : valeurs saisies d'après les textes des étapes (elles font
+# foi), chacune datée par la date_effet de l'étape qui l'atteste. Le livre de l'enregistrement du
+# CGI 2006 n'étant pas publié, les valeurs antérieures à 2007 sont celles du dernier texte publié
+# qui les fixe ; leur reprise dans le code reste à établir (la page le dit).
+# Non saisis : 5 % des acquisitions bancaires après adjudication infructueuse, cessions de créances
+# (2 %), marchés (3 %), droit fixe des jugements et du crédit-bail, inscription des sûretés
+# (0,2 % + 0,1 %), papier timbré (2002), timbre à l'exportation de 1999 (tarif par tranche).
+# Aucun paramètre correspondant dans le modèle : pas de chemin.
+parametres:
+  - id: mutation_immeubles
+    libelle: Mutations d'immeubles à titre onéreux
+    champ: ventes, adjudications, cessions et autres actes translatifs de biens immeubles
+    unite: "%"
+    valeurs: {"1999-04-01": 0.15, "2010-05-31": 0.15}
+  - id: mutation_immeubles_reduit
+    libelle: Mutations d'immeubles, taux réduit
+    champ: >-
+      immeubles d'habitation sans titre foncier ; depuis 2010, aussi immeubles acquis par
+      crédit-bail aux fins d'exploitation et immeubles d'exploitation inscrits à l'actif du bilan
+    unite: "%"
+    valeurs: {"1999-04-01": 0.07, "2010-05-31": 0.07}
+  - id: baux
+    libelle: Baux à durée limitée
+    champ: >-
+      baux, sous-baux et prorogations d'immeubles, de fonds de commerce et d'autres meubles ;
+      montant cumulé de toutes les années
+    unite: "%"
+    valeurs: {"2001-09-17": 0.03}
+  - id: actes_societes
+    libelle: Actes de sociétés (droit fixe)
+    champ: >-
+      formation ou prorogation sans transmission de biens, augmentation de capital, fusion,
+      cession d'actions ou de parts
+    unite: FCFA
+    valeurs: {"1999-04-01": 6000}
+  - id: timbre_effets
+    libelle: Timbre proportionnel
+    champ: effets de commerce, billets et transferts de fonds
+    unite: "%"
+    valeurs: {"2015-07-30": 0.006}
+  - id: timbre_transferts_etranger
+    libelle: Timbre proportionnel, transferts de fonds à l'étranger
+    unite: "%"
+    valeurs: {"2015-07-30": 0.0033}
+  - id: timbre_exportation_bas
+    libelle: Timbre sur les intentions d'exportation, jusqu'à 500 000 FCFA
+    champ: produits miniers et coton
+    unite: "%"
+    valeurs: {"2025-03-17": 0.012}
+  - id: timbre_exportation_haut
+    libelle: Timbre sur les intentions d'exportation, au-delà de 500 000 FCFA
+    champ: produits miniers et coton
+    unite: "%"
+    valeurs: {"2025-03-17": 0.006}
+  - id: mutation_logements
+    type: bareme
+    libelle: Droit de mutation progressif sur les logements
+    champ: actes translatifs à titre onéreux d'immeubles à usage exclusif d'habitation
+    unite: FCFA
+    valeurs: {"2001-12-10": [[0, 0.02], [8000000, 0.05], [15000000, 0.10], [30000000, 0.15]]}

@@ -179,3 +179,23 @@ etapes:
         fascicule: mali-2025-03
         url: https://sgg-mali.ml/JO/2025/mali-jo-2025-03.pdf
       - titre: Texte intégral du CGI 2006 (taux de l'IS, minimum forfaitaire) et modifications ultérieures — à retrouver
+
+# Paramètres chiffrés (socle.repere) : valeurs saisies d'après les textes des étapes (elles font
+# foi), chacune datée par la date_effet de l'étape qui l'atteste. 35 % : loi n°99-011 (exercices
+# clos en 1998), puis loi n°02-005 qui réécrit l'art. 201 (texte le plus récent du corpus qui fixe
+# le taux). Non saisis : 25 % des exploitants individuels (IBIC, pas l'IS) ; taux réduits
+# dérogatoires (étape non datée) ; contribution spéciale de solidarité de 0,5 % (ord. 2025-006,
+# portée par une étape sans date d'effet) ; taux et minimum du CGI 2006 (à reconstituer).
+# Aucun paramètre correspondant dans le modèle : pas de chemin.
+parametres:
+  - id: taux_is
+    libelle: Taux de l'impôt sur les sociétés
+    champ: bénéfices des sociétés anonymes, SARL et sociétés en commandite par actions
+    unite: "%"
+    valeurs: {"1998-01-01": 0.35, "2002-01-18": 0.35}
+  - id: minimum_forfaitaire
+    libelle: Minimum forfaitaire
+    champ: >-
+      chiffre d'affaires hors taxes des contribuables au bénéfice réel, dû même en cas de déficit
+    unite: "%"
+    valeurs: {"1998-01-01": 0.0075}

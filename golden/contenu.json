@@ -100,26 +100,28 @@
    ]
   },
   "fr/fiscalite/_droits_accises.html": {
-   "empreinte": "a3d6b806043bc516800c468a4436e3f07ac224e3",
+   "empreinte": "7b054e4cede20b44c6dfe8b2901ecf6728a2156d",
    "figures": 0,
-   "mots_prose": 754,
-   "n_cellules": 48,
+   "mots_prose": 845,
+   "n_cellules": 240,
    "titres": [
     "Table des matières",
     "6 Les droits d'accises",
-    "6.1 Continuités et ruptures",
+    "6.1 Les derniers taux publiés",
+    "6.2 Continuités et ruptures",
     "Base législative"
    ]
   },
   "fr/fiscalite/_droits_enregistrement.html": {
-   "empreinte": "42ed7a03d22b4cb9623eb70cf319dd4adb0438b3",
+   "empreinte": "bcde35cd817091b54b2a659a271baab676fb9125",
    "figures": 0,
-   "mots_prose": 361,
-   "n_cellules": 30,
+   "mots_prose": 429,
+   "n_cellules": 103,
    "titres": [
     "Table des matières",
     "4 Les droits d'enregistrement",
-    "4.1 Continuités et ruptures",
+    "4.1 Les droits en vigueur",
+    "4.2 Continuités et ruptures",
     "Base législative"
    ]
   },
@@ -177,14 +179,15 @@
    ]
   },
   "fr/fiscalite/_impot_societes.html": {
-   "empreinte": "85777e4f896de374262dd45149462cd9f8c98b72",
+   "empreinte": "ef3164cece0335ea0212b188785fee70dc23730f",
    "figures": 0,
-   "mots_prose": 676,
-   "n_cellules": 27,
+   "mots_prose": 725,
+   "n_cellules": 51,
    "titres": [
     "Table des matières",
     "3 L'impôt sur les sociétés",
-    "3.1 Continuités et ruptures",
+    "3.1 Les taux et le minimum en vigueur",
+    "3.2 Continuités et ruptures",
     "Base législative"
    ]
   },
@@ -205,14 +208,15 @@
    ]
   },
   "fr/fiscalite/_taxe_fonciere.html": {
-   "empreinte": "4c857925e6a4ef2d31672db25e08566209a48dd3",
+   "empreinte": "3e2e5cd90314f28f0d975a37808884c32ce5c1e3",
    "figures": 0,
-   "mots_prose": 380,
-   "n_cellules": 21,
+   "mots_prose": 435,
+   "n_cellules": 73,
    "titres": [
     "Table des matières",
     "5 La taxe foncière",
-    "5.1 Continuités et ruptures",
+    "5.1 Le taux et la répartition en vigueur",
+    "5.2 Continuités et ruptures",
     "Base législative"
    ]
   },
