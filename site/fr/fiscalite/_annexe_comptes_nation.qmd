@@ -195,7 +195,7 @@ rétropolée par l'INSTAT ; les extractions plus anciennes (base 1997, ou base E
 doivent pas lui être raccordées.
 :::
 
-### Vision longue période : trois séries non raccordées
+## Vision longue période : trois séries non raccordées
 
 Pour situer le PIB sur plusieurs décennies, trois diffuseurs publient des séries longues. Elles sont
 montrées **côte à côte, sans raccord** : chaque série garde sa source, et la série de la BCEAO est
