@@ -1,6 +1,9 @@
 ---
 title: Repères socio-fiscaux — Mali
 subtitle: Sources et fiscalité
+format:
+  html:
+    include-in-header: _socle_accueil.html
 ---
 
 ::: {.objet-precis}
@@ -11,7 +14,7 @@ Ces repères documentent, dispositif par dispositif, la fiscalité du Mali : son
 
 ::: {.sommaire-parties}
 
-### I. Les prélèvements
+### I. Les prélèvements {#partie-1}
 
 Ce que l'État prélève : l'impôt sur le revenu des personnes physiques (impôt sur les traitements et salaires) et les impôts indirects (taxe sur la valeur ajoutée, droits de douane), leur héritage colonial et leurs réformes, avec leur rendement et, en annexe, les comptes nationaux du Mali.
 
@@ -19,7 +22,7 @@ Ce que l'État prélève : l'impôt sur le revenu des personnes physiques (impô
 
   L'impôt sur les traitements et salaires — barème progressif et réduction pour charge de famille, de l'héritage colonial à aujourd'hui — et les impôts indirects — taxe sur la valeur ajoutée et droits de douane sous le tarif extérieur commun de la CEDEAO —, avec leur rendement dans le TOFE et, en annexe, les comptes nationaux et la pression fiscale rapportée au PIB.
 
-### II. La protection sociale
+### II. La protection sociale {#partie-2}
 
 Ce que financent les cotisations sociales : assurance maladie obligatoire, retraites des salariés et des agents publics, accidents du travail, politique de l'emploi.
 
@@ -31,7 +34,7 @@ Ce que financent les cotisations sociales : assurance maladie obligatoire, retra
 
   Âge de départ, durée requise, calcul de la pension et pension minimale, pour les salariés et les agents publics.
 
-### III. Le marché du travail
+### III. Le marché du travail {#partie-3}
 
 Le salaire minimum : montants successifs et textes qui les fixent.
 

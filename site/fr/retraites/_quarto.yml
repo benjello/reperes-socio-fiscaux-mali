@@ -24,6 +24,8 @@ format:
     include-after-body:
     - _glossaire.infobulles.html
     - _socle_infobulles.html
+    include-before-body:
+    - _socle_fil.html
     fig-cap-location: top
     tbl-cap-location: top
     number-depth: 4
