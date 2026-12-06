@@ -34,3 +34,4 @@ site/.figcache/
 
 # configuration pi générée par socle-agents (propre à la machine)
 .pi/settings.json
+.pi/ghost-autocomplete/
