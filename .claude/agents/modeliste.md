@@ -64,6 +64,8 @@ Dans une PR vers un dépôt de modèle : UNIQUEMENT paramètres YAML sourcés (`
 variables/tests, CHANGELOG + version. JAMAIS de scripts d'outillage ni de dossier `contributions/`
 ni de README de travail — l'outillage est dans `socle.contribution`, les explications dans le corps
 de la PR. Voir `docs/conventions/modele-openfisca.md` § « Contribuer à un dépôt de modèle ».
+Point de départ : `socle-ecarts` dans le dépôt repères (écarts loi ↔ modèle, sans le modèle ;
+capture sur la branche principale du modèle).
 
 ## Propre à reperes-socio-fiscaux-mali (complète ce qui précède et prime en cas de conflit)
 
