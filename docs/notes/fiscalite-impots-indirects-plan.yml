@@ -1,0 +1,28 @@
+# Plan du chapitre « Les impôts indirects » (site/fr/fiscalite/_impots_indirects.qmd).
+#
+# Patron des pilotes SN et CI (étape 6 du plan du helper de section, socle
+# docs/notes/plan-helper-section-dispositif.md). Il ne sert pas à écrire le squelette : la page
+# existe et sa prose est rédigée. Il déclare les blocs que `socle-engendrer` (lancé par
+# `socle-verifier-tout`) écrit en Markdown statique dans site/fr/fiscalite/_gen/, et que la page
+# inclut par {{< include _gen/… >}}. Les valeurs en vigueur de la TVA et les bandes du TEC restent
+# montrées par les figures à onglets de la page (nourries de `repere.en_vigueur`) ; les bandes
+# n'ont qu'un état saisi (2015), d'où pas d'historique. Les valeurs viennent des dispositifs
+# (saisies d'après la loi, elles font foi) et de l'instantané figé data/instantanes.yml.
+# Régénérer l'instantané après un changement du modèle : `socle-instantanes --depuis-dispositifs
+# dispositifs --sortie data/instantanes.yml` dans un environnement jetable (numpy 1.23.5) ;
+# recette dans la docstring de `socle.instantanes`.
+chapitre: {titre: Les impôts indirects, ancre: sec-indirects, prefixe: indirects}
+dispositif: dispositifs/tva.yml
+qmd: site/fr/fiscalite/_impots_indirects.qmd
+date_etat: "2026-01-01"
+sections:
+  - id: tva
+    titre: La taxe sur la valeur ajoutée
+    blocs:
+      - {type: historique, id: tva-historique}
+      - {type: chronologie, id: tva-chronologie}
+  - id: douane
+    titre: Les droits de douane
+    blocs:
+      - {type: chronologie, id: douane-chronologie, dispositif: dispositifs/droits-douane.yml}
+base_legislative: [dispositifs/tva.yml, dispositifs/droits-douane.yml]

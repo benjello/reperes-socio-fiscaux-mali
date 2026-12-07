@@ -9,7 +9,7 @@
   "data/lois-de-finances.csv": "8fa92887bf95d554c13fba3240b64718455600e4"
  },
  "_droits_accises.qmd": {
-  "dispositifs/droits-accises.yml": "bf18d215bde83b46465f3b64c775d374dfe4ad43"
+  "dispositifs/droits-accises.yml": "2edbbf04408174809e5b0f33f1f76491184c20d5"
  },
  "_droits_enregistrement.qmd": {
   "dispositifs/droits-enregistrement.yml": "9c82d92890c3372402824057bc90403d130bbced"
@@ -21,7 +21,11 @@
  "_impots_indirects.qmd": {
   "data/seriescache/ml-recettes-fiscales.csv": "7255087d57491722fddc94f3f0f899199012f9a4",
   "dispositifs/droits-douane.yml": "f08e4a7eea0598cf791a3305dfa12e5fc56a1902",
-  "dispositifs/tva.yml": "0033ab6c2387737fe4d162342575c8c10817ab50"
+  "dispositifs/tva.yml": "144c6db654e548ce827bce003f662b1d4be90238",
+  "site/fr/fiscalite/_gen/indirects-base-legislative.md": "ba2130ca647be87d63301680531301712e2a1a00",
+  "site/fr/fiscalite/_gen/indirects-douane-chronologie.md": "112e7a031aa5679a3a096800cccb7549c5ad5569",
+  "site/fr/fiscalite/_gen/indirects-tva-chronologie.md": "4e7aeb13a4ed74e286019273696afa7c71240698",
+  "site/fr/fiscalite/_gen/indirects-tva-historique.md": "d414332e50ddd80de4dda525c88c95441177ff30"
  },
  "_taxe_fonciere.qmd": {
   "dispositifs/taxe-fonciere.yml": "fa614e0d70afc6fc4cd2342e6cb95bcadf624230"

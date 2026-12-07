@@ -39,7 +39,7 @@
    ]
   },
   "fr/cotisations-sociales/_cotisations_sociales_salaries_du_secteur_prive.html": {
-   "empreinte": "6b7ad87f168c810b722ea42453b25b59519cd909",
+   "empreinte": "ca9c5faae00693ac48bfba5b6369299ec4b31ae3",
    "figures": 0,
    "mots_prose": 378,
    "n_cellules": 15,
@@ -100,10 +100,10 @@
    ]
   },
   "fr/fiscalite/_droits_accises.html": {
-   "empreinte": "7b054e4cede20b44c6dfe8b2901ecf6728a2156d",
+   "empreinte": "31ef7e4b62ea71dc97f34ee449c206fa5865ac2c",
    "figures": 0,
-   "mots_prose": 845,
-   "n_cellules": 240,
+   "mots_prose": 848,
+   "n_cellules": 258,
    "titres": [
     "Table des matières",
     "6 Les droits d'accises",
@@ -152,10 +152,10 @@
    ]
   },
   "fr/fiscalite/_impot_revenu.html": {
-   "empreinte": "6215bcc7c4b27a3b2874592a2d43b6ff379b9af6",
+   "empreinte": "783882e269480de46f3159d4884064ffae1c0436",
    "figures": 1,
    "mots_prose": 4187,
-   "n_cellules": 383,
+   "n_cellules": 382,
    "titres": [
     "Table des matières",
     "1 L'impôt sur les traitements et salaires",
@@ -192,17 +192,19 @@
    ]
   },
   "fr/fiscalite/_impots_indirects.html": {
-   "empreinte": "79746d99d0a3c8bad56d3f797277e5c4f23d5dfc",
+   "empreinte": "f21c73ee98cddc29c9dce031af463774e1ede99c",
    "figures": 3,
-   "mots_prose": 1901,
+   "mots_prose": 1898,
    "n_cellules": 108,
    "titres": [
     "Table des matières",
     "2 Les impôts indirects",
     "2.1 La taxe sur la valeur ajoutée",
-    "2.1.1 Continuités et ruptures",
+    "2.1.1 Les assujettis",
+    "2.1.2 Continuités et ruptures",
     "2.2 Les droits de douane",
-    "2.2.1 Continuités et ruptures",
+    "2.2.1 Les prélèvements communautaires",
+    "2.2.2 Continuités et ruptures",
     "2.3 Le rendement",
     "Base législative"
    ]
@@ -245,7 +247,7 @@
    ]
   },
   "fr/marche-travail/_salaire_minimum.html": {
-   "empreinte": "b335748696eb852183439e363029b601f0abb4d2",
+   "empreinte": "9c6f3f6926eee763b34639216051dd69b3f83798",
    "figures": 1,
    "mots_prose": 329,
    "n_cellules": 21,
@@ -269,7 +271,7 @@
    ]
   },
   "fr/retraites/_retraites_agents_publics.html": {
-   "empreinte": "5a505fc6e558765eb7516f12f47545d5c83cad52",
+   "empreinte": "51659d19881834be2e8f03e544480aae33fa484a",
    "figures": 0,
    "mots_prose": 263,
    "n_cellules": 18,

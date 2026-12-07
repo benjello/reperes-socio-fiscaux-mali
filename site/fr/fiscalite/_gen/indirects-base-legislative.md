@@ -1,0 +1,33 @@
+```{=comment}
+Engendré par socle-engendrer depuis le dispositif : ne pas éditer.
+```
+
+- Loi n°90-115/AN-RM du 12 décembre 1990 (instauration de la TVA)
+- Décret n°97-178/P-RM du 26 mai 1997 fixant les modalités d'application de la loi n°97-013 du 7 mars 1997 (acompte sur divers impôts et taxes), art. 3 et 6 (assujettissement « à la TVA et/ou à la TPS » ; ordre d'imputation) (J.O. de la République du Mali n°13 du 15 juillet 1997, p. 560)
+- Arrêtés de régime fiscal de projets (Mopti-Tombouctou ; Séno-Gondo) publiés en janvier 1998, exonération de la « Taxe sur la Valeur Ajoutée (TVA) » et de la « Taxe sur les Prestations de Services (TPS) » (J.O. de la République du Mali n°2 du 31 janvier 1998, p. 64 et 66)
+- Textes 1998-2001 sur la TVA (fusion TVA/TPS, taux) — à reconstituer sur les Journaux officiels 1998-2001
+- Loi n°01-064 du 9 juillet 2001 portant modification du Code général des impôts — fascicule 2001 non lisible
+- Arrêté n°01-0659/MEF-SG du 6 avril 2001 portant fixation des valeurs mercuriales à l'importation des hydrocarbures, annexe, ligne 17 « Transit et HAD (1F/L+18%TVA) » (J.O. de la République du Mali n°01 du 10 janvier 2002, p. 22)
+- Arrêté interministériel n°01-1474/MMEE-MICT-MEF du 28 juin 2001 portant fixation des tarifs de consommation d'électricité, grille basse tension, colonne « TVA en % » = 18 % ; NB sur les 100 premiers kWh du tarif social (J.O. de la République du Mali n°34 du 10 décembre 2002, p. 1330-1331)
+- Décret n°02-026/P-RM du 30 janvier 2002 portant suspension de la perception de la TVA, des droits et taxes sur les équipements solaires et d'énergies renouvelables à l'importation, art. 1er (suspension pour cinq ans) (J.O. de la République du Mali n°04 du 10 février 2002, p. 147)
+- Décret n°02-483/P-RM du 7 octobre 2002 portant suspension de la perception de la TVA sur certains produits, art. 1 (riz, contingent de 40 000 t) et art. 2 (sel, jusqu'au 31 décembre 2002) (J.O. de la République du Mali n°28 du 10 octobre 2002, p. 1094)
+- Loi n°04-009 du 14 janvier 2004 portant modification du Code général des impôts, art. 497, 505, 506, 507 et 512 (droit à déduction et prorata de TVA) (J.O. de la République du Mali n°05 du 20 février 2004, p. 168-169)
+- Loi n°05-046 du 18 août 2005 portant modification du Code général des impôts, art. 485, point IV (liste des produits exonérés de TVA) (J.O. de la République du Mali n°30 du 31 octobre 2005, p. 1164)
+- Loi n°05-048 du 18 août 2005 portant modification du Code général des impôts, art. 559-1 à 559-8 (mode du réel simplifié de taxation à la TVA) (J.O. de la République du Mali n°30 du 31 octobre 2005, p. 1171-1174)
+- Loi n°06-067 du 29 décembre 2006 portant Code général des impôts, art. 229 (taux de la TVA) ; art. 192 (champ d'assujettissement) (J.O. de la République du Mali n°05 du 20 février 2007, p. 179-180 (publication par extrait))
+- Arrêté n°08-2288/MF-SG du 11 août 2008 portant suspension de la perception de la TVA due sur les mises à la consommation du gasoil (J.O. de la République du Mali n°43 du 23 octobre 2009, p. 1703)
+- Décret n°09-503/P-RM du 23 septembre 2009 portant suspension de la perception de la TVA, des droits et taxes sur les équipements d'énergies renouvelables à l'importation (J.O. de la République du Mali n°44 du 30 octobre 2009, p. 1733)
+- Grille des tarifs d'électricité publiée en 2009 (« la TVA au taux de 18 % est facturée en sus sauf sur les 100 premiers kWh des compteurs 2 fils 5 ampères ») (J.O. de la République du Mali n°23 du 5 juin 2009, p. 923-924)
+- Décret n°2014-0816/P-RM du 27 octobre 2014 portant suspension de la perception de la TVA, des droits et taxes sur les équipements d'énergies renouvelables à l'importation, art. 1er (suspension pour cinq ans) (J.O. de la République du Mali n°51 du 19 décembre 2014, p. 2006-2007)
+- Décret n°2019-0032/P-RM du 28 janvier 2019 portant suspension de la perception de la TVA applicable aux importations et aux achats locaux de graines de coton destinées aux unités industrielles de production d'huile alimentaire (J.O. de la République du Mali n°02 du 31 janvier 2019, p. 43)
+- Grille des tarifs d'électricité publiée en 2019 (« la TVA au taux de 18% est facturée en sus sauf sur les 100 premiers kWh des compteurs 2 fils 5 ampères ») (J.O. de la République du Mali n°37 du 5 novembre 2019, p. 1455)
+- Ordonnance n°2020-012/P-RM du 23 mars 2020 portant exonération des équipements d'énergies renouvelables de la TVA, des droits et taxes à l'importation, art. 1er (J.O. de la République du Mali n°08 du 27 mars 2020, p. 285)
+- Décret n°2021-0409/PT-RM du 31 décembre 2020 [numéro et date tels que publiés] fixant les modalités d'institution d'un système sécurisé de facture normalisée, mentions obligatoires, dont « le taux et le montant de la Taxe sur la Valeur ajoutée due » (J.O. de la République du Mali n°03 du 15 janvier 2021, p. 93-94)
+- Arrêté n°2021-0563/MEF-SG portant exonération de la TVA applicable aux importations et aux achats locaux de graines de coton des unités industrielles de production d'huile alimentaire, art. 1er (J.O. de la République du Mali n°08 du 12 mars 2021, p. 311)
+- Loi n°2018-010 du 12 février 2018 portant institution de taxes et prélèvements divers, titre I, art. 1er à 9 (contribution générale de solidarité) (J.O. de la République du Mali n°07 du 16 février 2018, p. 275-276)
+- Loi de finances pour l'exercice 2022 (extension du taux réduit de TVA), art. 195 E et art. 229 du CGI
+- Ordonnance n°2025-007/PT-RM du 7 février 2025 (contribution spéciale de solidarité)
+- [Tarif extérieur commun de l'UEMOA](https://www.uemoa.int/)
+- [Tarif extérieur commun de la CEDEAO (cinq bandes 0/5/10/20/35 %)](https://www.uemoa.int/)
+- [Loi n°2022-013 du 23 juin 2022 portant Code des douanes de la République du Mali, tarif extérieur commun de la CEDEAO (art. 7)](https://sgg-mali.ml/JO/2022/mali-jo-2022-09-sp.pdf) (J.O. de la République du Mali, spécial n°09 du 7 juillet 2022)
+- Prélèvement confédéral de solidarité de l'AES (PC-AES, 0,5 %)

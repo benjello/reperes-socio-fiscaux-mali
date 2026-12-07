@@ -47,8 +47,12 @@ citations:
   fichiers:
   - dispositifs/impot-revenu.yml
   fichier_local: /home/benjello/projets/jo-mali/1997/mali-jo-1997-15.pdf
-  statut: a_telecharger
-  verifie_le: '2026-02-05'
+  statut: verifie
+  note: 'Deux arrêtés : n°97-0937/MFC-SG du 6 juin 1997 (PSARK), art. 10, p. 631
+    (id mali1997arr0937) ; n°97-0939/MFC-SG du 9 juin 1997 (PAIB, cellule et BGP), art. 5,
+    pp. 633-634 (id mali1997arr0939). Couche texte lue.'
+  page_constatee: 634
+  verifie_le: '2026-12-07'
 - jo: Journal officiel de la République du Mali, n°05 du 20 février 2007
   page_citee: 179-180
   texte_cite: Loi n°06-067 du 29 décembre 2006 portant Code général des impôts (art. 1-2 — institution

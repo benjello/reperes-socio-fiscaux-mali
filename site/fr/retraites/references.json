@@ -200,6 +200,42 @@
       "URL": "https://sgg-mali.ml/JO/1997/mali-jo-1997-02.pdf"
     },
     {
+      "id": "mali1997arr0937",
+      "type": "legislation",
+      "title": "Arrêté n°97-0937/MFC-SG du 6 juin 1997 fixant le régime fiscal et douanier applicable aux marchés relatifs au Programme de Sécurité Alimentaire et de Revenus dans la Région de Kidal (PSARK)",
+      "issued": {
+        "date-parts": [
+          [
+            1997,
+            6,
+            6
+          ]
+        ]
+      },
+      "jurisdiction": "Mali",
+      "container-title": "Journal officiel de la République du Mali, n°15 du 15 août 1997",
+      "page": "630-631",
+      "URL": "https://sgg-mali.ml/JO/1997/mali-jo-1997-15.pdf"
+    },
+    {
+      "id": "mali1997arr0939",
+      "type": "legislation",
+      "title": "Arrêté n°97-0939/MFC-SG du 9 juin 1997 fixant le régime fiscal et douanier applicable à la Cellule de Préparation et au Bureau de Gestion du Projet d'Appui aux Initiatives de Base dans la lutte contre la Faim et la Pauvreté (PAIB)",
+      "issued": {
+        "date-parts": [
+          [
+            1997,
+            6,
+            9
+          ]
+        ]
+      },
+      "jurisdiction": "Mali",
+      "container-title": "Journal officiel de la République du Mali, n°15 du 15 août 1997",
+      "page": "633-634",
+      "URL": "https://sgg-mali.ml/JO/1997/mali-jo-1997-15.pdf"
+    },
+    {
       "id": "mali1999loi011",
       "type": "legislation",
       "title": "Loi n°99-011 du 1er avril 1999 portant modification du Code général des impôts",

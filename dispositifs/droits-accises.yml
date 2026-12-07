@@ -43,7 +43,8 @@ etapes:
         url: https://sgg-mali.ml/JO/1999/mali-jo-1999-11.pdf
         note: Scan lu par OCR ; taux vérifiés visuellement sur les images des pages 418 à 422. La ligne des vins ordinaires titrant plus de 12° renvoie à un taux non imprimé.
 
-  - periode: mai et juillet 2000 (décrets d'allègement)
+  - id: allegements-2000
+    periode: mai et juillet 2000 (décrets d'allègement)
     nature: >
       Engrais, insecticides, fongicides, herbicides, désinfectants : 5 % → 0 % ; sel : 50 % → 10 %
       (décret n°00-223). Voitures de tourisme (position 8703) : 10 % → 0 % (décret n°00-330).
@@ -203,7 +204,8 @@ etapes:
         url: https://sgg-mali.ml/JO/2015/mali-jo-2015-39.pdf
         note: Taux vérifiés sur l'image des pages 1531-1532 (cellules fusionnées).
 
-  - periode: 2018 (décrets n°2018-0323 et 2018-0738)
+  - id: iscp-2018
+    periode: 2018 (décrets n°2018-0323 et 2018-0738)
     nature: >
       Reprise des taux de 2015 ; les eaux sucrées ou aromatisées (22 02 10) rejoignent les boissons
       non alcoolisées à 12 %. Le décret n°2018-0738 porte les véhicules de tourisme d'au moins 13
@@ -294,9 +296,9 @@ etapes:
 # font foi), chacun daté par la date_effet de l'étape qui l'atteste. Un point par changement, plus
 # le décret n°2022-0555 qui refixe tous les taux (dernier barème publié). Le décret n°2025-0732 l'a
 # abrogé mais son annexe n'est pas publiée : taux 2025 à reconstituer, la page le dit.
-# Non saisis : TIPP (étape à reconstituer) ; véhicules à 0 % (décret 00-330 du 14 juillet 2000,
-# étape datée au 3 mai) et à 10 % en 2018 (décret 2018-0738 du 21 septembre, étape datée au
-# 30 mars) : dates qu'aucune étape ne porte ; sel, semences, huiles, parfumerie et produits miniers
+# Véhicules à 0 % (décret 00-330 du 14 juillet 2000) et à 10 % (décret 2018-0738 du 21 septembre
+# 2018) : datés par le décret, rattachés au 2e texte de leur étape (etapes: id#2).
+# Non saisis : TIPP (étape à reconstituer) ; sel, semences, huiles, parfumerie et produits miniers
 # (sortis de la liste ou absents du décret de 2022).
 # Le chemin désigne le paramètre du modèle (non capturé à ce jour).
 parametres:
@@ -350,10 +352,14 @@ parametres:
     valeurs: {"2012-06-13": 0.05, "2022-09-20": 0.05}
   - id: vehicules_tourisme
     libelle: Véhicules de tourisme
-    champ: position tarifaire 87.03
+    champ: >-
+      position tarifaire 87.03 (véhicules de transport de personnes en 1999 ; d'au moins 13 chevaux
+      de 2012 à 2022)
     unite: "%"
     chemin: prelevements_obligatoires.impots_indirects.iscp.vehicules
-    valeurs: {"2022-09-20": 0.10}
+    valeurs: {"1999-04-01": 0.10, "2000-07-14": 0.0, "2012-06-13": 0.05, "2018-09-21": 0.10,
+              "2022-09-20": 0.10}
+    etapes: {"2000-07-14": allegements-2000#2, "2018-09-21": iscp-2018#2}
   - id: bouillons
     libelle: Bouillons alimentaires
     unite: "%"
