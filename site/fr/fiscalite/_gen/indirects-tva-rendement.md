@@ -1,5 +1,5 @@
 ```{=comment}
-Engendré par socle-engendrer depuis le dispositif : ne pas éditer.
+Engendré par socle-engendrer depuis le cache des séries : ne pas éditer.
 ```
 
 | Année | Recettes fiscales, prix courants (Md FCFA) | Recettes fiscales, aux prix de 2024 (Md FCFA) | En % des recettes totales et dons | En % du PIB |
