@@ -1,4 +1,10 @@
 {
+ "#resultats": {
+  "_annexe_comptes_nation.qmd": "e195551bcfe8421ea1586825d761fd6b519deb01",
+  "_annexe_lois_finances.qmd": "7bfbfcff71fba7067f219fa2a27ba63ca4b195b2",
+  "_impot_revenu.qmd": "039d9144b37c069c1ace7cd9b08d7c4b21b9de2c",
+  "_impots_indirects.qmd": "b42b80f1e914ad49f54f11ef1d55933199dfb6cc"
+ },
  "_annexe_comptes_nation.qmd": {
   "data/seriescache/ml-pib-nominal.csv": "52fbfdd99c29be32a926eb782d4b41e708bc4a1c",
   "data/seriescache/ml-tofe-recettes.csv": "7c2c18d9342c5d1866dd72a475ca4e8667d95d2a",
