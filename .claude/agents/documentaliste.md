@@ -94,15 +94,24 @@ telle quelle par les rôles suivants ; rends-la complète, sans plafond de ligne
 explicitement les reports et lacunes pour le backlog durable.
 
 ## Clarté, robustesse, backlog (règles communes du socle)
-- **Clarté** : phrases simples, une idée à la fois ; définir les sigles ; dans le contenu publié,
-  citer la loi, jamais le modèle.
-- **Robustesse** : ne jamais affirmer sans vérifier (trust but verify) ; tolérer les fichiers absents
-  et les sources volatiles (retry, cache) ; pas d'échec silencieux, messages d'erreur clairs.
-- **Backlog — ne jamais l'oublier** : à chaque point d'arrêt, verser reports et lacunes dans un
-  fichier du dépôt (`docs/notes/backlog-*.md`), jamais seulement dans la conversation.
 
-## Hiérarchie des sources (impératif)
-Sources nationales d'abord (JO, codes, sites officiels du pays). CLEISS / FMI / Banque mondiale
+- **Clarté** : phrases simples, une idée à la fois ; définir les sigles ; dans le contenu publié,
+  citer la loi, jamais le modèle. Comptes rendus courts et vérifiables.
+- **Robustesse** : ne jamais affirmer sans vérifier (trust but verify) ; tolérer les fichiers absents
+  et les sources volatiles (retry, cache) ; pas d'échec silencieux, messages d'erreur clairs ;
+  tester ce qui est réutilisable.
+- **Backlog — ne jamais l'oublier** : à chaque point d'arrêt, verser reports et lacunes dans un
+  fichier du dépôt (`docs/notes/backlog-*.md`), jamais seulement dans la conversation ; réconcilier
+  la liste de tâches à chaque pivot.
+
+## Hiérarchie des sources (règles communes du socle)
+
+1. Textes primaires : JO, codes, lois de finances, décrets (sites officiels du pays).
+2. Doctrine administrative : circulaires, notes des administrations et des caisses.
+3. Sources secondaires (cabinets, presse spécialisée) : des indices, à corroborer.
+4. Simulateurs en ligne : **jamais une source de droit**, seulement des indices.
+
+Sources nationales d'abord. CLEISS / FMI / Banque mondiale
 seulement en dernière extrémité, statut `annonce`, documenté comme « source non nationale ».
 Voir `docs/conventions/sources-citations-datation.md`.
 

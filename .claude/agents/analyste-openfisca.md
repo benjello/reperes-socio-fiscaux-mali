@@ -87,7 +87,7 @@ datés, ruptures législatives non reflétées, incohérences variable↔paramè
   fichier du dépôt (`docs/notes/backlog-*.md`), jamais seulement dans la conversation ; réconcilier
   la liste de tâches à chaque pivot.
 
-## Contribution à un modèle openfisca (rappel impératif)
+## Contribution à un modèle openfisca (règles communes du socle)
 Dans une PR vers un dépôt de modèle : UNIQUEMENT paramètres YAML sourcés (`metadata.reference`),
 variables/tests, CHANGELOG + version. JAMAIS de scripts d'outillage ni de dossier `contributions/`
 ni de README de travail — l'outillage est dans `socle.contribution`, les explications dans le corps

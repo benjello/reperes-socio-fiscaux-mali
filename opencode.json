@@ -49,7 +49,7 @@
     "archiviste-backlog": {
       "description": "Générique (socle : tous pays). Tient à jour le backlog d'un dépôt « repères » après un chantier ou un lot de commits : retire ou marque « fait » les points traités après les avoir vérifiés dans les chapitres, les registres et les references.json, applique les reports consignés par les chantiers (relais, comptes rendus), renvoie à sa destination un report qui n'est pas à lui, signale les contradictions. Seul rôle qui écrit dans le backlog quand plusieurs chantiers tournent en parallèle. N'invente aucune date, ne supprime aucun point non vérifié. Surchargeable par le pays.",
       "mode": "subagent",
-      "model": "anthropic/claude-sonnet-4-5",
+      "model": "anthropic/claude-sonnet-5-5",
       "tools": {
         "read": true,
         "edit": true,
@@ -75,7 +75,7 @@
     "chercheur-sources": {
       "description": "Générique (socle : tous pays, tous projets). Recherche documentaire sur des sources statistiques, budgétaires ou juridiques — trouver, télécharger ponctuellement, lire et chiffrer, avec statut de vérification de chaque affirmation. Aucun savoir propre à un pays : pour un pays, préférer l'agent spécifique du dépôt (ex. sources-mali), qui applique cette méthode. Surchargeable : un dépôt peut fournir sa propre version dans son .pi/agents/.",
       "mode": "subagent",
-      "model": "anthropic/claude-sonnet-4-5",
+      "model": "anthropic/claude-sonnet-5-5",
       "tools": {
         "read": true,
         "grep": true,
@@ -117,7 +117,7 @@
     "developpeur-socle": {
       "description": "Développe et maintient le cœur `socle-socio-fiscal`. Principe directeur : SCRIPTER AU MAXIMUM — tout geste répété devient une commande/fonction du socle, jamais une suite d'opérations ad hoc. Objectif : économiser les tokens et rendre les dépôts-pays reproductibles. Code générique, robuste, testé, surchargeable par le pays.",
       "mode": "subagent",
-      "model": "anthropic/claude-sonnet-4-5",
+      "model": "anthropic/claude-sonnet-5-5",
       "tools": {
         "read": true,
         "write": true,
@@ -131,7 +131,7 @@
     "documentaliste": {
       "description": "SPÉCIFIQUE MALI. Documentaliste du dépôt reperes-socio-fiscaux-mali : méthode générique du socle plus les registres, corpus et notes maliens à lire avant toute recherche.",
       "mode": "subagent",
-      "model": "anthropic/claude-sonnet-4-5",
+      "model": "anthropic/claude-sonnet-5-5",
       "tools": {
         "read": true,
         "grep": true,
@@ -146,7 +146,7 @@
     "extracteur-tableaux": {
       "description": "Générique (socle : tous pays, toutes sources). Lit un tableau imprimé dans un PDF (comptes nationaux, finances publiques, rapports de caisses, annuaires) et en fait une série sûre : pages repérées par leur titre, défauts de la couche texte corrigés et marqués, libellés normalisés par une table, contrôles arithmétiques à l'arrondi de la publication, sondage contre les pages, tests figés. Valeurs lues, jamais calculées. Écrit le script d'extraction ; les agents cartographe-libelles et controleur-tableaux prennent ensuite la table et les anomalies. Surchargeable : le dépôt donne ses sources, ses dossiers et ses outils dans son héritage.",
       "mode": "subagent",
-      "model": "anthropic/claude-sonnet-4-5",
+      "model": "anthropic/claude-sonnet-5-5",
       "tools": {
         "read": true,
         "write": true,
@@ -160,7 +160,7 @@
     "juriste": {
       "description": "SPÉCIFIQUE MALI. Juriste fiscal et social du dépôt reperes-socio-fiscaux-mali : méthode générique du socle plus le savoir malien (corpus JO sgg-mali.ml et son index, ruptures de régime, antécédent colonial du Soudan français, pièges de dépouillement). Lecture seule + web.",
       "mode": "subagent",
-      "model": "anthropic/claude-sonnet-4-5",
+      "model": "anthropic/claude-sonnet-5-5",
       "tools": {
         "read": true,
         "grep": true,
@@ -175,7 +175,7 @@
     "modeliste": {
       "description": "SPÉCIFIQUE MALI. Prépare les corrections du modèle openfisca-mali pour reperes-socio-fiscaux-mali : méthode générique du socle plus les sources du dépouillement malien, les lints de la CI, les remotes et la forme du CHANGELOG.",
       "mode": "subagent",
-      "model": "anthropic/claude-sonnet-4-5",
+      "model": "anthropic/claude-sonnet-5-5",
       "tools": {
         "read": true,
         "write": true,
@@ -203,7 +203,7 @@
     "terminologue": {
       "description": "Générique (socle : tous pays). Tient le glossaire d'un dépôt « repères » (glossaire.yml, rendu par socle.glossaire) : toute notion fondamentale employée dans le texte y a une entrée sourcée, dans chaque langue du site. Deux passes : « termes » avant le rédacteur (les ancres #g-<id> existent), « définitions » après lui (les notions sont ancrées). N'invente ni terme d'une autre langue ni clé de référence. Surchargeable par le pays (langues, source des termes officiels).",
       "mode": "subagent",
-      "model": "anthropic/claude-sonnet-4-5",
+      "model": "anthropic/claude-sonnet-5-5",
       "tools": {
         "read": true,
         "edit": true,
