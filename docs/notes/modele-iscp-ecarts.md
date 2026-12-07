@@ -3,6 +3,9 @@
 Proposition préparée le 2026-12-06 (agent modéliste). **Rien n'est appliqué** dans `~/projets/openfisca-mali`
 (arbre de travail sur la branche sans rapport `references-cotisations-jo`, laissé intact).
 
+**Suite (2026-12-07)** : appliquée dans la PR openfisca/openfisca-mali#77 (branche `iscp-taux-jo`,
+version 2.1.0), empilée sur #76 (passage à Python 3.11). Les § 2 et 3 restent la trace de la proposition.
+
 - Fichier visé : `openfisca_mali/parameters/prelevements_obligatoires/impots_indirects/iscp.yaml`.
 - Base : `origin/master` (89fc315, version 1.2.0).
 - Source des valeurs : `dispositifs/droits-accises.yml`, **version commitée** (`HEAD`). Chaque valeur est
