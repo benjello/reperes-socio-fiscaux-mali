@@ -16,3 +16,9 @@ nb_fichiers = 10
 # le contrôle editorial (socle.editorial) devient bloquant.
 [verifier]
 editorial_bloquant = true
+
+# Besoins documentaires (lu par `socle-besoins` et `socle-verifier-tout`) : index du corpus
+# construit par `socle-index` dans sources-afrique-ouest (scripts/session.sh index).
+[besoins]
+index = "../sources-afrique-ouest/corpus/index.db"
+pays = ["mali", "uemoa", "bceao"]
