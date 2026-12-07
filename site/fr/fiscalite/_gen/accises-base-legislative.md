@@ -1,0 +1,25 @@
+```{=comment}
+Engendré par socle-engendrer depuis le dispositif : ne pas éditer.
+```
+
+- Texte d'institution de l'ISCP et taux antérieurs à 1999 — à retrouver
+- [Loi n°99-012 du 1er avril 1999 portant modification du Code général des impôts, art. 587 à 593 du CGI ; art. 3 (effet à la promulgation)](https://sgg-mali.ml/JO/1999/mali-jo-1999-11.pdf) (J.O. de la République du Mali n°11 du 20 mai 1999, p. 417-423)
+- [Décret n°00-223/P-RM du 3 mai 2000 portant modification des taux de l'ISCP applicable sur certains intrants agricoles et le sel, art. 1er](https://sgg-mali.ml/JO/2000/mali-jo-2000-19.pdf) (J.O. de la République du Mali n°19 du 10 juillet 2000, p. 725)
+- [Décret n°00-330/P-RM du 14 juillet 2000 portant modification des taux de l'ISCP applicables sur certains véhicules, art. 1er](https://sgg-mali.ml/JO/2000/mali-jo-2000-25.pdf) (J.O. de la République du Mali n°25 du 10 septembre 2000, p. 971-972)
+- [Loi n°01-064 du 9 juillet 2001 portant modification du Code général des impôts, art. 3 (art. 587 nouveau) et art. 4 (art. 593-1 à 593-6, TIPP)](https://sgg-mali.ml/JO/2001/mali-jo-2001-20.pdf) (J.O. de la République du Mali n°20 du 20 juillet 2001, p. 773-774)
+- [Loi n°01-084 du 17 septembre 2001 portant modification de certaines dispositions du Code général des impôts, art. 587 nouveau](https://sgg-mali.ml/JO/2001/mali-jo-2001-28.pdf) (J.O. de la République du Mali n°28 du 10 octobre 2001, p. 1088)
+- [Décret n°02-329/P-RM du 5 juin 2002 fixant les taux en matière d'impôt spécial sur certains produits, art. 1er et annexe](https://sgg-mali.ml/JO/2002/mali-jo-2002-21.pdf) (J.O. de la République du Mali n°21 du 31 juillet 2002, p. 818-819)
+- [Loi n°04-009 du 14 janvier 2004 portant modification du Code général des impôts, art. 587 nouveau](https://sgg-mali.ml/JO/2004/mali-jo-2004-05.pdf) (J.O. de la République du Mali n°05 du 20 février 2004, p. 170-171)
+- [Décret n°05-036/P-RM du 27 janvier 2005 fixant les taux en matière d'impôt spécial sur certains produits, art. 1er-2 et annexe](https://sgg-mali.ml/JO/2005/mali-jo-2005-14.pdf) (J.O. de la République du Mali n°14 du 20 mai 2005, p. 528-530)
+- [Décret n°07-370/P-RM du 26 septembre 2007 fixant les taux en matière d'impôt spécial sur certains produits, art. 1er-2 et annexe](https://sgg-mali.ml/JO/2008/mali-jo-2008-01.pdf) (J.O. de la République du Mali n°01 du 4 janvier 2008, p. 6-8)
+- [Décret n°2012-278/P-RM du 13 juin 2012 fixant les taux en matière d'impôt spécial sur certains produits, art. 1er et annexe](https://sgg-mali.ml/JO/2012/mali-jo-2012-24.pdf) (J.O. de la République du Mali n°24 du 15 juin 2012, p. 927-929)
+- [Décret n°2015-0188/P-RM du 18 mars 2015 fixant les taux en matière d'impôt spécial sur certains produits, art. 1er-2 et annexe](https://sgg-mali.ml/JO/2015/mali-jo-2015-18.pdf) (J.O. de la République du Mali n°18 du 10 avril 2015, p. 702-704)
+- [Ordonnance n°2015-024/P-RM du 6 août 2015 portant modification de la loi n°06-067 portant Code général des impôts, art. 1er (art. 240 A du CGI)](https://sgg-mali.ml/JO/2015/mali-jo-2015-35.pdf) (J.O. de la République du Mali n°35 du 7 août 2015, p. 1376)
+- [Décret n°2015-0548/P-RM du 6 août 2015 fixant les taux en matière d'impôt spécial sur certains produits, art. 1er et annexe](https://sgg-mali.ml/JO/2015/mali-jo-2015-39.pdf) (J.O. de la République du Mali n°39 du 4 septembre 2015, p. 1530-1533)
+- [Décret n°2018-0323/P-RM du 30 mars 2018 fixant les taux en matière d'impôt spécial sur certains produits, art. 1er-2 et annexe](https://sgg-mali.ml/JO/2018/mali-jo-2018-15.pdf) (J.O. de la République du Mali n°15 du 13 avril 2018, p. 594-598)
+- [Décret n°2018-0738/P-RM du 21 septembre 2018 portant modification du décret n°2018-0323/P-RM, art. 1er](https://sgg-mali.ml/JO/2018/mali-jo-2018-40.pdf) (J.O. de la République du Mali n°40 du 29 octobre 2018, p. 1583-1584)
+- [Décret n°2022-0555/PT-RM du 20 septembre 2022 fixant les taux en matière d'impôt spécial sur certains produits, art. 1er-2 et annexe](https://sgg-mali.ml/JO/2022/mali-jo-2022-31.pdf) (J.O. de la République du Mali n°31 du 30 septembre 2022, p. 1242-1245)
+- [Ordonnance n°2025-015/PT-RM du 17 mars 2025 portant modification de la loi n°06-067 portant Code général des impôts, art. 1er (art. 240 nouveau)](https://sgg-mali.ml/JO/2025/mali-jo-2025-09.pdf) (J.O. de la République du Mali n°09 du 21 mars 2025, p. 339)
+- [Décret n°2025-0732/PT-RM du 29 octobre 2025 fixant les taux en matière d'impôt spécial sur certains produits (ISCP), art. 1er-3 (annexe non publiée dans le fascicule)](https://sgg-mali.ml/JO/2025/mali-jo-2025-31.pdf) (J.O. de la République du Mali n°31 du 21 novembre 2025, p. 1310)
+- [Arrêté n°01-1958/MEF-SG du 10 août 2001 portant fixation des taux de la taxe intérieure sur les produits pétroliers (TIPP), art. 1er-2 et annexe (tableaux 1 et 2)](https://sgg-mali.ml/JO/2003/mali-jo-2003-01.pdf) (J.O. de la République du Mali n°01 du 10 janvier 2003, p. 31-32)
+- [Arrêté n°2020-2177/MEF-SG du 10 juin 2020 fixant les taux de la TIPP (annexe non publiée)](https://sgg-mali.ml/JO/2020/mali-jo-2020-19.pdf) (J.O. de la République du Mali n°19 du 28 juillet 2020, p. 776)

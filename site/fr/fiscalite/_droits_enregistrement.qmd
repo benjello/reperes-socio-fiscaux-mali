@@ -1,38 +1,22 @@
 # Les droits d'enregistrement {#sec-enregistrement}
 
-```{python}
-#| echo: false
-from socle import dispositif, repere
-from socle.quarto import racine
-from IPython.display import Markdown
-disp = dispositif.charger(racine() / "dispositifs" / "droits-enregistrement.yml")
-DATE = "2026-12-01"
-```
-
 Les **droits d'enregistrement** frappent les actes et mutations : ventes d'immeubles, baux, actes de sociétés. Leurs taux sont rattachés aux textes qui les fixent.
 
 ## Les droits en vigueur {#sec-enregistrement-taux}
 
 La table donne les taux et droits fixés par le dernier texte publié qui les établit. Le livre de l'enregistrement du Code général des impôts de 2006 n'étant pas publié, la reprise dans ce code des valeurs antérieures à 2007 reste à établir (voir la chronologie).
 
-```{python}
-#| output: asis
-Markdown(repere.section_md(disp, None, date=DATE, chronologie=False, base=False))
-```
+{{< include _gen/enregistrement-valeurs.md >}}
+
+{{< include _gen/enregistrement-historique.md >}}
 
 ## Continuités et ruptures
 
 Les étapes sont datées et rattachées à leur texte ; celles qui n'ont pas pu être établies sur le
 texte même sont signalées comme restant à reconstituer.
 
-```{python}
-#| output: asis
-Markdown(dispositif.chronologie_md(disp))
-```
+{{< include _gen/enregistrement-chronologie.md >}}
 
 ## Base législative {.unnumbered}
 
-```{python}
-#| output: asis
-Markdown(dispositif.base_legislative_md(disp))
-```
+{{< include _gen/enregistrement-base-legislative.md >}}

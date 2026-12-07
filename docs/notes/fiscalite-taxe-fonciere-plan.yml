@@ -1,0 +1,27 @@
+# Plan de la page « La taxe foncière » (site/fr/fiscalite/_taxe_fonciere.qmd), page minimale en blocs de plan
+# (étape 6 du helper de section, socle docs/notes/plan-helper-section-dispositif.md ; même patron
+# que docs/notes/fiscalite-impots-indirects-plan.yml). La page et sa prose existent ; le plan
+# déclare les blocs que `socle-engendrer` (lancé par `socle-verifier-tout`) écrit en Markdown
+# statique dans site/fr/fiscalite/_gen/ et que la page inclut. Valeurs : le dispositif (d'après
+# la loi, il fait foi) et l'instantané figé data/instantanes.yml ; le modèle n'est jamais importé.
+chapitre:
+  titre: La taxe foncière
+  ancre: sec-foncier
+  prefixe: foncier
+dispositif: dispositifs/taxe-fonciere.yml
+qmd: site/fr/fiscalite/_taxe_fonciere.qmd
+date_etat: '2026-12-01'
+sections:
+- id: taux
+  titre: Les valeurs en vigueur
+  blocs:
+  - type: valeurs
+    id: valeurs
+  - type: historique
+    id: historique
+- id: chronologie
+  titre: Continuités et ruptures
+  blocs:
+  - type: chronologie
+    id: chronologie
+base_legislative: true
