@@ -21,6 +21,11 @@ sections:
     blocs:
       - {type: historique, id: tva-historique}
       - {type: chronologie, id: tva-chronologie}
+      # Rendement : ligne « Recettes fiscales » du TOFE (approximation du poste fiscal, dont la TVA
+      # est la composante dominante ; rattachement `tva` de plan-macro.yml). Inclus dans la
+      # section « Le rendement » de la page.
+      - {type: rendement, id: tva-rendement, ref: tva, label: tbl-rendement-fiscal,
+         legende: "Rendement des recettes fiscales, part dans les recettes et le PIB"}
   - id: douane
     titre: Les droits de douane
     blocs:

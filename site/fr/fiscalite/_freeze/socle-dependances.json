@@ -3,19 +3,27 @@
   "data/seriescache/ml-pib-nominal.csv": "52fbfdd99c29be32a926eb782d4b41e708bc4a1c",
   "data/seriescache/ml-tofe-recettes.csv": "7c2c18d9342c5d1866dd72a475ca4e8667d95d2a",
   "dispositifs/pib.yml": "9a177ffa17dcebdad645b106ab31225d650d8dd8",
-  "plan-macro.yml": "5f8a871f1c7905f2fe8dcc2a4fd3e6dfff472039"
+  "plan-macro.yml": "c8a9504982210bd56d942a984d5e848019241a2c"
  },
  "_annexe_lois_finances.qmd": {
   "data/lois-de-finances.csv": "8fa92887bf95d554c13fba3240b64718455600e4"
  },
- "_impot_revenu.qmd": {},
+ "_impot_revenu.qmd": {
+  "site/fr/fiscalite/figdata/ir-bareme.csv": "06970bceabaf4b160fc122f69139654a31e12fad",
+  "site/fr/fiscalite/figdata/ir-bareme.csv.yml": "2d7a341907bc2f06d4e9fd55c61e0572abf9538c"
+ },
  "_impots_indirects.qmd": {
-  "data/seriescache/ml-recettes-fiscales.csv": "7255087d57491722fddc94f3f0f899199012f9a4",
   "dispositifs/droits-douane.yml": "f08e4a7eea0598cf791a3305dfa12e5fc56a1902",
   "dispositifs/tva.yml": "144c6db654e548ce827bce003f662b1d4be90238",
+  "plan-macro.yml": "c8a9504982210bd56d942a984d5e848019241a2c",
   "site/fr/fiscalite/_gen/indirects-base-legislative.md": "ba2130ca647be87d63301680531301712e2a1a00",
   "site/fr/fiscalite/_gen/indirects-douane-chronologie.md": "112e7a031aa5679a3a096800cccb7549c5ad5569",
   "site/fr/fiscalite/_gen/indirects-tva-chronologie.md": "4e7aeb13a4ed74e286019273696afa7c71240698",
-  "site/fr/fiscalite/_gen/indirects-tva-historique.md": "d414332e50ddd80de4dda525c88c95441177ff30"
+  "site/fr/fiscalite/_gen/indirects-tva-historique.md": "d414332e50ddd80de4dda525c88c95441177ff30",
+  "site/fr/fiscalite/_gen/indirects-tva-rendement.md": "ac5f668196424d5b151f1cf7e29e385d33f62d51",
+  "site/fr/fiscalite/figdata/tec-bandes.csv": "5319d94197833009c5d2164a7240cda8ceb9ece8",
+  "site/fr/fiscalite/figdata/tec-bandes.csv.yml": "484033b3e4758ad438f338506884076c4fa0ec7e",
+  "site/fr/fiscalite/figdata/tva-taux.csv": "d0bd4df0b947a963e8e67d12552b2563d95b09f7",
+  "site/fr/fiscalite/figdata/tva-taux.csv.yml": "2d0a60bdd64f517d1662fac312aa8883955435e6"
  }
 }

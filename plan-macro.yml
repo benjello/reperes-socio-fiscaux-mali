@@ -10,6 +10,11 @@ titre: Plan comptes nationaux — Mali
 pays: ML
 serie_pib: ml-pib-nominal
 serie_tofe: ml-tofe-recettes
+# Rendement d'un dispositif (socle.plan.rendement_md, bloc `rendement` des plans de chapitre).
+unite: Md FCFA
+serie_prix: ml-ipc                 # IHPC annuel (BCEAO EDEN) ; montants constants aux prix de 2024
+denominateurs:
+  recettes_publiques: {serie: ml-tofe-recettes, libelle: recettes totales et dons}
 
 rattachements:
   - ref: impot-revenu
@@ -25,6 +30,7 @@ rattachements:
     # Rendement de la ligne agrégée « Recettes fiscales » du TOFE (seule isolable ; la TVA en est la
     # composante dominante mais la ligne n'est pas TVA-seule). Sert de rendement du poste fiscal.
     serie_rendement: ml-recettes-fiscales
+    libelles: {rendement: Recettes fiscales}   # la série est l'agrégat, pas la seule TVA
 
   - ref: droits-douane
     categorie: recette_fiscale

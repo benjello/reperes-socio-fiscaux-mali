@@ -165,34 +165,25 @@ Dans le cadre macro-économique, la TVA et les droits de douane sont des **recet
 agrégée **« Recettes fiscales »**, les droits de douane sur la ligne **« Impôts sur le commerce
 extérieur »**. Le TOFE détaillé de la BCEAO (base EDEN) n'isole, pour le Mali, que la ligne
 agrégée « Recettes fiscales », dont la TVA est la composante dominante
-mais qui n'est pas TVA-seule ; elle est reprise telle que publiée par la BCEAO, puis par le ministère des Finances (TOFE du DPBEP) à partir de 2023.
+mais qui n'est pas TVA-seule.
+
+La table rapporte cette ligne aux **recettes totales et dons** du TOFE et au **PIB** nominal de
+l'INSTAT (base 2015), et la donne aussi aux prix de 2024 (IHPC de la BCEAO), pour les seules années
+où les deux séries existent. Le rendement vient de la base EDEN de la BCEAO jusqu'en 2022 [@bceaoeden],
+du TOFE du ministère des Finances ensuite (DPBEP 2027-2029, tableau 6, réalisations, 2025
+provisoire) [@mali2026plf2027] ; 2024 et 2025 incluent des paiements miniers exceptionnels
+(environ 185 et 187 Md FCFA selon le FMI).
+
+{{< include _gen/indirects-tva-rendement.md >}}
 
 ```{python}
 #| echo: false
-#| output: asis
-from socle import cache, quarto
-
-lignes_rf = cache.lire("ml-recettes-fiscales", racine() / "data" / "seriescache")
-annees_rf = [int(x["periode"]) for x in lignes_rf]
-valeurs_rf = [float(str(x["valeur"]).replace(" ", "").replace(",", ".")) for x in lignes_rf]
-
-fig_rf = quarto.figure_serie(annees_rf, valeurs_rf, xlabel="Année",
-                             ylabel="Recettes fiscales (Md FCFA)")
-table_rf = "| Année | Recettes fiscales (Md FCFA) |\n|---|---:|\n" + "\n".join(
-    f"| {a} | {v:,.1f} |".replace(",", " ") for a, v in zip(annees_rf, valeurs_rf))
-sources_rf = ("- BCEAO EDEN, TOFE du Mali, ligne « Recettes fiscales », 2018-2022 [@bceaoeden].\n"
-              "- 2023-2025 : DPBEP 2027-2029, tableau 6, réalisations (2025 provisoire) "
-              "[@mali2026plf2027].")
-Markdown(quarto.figure_tabs(
-    fig_rf, table_rf, slug="recettes-fiscales",
-    caption="Recettes fiscales de l'État (ligne agrégée du TOFE), en milliards de FCFA",
-    sources_md=sources_rf,
-    note_lecture=("Ligne agrégée « Recettes fiscales » du TOFE (hors dons, hors recettes non "
-                  "fiscales) : rendement du poste fiscal, dont la TVA est la composante dominante. "
-                  "Extraction datée de la base EDEN (BCEAO) jusqu'en 2022, TOFE du ministère des "
-                  "Finances ensuite ; 2024-2025 incluent les paiements miniers exceptionnels "
-                  "(environ 185 et 187 Md selon le FMI)."),
-))
+#| label: fig-rendement-fiscal
+#| fig-cap: "Recettes fiscales du Mali en % du PIB (base 2015)"
+from socle import plan as socle_plan
+_ = socle_plan.figure_rendement(socle_plan.charger(racine() / "plan-macro.yml"), "tva",
+                                dossier=racine() / "data" / "seriescache", mesure="ratio_pib",
+                                ylabel="Recettes fiscales (% du PIB)")
 ```
 
 ::: {.callout-note title="Séries de rendement à reconstituer"}
