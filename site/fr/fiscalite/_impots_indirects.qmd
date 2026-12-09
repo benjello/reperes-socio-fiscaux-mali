@@ -167,9 +167,9 @@ extérieur »**. Le TOFE détaillé de la BCEAO (base EDEN) n'isole, pour le Mal
 agrégée « Recettes fiscales », dont la TVA est la composante dominante
 mais qui n'est pas TVA-seule.
 
-La table rapporte cette ligne aux **recettes totales et dons** du TOFE et au **PIB** nominal de
-l'INSTAT (base 2015), et la donne aussi aux prix de 2024 (IHPC de la BCEAO), pour les seules années
-où les deux séries existent. Le rendement vient de la base EDEN de la BCEAO jusqu'en 2022 [@bceaoeden],
+La figure rapporte cette ligne aux **recettes totales et dons** du TOFE et au **PIB** nominal de
+l'INSTAT (base 2015), pour les seules années où les deux séries existent (montant observé, en prix
+courants, dans l'onglet Données). Le rendement vient de la base EDEN de la BCEAO jusqu'en 2022 [@bceaoeden],
 du TOFE du ministère des Finances ensuite (DPBEP 2027-2029, tableau 6, réalisations, 2025
 provisoire) [@mali2026plf2027] ; 2024 et 2025 incluent des paiements miniers exceptionnels
 (environ 185 et 187 Md FCFA selon le FMI).
@@ -183,7 +183,7 @@ fr.charger_catalogue(racine() / "catalog.yml")
 print(socle_plan.rendement_onglets(
     socle_plan.charger(racine() / "plan-macro.yml"), "tva",
     dossier=racine() / "data" / "seriescache", slug="rendement-fiscal",
-    caption="Recettes fiscales du Mali : montants (Md FCFA courants et aux prix de 2024), en % du PIB (base 2015) et des recettes totales et dons du TOFE",
+    caption="Recettes fiscales du Mali : en % du PIB (base 2015) et des recettes totales et dons du TOFE",
     generated="{{< meta date >}}"))
 ```
 

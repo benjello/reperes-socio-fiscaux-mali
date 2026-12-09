@@ -1,4 +1,4 @@
-series: [ml-recettes-fiscales, ml-tofe-recettes, ml-tofe-depenses, ml-pib-nominal, ml-ipc]
+series: [ml-recettes-fiscales, ml-tofe-recettes, ml-tofe-depenses, ml-pib-nominal]
 sources: []
 fiches: []
 caveats: []
