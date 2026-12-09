@@ -19,3 +19,13 @@ pivots:
     # L'INSTAT publie depuis 2026 un IHPC base 2023 : non raccordé, pas un millésime de ce pivot.
     millesime: "2025-03-19"
     series: [ml-ipc]
+  recettes-tofe-bceao-ml:
+    # Ligne R1 du TOFE (EDEN A_2, DDDFP1001A0AP). Cache 2018-2022 = export EDEN direct du 2026-11-27
+    # (millésime partiel) ; 2023 (2 691,0) = miroir 2025-03-19, qui donnait 2022 = 2 360,9 (export : 2 360,8).
+    millesime: "2026-11-27"
+    series: [ml-tofe-recettes]
+  recettes-fiscales-tofe-bceao-ml:
+    # Recettes fiscales du TOFE (EDEN A_2, DDDFP1004A0AP). Seul le segment 2018-2022 du cache vient d'EDEN
+    # (= export du 2026-11-27 et miroir 2025-03-19) ; 2023-2025 viennent du DPBEP (autre producteur).
+    millesime: "2026-11-27"
+    series: [ml-recettes-fiscales]
