@@ -19,10 +19,13 @@ Le PIB nominal du Mali en base 2015, tel que publié par l'INSTAT, qui a reconst
 #| echo: false
 #| output: asis
 import sys; sys.path.insert(0, ".")
+import pandas as pd
 from socle import cache, quarto
+from socle import figtools_riche as fr
 from socle.quarto import racine
 from IPython.display import Markdown
 
+fr.charger_catalogue(racine() / "catalog.yml")
 lignes = cache.lire("ml-pib-nominal", racine() / "data" / "seriescache")
 annees = [int(x["periode"]) for x in lignes]
 valeurs = [float(x["valeur"].replace(",", ".")) for x in lignes]
@@ -30,14 +33,14 @@ valeurs = [float(x["valeur"].replace(",", ".")) for x in lignes]
 fig = quarto.figure_serie(annees, valeurs, xlabel="Année",
                           ylabel="PIB nominal (milliards FCFA)")
 
-table = "| Année | PIB nominal (Md FCFA) |\n|---|---|\n" + "\n".join(
-    f"| {a} | {v:,.0f} |".replace(",", " ") for a, v in zip(annees, valeurs))
+table = pd.DataFrame({"Année": annees, "PIB nominal (Md FCFA)": [round(v) for v in valeurs]})
 sources = ("- INSTAT, comptes nationaux selon le SCN 2008, base 2015, 1980-2023 [@instat2026cnscn2008].\n"
            "- 2024-2025 : INSTAT, somme des quatre trimestres provisoires du PIB trimestriel "
            "[@instat2026pibtrim].\n"
            "- Changements de base : voir la chronologie ci-dessous.")
 Markdown(quarto.figure_tabs(
-    fig, table, slug="pib-nominal",
+    fig, table, slug="pib-nominal", series_ids=("ml-pib-nominal",),
+    generated="{{< meta date >}}",
     caption="PIB nominal du Mali (base 2015), en milliards de FCFA",
     sources_md=sources,
     note_lecture=("Série en base 2015 sur toute la période : l'INSTAT a rétropolé 1980-2014. "
@@ -73,12 +76,9 @@ lignes_rf, _ = _p.ratios_prelevements_pib(p, dossier=base)
 annees_rf = [int(l["periode"]) for l in lignes_rf]
 ratios_rf = [l["ratio_pct"] for l in lignes_rf]
 
-corps = ["| Année | Recettes fiscales (Md FCFA) | PIB nominal (Md FCFA) | En % du PIB |",
-         "|---|---:|---:|---:|"]
-for l in lignes_rf:
-    corps.append(f"| {l['periode']} | {l['prelevements']:,.1f} | {l['pib']:,.1f} "
-                 f"| {l['ratio_pct']:.1f} % |".replace(",", " "))
-table_rf = "\n".join(corps) + "\n\n: Recettes fiscales de l'État en % du PIB {#tbl-recettes-fiscales-pib}\n"
+table_rf = pd.DataFrame([{"Année": l["periode"], "Recettes fiscales (Md FCFA)": round(l["prelevements"], 1),
+                          "PIB nominal (Md FCFA)": round(l["pib"], 1),
+                          "En % du PIB": round(l["ratio_pct"], 1)} for l in lignes_rf])
 
 fig_rf = quarto.figure_serie(annees_rf, ratios_rf, xlabel="Année",
                              ylabel="Recettes fiscales (% du PIB)") if annees_rf else None
@@ -87,7 +87,8 @@ sources_rf = ("- Recettes fiscales : BCEAO EDEN, TOFE du Mali, ligne « Recettes
               "- PIB nominal : INSTAT, comptes nationaux base 2015 (SCN 2008) "
               "[@instat2026cnscn2008 ; @instat2021rebasing].")
 Markdown(quarto.figure_tabs(
-    fig_rf, table_rf, slug="recettes-fiscales-pib",
+    fig_rf, table_rf, slug="recettes-fiscales-pib", generated="{{< meta date >}}",
+    series_ids=("ml-recettes-fiscales", "ml-pib-nominal"),
     caption="Recettes fiscales de l'État en % du PIB (base PIB 2015)",
     sources_md=sources_rf,
     note_lecture=("Pression fiscale stricto sensu : recettes fiscales seules, hors dons et hors "
@@ -128,17 +129,16 @@ def _num(cell):
 pib = {l["periode"]: _num(l["valeur"]) for l in cache.lire("ml-pib-nominal", base)}
 tofe = {l["periode"]: _num(l["valeur"]) for l in cache.lire("ml-tofe-recettes", base)}
 
-annees_rt, ratios_rt = [], []
-corps = ["| Année | Recettes totales et dons (Md FCFA) | PIB nominal (Md FCFA) | En % du PIB |",
-         "|---|---:|---:|---:|"]
+annees_rt, ratios_rt, lignes_rt = [], [], []
 for a in sorted(set(pib) & set(tofe)):
     rp, pp = tofe[a], pib[a]
     if rp is None or pp in (None, 0):
         continue
     r = 100.0 * rp / pp
     annees_rt.append(int(a)); ratios_rt.append(r)
-    corps.append(f"| {a} | {rp:,.1f} | {pp:,.1f} | {r:.1f} % |".replace(",", " "))
-table = "\n".join(corps) + "\n\n: Recettes totales et dons de l'État en % du PIB {#tbl-recettes-pib}\n"
+    lignes_rt.append({"Année": a, "Recettes totales et dons (Md FCFA)": round(rp, 1),
+                      "PIB nominal (Md FCFA)": round(pp, 1), "En % du PIB": round(r, 1)})
+table = pd.DataFrame(lignes_rt)
 
 fig = quarto.figure_serie(annees_rt, ratios_rt, xlabel="Année",
                           ylabel="Recettes totales et dons (% du PIB)") if annees_rt else None
@@ -146,7 +146,8 @@ sources = ("- Recettes : BCEAO EDEN, TOFE du Mali, ligne « Recettes totales et 
            "- PIB nominal : INSTAT, comptes nationaux base 2015 (SCN 2008) "
            "[@instat2026cnscn2008 ; @instat2021rebasing].")
 Markdown(quarto.figure_tabs(
-    fig, table, slug="recettes-pib",
+    fig, table, slug="recettes-pib", generated="{{< meta date >}}",
+    series_ids=("ml-tofe-recettes", "ml-pib-nominal"),
     caption="Recettes totales et dons de l'État en % du PIB (base PIB 2015)",
     sources_md=sources,
     note_lecture=("Ratio calculé uniquement pour les années couvertes par les deux séries "

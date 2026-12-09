@@ -74,9 +74,9 @@
    ]
   },
   "fr/fiscalite/_annexe_comptes_nation.html": {
-   "empreinte": "6cec61c2692c1a50a1866251d4dad74e39aad2a9",
+   "empreinte": "9fca811bf931f2eb11d4e2abc26cb0b4ae409f30",
    "figures": 4,
-   "mots_prose": 1496,
+   "mots_prose": 2038,
    "n_cellules": 517,
    "titres": [
     "Table des matières",
@@ -192,10 +192,10 @@
    ]
   },
   "fr/fiscalite/_impots_indirects.html": {
-   "empreinte": "5cb1831e12f3bca4134f0ed9864c3149d3f7a8fd",
+   "empreinte": "556000f027d6b350493e2714943eface07ad8a1a",
    "figures": 3,
-   "mots_prose": 2111,
-   "n_cellules": 143,
+   "mots_prose": 2489,
+   "n_cellules": 147,
    "titres": [
     "Table des matières",
     "2 Les impôts indirects",
@@ -247,10 +247,10 @@
    ]
   },
   "fr/marche-travail/_salaire_minimum.html": {
-   "empreinte": "9c6f3f6926eee763b34639216051dd69b3f83798",
+   "empreinte": "36484ac889d8f990b6291494a34ad2b18476cf96",
    "figures": 1,
-   "mots_prose": 329,
-   "n_cellules": 21,
+   "mots_prose": 469,
+   "n_cellules": 126,
    "titres": [
     "Table des matières",
     "1 Le salaire minimum",

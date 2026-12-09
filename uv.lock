@@ -2820,7 +2820,7 @@ wheels = [
 [[package]]
 name = "socle-socio-fiscal"
 version = "0.1.0"
-source = { git = "ssh://git@github.com/benjello/socle-socio-fiscal.git?branch=main#f4e195c15bd510f9a1fff93b4f343ea8fcc9b5f6" }
+source = { git = "ssh://git@github.com/benjello/socle-socio-fiscal.git?branch=main#f697b3ba5d1c786044e08f1156743a25f62b66f4" }
 dependencies = [
     { name = "httpx" },
     { name = "pydantic" },
@@ -2831,7 +2831,7 @@ dependencies = [
 [[package]]
 name = "socle-uemoa"
 version = "0.1.0"
-source = { git = "ssh://git@github.com/benjello/socle-uemoa.git?branch=main#c95cbe47223e08c6e67939cf28c3a57c8da71368" }
+source = { git = "ssh://git@github.com/benjello/socle-uemoa.git?branch=main#843f095af84ced9d0c82547d17609ca815b58a35" }
 dependencies = [
     { name = "httpx" },
     { name = "socle-socio-fiscal" },

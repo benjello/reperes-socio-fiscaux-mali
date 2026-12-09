@@ -14,33 +14,26 @@ Le **salaire minimum interprofessionnel garanti** (SMIG) est le plancher légal 
 
 ```{python}
 #| echo: false
-#| label: fig-smig
-#| fig-cap: "Le salaire minimum interprofessionnel garanti mensuel (FCFA), montants établis sur les textes"
-import csv
-import matplotlib.pyplot as plt
-from datetime import date
-lignes = list(csv.DictReader(open(racine() / "data" / "smig.csv", encoding="utf-8")))
-pts = []
-for l in lignes:
-    d = l.get("date_effet") or l.get("debut")
-    v = l.get("montant_mensuel") or l.get("smig_mensuel_fcfa")
-    if d and v and l.get("statut", "verifie") == "verifie":
-        pts.append((date.fromisoformat(d[:10]), float(v)))
-pts.sort()
-fig, ax = plt.subplots(figsize=(7, 3.2))
-if pts:
-    xs = [p[0] for p in pts] + [date(2026, 12, 31)]
-    ys = [p[1] for p in pts] + [pts[-1][1]]
-    ax.step(xs, ys, where="post", color="#1a5276")
-    ax.plot(xs[:-1], ys[:-1], "o", color="#1a5276", ms=4)
-    for x, y in pts:
-        ax.annotate(f"{int(y):,}".replace(",", "\u202f"), (x, y), textcoords="offset points",
-                    xytext=(0, 6), ha="center", fontsize=8)
-ax.set_ylabel("FCFA par mois")
-ax.set_ylim(0, max([p[1] for p in pts] or [1]) * 1.2)
-ax.spines[["top", "right"]].set_visible(False)
-plt.tight_layout()
-plt.show()
+#| output: asis
+from socle import cache, figtools_riche as fr
+fr.charger_catalogue(racine() / "catalog.yml")
+ipc = {int(l["periode"]): float(l["valeur"])
+       for l in cache.lire("ml-ipc", racine() / "data" / "seriescache")}
+fr.figure_escalier_csv(
+    racine() / "data" / "smig.csv", "smig", "SMIG mensuel", slug="smig", fin=2026,
+    caption="Le salaire minimum interprofessionnel garanti mensuel (FCFA), montants établis sur les textes",
+    colonnes_valeur=("montant_mensuel", "smig_mensuel_fcfa"), colonnes_lien=("jo", "source"),
+    titre="Salaire minimum interprofessionnel garanti (SMIG) mensuel",
+    source_ligne="décrets fixant le SMIG (texte et publication de chacun dans l'onglet Données)",
+    unite="FCFA par mois", ylabel="FCFA par mois",
+    format_valeur=lambda v: f"{v:,.0f}".replace(",", "\u202f"),
+    constants=True, ipc=ipc, series_ipc=("ml-ipc",),
+    ylabel_constants="FCFA de {base} par mois",
+    note_lecture=("Deux vues : montants en FCFA courants, fixés par chaque décret ; montants en FCFA "
+                  "de la dernière année dont l'indice harmonisé des prix à la consommation (BCEAO) "
+                  "est publié, moyenne annuelle des montants en vigueur au 1er de chaque mois, "
+                  "déflatée par l'indice : valeurs calculées, non observées."),
+    generated="{{< meta date >}}")
 ```
 
 ## Continuités et ruptures
