@@ -179,11 +179,10 @@ provisoire) [@mali2026plf2027] ; 2024 et 2025 incluent des paiements miniers exc
 ```{python}
 #| echo: false
 #| label: fig-rendement-fiscal
-#| fig-cap: "Recettes fiscales du Mali en % du PIB (base 2015)"
+#| fig-cap: "Recettes fiscales du Mali : montants (Md FCFA courants et aux prix de 2024), en % du PIB (base 2015) et des recettes totales et dons du TOFE"
 from socle import plan as socle_plan
-_ = socle_plan.figure_rendement(socle_plan.charger(racine() / "plan-macro.yml"), "tva",
-                                dossier=racine() / "data" / "seriescache", mesure="ratio_pib",
-                                ylabel="Recettes fiscales (% du PIB)")
+_ = socle_plan.figure_rendement_parts(socle_plan.charger(racine() / "plan-macro.yml"), "tva",
+                                      dossier=racine() / "data" / "seriescache")
 ```
 
 ::: {.callout-note title="Séries de rendement à reconstituer"}

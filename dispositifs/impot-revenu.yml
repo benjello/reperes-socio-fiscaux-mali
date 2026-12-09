@@ -91,7 +91,7 @@ etapes:
           sur l'image de la page (une lecture OCR à 600 dpi donnait à tort 38 % pour la tranche à
           34 %).
 
-  - periode: revenus 2006-2015
+  - periode: revenus 2007-2015
     nature: >
       Le Code général des impôts de 2006 (loi n°06-067) institue « au profit du budget de l'État
       un Impôt sur les Traitements et Salaires » (article 1), abroge le CGI de 1970 (article 446)
@@ -99,8 +99,9 @@ etapes:
       code que par extrait (articles 1, 2, 444 à 446) : le barème initial de l'article 10 n'y
       figure pas et reste à reconstituer (numéro spécial probable, absent du corpus). La loi
       n°08-002 du 8 février 2008 insère les articles 12 A et 12 B : l'impôt calculé est réduit de
-      deux points de pourcentage au profit de l'employé à compter du 1er janvier 2008.
-    date_effet: "2006-12-29"
+      deux points de pourcentage au profit de l'employé à compter du 1er janvier 2008. Le code n'a
+      pas de clause d'effet : rattaché aux salaires de 2007 (convention des repères, règle 2).
+    date_effet: "2007-01-01"   # règle 2 (impôt annuel, retenue à la source : salaires 2007)
     statut: verifie
     textes:
       - titre: Loi n°06-067 du 29 décembre 2006 portant Code général des impôts

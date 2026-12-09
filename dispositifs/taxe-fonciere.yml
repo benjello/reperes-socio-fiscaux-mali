@@ -1,6 +1,9 @@
 # Dispositif « taxe foncière » du Mali (et impositions foncières qui l'ont précédée) — étapes datées.
 # Validé par socle.dispositif. statut : verifie | annonce | a_reconstituer.
-# Dates = entrée en vigueur. Lignée reconstituée hors ligne sur le corpus JO local (2026-12-03) :
+# Dates : convention de date des repères (10/12/2026). Taux (impôt annuel décalé, règle 2) : 1er
+# janvier de l'année de la base (valeur locative au 1er janvier de l'année précédant l'imposition),
+# datation « revenus ». Répartition du produit et textes sans clause d'effet : date de publication
+# au J.O. (règle 3), la date de signature restant dans le titre. Lignée reconstituée hors ligne sur le corpus JO local (2026-12-03) :
 # voir docs/notes/depouillement-pf-enregistrement-foncier.md.
 # Les clés `fascicule`, `page` et `note` des textes sont des compléments de traçabilité, ignorés par
 # le modèle socle.dispositif. Pour les fascicules lus par OCR (mali-1999-10, mali-2000-20), chaque
@@ -49,7 +52,8 @@ etapes:
         url: https://sgg-mali.ml/JO/2000/mali-jo-2000-20.pdf
         note: Fascicule lu par OCR ; cité pour l'absence de taxe foncière dans la liste, aucun chiffre repris.
 
-  - periode: à compter de juillet 2011 — création de la taxe foncière
+  - id: creation-2011
+    periode: base 2011 (imposition 2012) — création de la taxe foncière
     nature: >
       La loi n°2011-034 du 15 juillet 2011 insère au CGI une section « Taxe foncière » (art. 185-E
       à 185-M). **Champ** : immeubles bâtis (maisons, usines, constructions en maçonnerie, fer et
@@ -66,9 +70,12 @@ etapes:
       collectivités territoriales (art. 185-M). La loi n°2011-035 (Livre de procédures fiscales)
       impose une déclaration annuelle des valeurs locatives au 31 mars, sous peine d'une majoration
       de 25 %. La loi n°2011-036 répartit le produit hors District de Bamako : **60 %** commune,
-      **25 %** cercle, **15 %** région (art. 11). Pas de clause d'effet : date de promulgation
-      retenue ; première année d'imposition à confirmer.
-    date_effet: "2011-07-15"
+      **25 %** cercle, **15 %** région (art. 11). Les lois n'ont pas de clause d'effet ; publiées
+      au J.O. le 2 septembre 2011, elles s'appliquent au plus tôt à l'imposition de 2012, assise
+      sur la situation au 1er janvier 2011 (art. 185-H et 185-J) : taux daté du 1er janvier 2011
+      (année de la base), répartition datée de la publication. Première année d'imposition effective
+      à confirmer.
+    date_effet: "2011-01-01"   # règle 2 (base 2011, imposition 2012 présumée)
     rupture: true
     statut: verifie
     textes:
@@ -93,7 +100,7 @@ etapes:
       La loi n°2018-062 du 5 novembre 2018 modifie les articles 9, 10 et 13 de la loi n°2011-036
       (administration des taxes et abrogations) sans toucher à la répartition de l'article 11 ni au
       taux de 3 %, qu'aucun texte du corpus ne modifie.
-    date_effet: "2018-11-05"
+    date_effet: "2018-11-19"   # règle 3 : publication au J.O. (loi du 5 novembre 2018)
     statut: verifie
     textes:
       - titre: Loi n°2018-062 du 5 novembre 2018 portant modification de la loi n°2011-036 du 15 juillet 2011 relative aux ressources fiscales des Communes, des Cercles et des Régions
@@ -102,15 +109,15 @@ etapes:
         fascicule: mali-2018-42
         url: https://sgg-mali.ml/JO/2018/mali-jo-2018-42.pdf
 
-  - periode: à compter de septembre 2026 — nouvelle répartition
+  - periode: à compter du 11 septembre 2026 — nouvelle répartition
     nature: >
       L'ordonnance n°2026-022/PT-RM du 4 septembre 2026 détermine les ressources fiscales des
       collectivités territoriales (Commune, Région, District de Bamako) et abroge la loi n°2011-036
       et la loi n°96-058 (District de Bamako). La taxe foncière, dont le taux reste celui du CGI,
       est répartie **75 %** à la commune et **25 %** à la région (les cercles disparaissent de la
       clé) ; dans le District de Bamako, elle est transférée **pour son montant intégral** au
-      budget du District (art. 12).
-    date_effet: "2026-09-04"
+      budget du District (art. 12). Pas de clause d'effet : date de publication au J.O. retenue.
+    date_effet: "2026-09-11"   # règle 3 (ordonnance du 4 septembre 2026)
     rupture: true
     statut: verifie
     textes:
@@ -134,25 +141,32 @@ etapes:
 # texte du corpus ne modifie (continuité non prouvée au-delà de 2018). Répartition du produit hors
 # District de Bamako : loi n°2011-036, art. 11, puis ordonnance n°2026-022, art. 12 (le cercle
 # disparaît de la clé). Non saisi : impôt sur les revenus fonciers (impôt voisin, 1998).
-# Aucun paramètre correspondant dans le modèle : pas de chemin.
+# Paramètres proposés au modèle (openfisca-mali, PR n°83, non fusionnée, taxe_fonciere.taux et
+# .repartition) : chemins à ajouter après fusion et recapture. Le modèle date le taux de la
+# publication (2011-09-02) : écart de convention signalé (docs/notes/backlog-2025-11-30.md).
 parametres:
   - id: taux
     libelle: Taux de la taxe foncière
     champ: valeur locative annuelle des immeubles bâtis et des terrains nus imposables
     unite: "%"
-    valeurs: {"2011-07-15": 0.03}
+    datation: revenus
+    valeurs: {"2011-01-01": 0.03}
+    etapes: {"2011-01-01": creation-2011#1}
   - id: part_commune
     libelle: Part du produit revenant à la commune
     champ: hors District de Bamako
     unite: "%"
-    valeurs: {"2011-07-15": 0.60, "2026-09-04": 0.75}
+    valeurs: {"2011-09-02": 0.60, "2026-09-11": 0.75}
+    etapes: {"2011-09-02": creation-2011#3}
   - id: part_cercle
     libelle: Part du produit revenant au cercle
     champ: hors District de Bamako
     unite: "%"
-    valeurs: {"2011-07-15": 0.25, "2026-09-04": null}
+    valeurs: {"2011-09-02": 0.25, "2026-09-11": null}
+    etapes: {"2011-09-02": creation-2011#3}
   - id: part_region
     libelle: Part du produit revenant à la région
     champ: hors District de Bamako
     unite: "%"
-    valeurs: {"2011-07-15": 0.15, "2026-09-04": 0.25}
+    valeurs: {"2011-09-02": 0.15, "2026-09-11": 0.25}
+    etapes: {"2011-09-02": creation-2011#3}

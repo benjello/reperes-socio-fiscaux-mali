@@ -9,6 +9,16 @@ fascicule+page ; ce qui manque reste `a_reconstituer` avec son motif.
 Livrables : `dispositifs/tva.yml` (10 étapes + table `lignee_taux`), 19 entrées ajoutées à
 `sources/citations-jo.yml` (statut `verifie`, preuve locale).
 
+**Suite (2026-12-10, réconciliation avec openfisca-mali 2.2.0).** Le texte fixant 18 % est
+retrouvé dans l'OCR de `mali-1999-11` : loi n°99-012 du 1er avril 1999, art. 517 du CGI (« Le taux
+de la taxe est de 18% », p. 413), art. 2 (abrogation de la loi n°90-115/AN-RM du **30** décembre 1990
+instituant TVA et TPS), art. 3 (effet à la promulgation, p. 423). Le taux réduit de 5 % date de la
+loi n°2011-078 du 23 décembre 2011 (LF 2012) d'après OMC, WT/TPR/S/362, annexe Mali, § 3.22,
+p. 347 (texte non retrouvé au corpus) : l'étape 2006 ne porte plus de 5 %. L'ordonnance
+n°2025-007 (CSS) est lue (J.O. n°03 du 7 février 2025, p. 89-91). Dates mises à la convention
+du 10/12/2026 (publication au J.O. faute de clause). Les constats ci-dessous sur l'absence de
+texte fixant le taux sont donc dépassés.
+
 ## Couverture du corpus
 
 Identique au dépouillement ITS : couche texte 1997 (20 fasc.), 2002-2021 (quasi complet), 2022

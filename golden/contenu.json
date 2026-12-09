@@ -100,7 +100,7 @@
    ]
   },
   "fr/fiscalite/_droits_accises.html": {
-   "empreinte": "31ef7e4b62ea71dc97f34ee449c206fa5865ac2c",
+   "empreinte": "b7a52925c8f532e4239e585bd9b8640d5f9304b2",
    "figures": 0,
    "mots_prose": 848,
    "n_cellules": 258,
@@ -113,9 +113,9 @@
    ]
   },
   "fr/fiscalite/_droits_enregistrement.html": {
-   "empreinte": "bcde35cd817091b54b2a659a271baab676fb9125",
+   "empreinte": "8e291ac1e824fa81bedce0777fbb470fd0c2139a",
    "figures": 0,
-   "mots_prose": 429,
+   "mots_prose": 433,
    "n_cellules": 103,
    "titres": [
     "Table des matières",
@@ -179,7 +179,7 @@
    ]
   },
   "fr/fiscalite/_impot_societes.html": {
-   "empreinte": "ef3164cece0335ea0212b188785fee70dc23730f",
+   "empreinte": "42906a5bf6e8f4ddcb0a382534831b6b7d8860f9",
    "figures": 0,
    "mots_prose": 725,
    "n_cellules": 51,
@@ -192,10 +192,10 @@
    ]
   },
   "fr/fiscalite/_impots_indirects.html": {
-   "empreinte": "75e2f9a37e096b864fea74c521be5fcd2276696d",
+   "empreinte": "5cb1831e12f3bca4134f0ed9864c3149d3f7a8fd",
    "figures": 3,
-   "mots_prose": 1980,
-   "n_cellules": 132,
+   "mots_prose": 2111,
+   "n_cellules": 143,
    "titres": [
     "Table des matières",
     "2 Les impôts indirects",
@@ -210,7 +210,7 @@
    ]
   },
   "fr/fiscalite/_taxe_fonciere.html": {
-   "empreinte": "6c9761e7f20e1fc0025ec41d575d8fa3608c86b1",
+   "empreinte": "6e35ac1b533b83d500d4299bcb00218c6656f2ed",
    "figures": 0,
    "mots_prose": 435,
    "n_cellules": 68,

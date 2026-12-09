@@ -9,6 +9,10 @@
 # munitions en 1999). Les autres fascicules ont une couche texte native.
 # Base : valeur en douane (importations) ou chiffre d'affaires hors taxes (production nationale),
 # CGI art. 590 (1999). Les taux sont ad valorem sauf la TIPP (spécifique, au poids).
+# Dates d'effet : convention de date des repères (10/12/2026) — clause d'effet du texte (loi
+# n°99-012 : promulgation ; arrêtés TIPP : signature) ; à défaut (décrets ISCP, lois n°01-064,
+# 01-084, 04-009, ordonnances de 2015 et 2025), date de publication au J.O. (règle 3), la date de
+# signature restant dans le titre.
 
 id: droits-accises
 titre: Droits d'accises — Impôt spécial sur certains produits (ISCP) et taxe intérieure sur les produits pétroliers (TIPP)
@@ -44,11 +48,11 @@ etapes:
         note: Scan lu par OCR ; taux vérifiés visuellement sur les images des pages 418 à 422. La ligne des vins ordinaires titrant plus de 12° renvoie à un taux non imprimé.
 
   - id: allegements-2000
-    periode: mai et juillet 2000 (décrets d'allègement)
+    periode: juillet et septembre 2000 (décrets d'allègement)
     nature: >
       Engrais, insecticides, fongicides, herbicides, désinfectants : 5 % → 0 % ; sel : 50 % → 10 %
       (décret n°00-223). Voitures de tourisme (position 8703) : 10 % → 0 % (décret n°00-330).
-    date_effet: "2000-05-03"
+    date_effet: "2000-07-10"   # règle 3 : publication du décret n°00-223 (n°00-330 : 10 septembre 2000)
     statut: verifie
     textes:
       - titre: Décret n°00-223/P-RM du 3 mai 2000 portant modification des taux de l'ISCP applicable sur certains intrants agricoles et le sel
@@ -73,7 +77,7 @@ etapes:
       de la Taxe intérieure sur les produits pétroliers (TIPP, art. 593-1 à 593-6), taxe spécifique
       assise sur le volume à 15 °C ou le poids, dont les taux sont fixés par arrêté du ministre des
       Finances (essences, carburéacteur, pétrole lampant, gazole, fuel-oils, butane).
-    date_effet: "2001-07-09"
+    date_effet: "2001-07-20"   # règle 3 (loi du 9 juillet 2001)
     rupture: true
     statut: verifie
     textes:
@@ -90,7 +94,7 @@ etapes:
       10-30 % ; eaux aromatisées ou sucrées 0-20 % ; boissons alcoolisées 10-45 % ; tabacs 10-40 % ;
       parfumerie et cosmétiques 5-15 % ; munitions 15-45 % ; produits miniers 0-3 %. Le sel, les
       semences et les huiles disparaissent de la liste.
-    date_effet: "2001-09-17"
+    date_effet: "2001-10-10"   # règle 3 (loi du 17 septembre 2001)
     rupture: true
     statut: verifie
     textes:
@@ -101,11 +105,11 @@ etapes:
         url: https://sgg-mali.ml/JO/2001/mali-jo-2001-28.pdf
         note: Scan lu par OCR ; fourchettes vérifiées visuellement sur l'image de la page 1088.
 
-  - periode: juin 2002 (décret n°02-329)
+  - periode: juillet 2002 (décret n°02-329)
     nature: >
       Noix de cola 20 % ; eaux aromatisées ou sucrées 10 % ; boissons alcoolisées 45 % ; tabacs 25 % ;
       parfumerie et cosmétiques 15 % ; armes et munitions 45 % ; produits miniers 3 %.
-    date_effet: "2002-06-05"
+    date_effet: "2002-07-31"   # règle 3 (décret du 5 juin 2002)
     statut: verifie
     textes:
       - titre: Décret n°02-329/P-RM du 5 juin 2002 fixant les taux en matière d'impôt spécial sur certains produits
@@ -119,7 +123,7 @@ etapes:
       Article 587 nouveau : cola 10-30 % ; boissons gazeuses 0-20 % ; boissons alcoolisées 10-45 % ;
       tabacs 10-40 % ; armes (désormais visées) 15-45 % ; munitions 15-45 % ; produits miniers 0-3 %.
       Les produits de parfumerie et cosmétiques sortent de la liste.
-    date_effet: "2004-01-14"
+    date_effet: "2004-02-20"   # règle 3 (loi du 14 janvier 2004)
     statut: verifie
     textes:
       - titre: Loi n°04-009 du 14 janvier 2004 portant modification du Code général des impôts
@@ -135,7 +139,7 @@ etapes:
       gamme 2 : 20 %, de gamme 3 : 15 % ; armes et munitions 40 % ; produits miniers 3 %. Le décret
       n°07-370 reprend les mêmes taux sous le CGI de 2006 (article 240) et ajoute les armes de guerre
       (40 %). Le texte de l'article 240 du CGI de 2006 n'est pas au corpus (CGI publié par extrait).
-    date_effet: "2005-01-27"
+    date_effet: "2005-05-20"   # règle 3 (décret du 27 janvier 2005)
     statut: verifie
     textes:
       - titre: Décret n°05-036/P-RM du 27 janvier 2005 fixant les taux en matière d'impôt spécial sur certains produits
@@ -156,7 +160,7 @@ etapes:
       munitions 40 %) ; nouveaux produits : sachets en matière plastique 5 %, marbres 5 %, lingots d'or
       5 %, véhicules de tourisme d'au moins 13 chevaux 5 %. Le décret vise un « article 240 (nouveau) »
       du CGI dont la loi modificative n'est pas au corpus.
-    date_effet: "2012-06-13"
+    date_effet: "2012-06-15"   # règle 3 (décret du 13 juin 2012)
     statut: verifie
     textes:
       - titre: Décret n°2012-278/P-RM du 13 juin 2012 fixant les taux en matière d'impôt spécial sur certains produits
@@ -165,13 +169,13 @@ etapes:
         fascicule: mali-2012-24
         url: https://sgg-mali.ml/JO/2012/mali-jo-2012-24.pdf
 
-  - periode: mars 2015 (décret n°2015-0188) — hausse alcools et tabacs
+  - periode: avril 2015 (décret n°2015-0188) — hausse alcools et tabacs
     nature: >
       Boissons alcoolisées 50 % ; tabacs 32 % (cigares, cigarillos, cigarettes de gamme 1 et 2 et de
       luxe, autres tabacs), cigarettes de gamme 3 : 22 % ; sachets plastiques 10 % ; cola 20 % ; armes
       et munitions 40 % ; marbre, or et véhicules ≥ 13 CV 5 %. La ligne « Boissons gazeuses — Autres »
       (22 02 90) est imprimée sans taux.
-    date_effet: "2015-03-18"
+    date_effet: "2015-04-10"   # règle 3 (décret du 18 mars 2015)
     statut: verifie
     textes:
       - titre: Décret n°2015-0188/P-RM du 18 mars 2015 fixant les taux en matière d'impôt spécial sur certains produits
@@ -180,15 +184,17 @@ etapes:
         fascicule: mali-2015-18
         url: https://sgg-mali.ml/JO/2015/mali-jo-2015-18.pdf
 
-  - periode: août 2015 (ordonnance n°2015-024, art. 240 A ; décret n°2015-0548) — boissons non alcoolisées élargies
+  - id: iscp-2015-08
+    periode: août-septembre 2015 (ordonnance n°2015-024, art. 240 A ; décret n°2015-0548) — boissons non alcoolisées élargies
     nature: >
       Fourchettes : cola 10-30 % ; boissons non alcoolisées hors eau 0-20 % ; boissons alcoolisées
       15-50 % ; tabacs 15-45 % ; armes 15-40 % ; munitions 15-40 % ; sachets plastiques 5-10 % ; marbre
       5-10 % ; lingots d'or 3-15 % ; véhicules ≥ 13 CV 5-10 %. Taux : jus de fruits et de légumes,
       sirops, boissons énergisantes et autres boissons non alcoolisées (22 02 90) 12 % ; alcools 50 % ;
       tabacs 32 % (gamme 3 : 22 %) ; armes et munitions 40 % ; sachets plastiques biodégradables 10 % ;
-      marbres et lingots d'or 5 % ; véhicules ≥ 13 CV 5 % ; cola 20 %.
-    date_effet: "2015-08-06"
+      marbres et lingots d'or 5 % ; véhicules ≥ 13 CV 5 % ; cola 20 %. Fourchettes en vigueur à la
+      publication de l'ordonnance (7 août 2015), taux à celle du décret (4 septembre 2015).
+    date_effet: "2015-08-07"   # règle 3 (ordonnance du 6 août 2015 ; décret publié le 4 septembre 2015)
     rupture: true
     statut: verifie
     textes:
@@ -209,8 +215,8 @@ etapes:
     nature: >
       Reprise des taux de 2015 ; les eaux sucrées ou aromatisées (22 02 10) rejoignent les boissons
       non alcoolisées à 12 %. Le décret n°2018-0738 porte les véhicules de tourisme d'au moins 13
-      chevaux de 5 % à 10 %.
-    date_effet: "2018-03-30"
+      chevaux de 5 % à 10 % (publié le 29 octobre 2018).
+    date_effet: "2018-04-13"   # règle 3 (décret du 30 mars 2018)
     statut: verifie
     textes:
       - titre: Décret n°2018-0323/P-RM du 30 mars 2018 fixant les taux en matière d'impôt spécial sur certains produits
@@ -234,7 +240,7 @@ etapes:
       café 10 % ; produits de beauté, préparations capillaires et de toilette 10 %. Le décret vise les
       articles 240 (nouveau) et 240 A du CGI ; la loi ayant étendu l'article 240 au café, aux bouillons
       et aux cosmétiques n'a pas été trouvée au corpus.
-    date_effet: "2022-09-20"
+    date_effet: "2022-09-30"   # règle 3 (décret du 20 septembre 2022)
     rupture: true
     statut: verifie
     textes:
@@ -255,7 +261,7 @@ etapes:
       annexe », réduit de 2 points le taux applicable aux produits miniers des sociétés ayant conclu un
       protocole d'accord avec l'État et abroge le décret n°2022-0555 ; son annexe n'est pas publiée dans
       le fascicule : taux 2025 à reconstituer.
-    date_effet: "2025-03-17"
+    date_effet: "2025-03-21"   # règle 3 (ordonnance du 17 mars 2025)
     statut: a_reconstituer
     textes:
       - titre: Ordonnance n°2025-015/PT-RM du 17 mars 2025 portant modification de la loi n°06-067 portant Code général des impôts
@@ -278,7 +284,7 @@ etapes:
       domestique 12,70 ; axe Cotonou : gazole 0. Ces barèmes sont révisés par de nombreux arrêtés
       (2003-2020, jusqu'à onze axes en 2020) dont les annexes ne sont pas toujours publiées (arrêté
       n°2020-2177 du 10 juin 2020 publié sans annexe). Série à reconstituer.
-    date_effet: "2001-08-10"
+    date_effet: "2001-08-10"   # règle 1 : l'arrêté prend effet à sa date de signature (art. 4)
     statut: a_reconstituer
     textes:
       - titre: Arrêté n°01-1958/MEF-SG du 10 août 2001 portant fixation des taux de la taxe intérieure sur les produits pétroliers (TIPP)
@@ -296,8 +302,10 @@ etapes:
 # font foi), chacun daté par la date_effet de l'étape qui l'atteste. Un point par changement, plus
 # le décret n°2022-0555 qui refixe tous les taux (dernier barème publié). Le décret n°2025-0732 l'a
 # abrogé mais son annexe n'est pas publiée : taux 2025 à reconstituer, la page le dit.
-# Véhicules à 0 % (décret 00-330 du 14 juillet 2000) et à 10 % (décret 2018-0738 du 21 septembre
-# 2018) : datés par le décret, rattachés au 2e texte de leur étape (etapes: id#2).
+# Véhicules à 0 % (décret 00-330, publié le 10 septembre 2000) et à 10 % (décret 2018-0738,
+# publié le 29 octobre 2018), boissons non alcoolisées et jus à 12 % (décret 2015-0548, publié le
+# 4 septembre 2015) : datés par la publication du décret, rattachés au 2e texte de leur étape
+# (etapes: id#2). Le modèle (iscp.yaml) date encore ces taux de la signature des décrets.
 # Non saisis : TIPP (étape à reconstituer) ; sel, semences, huiles, parfumerie et produits miniers
 # (sortis de la liste ou absents du décret de 2022).
 # Le chemin désigne le paramètre du modèle (non capturé à ce jour).
@@ -305,51 +313,53 @@ parametres:
   - id: cola
     libelle: Noix de cola
     unite: "%"
-    valeurs: {"1999-04-01": 0.20, "2022-09-20": 0.20}
+    valeurs: {"1999-04-01": 0.20, "2022-09-30": 0.20}
   - id: jus_sirops
     libelle: Jus de fruits et sirops
     unite: "%"
-    valeurs: {"2015-08-06": 0.12, "2022-09-20": 0.12}
+    valeurs: {"2015-09-04": 0.12, "2022-09-30": 0.12}
+    etapes: {"2015-09-04": iscp-2015-08#2}
   - id: eaux_sucrees
     libelle: Eaux sucrées ou aromatisées
     unite: "%"
-    valeurs: {"2001-07-09": 0.10, "2018-03-30": 0.12, "2022-09-20": 0.10}
+    valeurs: {"2001-07-20": 0.10, "2018-04-13": 0.12, "2022-09-30": 0.10}
   - id: boissons_non_alcoolisees
     libelle: Boissons énergisantes et autres boissons non alcoolisées
     unite: "%"
     chemin: prelevements_obligatoires.impots_indirects.iscp.boissons_non_alcoolisees
-    valeurs: {"2015-08-06": 0.12, "2022-09-20": 0.15}
+    valeurs: {"2015-09-04": 0.12, "2022-09-30": 0.15}
+    etapes: {"2015-09-04": iscp-2015-08#2}
   - id: boissons_alcoolisees
     libelle: Boissons alcoolisées
     unite: "%"
     chemin: prelevements_obligatoires.impots_indirects.iscp.boissons_alcoolisees
-    valeurs: {"1999-04-01": 0.50, "2002-06-05": 0.45, "2015-03-18": 0.50, "2022-09-20": 0.50}
+    valeurs: {"1999-04-01": 0.50, "2002-07-31": 0.45, "2015-04-10": 0.50, "2022-09-30": 0.50}
   - id: tabacs
     libelle: Tabacs
     champ: cigares, cigarillos, cigarettes (hors gamme 3) et autres tabacs
     unite: "%"
     chemin: prelevements_obligatoires.impots_indirects.iscp.tabacs
-    valeurs: {"1999-04-01": 0.20, "2002-06-05": 0.25, "2015-03-18": 0.32, "2022-09-20": 0.37}
+    valeurs: {"1999-04-01": 0.20, "2002-07-31": 0.25, "2015-04-10": 0.32, "2022-09-30": 0.37}
   - id: cigarettes_gamme_3
     libelle: Cigarettes de gamme 3
     unite: "%"
     chemin: prelevements_obligatoires.impots_indirects.iscp.tabacs_cigarettes_gammes_3
-    valeurs: {"2005-01-27": 0.15, "2015-03-18": 0.22, "2022-09-20": 0.27}
+    valeurs: {"2005-05-20": 0.15, "2015-04-10": 0.22, "2022-09-30": 0.27}
   - id: armes_munitions
     libelle: Armes et munitions
     unite: "%"
     chemin: prelevements_obligatoires.impots_indirects.iscp.armes
-    valeurs: {"1999-04-01": 0.20, "2002-06-05": 0.45, "2005-01-27": 0.40, "2022-09-20": 0.40}
+    valeurs: {"1999-04-01": 0.20, "2002-07-31": 0.45, "2005-05-20": 0.40, "2022-09-30": 0.40}
   - id: sachets_plastiques
     libelle: Sachets en matière plastique
     unite: "%"
     chemin: prelevements_obligatoires.impots_indirects.iscp.sachets_plastiques
-    valeurs: {"2012-06-13": 0.05, "2015-03-18": 0.10, "2022-09-20": 0.10}
+    valeurs: {"2012-06-15": 0.05, "2015-04-10": 0.10, "2022-09-30": 0.10}
   - id: marbres_or
     libelle: Marbres et lingots d'or
     unite: "%"
     chemin: prelevements_obligatoires.impots_indirects.iscp.produits_miniers
-    valeurs: {"2012-06-13": 0.05, "2022-09-20": 0.05}
+    valeurs: {"2012-06-15": 0.05, "2022-09-30": 0.05}
   - id: vehicules_tourisme
     libelle: Véhicules de tourisme
     champ: >-
@@ -357,18 +367,18 @@ parametres:
       de 2012 à 2022)
     unite: "%"
     chemin: prelevements_obligatoires.impots_indirects.iscp.vehicules
-    valeurs: {"1999-04-01": 0.10, "2000-07-14": 0.0, "2012-06-13": 0.05, "2018-09-21": 0.10,
-              "2022-09-20": 0.10}
-    etapes: {"2000-07-14": allegements-2000#2, "2018-09-21": iscp-2018#2}
+    valeurs: {"1999-04-01": 0.10, "2000-09-10": 0.0, "2012-06-15": 0.05, "2018-10-29": 0.10,
+              "2022-09-30": 0.10}
+    etapes: {"2000-09-10": allegements-2000#2, "2018-10-29": iscp-2018#2}
   - id: bouillons
     libelle: Bouillons alimentaires
     unite: "%"
-    valeurs: {"2022-09-20": 0.10}
+    valeurs: {"2022-09-30": 0.10}
   - id: cafe
     libelle: Café
     unite: "%"
-    valeurs: {"2022-09-20": 0.10}
+    valeurs: {"2022-09-30": 0.10}
   - id: produits_beaute
     libelle: Produits de beauté, préparations capillaires et de toilette
     unite: "%"
-    valeurs: {"2022-09-20": 0.10}
+    valeurs: {"2022-09-30": 0.10}

@@ -1,6 +1,6 @@
 # Catalogue des séries macro du Mali. Validé par socle.serie.charger_catalogue().
 # Chaque série pointe vers sa source et porte ses réserves. Couvre toutes les séries en cache
-# (data/seriescache/ : ml-pib-nominal.csv, ml-pib-volume.csv, ml-pib-nominal-{eden-long,wdi,weo}.csv, ml-recettes-fiscales.csv, ml-tofe-recettes.csv, ml-ipc.csv).
+# (data/seriescache/ : ml-pib-nominal.csv, ml-pib-volume.csv, ml-pib-nominal-{eden-long,wdi,weo}.csv, ml-recettes-fiscales.csv, ml-tofe-recettes.csv, ml-tofe-depenses.csv, ml-ipc.csv).
 
 - id: ml.pib_nominal
   titre: PIB nominal (base 2015)
@@ -66,6 +66,23 @@
     - 'Inclut les dons : ne pas l''utiliser comme numérateur d''une pression fiscale (voir ml.recettes_fiscales).'
     - 'Périmètre large : la ligne « recettes en capital » d''EDEN (450 Md en 2020, 697 en 2022) est le poste « fonds spéciaux et budgets annexes » au sens du FMI (CR 25/255, tableau 2a : 545 en 2021, 631 en 2022), surtout les ressources propres des établissements publics nationaux (EPN), avec une dépense miroir (« autres dépenses (divers) ») : neutre sur le solde. Le DPBEP n''en compte que les comptes spéciaux et budgets annexes (138,4 en 2020, 112,9 en 2022 : recettes totales et dons 2022 = 1 839,8) et la GFS du FMI exclut les EPN (2020 : 1 635 contre 2 072 ici). Détail : sources-afrique-ouest/docs/notes/fmi-acces.md.'
     - '2023 (2 691) fragile : dans le millésime EDEN, les recettes en capital 2023 recopient 2022 (697,17) ; le FMI donne 2 733 (CR 25/255).'
+
+- id: ml.tofe_depenses
+  titre: Dépenses totales et prêts nets de l'État (TOFE, ligne D1)
+  unite: milliards FCFA
+  perimetre: Mali (administration centrale)
+  frequence: A
+  sources:
+    - nom: BCEAO, EDEN (tableau A_2, TOFE), via DBnomics (BCEAO/TOFE, série DDDFP1023A0AP, indexée 2025-03-19)
+      url: https://api.db.nomics.world/v22/series/BCEAO/TOFE/DDDFP1023A0AP
+      consulte_le: 2026-12-09
+    - nom: Contrôle croisé, capture EDEN directe du 2026-11-27 (sources-afrique-ouest/corpus/bceao/tofe-sn-ci-ml-2018-2022.csv)
+      url: https://edenpub.bceao.int/
+      consulte_le: 2026-11-27
+  caveats:
+    - 'Snapshot : data/seriescache/ml-tofe-depenses.csv (1967-2024), écrit par socle.connecteurs.interface.vers_cache avec socle_uemoa.dbnomics_bceao.connecteur("2") (EDEN en 404 depuis le 2026-12-03). Identique à la capture EDEN directe sur 2018-2022.'
+    - 'Dénominateur depenses_etat de plan-macro.yml. Même périmètre large que ml.tofe_recettes : comprend la dépense miroir des ressources propres des EPN (« autres dépenses (divers) »), contrepartie des « recettes en capital » (450 Md en 2020, 697 en 2022). Les parts d''un impôt dans ces dépenses en sont minorées d''autant.'
+    - 'Millésimes EDEN antérieurs non comparés (ruptures de format du TOFE, dont le nouveau format de 2015, non recherchées) ; 2023-2024 provisoires dans ce millésime.'
 
 - id: ml.recettes_fiscales
   titre: Recettes fiscales de l'État (TOFE)

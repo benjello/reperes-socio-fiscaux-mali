@@ -3,13 +3,13 @@
   "_annexe_comptes_nation.qmd": "e195551bcfe8421ea1586825d761fd6b519deb01",
   "_annexe_lois_finances.qmd": "7bfbfcff71fba7067f219fa2a27ba63ca4b195b2",
   "_impot_revenu.qmd": "039d9144b37c069c1ace7cd9b08d7c4b21b9de2c",
-  "_impots_indirects.qmd": "b42b80f1e914ad49f54f11ef1d55933199dfb6cc"
+  "_impots_indirects.qmd": "78e8ce0f17ba4c354e28497ffa51a65d0f545978"
  },
  "_annexe_comptes_nation.qmd": {
   "data/seriescache/ml-pib-nominal.csv": "52fbfdd99c29be32a926eb782d4b41e708bc4a1c",
   "data/seriescache/ml-tofe-recettes.csv": "7c2c18d9342c5d1866dd72a475ca4e8667d95d2a",
   "dispositifs/pib.yml": "9a177ffa17dcebdad645b106ab31225d650d8dd8",
-  "plan-macro.yml": "c8a9504982210bd56d942a984d5e848019241a2c"
+  "plan-macro.yml": "164cb17bb8c3595574c38fe2385ec3bae77ad89e"
  },
  "_annexe_lois_finances.qmd": {
   "data/lois-de-finances.csv": "8fa92887bf95d554c13fba3240b64718455600e4"
@@ -19,14 +19,14 @@
   "site/fr/fiscalite/figdata/ir-bareme.csv.yml": "2d7a341907bc2f06d4e9fd55c61e0572abf9538c"
  },
  "_impots_indirects.qmd": {
-  "dispositifs/droits-douane.yml": "f08e4a7eea0598cf791a3305dfa12e5fc56a1902",
-  "dispositifs/tva.yml": "144c6db654e548ce827bce003f662b1d4be90238",
-  "plan-macro.yml": "c8a9504982210bd56d942a984d5e848019241a2c",
-  "site/fr/fiscalite/_gen/indirects-base-legislative.md": "ba2130ca647be87d63301680531301712e2a1a00",
-  "site/fr/fiscalite/_gen/indirects-douane-chronologie.md": "112e7a031aa5679a3a096800cccb7549c5ad5569",
-  "site/fr/fiscalite/_gen/indirects-tva-chronologie.md": "4e7aeb13a4ed74e286019273696afa7c71240698",
-  "site/fr/fiscalite/_gen/indirects-tva-historique.md": "d414332e50ddd80de4dda525c88c95441177ff30",
-  "site/fr/fiscalite/_gen/indirects-tva-rendement.md": "d1f125c6c93d37369ee0c05f087a5b470373edf8",
+  "dispositifs/droits-douane.yml": "32d97108c17726f8fd8e55ac767e64ca942b1e96",
+  "dispositifs/tva.yml": "b1045ff7a5be3f23487630d767fe92717091e261",
+  "plan-macro.yml": "164cb17bb8c3595574c38fe2385ec3bae77ad89e",
+  "site/fr/fiscalite/_gen/indirects-base-legislative.md": "a63abf70038c00694111a2fd2d86c6ffff2ff773",
+  "site/fr/fiscalite/_gen/indirects-douane-chronologie.md": "1ab457960b373546ee3b45d352f8fb5c4f4faa55",
+  "site/fr/fiscalite/_gen/indirects-tva-chronologie.md": "964a9cad759944dbb0d1b9870179305579c9d7b6",
+  "site/fr/fiscalite/_gen/indirects-tva-historique.md": "58ae72534d34d921d2d009c666fbf623fd672412",
+  "site/fr/fiscalite/_gen/indirects-tva-rendement.md": "46ac5f2fae8b0b2d11459b9734b3f2bb674b820e",
   "site/fr/fiscalite/figdata/tec-bandes.csv": "5319d94197833009c5d2164a7240cda8ceb9ece8",
   "site/fr/fiscalite/figdata/tec-bandes.csv.yml": "484033b3e4758ad438f338506884076c4fa0ec7e",
   "site/fr/fiscalite/figdata/tva-taux.csv": "d0bd4df0b947a963e8e67d12552b2563d95b09f7",

@@ -6,6 +6,12 @@ Proposition préparée le 2026-12-06 (agent modéliste). **Rien n'est appliqué*
 **Suite (2026-12-07)** : appliquée dans la PR openfisca/openfisca-mali#77 (branche `iscp-taux-jo`,
 version 2.1.0), empilée sur #76 (passage à Python 3.11). Les § 2 et 3 restent la trace de la proposition.
 
+**Suite (2026-12-10)** : la convention de date du 10/12/2026 remplace la date de signature des
+décrets sans clause d'effet par leur date de publication au J.O. Le dispositif `droits-accises` est
+redaté ; le modèle (`iscp.yaml`) reste aux dates de signature : liste des corrections dans
+`backlog-2025-11-30.md`, « Réconciliation loi/modèle et convention de date ». Les dates du
+tableau ci-dessous sont celles de 2026-12-06.
+
 - Fichier visé : `openfisca_mali/parameters/prelevements_obligatoires/impots_indirects/iscp.yaml`.
 - Base : `origin/master` (89fc315, version 1.2.0).
 - Source des valeurs : `dispositifs/droits-accises.yml`, **version commitée** (`HEAD`). Chaque valeur est

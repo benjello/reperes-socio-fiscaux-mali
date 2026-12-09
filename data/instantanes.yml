@@ -1,41 +1,149 @@
+_metadonnees:
+  droits-accises.armes_munitions:
+    reference:
+      '1999-04-01':
+      - title
+      - href
+      '2002-07-31':
+      - title
+      - href
+      '2005-05-20':
+      - title
+      - href
+      '2022-09-30':
+      - title
+      - href
+  droits-accises.boissons_alcoolisees:
+    reference:
+      '1999-04-01':
+      - title
+      - href
+      '2002-07-31':
+      - title
+      - href
+      '2015-04-10':
+      - title
+      - href
+      '2022-09-30':
+      - title
+      - href
+  droits-accises.boissons_non_alcoolisees:
+    reference:
+      '2015-09-04':
+      - title
+      - href
+      '2022-09-30':
+      - title
+      - href
+  droits-accises.cigarettes_gamme_3:
+    reference:
+      '2005-05-20':
+      - title
+      - href
+      '2015-04-10':
+      - title
+      - href
+      '2022-09-30':
+      - title
+      - href
+  droits-accises.marbres_or:
+    reference:
+      '2012-06-15':
+      - title
+      - href
+      '2022-09-30':
+      - title
+      - href
+  droits-accises.sachets_plastiques:
+    reference:
+      '2012-06-15':
+      - title
+      - href
+      '2015-04-10':
+      - title
+      - href
+      '2022-09-30':
+      - title
+      - href
+  droits-accises.tabacs:
+    reference:
+      '1999-04-01':
+      - title
+      - href
+      '2002-07-31':
+      - title
+      - href
+      '2015-04-10':
+      - title
+      - href
+      '2022-09-30':
+      - title
+      - href
+  droits-accises.vehicules_tourisme:
+    reference:
+      '1999-04-01':
+      - title
+      - href
+      '2000-09-10':
+      - title
+      - href
+      '2012-06-15':
+      - title
+      - href
+      '2018-10-29':
+      - title
+      - href
+      '2022-09-30':
+      - title
+      - href
+  tva.taux_normal:
+    reference:
+      '1999-04-01':
+      - title
+      - href
+  tva.taux_reduit:
+    reference:
+      '2012-01-01':
+      - title
+      - href
 droits-accises.armes_munitions:
   '1999-04-01': 0.2
-  '2002-06-05': 0.45
-  '2005-01-27': 0.4
-  '2022-09-20': 0.4
+  '2002-07-31': 0.45
+  '2005-05-20': 0.4
+  '2022-09-30': 0.4
 droits-accises.boissons_alcoolisees:
   '1999-04-01': 0.5
-  '2002-06-05': 0.45
-  '2015-03-18': 0.5
-  '2022-09-20': 0.5
+  '2002-07-31': 0.45
+  '2015-04-10': 0.5
+  '2022-09-30': 0.5
 droits-accises.boissons_non_alcoolisees:
-  '2015-08-06': 0.12
-  '2022-09-20': 0.15
+  '2015-09-04': 0.12
+  '2022-09-30': 0.15
 droits-accises.cigarettes_gamme_3:
-  '2005-01-27': 0.15
-  '2015-03-18': 0.22
-  '2022-09-20': 0.27
+  '2005-05-20': 0.15
+  '2015-04-10': 0.22
+  '2022-09-30': 0.27
 droits-accises.marbres_or:
-  '2012-06-13': 0.05
-  '2022-09-20': 0.05
+  '2012-06-15': 0.05
+  '2022-09-30': 0.05
 droits-accises.sachets_plastiques:
-  '2012-06-13': 0.05
-  '2015-03-18': 0.1
-  '2022-09-20': 0.1
+  '2012-06-15': 0.05
+  '2015-04-10': 0.1
+  '2022-09-30': 0.1
 droits-accises.tabacs:
   '1999-04-01': 0.2
-  '2002-06-05': 0.25
-  '2015-03-18': 0.32
-  '2022-09-20': 0.37
+  '2002-07-31': 0.25
+  '2015-04-10': 0.32
+  '2022-09-30': 0.37
 droits-accises.vehicules_tourisme:
   '1999-04-01': 0.1
-  '2000-07-14': 0
-  '2012-06-13': 0.05
-  '2018-09-21': 0.1
-  '2022-09-20': 0.1
+  '2000-09-10': 0
+  '2012-06-15': 0.05
+  '2018-10-29': 0.1
+  '2022-09-30': 0.1
 droits-douane.bandes:
   biens_specifiques:
-    '2007-01-01': 0.35
+    '2015-01-01': 0.35
   consommation_finale:
     '2007-01-01': 0.2
   consommation_intermediaire:
@@ -44,11 +152,17 @@ droits-douane.bandes:
     '2007-01-01': 0.05
   exonere:
     '2007-01-01': 0
+  prelevement_communautaire_cedeao:
+    '2015-01-01': 0.005
   prelevement_communautaire_de_solidarite:
     '2007-01-01': 0.01
   redevance_statistique:
     '2007-01-01': 0.01
+droits-douane.prelevement_communautaire_solidarite:
+  '2007-01-01': 0.01
+droits-douane.redevance_statistique:
+  '2007-01-01': 0.01
 tva.taux_normal:
-  '1999-01-01': 0.18
+  '1999-04-01': 0.18
 tva.taux_reduit:
-  '1999-01-01': 0.05
+  '2012-01-01': 0.05
