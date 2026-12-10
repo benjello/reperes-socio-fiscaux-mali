@@ -147,7 +147,8 @@ rien n'est écrit.
   République du Mali 1960-1970).
 - Q5. Conventions minières « IGR du personnel expatrié à 15 % » : fascicules et pages.
 - Q6. Série budgétaire du produit de l'ITS (lois de règlement, rapports DGI, TOFE détaillé).
-- Q7. Indice des prix à la consommation du Mali (INSTAT), pour les FCFA constants.
+- Q7. ~~Indice des prix pour les FCFA constants~~ : IHPC BCEAO (`ml-ipc`) employé (2026-12-09,
+  @fig-ir-annuel) ; l'indice de l'INSTAT reste une option.
 - Q8 (juriste). Lecture de l'art. 12 B (multiplication des « droits liquidés » par un taux) et cas
   où le taux réel est inférieur à deux points.
 

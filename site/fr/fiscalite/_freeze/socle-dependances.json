@@ -2,7 +2,7 @@
  "#resultats": {
   "_annexe_comptes_nation.qmd": "55786dcacfc996e19efd4f595fbc9fddf24fe3dc",
   "_annexe_lois_finances.qmd": "7bfbfcff71fba7067f219fa2a27ba63ca4b195b2",
-  "_impot_revenu.qmd": "039d9144b37c069c1ace7cd9b08d7c4b21b9de2c",
+  "_impot_revenu.qmd": "f5617929338fffd6d6806e3b9c74941b117f7c29",
   "_impots_indirects.qmd": "2d6de2cc731e774565f7741fd7906bafbed7664c"
  },
  "_annexe_comptes_nation.qmd": {
@@ -23,6 +23,10 @@
   "data/lois-de-finances.csv": "8fa92887bf95d554c13fba3240b64718455600e4"
  },
  "_impot_revenu.qmd": {
+  "catalog.yml": "3eae9edd334f1f8fb4c79d662ab8e00c684128f0",
+  "data/seriescache/ml-ipc.csv": "249fdc811cf2ebc57ee66756f6acb6be4389433a",
+  "site/fr/fiscalite/figdata/ir-bareme-annuel.csv": "59a1051413dfa85e8ed3b5b9c67df2e5c4f5d1d5",
+  "site/fr/fiscalite/figdata/ir-bareme-annuel.csv.yml": "6b27ea5bb87f93b1bc9eb3bfa0eb0e4f511cff02",
   "site/fr/fiscalite/figdata/ir-bareme.csv": "06970bceabaf4b160fc122f69139654a31e12fad",
   "site/fr/fiscalite/figdata/ir-bareme.csv.yml": "2d7a341907bc2f06d4e9fd55c61e0572abf9538c"
  },
